@@ -1,0 +1,51 @@
+# Project Calamity
+
+**Studio:** [Studio name]  
+**Members:** Gaige Geraci, [Partner name]  
+**Course:** AME 294 Games and AI, Fall 2026 (ASU)
+
+A 2D pixel-art action platformer. Chapter 1: leave home, train in the academy yard, wake your power, and fight through a corrupted forest, the snow and a wasteland to face the Headmaster.
+
+![Title screen](title.png)
+
+## Play it
+
+**Windows only. Free.**
+
+- Download the zip from **[Releases](https://github.com/gaigerg101-svg/project-calamity/releases/latest)**
+- Or play from itch.io: [itch link]
+
+How to run:
+1. Download `ProjectCalamity_Windows_v1.0.zip` and unzip it.
+2. Double-click `ProjectCalamity.exe`.
+3. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. (The game isn't code-signed.)
+
+## Controls
+
+| Action | Keyboard + mouse | Controller |
+|---|---|---|
+| Move | A / D | Left stick |
+| Up / down | W / S | Left stick |
+| Jump | Space | A |
+| Attack | Left click or J | X |
+| Special | Right click or K | Y |
+| Dash | Shift or L | B |
+| Parry | F | |
+| Grapple | E or middle click | |
+| Talk / look | Q | D-pad down |
+| Switch weapon | 1 / 2 / 3 | D-pad left / up / right |
+| Browse specials | Left / Right arrows | Shoulders |
+| Skill tree | Tab | Back |
+| Pause / map | Esc | Start |
+
+## Trailer
+
+See [`/trailer`](trailer/).
+
+## What we cut
+
+See [PLAN.md](PLAN.md).
+
+## How it was made
+
+Built in Godot 4 with AI tools: Claude Code wrote the code, PixelLab made sprites, Suno and ElevenLabs made the music and sound effects. People made the calls: the story, the look, what to cut, and every playtest. Full credits in the game.
