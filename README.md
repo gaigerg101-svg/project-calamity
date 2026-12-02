@@ -46,6 +46,27 @@ How to run:
 
 See [PLAN.md](PLAN.md).
 
+## For graders: where to find each requirement
+
+| Requirement | Where |
+|---|---|
+| Studio, members, title, how to play | This README (above) |
+| Playable build | [Release v1.1](https://github.com/gaigerg101-svg/project-calamity/releases/tag/v1.1) (Windows zip) or [itch.io](https://gaiger101.itch.io/project-calamity) |
+| AI trailer (30 to 60 s, real gameplay) | [trailer/calamity_trailer.mp4](trailer/calamity_trailer.mp4) |
+| Trailer shot list, written before cutting | [trailer/TRAILER_PLAN_V3.md](trailer/TRAILER_PLAN_V3.md) |
+| What we cut and why | [PLAN.md](PLAN.md) |
+| Report and prompt archive | REPORT.md and PROMPT_LOG.md (due 9 Dec) |
+
+## The AI pipeline in one table
+
+| Craft | AI tool | What stayed human |
+|---|---|---|
+| Code | Claude Code | What to build next, every playtest, what to cut |
+| Sprites and animation | PixelLab | The look (Dead Cells-style pixel art), rejecting off-style output |
+| Music | Suno, then ElevenLabs Music | Direction per area, picking takes by ear |
+| Sound effects | ElevenLabs Sound Effects | Choosing and placing each sound |
+| Trailer | ElevenLabs Music, Claude Code (capture and cut scripts) | The shot list, the text on screen, the final cut |
+
 ## How it was made
 
 Built in Godot 4 with AI tools: Claude Code wrote the code, PixelLab made sprites, Suno and ElevenLabs made the music and sound effects. People made the calls: the story, the look, what to cut, and every playtest. Full credits in the game.
