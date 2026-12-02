@@ -1,0 +1,196 @@
+{
+ "frames": [
+  {
+   "filename": "relic_ram_flash a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_flash a000 1",
+   "frame": {
+    "x": 54,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_flash a000 2",
+   "frame": {
+    "x": 108,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_flash a000 3",
+   "frame": {
+    "x": 162,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_flash a000 4",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_flash a000 5",
+   "frame": {
+    "x": 270,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "relic_ram_flash.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 324,
+   "h": 28
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "scifi/force-field",
+   "name": "Force field",
+   "fps": 30,
+   "loop": false,
+   "frames": 6,
+   "frameSize": [
+    54,
+    28
+   ],
+   "pivot": [
+    24,
+    23
+   ],
+   "columns": 6,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "ichor",
+   "snap": "ichor,white",
+   "options": {
+    "palette": [
+     "#3b1e0a",
+     "#8a4410",
+     "#b8650f",
+     "#e08a14",
+     "#f5ac1c",
+     "#ffc934",
+     "#fff08a",
+     "#ffffff"
+    ],
+    "sparks": [
+     "#fff08a",
+     "#ffc934",
+     "#e08a14",
+     "#8a4410"
+    ],
+    "radius": 22
+   }
+  }
+ }
+}

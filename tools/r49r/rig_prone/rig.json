@@ -1,0 +1,97 @@
+{
+ "cell": [
+  256,
+  176
+ ],
+ "source": "assets/bosses/rimefang_r46/stagger.png",
+ "parts": [
+  {
+   "name": "jaw",
+   "z": 9,
+   "pivot": [
+    204,
+    128
+   ],
+   "parent": "head",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "head",
+   "z": 8,
+   "pivot": [
+    178,
+    122
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "nf",
+   "z": 4,
+   "pivot": [
+    146,
+    126
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "crest",
+   "z": 7,
+   "pivot": [
+    150,
+    100
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "nh",
+   "z": 3,
+   "pivot": [
+    92,
+    118
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "tail",
+   "z": -2,
+   "pivot": [
+    80,
+    104
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "torso",
+   "z": 1,
+   "pivot": [
+    112,
+    112
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hips",
+   "z": 0,
+   "pivot": [
+    96,
+    112
+   ],
+   "parent": null,
+   "joint": null,
+   "bone": null
+  }
+ ]
+}

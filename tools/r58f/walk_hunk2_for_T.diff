@@ -1,0 +1,68 @@
+--- a/tools/bots/walkthrough.gd
++++ b/tools/bots/walkthrough.gd
+@@ -140,6 +140,7 @@
+ # R58F begin
+ var _r58f_slow: Array = []  ## Run 58 F: every frame over 20 ms as [tick, ms, place, heavy] (tools/r58f/frame_table.py: the worst frame at each room's start)
+ var _r58f_enters: Array = []  ## Run 58 F: [tick, context] at every `enter`
++var _r58f_fights: Dictionary = {}  ## Run 58 F (Run 57 lesson 5): boss place -> {"max", "min", "seen"}: the boss's health while the walk was in its arena
+ # R58F end
+ var _last_us: int = 0
+ var _heavy: bool = false
+@@ -266,6 +267,10 @@
+ 		(_frame_us[key] as Array[int]).append(maxi(0, now_us - _last_us - _bot_us))  # an Array is shared, a Packed array would be copied; minus the bot's own pixel reads
+ 	_last_us = now_us
+ 	_bot_us = 0
++	# R58F begin
++	if t % 30 == 0:
++		_r58f_boss_tick()  # this frame is already skipped as heavy (t % 30): its cost is the bot's
++	# R58F end
+ 	_heavy = t % 30 == 0 or t % still_every == 0 or _strip != "" or (joins_dir != "" and t % join_every == 0)  # this frame's scans/captures are the bot's cost, not the game's: skip the next delta
+ 	_want.clear()
+ 	var c: String = _context()
+@@ -1336,6 +1341,14 @@
+ 		# Run 26 (the brief, L3; Run 25 lesson 3): a Trials room's worst frame > 400 ms in a capture-free walk is a FAIL (a hitch GG feels)
+ 		if k.begins_with("trials:room") and OS.get_cmdline_user_args().has("--nocap") and a[a.size() - 1] > HITCH_MAX_US:
+ 			_fail("a %d ms frame in %s (> %d ms)" % [a[a.size() - 1] / 1000, k, HITCH_MAX_US / 1000])
++	# R58F begin
++	for k: String in _r58f_fights:  # Run 57 lesson 5 (lane F item 4): a boss walk fails unless its notes show the fight
++		var fd: Dictionary = _r58f_fights[k]
++		var share: float = float(fd["min"]) / maxf(1.0, float(fd["max"]))
++		_note("R58F FOUGHT %s health %d of %d (%d %%) over %d looks" % [k, int(fd["min"]), int(fd["max"]), roundi(share * 100.0), int(fd["seen"])])
++		if share > R58F_FOUGHT_SHARE and not k.begins_with("finale"):
++			fails.append("boss not fought: %s (its health never under %d %%: %d of %d)" % [k, roundi(R58F_FOUGHT_SHARE * 100.0), int(fd["min"]), int(fd["max"])])
++	# R58F end
+ 	var log: Dictionary = {"desire_holds": _holds, "desire_hs_holds": _hs_holds, "perf_uncapped_incl_captures": perf,"drawn_px_max": _drawn_max, "result": "PASS" if fails.is_empty() else "FAIL", "seconds": snappedf(float(t) / 60.0, 0.1), "fails": fails, "timeline": timeline, "texts": texts, "stills": _stills, "strips": _strip_n, "choice": String(choice), "overlaps": _overlaps, "placeholders": _placeholders, "spots": _spots_done.keys(), "trials_assists": _tr_assists, "r58f_slow": _r58f_slow, "r58f_enters": _r58f_enters}  # R58F: the two r58f keys
+ 	# R56T begin
+ 	if R56Lessons.cap_log.size() > 0 or r56_greys > 0 or not R56Lessons.funnel.is_empty():
+@@ -1355,3 +1368,31 @@
+ var _r57_hook_n: int = 0  ## Run 57 S: StoryHook.log entries already noted
+ var _r57_ctx: String = ""  ## Run 57 S: the last context the hand note was taken for
+ # R57S end
++
++# R58F begin
++const R58F_FOUGHT_SHARE: float = 0.5  ## Run 58 F: a boss whose arena the walk was in must have lost half its health (a kill, a spare after the fight)
++
++
++## Every 30 ticks: the health of the boss each BossBar in the current scene shows, kept per boss place (the walk's context, two slices).
++func _r58f_boss_tick() -> void:
++	var sc: Node = get_tree().current_scene
++	if sc == null or ctx.begins_with("finale"):
++		return
++	var stack: Array[Node] = [sc]
++	while not stack.is_empty():
++		var n: Node = stack.pop_back()
++		for c: Node in n.get_children():
++			stack.append(c)
++		if not (n is BossBar):
++			continue
++		var boss: Node = (n as BossBar).boss
++		if boss == null or not is_instance_valid(boss) or not (boss.get(&"health") is Health):
++			continue
++		var hl: Health = boss.get(&"health") as Health
++		var key: String = ctx.get_slice(":", 0) + (":" + ctx.get_slice(":", 1) if ctx.contains(":") else "")
++		var fd: Dictionary = _r58f_fights.get(key, {"max": hl.max_hp, "min": hl.hp, "seen": 0}) as Dictionary
++		fd["min"] = mini(int(fd["min"]), maxi(0, hl.hp))
++		fd["max"] = maxi(int(fd["max"]), hl.max_hp)
++		fd["seen"] = int(fd["seen"]) + 1
++		_r58f_fights[key] = fd
++# R58F end

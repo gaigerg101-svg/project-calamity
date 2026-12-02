@@ -1,0 +1,165 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 7,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  },
+  "open": {
+   "row": 3,
+   "frames": 2,
+   "fps": 3,
+   "loop": true
+  }
+ },
+ "r52_bar": "full",
+ "_about": "Run 52 lane E: tools/r52e/warden52.py. idle is rig-baked on the ONE approved drawing (4 ticks a drawing); the beam clips, hurt and death are in the extra sheet.",
+ "extra": [
+  {
+   "png": "warden_r52.png",
+   "cell": [
+    59,
+    75
+   ],
+   "anchor": [
+    27,
+    74
+   ],
+   "clips": {
+    "beam_tell": {
+     "row": 0,
+     "frames": 13,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12
+     ],
+     "raw": true
+    },
+    "beam_fire": {
+     "row": 1,
+     "frames": 4,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      2,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "beam_open": {
+     "row": 2,
+     "frames": 14,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 11
+    },
+    "hurt": {
+     "row": 3,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 4,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 5,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

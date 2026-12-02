@@ -1,0 +1,90 @@
+{
+ "id": "wl_grenadier",
+ "name": "Grenadier",
+ "family": "amalgam",
+ "_note": "Run 31 W: a soldier behind sandbags lobbing Ichor grenades that burn the ground. Built from gullet_miner (its verb and numbers; art recoloured by rooms/wasteland/_build/bake_enemies.py).",
+ "hp": 14,
+ "poise": 2,
+ "stagger_f": 72,
+ "speed_px_s": 60,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "weight": "medium",
+ "aura": "#6b5a44",
+ "verb": "keeps 140-220 px away and spits arcing acid globs that leave puddles for 4 s",
+ "answer": "close the gap (dash in, or grapple its helmet lamp: the hook pulls you to it) and hit it; angle shots over the puddles",
+ "body": [
+  20,
+  38
+ ],
+ "hurtbox": [
+  -11,
+  -40,
+  22,
+  40
+ ],
+ "keep_min_px": 140,
+ "keep_max_px": 220,
+ "glob_dmg": 1,
+ "glob_gravity": 0.16,
+ "puddle_f": 240,
+ "puddle_w": 30,
+ "puddle_dmg": 1,
+ "puddle_every_f": 60,
+ "hook_radius": 10,
+ "cooldown_f": 70,
+ "parry_stagger_f": 60,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "spit": {
+   "tell_f": 32,
+   "tell_ticks": [8, 8, 8, 4, 4],
+   "_why": "Run 44 E (LADDERS item 2): 22 -> 32 ticks, the first-met rule (>= 30). No new drawing: tell_ticks times the spit clip's drawings 0-4 (the cocked flask 0-2 held 8 ticks each, the swing 3-4 four each: a long wind-up, a snap throw); grenadier.gd _frame_index reads it",
+   "active_f": 10,
+   "recover_f": 26,
+   "damage": 1,
+   "tell": "red",
+   "tell_at": [
+    17,
+    -27
+   ],
+   "clip_tell": "spit",
+   "clip_attack": "spit",
+   "clip_recover": "spit"
+  },
+  "heat_lob": {
+   "tell_f": 32,
+   "tell_ticks": [8, 8, 8, 4, 4],
+   "active_f": 10,
+   "recover_f": 40,
+   "damage": 1,
+   "tell": "red",
+   "tell_at": [
+    17,
+    -27
+   ],
+   "clip_tell": "spit",
+   "clip_attack": "spit",
+   "clip_recover": "spit",
+   "cooldown_f": 80
+  }
+ },
+ "sounds": {
+  "tell": "enemy_miner_tell",
+  "attack": "enemy_miner_spit",
+  "hurt": "enemy_miner_hurt",
+  "die": "enemy_die",
+  "splat": "enemy_acid_splat",
+  "block": "",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "pulse": true
+ },
+ "min_spit_px": 70
+}

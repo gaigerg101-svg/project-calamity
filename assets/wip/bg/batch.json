@@ -1,0 +1,39 @@
+{
+ "_about": "Every approved background conversion and proof composite in P2, reproducible with: python tools/bg_pipeline.py batch assets/wip/bg/batch.json . Sources are copies of Demo 2 art in assets/wip/bg/src/ (read-only originals stay in Demo 2). Composite items: see tools/bg_pipeline.py compose. Composite parallax offsets are for the still only.",
+ "conversions": [
+  {"src": "assets/wip/bg/src/arena/B1_band0_god_skeleton_horizon_v1.png", "preset": "sky", "area": "yard", "name": "horizon_sky", "args": ["--factor", 2]},
+  {"src": "assets/wip/bg/src/arena/B2_band1_academy_towers_v2_cut.png", "preset": "far", "area": "yard", "name": "towers_far", "args": ["--factor", 3]},
+  {"src": "assets/wip/bg/src/arena/B3_band2_yard_wall_v1_cut.png", "preset": "near", "area": "yard", "name": "wall_near", "args": ["--factor", 2]},
+  {"src": "assets/wip/bg/src/arena/fg/fg_01.png", "preset": "fg", "area": "yard", "name": "fg_pillar", "args": ["--factor", 3, "--trim", "both"]},
+  {"src": "assets/wip/bg/src/arena/fg/fg_02.png", "preset": "fg", "area": "yard", "name": "fg_banner", "args": ["--factor", 3, "--trim", "both"]},
+  {"src": "assets/wip/bg/src/arena/fg/fg_03.png", "preset": "fg", "area": "yard", "name": "fg_ivy", "args": ["--factor", 3, "--trim", "both"]},
+  {"src": "assets/wip/bg/src/arena/fg/fg_04.png", "preset": "fg", "area": "yard", "name": "fg_statue", "args": ["--factor", 3, "--trim", "both"]},
+  {"src": "assets/wip/bg/src/arena/fg/fg_05.png", "preset": "fg", "area": "yard", "name": "fg_bush", "args": ["--factor", 3, "--trim", "both"]},
+  {"src": "assets/wip/bg/src/belltower/storm.png", "preset": "sky", "area": "belltower", "name": "storm_sky", "args": ["--factor", 2]},
+  {"src": "assets/wip/bg/src/belltower/bell.png", "preset": "near", "area": "belltower", "name": "bell_mid", "args": ["--factor", 2]},
+  {"src": "assets/wip/bg/src/belltower/foreground.png", "preset": "fg", "area": "belltower", "name": "debris_fg", "args": ["--factor", 2]},
+  {"src": "assets/wip/bg/src/dream/A1_band0_dream_sky_v1.png", "preset": "sky", "area": "dream", "name": "sky", "args": ["--factor", 2, "--ramp", 0.30, 0.98, "--equalize", 0.1]},
+  {"src": "assets/wip/bg/src/dream/A2_band1_dream_islands_v1_cut.png", "preset": "far", "area": "dream", "name": "islands_far", "args": ["--factor", 3, "--ramp", 0.2, 0.85, "--equalize", 0.4]},
+  {"src": "assets/wip/bg/src/dream/A3_band2_dream_arches_v1_cut.png", "preset": "mid", "area": "dream", "name": "arches_mid", "args": ["--factor", 2, "--ramp", 0.15, 0.92]}
+ ],
+ "composites": [
+  {"out": "proofs/p2_bg/composite_yard.png", "cam_x": 100, "bg": "#17122b", "items": [
+    "layer:@ROOT@/assets/approved/bg/yard/horizon_sky.png@0.3,top,0",
+    "layer:@ROOT@/assets/approved/bg/yard/towers_far.png@0.84,bottom,-135",
+    "layer:@ROOT@/assets/approved/bg/yard/wall_near.png@0.6,bottom,-48",
+    "ground:312,#221a3d", "hero:250,312",
+    "sprite:@ROOT@/assets/approved/bg/yard/fg_pillar.png@-30,372",
+    "sprite:@ROOT@/assets/approved/bg/yard/fg_ivy.png@110,166",
+    "sprite:@ROOT@/assets/approved/bg/yard/fg_bush.png@470,372"]},
+  {"out": "proofs/p2_bg/composite_belltower.png", "cam_x": 100, "bg": "#0d1024", "items": [
+    "layer:@ROOT@/assets/approved/bg/belltower/storm_sky.png@0.5,center,0",
+    "sprite:@ROOT@/assets/approved/bg/belltower/bell_mid.png@-98,417",
+    "hero:330,345",
+    "sprite:@ROOT@/assets/approved/bg/belltower/debris_fg.png@-98,405"]},
+  {"out": "proofs/p2_bg/composite_dream.png", "cam_x": 120, "bg": "#2a2450", "items": [
+    "layer:@ROOT@/assets/approved/bg/dream/sky.png@0.3,top,0",
+    "layer:@ROOT@/assets/approved/bg/dream/islands_far.png@0.6,center,-40",
+    "layer:@ROOT@/assets/approved/bg/dream/arches_mid.png@0.9,bottom,-20",
+    "hero:300,340"]}
+ ]
+}

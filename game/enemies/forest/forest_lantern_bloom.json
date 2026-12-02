@@ -1,0 +1,31 @@
+{
+ "id": "forest_lantern_bloom",
+ "name": "Lantern Bloom",
+ "family": "amalgam",
+ "_note": "Run 36 lane B, new Forest / Deep enemy #1: a rooted flower whose bulb is a lantern. It never moves. Within range its bulb rises, swells and goes crimson (the tell, 32 ticks, a spawn flash that IS the tell: a WarnedShot waits at the bulb for exactly the tell, with a crimson glow on the floor where the seed will land), then the seed arcs toward where he stood. Question: SHOOT (or dodge): it out-ranges the sword and is safe from nothing that reaches it. 5 hp, light (it flinches).",
+ "hp": 5,
+ "poise": 1,
+ "stagger_f": 30,
+ "speed_px_s": 0,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "ichor_burst": true,
+ "weight": "light",
+ "aura": "family",
+ "verb": "spits a slow arcing seed at where you stand from 70-320 px; the glow on the floor shows where it lands",
+ "answer": "step out of the glow (the seed is slow), then shoot it with the bow or magic, or run in and cut it (it only has 5 hp)",
+ "body": [16, 48],
+ "hurtbox": [-9, -50, 18, 50],
+ "range_px": 320,
+ "min_px": 70,
+ "seed_gravity": 0.034,
+ "seed_flight_f": 74,
+ "cooldown_f": 90,
+ "parry_stagger_f": 60,
+ "statuses": {"burn": 1.0, "bleed": 1.0, "slow": 1.0, "stun": 1.0},
+ "attacks": {
+  "seed": {"tell_f": 32, "active_f": 4, "recover_f": 54, "damage": 1, "tell": "red", "rect": [], "tell_at": [0, -42], "clip_tell": "tell", "clip_attack": "attack", "clip_recover": "idle"}
+ },
+ "sounds": {"tell": "", "attack": "", "hurt": "", "die": "", "block": "", "stagger": ""},
+ "tell_paint": {"pulse": true}
+}

@@ -1,0 +1,32 @@
+{
+ "png": "bloat_hound_r55.png",
+ "cell": [
+  46,
+  32
+ ],
+ "anchor": [
+  23,
+  32
+ ],
+ "clips": {
+  "hurt_r55": {
+   "row": 0,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  }
+ },
+ "aliases": {
+  "hurt": "hurt_r55"
+ },
+ "_about": "Run 55 lane A: tools/r55a/trials55.py (hurt / death ONE drawn pose each, batches 90-95); loaded only while R55Scope.enemy_anim()"
+}

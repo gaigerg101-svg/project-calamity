@@ -1,0 +1,86 @@
+{
+ "id": "finale_kill",
+ "kind": "scene",
+ "label": "FINALE: KILL",
+ "desc": "time slows, the last blow, silence, white",
+ "cooldown": 600,
+ "ends_fight": true,
+ "leads_into": [
+  "finale_landing"
+ ],
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "letterbox",
+   "px": 40,
+   "in_f": 0
+  },
+  {
+   "op": "slow",
+   "scale": 0.25,
+   "f": 40
+  },
+  {
+   "op": "mark",
+   "name": "windup"
+  },
+  {
+   "op": "dip",
+   "db": -60,
+   "f": 200
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "mark",
+   "name": "blow"
+  },
+  {
+   "op": "freeze",
+   "f": 12
+  },
+  {
+   "op": "trauma",
+   "profile": "burst",
+   "toward": "boss"
+  },
+  {
+   "op": "ring",
+   "target": "hero"
+  },
+  {
+   "op": "hook",
+   "id": "fin_last_blow"
+  },
+  {
+   "op": "weather",
+   "to": 0.0,
+   "f": 240
+  },
+  {
+   "op": "wait",
+   "f": 30
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 16
+  },
+  {
+   "op": "wait",
+   "f": 16
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

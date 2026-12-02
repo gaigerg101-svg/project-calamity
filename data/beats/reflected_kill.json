@@ -1,0 +1,38 @@
+{
+ "id": "reflected_kill",
+ "kind": "scene",
+ "label": "FOLLOW THE REFLECTED SHOT",
+ "desc": "a parried shot is the killing blow: time slows and the camera rides it in",
+ "cooldown": 600,
+ "ends_fight": true,
+ "soft": true,
+ "steps": [
+  {
+   "op": "slow",
+   "scale": 0.5,
+   "f": 36
+  },
+  {
+   "op": "follow",
+   "target": "shot",
+   "f": 36
+  },
+  {
+   "op": "wait",
+   "f": 36
+  },
+  {
+   "op": "wait",
+   "f": 18
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 16
+  },
+  {
+   "op": "wait",
+   "f": 16
+  }
+ ]
+}

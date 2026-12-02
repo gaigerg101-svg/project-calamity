@@ -1,0 +1,43 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://art/stills/fall/back.png" id="1_back"]
+[ext_resource type="Texture2D" path="res://art/stills/fall/front.png" id="2_front"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="3_mover"]
+
+[node name="Still_fall" type="Node2D"]
+metadata/still_id = "fall"
+
+[node name="Back" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+z_index = -20
+
+[node name="back" type="Sprite2D" parent="Back"]
+texture_filter = 1
+texture = ExtResource("1_back")
+centered = false
+
+[node name="Mover1" type="Node2D" parent="Back"]
+script = ExtResource("3_mover")
+kind = "leaves"
+count = 26
+area = Rect2(0, 0, 640, 300)
+color = Color(0.1020, 0.0824, 0.1490, 1)
+color2 = Color(0.1804, 0.1529, 0.2588, 1)
+speed = 0.6
+seed_n = 29
+
+[node name="Front" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1, 1)
+z_index = -10
+
+[node name="front" type="Sprite2D" parent="Front"]
+texture_filter = 1
+texture = ExtResource("2_front")
+centered = false
+position = Vector2(0, 272)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(400, 180)

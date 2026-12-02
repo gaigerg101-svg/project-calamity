@@ -1,0 +1,194 @@
+{
+ "_note": "Run 42 lane L (docs/goal42/ITER_L.md): the Snow's light. PlaceLights (game/world/lighting/place_lights.gd) adds, on top of SnowLights' own pools (A's, from rd[lights]): a ground pool under every lantern / fire / brazier (the glow's centre + oy = the walk line) and the hero's near-side rim. rd_lights = the room's own rows (x, y = the glow's centre) read with these kinds. scenes / scenes_a = extra rows {kind, x, y, e?} per scene id (trail, falls, ridge, mountain, join).",
+ "place": "snow",
+ "rd_lights": true,
+ "pictures": false,
+ "kinds": {
+  "lantern": {
+   "colour": "e08a14",
+   "bands": 3,
+   "energy": 1.0,
+   "mode": "lamp",
+   "rim": {
+    "reach": 110,
+    "colour": "cf9d68",
+    "oy": 20
+   },
+   "parts": [
+    {
+     "shape": "ellipse",
+     "rx": 210,
+     "ry": 30,
+     "bands": 4,
+     "oy": 40,
+     "e": 1.7,
+     "outer": 0.3
+    },
+    {
+     "shape": "ellipse",
+     "rx": 90,
+     "ry": 34,
+     "bands": 3,
+     "oy": 40,
+     "e": 1.0,
+     "outer": 0.35
+    }
+   ],
+   "r43": {
+    "parts": [
+     {
+      "shape": "pool",
+      "rx": 190,
+      "ry": 16,
+      "bands": 4,
+      "oy": 40,
+      "e": 1.8,
+      "outer": 0.3
+     },
+     {
+      "shape": "pool",
+      "rx": 84,
+      "ry": 20,
+      "bands": 3,
+      "oy": 40,
+      "e": 1.1,
+      "outer": 0.35
+     }
+    ],
+    "r44": {
+     "parts": [
+      {
+       "shape": "pool",
+       "rx": 200,
+       "ry": 20,
+       "bands": 4,
+       "oy": 40,
+       "e": 2.4,
+       "outer": 0.3
+      },
+      {
+       "shape": "pool",
+       "rx": 90,
+       "ry": 24,
+       "bands": 3,
+       "oy": 40,
+       "e": 1.5,
+       "outer": 0.35
+      }
+     ]
+    }
+   }
+  },
+  "fire": {
+   "colour": "e08a14",
+   "bands": 3,
+   "energy": 1.0,
+   "mode": "fire",
+   "rim": {
+    "reach": 130,
+    "colour": "e08a14",
+    "oy": 0
+   },
+   "parts": [
+    {
+     "shape": "ellipse",
+     "rx": 230,
+     "ry": 36,
+     "bands": 4,
+     "oy": 8,
+     "e": 2.0,
+     "outer": 0.3
+    },
+    {
+     "shape": "ellipse",
+     "rx": 120,
+     "ry": 90,
+     "bands": 3,
+     "oy": 0,
+     "e": 1.5,
+     "outer": 0.3
+    },
+    {
+     "shape": "round",
+     "r": 110,
+     "oy": -20,
+     "e": 1.0,
+     "outer": 0.3
+    }
+   ]
+  },
+  "brazier": {
+   "colour": "e08a14",
+   "bands": 3,
+   "energy": 1.0,
+   "mode": "fire",
+   "rim": {
+    "reach": 100,
+    "colour": "e08a14",
+    "oy": 0
+   },
+   "parts": [
+    {
+     "shape": "ellipse",
+     "rx": 160,
+     "ry": 28,
+     "bands": 4,
+     "oy": 22,
+     "e": 1.8,
+     "outer": 0.3
+    },
+    {
+     "shape": "ellipse",
+     "rx": 100,
+     "ry": 70,
+     "bands": 3,
+     "oy": 10,
+     "e": 1.3,
+     "outer": 0.3
+    }
+   ],
+   "gate": "brazier_lit"
+  }
+ },
+ "scenes": {},
+ "scenes_a": {},
+ "auto": [],
+ "glow": {
+  "gain": 1.25,
+  "max": 0.6
+ },
+ "light_extra_roles": {
+  "mountain": [
+   "mid"
+  ]
+ },
+ "role_gain": {
+  "mid": 0.9
+ },
+ "char": {
+  "ambient": "c8dcff",
+  "ambient_k": 0.55,
+  "fill": 1.0,
+  "key": "d8e8ff",
+  "key_k": 0.16,
+  "rim": "e8f0ff",
+  "rim_k": 0.85,
+  "shade": 0.2,
+  "shade2": 0.1,
+  "lift": 0.26,
+  "scenes": {
+   "arena49.tscn": {
+    "ambient": "7898ff",
+    "ambient_k": 0.65,
+    "fill": 0.95,
+    "key": "b5d0ff",
+    "key_k": 0.14,
+    "rim": "c8dcff",
+    "rim_k": 0.9,
+    "shade": 0.28,
+    "shade2": 0.14,
+    "lift": 0.24
+   }
+  }
+ }
+}

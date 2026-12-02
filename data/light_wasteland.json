@@ -1,0 +1,276 @@
+{
+ "_note": "Run 42 lane L (docs/goal42/ITER_L.md): the Wasteland's light. PlaceLights (game/world/lighting/place_lights.gd). kinds = one source kind: colour, bands, energy, mode (steady|fire|pulse|lamp|vent), parts [{shape round|strip|shaft|plume, r | rx, ry, oy, ox, e}] (a strip hangs from the walk line at the anchor, a plume stands on it), rim {reach, colour, oy} = the hero's near-side rim. scenes = {scene id: [{kind, x, y, e?}]} (lane L); scenes_a = the same, lane A's rows for NEW painted lamps / seams / windows (x, y world px, y = the anchor). auto = nodes that exist already (groups hot_vent, wl_lantern): their light is a child, so no coordinates. pictures = no tracker of its own: PlaceLights dims the bands and each chunk's Play picture by dark.roles and lights them through glow_surface (lit_roles, role_gain).",
+ "place": "wasteland",
+ "pictures": true,
+ "lit_roles": [
+  "play",
+  "near",
+  "mid"
+ ],
+ "role_gain": {
+  "play": 2.2,
+  "near": 1.6,
+  "mid": 1.0
+ },
+ "dark": {
+  "roles": {
+   "sky": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "far": [
+    0.94,
+    0.92,
+    0.98
+   ],
+   "mid": [
+    0.88,
+    0.85,
+    0.94
+   ],
+   "near": [
+    0.82,
+    0.8,
+    0.9
+   ],
+   "play": [
+    0.8,
+    0.78,
+    0.88
+   ],
+   "front": [
+    0.92,
+    0.92,
+    0.96
+   ]
+  }
+ },
+ "kinds": {
+  "vent": {
+   "colour": "e08a14",
+   "bands": 3,
+   "energy": 1.0,
+   "mode": "vent",
+   "rim": {
+    "reach": 78,
+    "colour": "e08a14",
+    "oy": -4
+   },
+   "parts": [
+    {
+     "shape": "ellipse",
+     "rx": 64,
+     "ry": 30,
+     "bands": 3,
+     "oy": -2,
+     "e": 2.34,
+     "outer": 0.3
+    },
+    {
+     "shape": "plume",
+     "rx": 40,
+     "ry": 120,
+     "bands": 3,
+     "oy": 0,
+     "e": 3.9,
+     "outer": 0.25
+    }
+   ]
+  },
+  "lamp": {
+   "colour": "cf9d68",
+   "bands": 3,
+   "energy": 1.0,
+   "mode": "lamp",
+   "rim": {
+    "reach": 96,
+    "colour": "cf9d68",
+    "ox": 24,
+    "oy": -52
+   },
+   "parts": [
+    {
+     "shape": "round",
+     "r": 80,
+     "ox": 24,
+     "oy": -52,
+     "e": 2.6,
+     "outer": 0.25
+    },
+    {
+     "shape": "ellipse",
+     "rx": 104,
+     "ry": 34,
+     "bands": 3,
+     "ox": 24,
+     "oy": 2,
+     "e": 1.43,
+     "outer": 0.35
+    }
+   ],
+   "r43": {
+    "parts": [
+     {
+      "shape": "round",
+      "r": 84,
+      "ox": 24,
+      "oy": -52,
+      "e": 3.3,
+      "outer": 0.25
+     },
+     {
+      "shape": "pool",
+      "rx": 112,
+      "ry": 18,
+      "bands": 3,
+      "ox": 24,
+      "oy": 2,
+      "e": 2.0,
+      "outer": 0.35
+     }
+    ]
+   }
+  },
+  "crack": {
+   "colour": "e08a14",
+   "bands": 2,
+   "energy": 0.9,
+   "mode": "pulse",
+   "parts": [
+    {
+     "shape": "strip",
+     "rx": 80,
+     "ry": 8,
+     "oy": 0,
+     "e": 1.0
+    }
+   ]
+  },
+  "searchlight": {
+   "colour": "b5b4d0",
+   "bands": 3,
+   "energy": 1.0,
+   "locked": {
+    "colour": "e0314a",
+    "energy": 0.9
+   },
+   "_note": "the Warden's Eye shaft (lane E's WardenShaft: beam_from / beam_to / beam_half_px / locked): one landing pool where the ray ends; pale while it sweeps, a low crimson while it locks",
+   "parts": [
+    {
+     "shape": "ellipse",
+     "rx": 96,
+     "ry": 34,
+     "e": 2.6,
+     "outer": 0.3
+    }
+   ],
+   "r43": {
+    "locked": {
+     "colour": "e0314a",
+     "energy": 1.45
+    },
+    "parts": [
+     {
+      "shape": "ellipse",
+      "rx": 110,
+      "ry": 40,
+      "e": 3.4,
+      "outer": 0.3
+     }
+    ]
+   }
+  }
+ },
+ "scenes": {
+  "place41": [],
+  "wasteland": []
+ },
+ "scenes_a": {},
+ "auto": [
+  {
+   "group": "hot_vent",
+   "kind": "vent"
+  },
+  {
+   "group": "wl_lantern",
+   "kind": "lamp"
+  }
+ ],
+ "ambient_k": 0.0,
+ "emit": [
+  {
+   "layer": "far_0",
+   "check": "251c27",
+   "colour": "e08a14",
+   "gain": 1.5,
+   "rects": [
+    [
+     521,
+     128,
+     1,
+     3
+    ],
+    [
+     526,
+     128,
+     2,
+     3
+    ],
+    [
+     532,
+     128,
+     1,
+     3
+    ]
+   ]
+  }
+ ],
+ "glow": {
+  "gain": 1.0,
+  "max": 0.5
+ },
+ "char": {
+  "ambient": "ffd0a0",
+  "ambient_k": 0.5,
+  "fill": 1.0,
+  "key": "ffb070",
+  "key_k": 0.14,
+  "rim": "ffd0a0",
+  "rim_k": 0.85,
+  "shade": 0.22,
+  "shade2": 0.1,
+  "times": {
+   "dusk": {
+    "ambient": "ffa8a0",
+    "ambient_k": 0.55,
+    "fill": 0.96,
+    "key": "ff9a6a",
+    "key_k": 0.14,
+    "rim": "ffb090",
+    "rim_k": 0.85
+   },
+   "night": {
+    "ambient": "8070ff",
+    "ambient_k": 0.65,
+    "fill": 0.96,
+    "key": "e8823a",
+    "key_k": 0.08,
+    "rim": "ffa878",
+    "rim_k": 0.9,
+    "shade": 0.3,
+    "shade2": 0.16
+   }
+  },
+  "by_x": [
+   {
+    "from": 17000,
+    "use": "dusk"
+   }
+  ],
+  "scenes": {
+   "wasteland_r57.tscn": "night",
+   "wasteland_eye.tscn": "night"
+  }
+ }
+}

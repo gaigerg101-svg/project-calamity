@@ -1,0 +1,83 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 50,
+ "parry_stagger_f": 60,
+ "id": "snow_pilgrim",
+ "name": "Frozen Pilgrim",
+ "family": "human",
+ "aura": "#8ab4d8",
+ "weight": "medium",
+ "_note": "Run 37 lane E, docs/goal37/ENEMIES.md E1. A climber frozen mid-prayer who walks the guide line behind a slab of ice. Question: JUMP.",
+ "hp": 14,
+ "poise": 6,
+ "stagger_f": 60,
+ "speed_px_s": 22,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "walks at you behind a chest-high slab of ice that stops every blow that lands on it; shoves it forward at 40 px (red tell 30)",
+ "answer": "jump and strike down onto his hooded head (an air attack lands above the slab), or bait the shove: the slab is driven forward and he is open for 40 ticks; or get behind him (he turns slowly)",
+ "body": [
+  26,
+  56
+ ],
+ "hurtbox": [
+  -14,
+  -58,
+  28,
+  58
+ ],
+ "slab_top_px": 32,
+ "turn_delay_f": 30,
+ "shove_range_px": 44,
+ "shove_dy_px": 24,
+ "shove_dy_why": "Run 40 E: he starts a shove only at a hero on his own level (feet within 24 px), never at one rising or falling in a jump onto his hood (the documented answer): the 30-tick tell starts when the hero can answer it. Was 50 (the tell began under a jump and he landed into it).",
+ "shove_lunge_px_s": 300,
+ "open_after_shove": true,
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M (GG 22 Nov: 'they don't even look like they're attacking'): the shove drawn for real (assets/enemies/snow/pilgrim/pilgrim_r45.png via tools/r45m/rigs/pilgrim.py): the slab is drawn back and up with the seams going crimson (6 drawings over the 36-tick tell), driven out with an ice smear and a contact hold of chips (3 drawings, 8 ticks), dragged back (5 drawings, 44 ticks). Per-kind switch: on=false puts this kind back to Run 44 while the F2 row R45 REAL ATTACKS stays ON for the others.",
+  "attacks": {
+   "shove": {"tell_f": 36, "active_f": 8, "recover_f": 44, "clip_tell": "shove_tell", "clip_attack": "shove_strike", "clip_recover": "shove_recover", "rect": [10, -56, 48, 56], "lunge_px_s": 120}
+  }
+ },
+ "attacks": {
+  "shove": {
+   "tell_f": 30,
+   "active_f": 8,
+   "recover_f": 44,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    12,
+    -54,
+    42,
+    54
+   ],
+   "knock": [
+    320,
+    -160
+   ],
+   "tell_at": [
+    18,
+    -52
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "attack"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_ward_block",
+  "stagger": ""
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "frames": [
+  {
+   "filename": "acc_gale_puff a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 1",
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 2",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 3",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 4",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 5",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 6",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 7",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 8",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 9",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_gale_puff a000 10",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 12
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "acc_gale_puff.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 264,
+   "h": 12
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 10,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dust-puff",
+   "name": "Dust puff",
+   "fps": 30,
+   "loop": false,
+   "frames": 11,
+   "frameSize": [
+    24,
+    12
+   ],
+   "pivot": [
+    12,
+    9
+   ],
+   "columns": 11,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white",
+   "options": {}
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "png": "wl_trooper_r43_r55.png",
+ "cell": [
+  72,
+  59
+ ],
+ "anchor": [
+  33,
+  58
+ ],
+ "clips": {
+  "lunge_tell_r55": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    11,
+    4
+   ],
+   "raw": true,
+   "loop_from": 5
+  },
+  "lunge_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    6
+   ],
+   "raw": true
+  },
+  "lunge_recover_r55": {
+   "row": 2,
+   "frames": 10,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    4
+   ],
+   "raw": true
+  },
+  "rise_stab_tell_r55": {
+   "row": 3,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    6,
+    6,
+    6,
+    9,
+    9
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "rise_stab_attack_r55": {
+   "row": 4,
+   "frames": 4,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "loop_from": 0
+  },
+  "rise_stab_recover_r55": {
+   "row": 5,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    10
+   ],
+   "raw": true
+  },
+  "hurt_r55": {
+   "row": 6,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "hurt_back_r55": {
+   "row": 7,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "death_r55": {
+   "row": 8,
+   "frames": 4,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    4,
+    6,
+    8,
+    12
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/trooper_v2.py (method ii, pinned 23:46: the rig on the R43 drawing + drawn legs, batch 20 s1; hurt / death = ONE drawn pose each, batches 26-29, moved rigidly); loaded by EnemyArt only while R55Scope.enemy_anim() (F2 WORLD > R55 ENEMY ANIM)"
+}

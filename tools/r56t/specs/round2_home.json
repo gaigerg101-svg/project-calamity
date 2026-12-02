@@ -1,0 +1,29 @@
+{
+ "_about": "Run 56 T round 2, part 1: home (+ a town control), from the novice walk t_r2home (row ON, --reader=1 --novice=1 --still_ticks=30).",
+ "stills": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/walk_t_r2homeB_de9e65d1//stills",
+ "lessons": [
+  {
+   "id": "H1",
+   "place": "home",
+   "input": "move: A / D or the arrows"
+  },
+  {
+   "id": "H2",
+   "place": "home",
+   "input": "jump: SPACE"
+  },
+  {
+   "id": "H3",
+   "place": "home",
+   "input": "look: Q at the thing"
+  }
+ ],
+ "controls": [
+  {
+   "id": "C2_town",
+   "enter": "story:town",
+   "plus": 600,
+   "what": "the town walk, no cap"
+  }
+ ]
+}

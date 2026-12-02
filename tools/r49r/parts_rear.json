@@ -1,0 +1,15 @@
+{
+ "source": "assets/bosses/rimefang_r46/roar.png",
+ "frame": 17,
+ "cell": [256, 240],
+ "out": "tools/r49r/rig_rear",
+ "parts": [
+  {"name": "jaw",   "polys": [[[124,76],[152,76],[152,100],[124,100]]], "z": 9, "pivot": [130, 88], "parent": "head", "pad": 1},
+  {"name": "head",  "polys": [[[106,54],[152,54],[154,102],[118,104],[106,92]]], "z": 8, "pivot": [125, 98], "parent": "torso", "pad": 3},
+  {"name": "arm",   "polys": [[[147,116],[192,116],[192,148],[147,148]]], "z": -3, "pivot": [150, 128], "parent": "torso", "pad": 3},
+  {"name": "crest", "polys": [[[58,76],[102,76],[100,160],[58,160]]], "outer": [128, 140, 30, 470], "z": 7, "pivot": [104, 120], "parent": "torso", "pad": 2},
+  {"name": "tail",  "polys": [[[20,156],[68,156],[100,190],[100,210],[20,218]]], "z": -2, "pivot": [95, 196], "parent": "hips", "pad": 3},
+  {"name": "torso", "polys": [[[92,94],[154,94],[156,154],[92,154]]], "z": 1, "pivot": [120, 152], "parent": "hips", "pad": 6},
+  {"name": "hips",  "polys": [[[0,0],[256,0],[256,240],[0,240]]], "z": 0, "pivot": [120, 168], "parent": null, "pad": 8}
+ ]
+}

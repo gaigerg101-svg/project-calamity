@@ -1,0 +1,4123 @@
+{
+ "_about": "Things GG chose by hand. Claude never changes a locked value; to change one, ask GG and log his yes in docs/reports. Carried over from Demo 2 data/gg_locks.json (2026-11-06, agent A): only the locks that still apply to a 2D pixel game; the rest are in _dropped with a reason. Each entry: {\"value\": ..., \"date\": \"YYYY-MM-DD\", \"why\": \"GG's words\"}. poses: hero pose intent that the bake and its filmstrip pick must respect. A checker (tools/gg_locks_check.py in Demo 2) is not ported yet; until it exists, a human or test reads this file.",
+ "poses": {
+  "sword.idle": {
+   "value": "upright",
+   "date": "2026-11-05",
+   "why": "GG after GOAL 28: 'Sword idle: change to an upright idle (SWORD_SPEC, Marth/Roy). Pick by filmstrip, log it in DECIDE.md, keep the crouch behind an F1 toggle.' Demo 2 picked kk_Idle_A (hip 0.94 of standing height, lean 0.8 deg) by filmstrip in GOAL 28B; the old crouch Sword_Idle was hip 0.79. In 2D: the baked sword idle must be upright (hip at least 0.88 of standing height), never the crouch. The clip name does not carry over, the pose does."
+  }
+ },
+ "hero": {
+  "body": {
+   "value": "pixellab",
+   "date": "2026-11-08",
+   "why": "GG, 8 Nov 2026, Run 05: 'reopen hero and aim. Make HERO BODY NEW and AIM ARM the defaults now, switching instantly (not on the next room). Lane A: make the rest of the PixelLab body next, in this order: jump, fall, land, double jump, dash, then sword hits 2 and 3, air hit, up and down. Until each one is done, the hero uses the closest new PixelLab drawing for that move, never an old rig frame.' F2 BODY > HERO BODY NEW is ON by default and swaps the body on the live hero; OFF shows the old pixelfx rig. Replaces the 7 Nov lock 'hero on pixelfx's fighter rig' and the Run 05 lock 'OLD body default until GG says reopen'."
+  },
+  "aim": {
+   "value": "aim_when_aimed",
+   "date": "2026-11-09",
+   "why": "GG, 8 Nov 2026 22:40, after playing Run 05 (V3_RUN_06.md): the animations must 'be able to be aimed in the air and move in any direction, only when pressed: it doesn't always need to point toward the mouse, only when aimed.' Run 06 rule 18: the hero faces where he moves; an attack press sends that attack toward the mouse (melee snapped to 5 directions, ranged to 8) and the upper-body layer plays that direction's drawing; ranged weapons aim at the mouse only while fire/charge is held. Replaces the Run 05 'AIM ARM' lock (Run 06 answer 2: replaced by drawn upper-body aim poses, not a rotating arm). Lock reopened by GG, 9 Nov (V3_RUN_06.md Rules)."
+  },
+  "pixellab_order": {
+   "value": [
+    "jump",
+    "fall",
+    "land",
+    "double_jump",
+    "dash",
+    "sword_hit_2",
+    "sword_hit_3",
+    "air_hit",
+    "up_slash",
+    "down_air"
+   ],
+   "date": "2026-11-08",
+   "why": "GG, 8 Nov 2026, Run 05: 'reopen hero and aim. Make HERO BODY NEW and AIM ARM the defaults now, switching instantly (not on the next room). Lane A: make the rest of the PixelLab body next, in this order: jump, fall, land, double jump, dash, then sword hits 2 and 3, air hit, up and down. Until each one is done, the hero uses the closest new PixelLab drawing for that move, never an old rig frame.'"
+  },
+  "missing_move_fallback": {
+   "value": "closest_pixellab_drawing",
+   "date": "2026-11-08",
+   "why": "GG, 8 Nov 2026, Run 05: 'reopen hero and aim. Make HERO BODY NEW and AIM ARM the defaults now, switching instantly (not on the next room). Lane A: make the rest of the PixelLab body next, in this order: jump, fall, land, double jump, dash, then sword hits 2 and 3, air hit, up and down. Until each one is done, the hero uses the closest new PixelLab drawing for that move, never an old rig frame.' Never an old rig frame on the hero."
+  }
+ },
+ "_dropped": [
+  "clips.sword: empty in Demo 2 (nothing to carry).",
+  "terra_clips.sword.idle (kk_Idle_A): a 3D KayKit clip name; the pose intent is kept above as poses.sword.idle.",
+  "terra_clips.sword.run (kk_Running_A): 3D clip name; Demo 3 picks run drawings from a filmstrip of the new bake, never by clip name.",
+  "terra_clips.sword.jump_rise / fall / land (Jump_Start, Jump, Jump_Land): 3D clip names; jump drawings are re-picked per kickoff 8.2 (pose-to-pose).",
+  "terra_clips.ranged.* (ki_BowIdle02, kk_Running_HoldingBow, Jump_*): 3D clip names for the old ranged hero class; Demo 3 has one hero with a Sagitta bow slot.",
+  "terra_clips.magic.* (Spell_Simple_Idle, kk_Running_A, Jump_*): the Magic class is cut (2 weapon schools only).",
+  "terra_clips.rogue.* (Idle, kk_Running_B, Jump_*): the Rogue class is cut (2 weapon schools only).",
+  "_unlocked.terra_clips.sword.combo_1 / combo_2 / combo_3 (Sword_Regular_B_Rec, kk_Melee_1H_Attack_Jump_Chop, kk_Melee_1H_Attack_Chop): released 3D clip locks; Demo 3 attacks are AttackData frame tables (6/3/14, 7/3/16, 12/4/26), not clips.",
+  "numbers.t_cam.hero_frac (0.115): a 3D camera setting (hero 124 px at 1080p, GG: '1.15x closer'). The 2D hero is a fixed 48 px at 640x360, which is 144 px at 1080p (x3), already larger than that pick; if GG wants it smaller or bigger, the open question in kickoff section 16 (48 vs 64 px) decides, before checkpoint B.",
+  "numbers.t_cam.hero_frac_boss (0.098): same 3D camera lock for boss fights; Demo 3 uses a pixel-snapped Camera2D with zoom (1,1)."
+ ],
+ "notes": {
+  "run06_length": {
+   "value": "7-8 h, hard maximum 8 h",
+   "date": "2026-11-08",
+   "why": "GG, 8 Nov 2026 (V3_RUN_06.md header): '8 h hard maximum (GG, 8 Nov: 7-8 h)'. Run 06 started 22:54 on 8 Nov; hard stop 06:54 on 9 Nov. GG asleep: defaults taken, marked 'GG to confirm'."
+  },
+  "run06_pixellab_cap": {
+   "value": 2000,
+   "date": "2026-11-08",
+   "why": "V3_RUN_06.md Step 0: 'PixelLab cap this run: 2,000 generations (4,900 left).' get_balance at 23:05: 4,900 of 5,000 left."
+  }
+ },
+ "sounds": {
+  "_about": "Run 10 rule 1: sounds GG approved by ear. tools/gg_locks_check.py fails if a file list, a dB, a file's bytes (sha1) change, or if data/sfx_map.json redirects the id. A new sound may only be added as a layer on a NEW event. Run 11 Step 0.2: every non-sword id of data/attack_sounds.json and every live data/sfx_map.json event (value.source = 'sfx_map') locked; open in Run 11: whoosh_ferrum_*, hit_ferrum_*, alt_spin_*, alt_cleave_*, alt_reaper_*, sfx_map hit_light / hit_heavy / hit_crit (the sword). Run 11: value.trim_db = the data/sfx_map.json 'trims' gain GG heard (Run 10 loudness pass); the checker fails if it changes.",
+  "cast_sagitta_quick": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked."
+  },
+  "cast_sagitta_quick_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked."
+  },
+  "cast_sagitta_heavy": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked."
+  },
+  "cast_sagitta_heavy_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked."
+  },
+  "proj_impact_arrow": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_bow_arrow_01",
+       "fx_hit_bow_arrow_02",
+       "fx_hit_bow_arrow_03",
+       "fx_hit_bow_arrow_04",
+       "fx_hit_bow_arrow_05"
+      ],
+      "db": -2.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_bow_arrow_01": "c7b1c4a7140b428e4412f47bdb67b61d1335685f",
+     "fx_hit_bow_arrow_02": "dc7cff745b41793816a3ae4892bdd39813fd8146",
+     "fx_hit_bow_arrow_03": "ce1d641c2f335a16e27b4f573f7edae819132ac0",
+     "fx_hit_bow_arrow_04": "a52a371a6fad88f002abef9f291bd70750a9e281",
+     "fx_hit_bow_arrow_05": "9992d6c869581501c7a7856daff6eb21a20a5814"
+    }
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked."
+  },
+  "bow_draw": {
+   "value": {
+    "silent": true
+   },
+   "date": "2026-11-09",
+   "why": "GG, 9 Nov night after Run 09 (V3_RUN_10.md): 'Please stop changing the sound effects for the bow. The previous sound effect was good, now it's not.' Brief Step 0.3: bow_release back to cast_sagitta_quick / _air, bow_charged_release back to cast_sagitta_heavy / _air, arrow_hit back to proj_impact_arrow, all locked. The pre-Run 09 bow had no draw sound, so bow_draw stays silent."
+  },
+  "whoosh_umbra_flurry_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_flurry_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_flurry_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_flurry_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_air_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_air_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_air_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_air_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_up": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_up": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -2.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_dive": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_dive": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -2.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_flurry_3": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_heavy_01",
+       "fx_whoosh_dagger_heavy_02",
+       "fx_whoosh_dagger_heavy_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_heavy_01": "05072886508fcb6b24b7c59fd7ed1fdba79c0ad2",
+     "fx_whoosh_dagger_heavy_02": "d163146f4064a8d6605134ec7c26b2cec4ac2e8a",
+     "fx_whoosh_dagger_heavy_03": "9c44fd05c7f93609fc2170f2d1d77fd2ca01d2d8"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_flurry_3": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_heavy_01",
+       "fx_hit_dagger_heavy_02",
+       "fx_hit_dagger_heavy_03",
+       "fx_hit_dagger_heavy_04"
+      ],
+      "db": -1.0
+     },
+     {
+      "files": [
+       "fx_hit_dagger_crit_01",
+       "fx_hit_dagger_crit_02",
+       "fx_hit_dagger_crit_03",
+       "fx_hit_dagger_crit_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_crit_01": "b4935b03df48735f63abb62aeeac8e9cd0537556",
+     "fx_hit_dagger_crit_02": "46ef37763efd26b98e5de14c30269697298818d1",
+     "fx_hit_dagger_crit_03": "d914b18f67821535f5def9aa7eb823bc2e56f395",
+     "fx_hit_dagger_crit_04": "91c896a769089cdada0bf062651ce082398f5cb2",
+     "fx_hit_dagger_heavy_01": "2ba4372f0d216ef038d61e5457149455c893c02a",
+     "fx_hit_dagger_heavy_02": "c588125698d5ff44e2ca455bcb5472bf8bd05b64",
+     "fx_hit_dagger_heavy_03": "603aabf0130cd7921fbd8f763caef50b4ccff693",
+     "fx_hit_dagger_heavy_04": "0d1603b267e518ac6a112a5c9a6e875a00b77088"
+    },
+    "trim_db": -2.3
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_air_3": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_heavy_01",
+       "fx_whoosh_dagger_heavy_02",
+       "fx_whoosh_dagger_heavy_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_heavy_01": "05072886508fcb6b24b7c59fd7ed1fdba79c0ad2",
+     "fx_whoosh_dagger_heavy_02": "d163146f4064a8d6605134ec7c26b2cec4ac2e8a",
+     "fx_whoosh_dagger_heavy_03": "9c44fd05c7f93609fc2170f2d1d77fd2ca01d2d8"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_air_3": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_heavy_01",
+       "fx_hit_dagger_heavy_02",
+       "fx_hit_dagger_heavy_03",
+       "fx_hit_dagger_heavy_04"
+      ],
+      "db": -1.0
+     },
+     {
+      "files": [
+       "fx_hit_dagger_crit_01",
+       "fx_hit_dagger_crit_02",
+       "fx_hit_dagger_crit_03",
+       "fx_hit_dagger_crit_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_crit_01": "b4935b03df48735f63abb62aeeac8e9cd0537556",
+     "fx_hit_dagger_crit_02": "46ef37763efd26b98e5de14c30269697298818d1",
+     "fx_hit_dagger_crit_03": "d914b18f67821535f5def9aa7eb823bc2e56f395",
+     "fx_hit_dagger_crit_04": "91c896a769089cdada0bf062651ce082398f5cb2",
+     "fx_hit_dagger_heavy_01": "2ba4372f0d216ef038d61e5457149455c893c02a",
+     "fx_hit_dagger_heavy_02": "c588125698d5ff44e2ca455bcb5472bf8bd05b64",
+     "fx_hit_dagger_heavy_03": "603aabf0130cd7921fbd8f763caef50b4ccff693",
+     "fx_hit_dagger_heavy_04": "0d1603b267e518ac6a112a5c9a6e875a00b77088"
+    },
+    "trim_db": -2.3
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_dash": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_dash_01",
+       "fx_whoosh_dagger_dash_02",
+       "fx_whoosh_dagger_dash_03",
+       "fx_whoosh_dagger_dash_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_dash_01": "a290f9d92c2b58bef01d81541f52f95fbf2bbf38",
+     "fx_whoosh_dagger_dash_02": "27641e306ed298a9094bfb9898cb453eb5713240",
+     "fx_whoosh_dagger_dash_03": "e57ab30289052bce4d0d84c240337fc3695abd49",
+     "fx_whoosh_dagger_dash_04": "e24796231e684cf579436be0b60097e33d183340"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_dash": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_heavy_01",
+       "fx_hit_dagger_heavy_02",
+       "fx_hit_dagger_heavy_03",
+       "fx_hit_dagger_heavy_04"
+      ],
+      "db": -1.0
+     },
+     {
+      "files": [
+       "fx_hit_dagger_crit_01",
+       "fx_hit_dagger_crit_02",
+       "fx_hit_dagger_crit_03",
+       "fx_hit_dagger_crit_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_crit_01": "b4935b03df48735f63abb62aeeac8e9cd0537556",
+     "fx_hit_dagger_crit_02": "46ef37763efd26b98e5de14c30269697298818d1",
+     "fx_hit_dagger_crit_03": "d914b18f67821535f5def9aa7eb823bc2e56f395",
+     "fx_hit_dagger_crit_04": "91c896a769089cdada0bf062651ce082398f5cb2",
+     "fx_hit_dagger_heavy_01": "2ba4372f0d216ef038d61e5457149455c893c02a",
+     "fx_hit_dagger_heavy_02": "c588125698d5ff44e2ca455bcb5472bf8bd05b64",
+     "fx_hit_dagger_heavy_03": "603aabf0130cd7921fbd8f763caef50b4ccff693",
+     "fx_hit_dagger_heavy_04": "0d1603b267e518ac6a112a5c9a6e875a00b77088"
+    },
+    "trim_db": -2.3
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_umbra_blink": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_dash_01",
+       "fx_whoosh_dagger_dash_02",
+       "fx_whoosh_dagger_dash_03",
+       "fx_whoosh_dagger_dash_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_dash_01": "a290f9d92c2b58bef01d81541f52f95fbf2bbf38",
+     "fx_whoosh_dagger_dash_02": "27641e306ed298a9094bfb9898cb453eb5713240",
+     "fx_whoosh_dagger_dash_03": "e57ab30289052bce4d0d84c240337fc3695abd49",
+     "fx_whoosh_dagger_dash_04": "e24796231e684cf579436be0b60097e33d183340"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_umbra_blink": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_heavy_01",
+       "fx_hit_dagger_heavy_02",
+       "fx_hit_dagger_heavy_03",
+       "fx_hit_dagger_heavy_04"
+      ],
+      "db": -2.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_heavy_01": "2ba4372f0d216ef038d61e5457149455c893c02a",
+     "fx_hit_dagger_heavy_02": "c588125698d5ff44e2ca455bcb5472bf8bd05b64",
+     "fx_hit_dagger_heavy_03": "603aabf0130cd7921fbd8f763caef50b4ccff693",
+     "fx_hit_dagger_heavy_04": "0d1603b267e518ac6a112a5c9a6e875a00b77088"
+    },
+    "trim_db": -1.1
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "whoosh_arcanum_burst": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_burst_01",
+       "fx_cast_magic_burst_02",
+       "fx_cast_magic_burst_03"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_burst_01": "4fb9dda8fba921fee421e37e4b51208bfcd8f8a7",
+     "fx_cast_magic_burst_02": "823731109a672c1f0b9ef5e8e156976dc788dd71",
+     "fx_cast_magic_burst_03": "97a8eb950752010c85ac6c3528eba20c7746b439"
+    },
+    "trim_db": -1.8
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "hit_arcanum_burst": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_bolt_01",
+       "fx_hit_magic_bolt_02",
+       "fx_hit_magic_bolt_03",
+       "fx_hit_magic_bolt_04",
+       "fx_hit_magic_bolt_05"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_magic_bolt_01": "530eeede12a7905294f9b6e2a477f95a16735ffc",
+     "fx_hit_magic_bolt_02": "7dba9afa31903b5e478222cbe2519c13462331c9",
+     "fx_hit_magic_bolt_03": "b498e4ff955dd8bf7bfd617b31324b5f918330e8",
+     "fx_hit_magic_bolt_04": "b88a78f3722cc21b065af949aa11bf2e189325ff",
+     "fx_hit_magic_bolt_05": "87e289af027726ca5e2b6ddff7120edadd8ad998"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_bolt_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_bolt_01",
+       "fx_cast_magic_bolt_02",
+       "fx_cast_magic_bolt_03",
+       "fx_cast_magic_bolt_04",
+       "fx_cast_magic_bolt_05"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_bolt_01": "99cea3c857e20e2a72d85f6ffe7ef42603fdce93",
+     "fx_cast_magic_bolt_02": "a0abd1b847bf4520b3a3364f8fb3a65d6eb04b8d",
+     "fx_cast_magic_bolt_03": "14d8a95bbcf024e74bfb5f3c87fcbea182bddbf0",
+     "fx_cast_magic_bolt_04": "5e8c2d71576dc34d2fc693b34d5c0051e4d68aff",
+     "fx_cast_magic_bolt_05": "fbaca50cfbc1b852b51e09ac73aadb5736b90634"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_bolt_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_bolt_01",
+       "fx_cast_magic_bolt_02",
+       "fx_cast_magic_bolt_03",
+       "fx_cast_magic_bolt_04",
+       "fx_cast_magic_bolt_05"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_bolt_01": "99cea3c857e20e2a72d85f6ffe7ef42603fdce93",
+     "fx_cast_magic_bolt_02": "a0abd1b847bf4520b3a3364f8fb3a65d6eb04b8d",
+     "fx_cast_magic_bolt_03": "14d8a95bbcf024e74bfb5f3c87fcbea182bddbf0",
+     "fx_cast_magic_bolt_04": "5e8c2d71576dc34d2fc693b34d5c0051e4d68aff",
+     "fx_cast_magic_bolt_05": "fbaca50cfbc1b852b51e09ac73aadb5736b90634"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_air_l": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_air_r": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_down": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    },
+    "trim_db": -2.1
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_fizzle": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_fizzle_01",
+       "fx_cast_magic_fizzle_02"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_fizzle_01": "6b9df27ec8ae529f5aaf5607eca9a0aab565dac3",
+     "fx_cast_magic_fizzle_02": "7d22f57174a1ace450a4fe2eb4189648299a27d1"
+    },
+    "trim_db": 3.9
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_beam": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_beam_small": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_beam_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_arcanum_beam_small_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_down": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_backstep": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_plasma": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -4.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_plasma_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -4.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_plasma_small": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_plasma_small_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_quick_01",
+       "fx_cast_bow_quick_02",
+       "fx_cast_bow_quick_03",
+       "fx_cast_bow_quick_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_quick_01": "b6f360681095462edc57c36e2428e590e136bda4",
+     "fx_cast_bow_quick_02": "bb9bbbd2c66d21cf357ca50d86911bd9b65aa660",
+     "fx_cast_bow_quick_03": "f741e757deaa545396c2becb12c18d26dc9edf40",
+     "fx_cast_bow_quick_04": "76f99b719da2b165e5b7751547ac3756ac6610cd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_laser": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -4.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cast_sagitta_laser_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_bow_heavy_01",
+       "fx_cast_bow_heavy_02",
+       "fx_cast_bow_heavy_03",
+       "fx_cast_bow_heavy_04"
+      ],
+      "db": -4.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_bow_heavy_01": "5ec8559dea9177fdd5eb8bbf73bb8fb040f51922",
+     "fx_cast_bow_heavy_02": "fe599e3dcc63eeb69c0f2e18c5de4fcfa9e38f81",
+     "fx_cast_bow_heavy_03": "a648d12e1e816eb4a7ed354a0be96f2657d1c157",
+     "fx_cast_bow_heavy_04": "036df125025d59f7735b9900f5a7d66cc99d7e3e"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_start": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_dash_01",
+       "fx_whoosh_dagger_dash_02",
+       "fx_whoosh_dagger_dash_03",
+       "fx_whoosh_dagger_dash_04"
+      ],
+      "db": -6.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_whoosh_dagger_dash_01": "a290f9d92c2b58bef01d81541f52f95fbf2bbf38",
+     "fx_whoosh_dagger_dash_02": "27641e306ed298a9094bfb9898cb453eb5713240",
+     "fx_whoosh_dagger_dash_03": "e57ab30289052bce4d0d84c240337fc3695abd49",
+     "fx_whoosh_dagger_dash_04": "e24796231e684cf579436be0b60097e33d183340"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_skid": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_land_01",
+       "fx_cloth_land_02",
+       "fx_cloth_land_03"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "fx_foot_stone_01",
+       "fx_foot_stone_02",
+       "fx_foot_stone_03",
+       "fx_foot_stone_04",
+       "fx_foot_stone_05"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_land_01": "4ec2cd2565b340be146afdff690e7619c8859d84",
+     "fx_cloth_land_02": "d2e8fecae299ef1ab9091519c261a00b05882333",
+     "fx_cloth_land_03": "fcd8d72b88995e347d30a77888a7933326c6654d",
+     "fx_foot_stone_01": "6df88e2eac9a9cc3fc03fff25e2cc159ae64f1c5",
+     "fx_foot_stone_02": "cb845229bf28b6883ee7add212d29d1442042110",
+     "fx_foot_stone_03": "0318b59602fbec9e8fc540bfdc755e40d9618791",
+     "fx_foot_stone_04": "3489ba69110bdaad915d109d9bee399e35a63572",
+     "fx_foot_stone_05": "bfe9b024a92a842f0691965894569cb49558d994"
+    },
+    "trim_db": 2.5
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_blink_out": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_burst_01",
+       "fx_cast_magic_burst_02",
+       "fx_cast_magic_burst_03"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_burst_01": "4fb9dda8fba921fee421e37e4b51208bfcd8f8a7",
+     "fx_cast_magic_burst_02": "823731109a672c1f0b9ef5e8e156976dc788dd71",
+     "fx_cast_magic_burst_03": "97a8eb950752010c85ac6c3528eba20c7746b439"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_blink_in": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_hook_latch": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -7.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_ram_crack": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_bodyheavy_01",
+       "fx_hit_sword_bodyheavy_02",
+       "fx_hit_sword_bodyheavy_03"
+      ],
+      "db": -4.0
+     },
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_bodyheavy_01": "f73021b82974f0e0f39205b05c79142b2e6936b6",
+     "fx_hit_sword_bodyheavy_02": "57cd7eede386b26ee11d895d1f3e765466499b4c",
+     "fx_hit_sword_bodyheavy_03": "27b2362bcb88c9bbc979d5805352642421d01340",
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5"
+    },
+    "trim_db": -3.8
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "dash_ember": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_bolt_01",
+       "fx_cast_magic_bolt_02",
+       "fx_cast_magic_bolt_03",
+       "fx_cast_magic_bolt_04",
+       "fx_cast_magic_bolt_05"
+      ],
+      "db": -16.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_bolt_01": "99cea3c857e20e2a72d85f6ffe7ef42603fdce93",
+     "fx_cast_magic_bolt_02": "a0abd1b847bf4520b3a3364f8fb3a65d6eb04b8d",
+     "fx_cast_magic_bolt_03": "14d8a95bbcf024e74bfb5f3c87fcbea182bddbf0",
+     "fx_cast_magic_bolt_04": "5e8c2d71576dc34d2fc693b34d5c0051e4d68aff",
+     "fx_cast_magic_bolt_05": "fbaca50cfbc1b852b51e09ac73aadb5736b90634"
+    },
+    "trim_db": 6.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cloth_jump": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6"
+    },
+    "trim_db": -1.7
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cloth_land": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_land_01",
+       "fx_cloth_land_02",
+       "fx_cloth_land_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_land_01": "4ec2cd2565b340be146afdff690e7619c8859d84",
+     "fx_cloth_land_02": "d2e8fecae299ef1ab9091519c261a00b05882333",
+     "fx_cloth_land_03": "fcd8d72b88995e347d30a77888a7933326c6654d"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_impact_bolt": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_bolt_01",
+       "fx_hit_magic_bolt_02",
+       "fx_hit_magic_bolt_03",
+       "fx_hit_magic_bolt_04",
+       "fx_hit_magic_bolt_05"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_magic_bolt_01": "530eeede12a7905294f9b6e2a477f95a16735ffc",
+     "fx_hit_magic_bolt_02": "7dba9afa31903b5e478222cbe2519c13462331c9",
+     "fx_hit_magic_bolt_03": "b498e4ff955dd8bf7bfd617b31324b5f918330e8",
+     "fx_hit_magic_bolt_04": "b88a78f3722cc21b065af949aa11bf2e189325ff",
+     "fx_hit_magic_bolt_05": "87e289af027726ca5e2b6ddff7120edadd8ad998"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_impact_missile": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_bolt_01",
+       "fx_hit_magic_bolt_02",
+       "fx_hit_magic_bolt_03",
+       "fx_hit_magic_bolt_04",
+       "fx_hit_magic_bolt_05"
+      ],
+      "db": -2.0
+     },
+     {
+      "files": [
+       "fx_hit_dagger_light_01",
+       "fx_hit_dagger_light_02",
+       "fx_hit_dagger_light_03",
+       "fx_hit_dagger_light_04"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_light_01": "dc9b919aba10884248e67d3db4b4df217dbea39f",
+     "fx_hit_dagger_light_02": "d68dc0db24ac107c8936c47c59bd682791583348",
+     "fx_hit_dagger_light_03": "0b579f8eadd9b8a892ed8a20654fe377eb712675",
+     "fx_hit_dagger_light_04": "ea898875be6587d79a06057979de12f74ead9b2b",
+     "fx_hit_magic_bolt_01": "530eeede12a7905294f9b6e2a477f95a16735ffc",
+     "fx_hit_magic_bolt_02": "7dba9afa31903b5e478222cbe2519c13462331c9",
+     "fx_hit_magic_bolt_03": "b498e4ff955dd8bf7bfd617b31324b5f918330e8",
+     "fx_hit_magic_bolt_04": "b88a78f3722cc21b065af949aa11bf2e189325ff",
+     "fx_hit_magic_bolt_05": "87e289af027726ca5e2b6ddff7120edadd8ad998"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_impact_chain": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_zap_01",
+       "fx_hit_magic_zap_02",
+       "fx_hit_magic_zap_03",
+       "fx_hit_magic_zap_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_magic_zap_01": "d1b0b8ff3cbc331743c08cc1060b13a49b58db64",
+     "fx_hit_magic_zap_02": "b0a33fc773ac39a9a1870dca295ef9696ae584ac",
+     "fx_hit_magic_zap_03": "bbf70ccb7530f9827f240146bb8aa7d23a4b32f3",
+     "fx_hit_magic_zap_04": "bc695d80f86a1fc91bb30f973c44c874803ebfc5"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_impact_plasma": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_bow_charged_01",
+       "fx_hit_bow_charged_02",
+       "fx_hit_bow_charged_03",
+       "fx_hit_bow_charged_04"
+      ],
+      "db": -2.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_bow_charged_01": "2e83ca9708a052ee0a7329bf8aaa94dbe4506918",
+     "fx_hit_bow_charged_02": "8c1d6347947ebfc92a2320d6c6db029364662c95",
+     "fx_hit_bow_charged_03": "51ed34e106d2feb6b4ef148458e4f239bcad6fb3",
+     "fx_hit_bow_charged_04": "7ec204c0e477154b99998d6a3ffb58c6492aa8b0"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "fin_thorns_tick": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_tick_thorns_01",
+       "fx_tick_thorns_02",
+       "fx_tick_thorns_03",
+       "fx_tick_thorns_04"
+      ],
+      "db": -7.0
+     }
+    ],
+    "sha1": {
+     "fx_tick_thorns_01": "dffc2bfbc4fb3e52785e5a1bc62ddb7b27666164",
+     "fx_tick_thorns_02": "e2a7de1876527f7d9b1c9553d0679bc1bbd82102",
+     "fx_tick_thorns_03": "135761d6c9c5f7a3e6ee8024a12d4403aae36ede",
+     "fx_tick_thorns_04": "b69e5a50e99ca57ad31e586036282cde0b151d06"
+    },
+    "trim_db": 6.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "fin_vine_whip_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_vine_01",
+       "fx_hit_vine_02",
+       "fx_hit_vine_03",
+       "fx_hit_vine_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_vine_01": "b20d0ed4f973a408b0675c29b30d8036f7a8e34e",
+     "fx_hit_vine_02": "7842dfe767d7f0626b846a6c154e2e0d753e1fba",
+     "fx_hit_vine_03": "b3d228f658d627953f8d8f2837023fea2a7b2b4a",
+     "fx_hit_vine_04": "7752ea4302cbfadb2969ad4d99a4b1848076cd6b"
+    },
+    "trim_db": 6.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "fin_spore_burst_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_spore_01",
+       "fx_hit_spore_02"
+      ],
+      "db": -4.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_spore_01": "823731109a672c1f0b9ef5e8e156976dc788dd71",
+     "fx_hit_spore_02": "97a8eb950752010c85ac6c3528eba20c7746b439"
+    },
+    "trim_db": 3.8
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "fin_root_snare_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_snare_01",
+       "fx_hit_snare_02",
+       "fx_hit_snare_03",
+       "fx_hit_snare_04"
+      ],
+      "db": -3.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_snare_01": "7b4a5fd729797208c572734ff187955ab8157c97",
+     "fx_hit_snare_02": "70445c4f86af9cae5ede2bd5255b6cec9884ad40",
+     "fx_hit_snare_03": "cf9be7d38515e4cff714118bd23f4d83d54ed832",
+     "fx_hit_snare_04": "d1743ff0e251132f4c9f42cbb3102f2233ff4807"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "fin_earth_spike_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_spike_01",
+       "fx_hit_spike_02",
+       "fx_hit_spike_03",
+       "fx_hit_spike_04"
+      ],
+      "db": -2.0
+     },
+     {
+      "files": [
+       "fx_tail_spike_01",
+       "fx_tail_spike_02",
+       "fx_tail_spike_03",
+       "fx_tail_spike_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_spike_01": "d0db066c3b8d78862a22672845a6fcbaee9f4667",
+     "fx_hit_spike_02": "5c0e431077a599fe14351f4667b76fa892bcd7d8",
+     "fx_hit_spike_03": "83fc3867c2ba48b4d732c263d6acbdd6d574e990",
+     "fx_hit_spike_04": "978b3f3e9d70879842bbf2a28b996eac9cede3c2",
+     "fx_tail_spike_01": "985967752caf2ac0b007e3fba22db4378b77bf8c",
+     "fx_tail_spike_02": "15607f8d770152bb9381c5bf857439d74604a508",
+     "fx_tail_spike_03": "e06c5dbdc41bf85ee3e87620519ffa9ab4d108c6",
+     "fx_tail_spike_04": "933a2d46d877ca9047272d42f058f6c33ef07ec5"
+    },
+    "trim_db": 5.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_flight_bolt": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loop_bolt_01",
+       "fx_loop_bolt_02"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "fx_loop_bolt_01": "a500e1a9dccf49820a7be01643cdae436b5b43fa",
+     "fx_loop_bolt_02": "4be36ea5f1daffcb5240ccad2df1f52363724a02"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_flight_missile": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loop_missile_01",
+       "fx_loop_missile_02"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "fx_loop_missile_01": "46616bb8aacb38f00760fb28c86b12a43ef71b01",
+     "fx_loop_missile_02": "8413f96c5f3a9b9ec17ab9454e0ed1a4ffb29a13"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_flight_chain": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loop_chain_01",
+       "fx_loop_chain_02"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "fx_loop_chain_01": "2f1b058898ba9590091fee2c0312755099715724",
+     "fx_loop_chain_02": "de61ab99803c173dd9d82df9160c50093d715f7b"
+    },
+    "trim_db": -2.4
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_flight_arrow": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loop_arrow_01",
+       "fx_loop_arrow_02"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "fx_loop_arrow_01": "75405b41d25a64ea4618246a3477fc02fbf0be0c",
+     "fx_loop_arrow_02": "a62bd11b03fb37b69d791d4a695563aab874fd7f"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "proj_flight_plasma": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loop_plasma_01",
+       "fx_loop_plasma_02"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "fx_loop_plasma_01": "6b34f704727e5cd1c61b12383f3dca11347a8ba7",
+     "fx_loop_plasma_02": "0532507ed057a102d9baf36f01848e858c8ce2ff"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_rune_circle": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_rune_pillar": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_burst_01",
+       "fx_cast_magic_burst_02",
+       "fx_cast_magic_burst_03"
+      ],
+      "db": -6.0
+     },
+     {
+      "files": [
+       "fx_hit_magic_zap_01",
+       "fx_hit_magic_zap_02",
+       "fx_hit_magic_zap_03",
+       "fx_hit_magic_zap_04"
+      ],
+      "db": -11.0
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_burst_01": "4fb9dda8fba921fee421e37e4b51208bfcd8f8a7",
+     "fx_cast_magic_burst_02": "823731109a672c1f0b9ef5e8e156976dc788dd71",
+     "fx_cast_magic_burst_03": "97a8eb950752010c85ac6c3528eba20c7746b439",
+     "fx_hit_magic_zap_01": "d1b0b8ff3cbc331743c08cc1060b13a49b58db64",
+     "fx_hit_magic_zap_02": "b0a33fc773ac39a9a1870dca295ef9696ae584ac",
+     "fx_hit_magic_zap_03": "bbf70ccb7530f9827f240146bb8aa7d23a4b32f3",
+     "fx_hit_magic_zap_04": "bc695d80f86a1fc91bb30f973c44c874803ebfc5",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    },
+    "trim_db": -4.6
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_star_cast": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_star_land": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_bolt_01",
+       "fx_hit_magic_bolt_02",
+       "fx_hit_magic_bolt_03",
+       "fx_hit_magic_bolt_04",
+       "fx_hit_magic_bolt_05"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_magic_bolt_01": "530eeede12a7905294f9b6e2a477f95a16735ffc",
+     "fx_hit_magic_bolt_02": "7dba9afa31903b5e478222cbe2519c13462331c9",
+     "fx_hit_magic_bolt_03": "b498e4ff955dd8bf7bfd617b31324b5f918330e8",
+     "fx_hit_magic_bolt_04": "b88a78f3722cc21b065af949aa11bf2e189325ff",
+     "fx_hit_magic_bolt_05": "87e289af027726ca5e2b6ddff7120edadd8ad998"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_void_cast": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -11.0
+     },
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -13.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a",
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_hands_rise": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_vine_01",
+       "fx_hit_vine_02",
+       "fx_hit_vine_03",
+       "fx_hit_vine_04"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "fx_tail_spike_01",
+       "fx_tail_spike_02",
+       "fx_tail_spike_03",
+       "fx_tail_spike_04"
+      ],
+      "db": -13.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_vine_01": "b20d0ed4f973a408b0675c29b30d8036f7a8e34e",
+     "fx_hit_vine_02": "7842dfe767d7f0626b846a6c154e2e0d753e1fba",
+     "fx_hit_vine_03": "b3d228f658d627953f8d8f2837023fea2a7b2b4a",
+     "fx_hit_vine_04": "7752ea4302cbfadb2969ad4d99a4b1848076cd6b",
+     "fx_tail_spike_01": "985967752caf2ac0b007e3fba22db4378b77bf8c",
+     "fx_tail_spike_02": "15607f8d770152bb9381c5bf857439d74604a508",
+     "fx_tail_spike_03": "e06c5dbdc41bf85ee3e87620519ffa9ab4d108c6",
+     "fx_tail_spike_04": "933a2d46d877ca9047272d42f058f6c33ef07ec5"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_hands_clench": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_snare_01",
+       "fx_hit_snare_02",
+       "fx_hit_snare_03",
+       "fx_hit_snare_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_snare_01": "7b4a5fd729797208c572734ff187955ab8157c97",
+     "fx_hit_snare_02": "70445c4f86af9cae5ede2bd5255b6cec9884ad40",
+     "fx_hit_snare_03": "cf9be7d38515e4cff714118bd23f4d83d54ed832",
+     "fx_hit_snare_04": "d1743ff0e251132f4c9f42cbb3102f2233ff4807"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_life_cut": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_heavy_01",
+       "fx_whoosh_dagger_heavy_02",
+       "fx_whoosh_dagger_heavy_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_heavy_01": "05072886508fcb6b24b7c59fd7ed1fdba79c0ad2",
+     "fx_whoosh_dagger_heavy_02": "d163146f4064a8d6605134ec7c26b2cec4ac2e8a",
+     "fx_whoosh_dagger_heavy_03": "9c44fd05c7f93609fc2170f2d1d77fd2ca01d2d8"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_life_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_dagger_crit_01",
+       "fx_hit_dagger_crit_02",
+       "fx_hit_dagger_crit_03",
+       "fx_hit_dagger_crit_04"
+      ],
+      "db": -7.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_dagger_crit_01": "b4935b03df48735f63abb62aeeac8e9cd0537556",
+     "fx_hit_dagger_crit_02": "46ef37763efd26b98e5de14c30269697298818d1",
+     "fx_hit_dagger_crit_03": "d914b18f67821535f5def9aa7eb823bc2e56f395",
+     "fx_hit_dagger_crit_04": "91c896a769089cdada0bf062651ce082398f5cb2"
+    },
+    "trim_db": -1.6
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_life_drain": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_zap_01",
+       "fx_hit_magic_zap_02",
+       "fx_hit_magic_zap_03",
+       "fx_hit_magic_zap_04"
+      ],
+      "db": -13.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -15.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_hit_magic_zap_01": "d1b0b8ff3cbc331743c08cc1060b13a49b58db64",
+     "fx_hit_magic_zap_02": "b0a33fc773ac39a9a1870dca295ef9696ae584ac",
+     "fx_hit_magic_zap_03": "bbf70ccb7530f9827f240146bb8aa7d23a4b32f3",
+     "fx_hit_magic_zap_04": "bc695d80f86a1fc91bb30f973c44c874803ebfc5"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "alt_ice_shatter": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_bow_charged_01",
+       "fx_hit_bow_charged_02",
+       "fx_hit_bow_charged_03",
+       "fx_hit_bow_charged_04"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -11.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_bow_charged_01": "2e83ca9708a052ee0a7329bf8aaa94dbe4506918",
+     "fx_hit_bow_charged_02": "8c1d6347947ebfc92a2320d6c6db029364662c95",
+     "fx_hit_bow_charged_03": "51ed34e106d2feb6b4ef148458e4f239bcad6fb3",
+     "fx_hit_bow_charged_04": "7ec204c0e477154b99998d6a3ffb58c6492aa8b0",
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "acc_wings_flap": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -9.0
+     },
+     {
+      "files": [
+       "sfx_move_jump_double_01"
+      ],
+      "db": -11.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "sfx_move_jump_double_01": "8534a13895133da7a96e73d8684b5fd03005dfcd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "acc_storm_clap": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_magic_zap_01",
+       "fx_hit_magic_zap_02",
+       "fx_hit_magic_zap_03",
+       "fx_hit_magic_zap_04"
+      ],
+      "db": -5.0
+     },
+     {
+      "files": [
+       "fx_cast_magic_burst_01",
+       "fx_cast_magic_burst_02",
+       "fx_cast_magic_burst_03"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_burst_01": "4fb9dda8fba921fee421e37e4b51208bfcd8f8a7",
+     "fx_cast_magic_burst_02": "823731109a672c1f0b9ef5e8e156976dc788dd71",
+     "fx_cast_magic_burst_03": "97a8eb950752010c85ac6c3528eba20c7746b439",
+     "fx_hit_magic_zap_01": "d1b0b8ff3cbc331743c08cc1060b13a49b58db64",
+     "fx_hit_magic_zap_02": "b0a33fc773ac39a9a1870dca295ef9696ae584ac",
+     "fx_hit_magic_zap_03": "bbf70ccb7530f9827f240146bb8aa7d23a4b32f3",
+     "fx_hit_magic_zap_04": "bc695d80f86a1fc91bb30f973c44c874803ebfc5",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    },
+    "trim_db": -7.7
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "acc_lantern_slam": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "sfx_move_land_hard_01",
+       "sfx_move_land_hard_02"
+      ],
+      "db": -5.0
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -7.0
+     },
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd",
+     "sfx_move_land_hard_01": "27417cc9bee57f464c1eeb878624826fcd1f4b03",
+     "sfx_move_land_hard_02": "758caf1325d2e5b938cdc775e081b39ea2106ab2"
+    },
+    "trim_db": -2.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "acc_feathers": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -16.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6"
+    },
+    "trim_db": 6.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "land_hard_dust": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "sfx_move_land_hard_01",
+       "sfx_move_land_hard_02"
+      ],
+      "db": -9.0
+     },
+     {
+      "files": [
+       "fx_cloth_land_01",
+       "fx_cloth_land_02",
+       "fx_cloth_land_03"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_land_01": "4ec2cd2565b340be146afdff690e7619c8859d84",
+     "fx_cloth_land_02": "d2e8fecae299ef1ab9091519c261a00b05882333",
+     "fx_cloth_land_03": "fcd8d72b88995e347d30a77888a7933326c6654d",
+     "sfx_move_land_hard_01": "27417cc9bee57f464c1eeb878624826fcd1f4b03",
+     "sfx_move_land_hard_02": "758caf1325d2e5b938cdc775e081b39ea2106ab2"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "loco_skid": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loco_skid_01",
+       "fx_loco_skid_02",
+       "fx_loco_skid_03",
+       "fx_loco_skid_04",
+       "fx_loco_skid_05",
+       "fx_loco_skid_06"
+      ],
+      "db": -7.0
+     },
+     {
+      "files": [
+       "fx_foot_stone_01",
+       "fx_foot_stone_02",
+       "fx_foot_stone_03",
+       "fx_foot_stone_04",
+       "fx_foot_stone_05"
+      ],
+      "db": -11.0
+     },
+     {
+      "files": [
+       "fx_cloth_land_01",
+       "fx_cloth_land_02",
+       "fx_cloth_land_03"
+      ],
+      "db": -15.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_land_01": "4ec2cd2565b340be146afdff690e7619c8859d84",
+     "fx_cloth_land_02": "d2e8fecae299ef1ab9091519c261a00b05882333",
+     "fx_cloth_land_03": "fcd8d72b88995e347d30a77888a7933326c6654d",
+     "fx_foot_stone_01": "6df88e2eac9a9cc3fc03fff25e2cc159ae64f1c5",
+     "fx_foot_stone_02": "cb845229bf28b6883ee7add212d29d1442042110",
+     "fx_foot_stone_03": "0318b59602fbec9e8fc540bfdc755e40d9618791",
+     "fx_foot_stone_04": "3489ba69110bdaad915d109d9bee399e35a63572",
+     "fx_foot_stone_05": "bfe9b024a92a842f0691965894569cb49558d994",
+     "fx_loco_skid_01": "ed204ddd61fbc18c77f8c5edfbd11726ff7518ac",
+     "fx_loco_skid_02": "fd9292506ea1920ba461d55d28c0a89ee72eee87",
+     "fx_loco_skid_03": "b2103bc35e7254eaf3db2530624f89d9aeeddb00",
+     "fx_loco_skid_04": "ff605ecdf7a8a98269e656f6e5de0c76c6a50b91",
+     "fx_loco_skid_05": "625bef4782bbb8c63d9187b52f9a29fb03e26c0c",
+     "fx_loco_skid_06": "0af84f8175084f0969b34edc4013ee9619a533bc"
+    },
+    "trim_db": -2.2
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "loco_runstart": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_foot_stone_01",
+       "fx_foot_stone_02",
+       "fx_foot_stone_03",
+       "fx_foot_stone_04",
+       "fx_foot_stone_05"
+      ],
+      "db": -10.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -15.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_foot_stone_01": "6df88e2eac9a9cc3fc03fff25e2cc159ae64f1c5",
+     "fx_foot_stone_02": "cb845229bf28b6883ee7add212d29d1442042110",
+     "fx_foot_stone_03": "0318b59602fbec9e8fc540bfdc755e40d9618791",
+     "fx_foot_stone_04": "3489ba69110bdaad915d109d9bee399e35a63572",
+     "fx_foot_stone_05": "bfe9b024a92a842f0691965894569cb49558d994"
+    },
+    "trim_db": 2.4
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "loco_dj_air": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loco_air_01",
+       "fx_loco_air_02",
+       "fx_loco_air_03",
+       "fx_loco_air_04",
+       "fx_loco_air_05",
+       "fx_loco_air_06"
+      ],
+      "db": -9.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -12.0
+     },
+     {
+      "files": [
+       "sfx_move_jump_double_01"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_loco_air_01": "69f24fb87c9894007c72517774dc481df7276c9f",
+     "fx_loco_air_02": "7a0cca3fdba552a52520f5f7555a5a3643c17b7e",
+     "fx_loco_air_03": "c24542c3158a99e1db96b54aab26b0377fef1433",
+     "fx_loco_air_04": "51956bd29eeefd4878c01289a7c9b0b7ef75e934",
+     "fx_loco_air_05": "052af5d217b7eafa009ad1095f61d4725da56c35",
+     "fx_loco_air_06": "49f65967181a221e4cd47f61f8c0a4f47fe2aca0",
+     "sfx_move_jump_double_01": "8534a13895133da7a96e73d8684b5fd03005dfcd"
+    },
+    "trim_db": -1.2
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "grapple_throw": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_light_01",
+       "fx_whoosh_dagger_light_02",
+       "fx_whoosh_dagger_light_03"
+      ],
+      "db": -9.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_whoosh_dagger_light_01": "551e6598c635e230318b9fb5383b0a6bf1a0bb03",
+     "fx_whoosh_dagger_light_02": "6b6baabf9749c213c91a67216c20b93b57246edc",
+     "fx_whoosh_dagger_light_03": "d8ba3df88e4cd923008caff056dcedf46c857c46"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "grapple_latch": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "grapple_pull": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_loco_air_01",
+       "fx_loco_air_02",
+       "fx_loco_air_03",
+       "fx_loco_air_04",
+       "fx_loco_air_05",
+       "fx_loco_air_06"
+      ],
+      "db": -12.0
+     },
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_loco_air_01": "69f24fb87c9894007c72517774dc481df7276c9f",
+     "fx_loco_air_02": "7a0cca3fdba552a52520f5f7555a5a3643c17b7e",
+     "fx_loco_air_03": "c24542c3158a99e1db96b54aab26b0377fef1433",
+     "fx_loco_air_04": "51956bd29eeefd4878c01289a7c9b0b7ef75e934",
+     "fx_loco_air_05": "052af5d217b7eafa009ad1095f61d4725da56c35",
+     "fx_loco_air_06": "49f65967181a221e4cd47f61f8c0a4f47fe2aca0"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "grapple_release": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_cloth_jump_01",
+       "fx_cloth_jump_02",
+       "fx_cloth_jump_03"
+      ],
+      "db": -10.0
+     },
+     {
+      "files": [
+       "fx_loco_air_01",
+       "fx_loco_air_02",
+       "fx_loco_air_03",
+       "fx_loco_air_04",
+       "fx_loco_air_05",
+       "fx_loco_air_06"
+      ],
+      "db": -15.0
+     }
+    ],
+    "sha1": {
+     "fx_cloth_jump_01": "5936802ece5e1b6cc5c68b4501e3ef31fd6de977",
+     "fx_cloth_jump_02": "b7e0103cfcd57be46f4ab662d52aababe7e56381",
+     "fx_cloth_jump_03": "b4250f7719355bd1b36154c2434652a8eddd73c6",
+     "fx_loco_air_01": "69f24fb87c9894007c72517774dc481df7276c9f",
+     "fx_loco_air_02": "7a0cca3fdba552a52520f5f7555a5a3643c17b7e",
+     "fx_loco_air_03": "c24542c3158a99e1db96b54aab26b0377fef1433",
+     "fx_loco_air_04": "51956bd29eeefd4878c01289a7c9b0b7ef75e934",
+     "fx_loco_air_05": "052af5d217b7eafa009ad1095f61d4725da56c35",
+     "fx_loco_air_06": "49f65967181a221e4cd47f61f8c0a4f47fe2aca0"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "wing_flap": {
+   "value": {
+    "silent": true
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11. Silent event kept silent."
+  },
+  "wing_flight": {
+   "value": {
+    "silent": true
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11. Silent event kept silent."
+  },
+  "wing_land": {
+   "value": {
+    "silent": true
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11. Silent event kept silent."
+  },
+  "greaves_step": {
+   "value": {
+    "silent": true
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11. Silent event kept silent."
+  },
+  "fast_fall_land": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_fast_fall_land_01",
+       "r9_fast_fall_land_02",
+       "r9_fast_fall_land_03",
+       "r9_fast_fall_land_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_fast_fall_land_01": "b12fd2b1fc115f410c77512bb9299016dbf297da",
+     "r9_fast_fall_land_02": "ce7e0d364142b32ce89c63914992abc6d67d3a41",
+     "r9_fast_fall_land_03": "c224b091c8f899f92717e531b794de695cc2c180",
+     "r9_fast_fall_land_04": "294540a3df7610c3721a7b810d0b6305220a2eda"
+    },
+    "trim_db": -10.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "parry": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_parry_01",
+       "r9_parry_02",
+       "r9_parry_03",
+       "r9_parry_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_parry_01": "2a21f3e8eab7d30a64e3c12efcbc8eafbb8c27d8",
+     "r9_parry_02": "05f5c6005ee9e89b067891706564f2dac3ec957e",
+     "r9_parry_03": "fb2edb86da3f9904dc4ab64f81071c6540e1104b",
+     "r9_parry_04": "592b624567970aa0320c96cc07e91c121efafbd1"
+    },
+    "trim_db": -2.9
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "ichor_pickup": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_ichor_pickup_01",
+       "r9_ichor_pickup_02",
+       "r9_ichor_pickup_03",
+       "r9_ichor_pickup_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_ichor_pickup_01": "9556486c8a61949c0d8910fd8660e7bf6c871ece",
+     "r9_ichor_pickup_02": "5536d4e8f1af02f0efb490a490f6397de2483a42",
+     "r9_ichor_pickup_03": "e1df3ae299cae6ac735bbd6825f83dbacdfe34aa",
+     "r9_ichor_pickup_04": "7444a169df406bfae3e14b3ceefe2e8b10dbf772"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "buy_unlock": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_buy_unlock_01",
+       "r9_buy_unlock_02",
+       "r9_buy_unlock_03",
+       "r9_buy_unlock_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_buy_unlock_01": "11f4938c0d8f422d394cd00945c37f732e42d99a",
+     "r9_buy_unlock_02": "c63c8404e5cea9c681d6bed30d350d490b976a8f",
+     "r9_buy_unlock_03": "c6af8914fd7704b4a330c3a8c5dd35ce2100ff24",
+     "r9_buy_unlock_04": "0d2d206ea0dc618b64f454c6611d688721512463"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "tier_up": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_tier_up_01",
+       "r9_tier_up_02",
+       "r9_tier_up_03",
+       "r9_tier_up_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_tier_up_01": "8af5fe3975384c6a0063fcad9dff2fee8767cf5e",
+     "r9_tier_up_02": "5f36495b2d54104d5955a320d059e4abf5e5ca15",
+     "r9_tier_up_03": "8d8d90b897a34de07b320d5ccf6142265971b99a",
+     "r9_tier_up_04": "e51c04895ce2a0ce9817c5c0d41f18c6eebb574c"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "equip": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_equip_01",
+       "r9_equip_02",
+       "r9_equip_03",
+       "r9_equip_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_equip_01": "01b469829a6ed52bd7975d8cac673b098a044e9a",
+     "r9_equip_02": "df1a07de5067ef0dc4079241ba4f9a3ecb0fedaf",
+     "r9_equip_03": "813e3a17e92a25f281793836c83999c406cec665",
+     "r9_equip_04": "baed0d51664b2a6f1bc293853f91a5620667497a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "menu_move": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_menu_move_01",
+       "r9_menu_move_02",
+       "r9_menu_move_03",
+       "r9_menu_move_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_menu_move_01": "b6209b0ec99185d1e058e508bacacdd1fe5d0231",
+     "r9_menu_move_02": "b253239ee17f67c7686051222a39290bfed61730",
+     "r9_menu_move_03": "8d1a26505712673777cf224ffee57708413bc3e2",
+     "r9_menu_move_04": "6ffda7506d2484df28ac326bacf5a74a9e72f76b"
+    },
+    "trim_db": 3.2
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "menu_confirm": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_menu_confirm_01",
+       "r9_menu_confirm_02",
+       "r9_menu_confirm_03",
+       "r9_menu_confirm_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_menu_confirm_01": "d408ac91531fbbd420c900102cda8156feb13630",
+     "r9_menu_confirm_02": "d00ae79f260773e145fcd6bc56a1785b96288709",
+     "r9_menu_confirm_03": "36d1fc8dc9e2ac32997432a773b4e2cf077167c5",
+     "r9_menu_confirm_04": "4a8e0b67d4d44e087513c9dc452d9ff5584fb6e2"
+    },
+    "trim_db": 1.1
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "cant_afford": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_cant_afford_01",
+       "r9_cant_afford_02",
+       "r9_cant_afford_03",
+       "r9_cant_afford_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_cant_afford_01": "c27fd0c121755a6b5f859678c070fd6fb2b2f7c6",
+     "r9_cant_afford_02": "147329fbced3d185bb6bce869b8ffec45e3e435b",
+     "r9_cant_afford_03": "a08e57a1346032c9e3edc7307882393e1008a444",
+     "r9_cant_afford_04": "fadebae7271cb99231e657d3ca4abbda49f81e4d"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "tier_up_b1": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_tier_up_b1_01",
+       "r9_tier_up_b1_02",
+       "r9_tier_up_b1_03",
+       "r9_tier_up_b1_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_tier_up_b1_01": "d09bcd70235a0212bc038ab055511eadc11827f2",
+     "r9_tier_up_b1_02": "268795f0db47239a8a1a739d951767dcec262a2c",
+     "r9_tier_up_b1_03": "a725f3d216fff5360a9abe1499a9f5053d9bb32b",
+     "r9_tier_up_b1_04": "758959301dba596301d9f311def6b39813864bb7"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "tier_up_b2": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_tier_up_b2_01",
+       "r9_tier_up_b2_02",
+       "r9_tier_up_b2_03",
+       "r9_tier_up_b2_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_tier_up_b2_01": "fba5d9d7a3d8b0d12a7a2ba22d5c269f5a2be722",
+     "r9_tier_up_b2_02": "ffab5f39cac82e9936b7ed426ffe7d5c53dfbf07",
+     "r9_tier_up_b2_03": "169842b58032042ffd347186d190c98097afccd8",
+     "r9_tier_up_b2_04": "3534dcbdf7ed806a44065e5a9f19c5cea8b59fbd"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "tier_up_b3": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_tier_up_b3_01",
+       "r9_tier_up_b3_02",
+       "r9_tier_up_b3_03",
+       "r9_tier_up_b3_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_tier_up_b3_01": "647b8f691c692ca02aad9c62f9570ee5edf5b042",
+     "r9_tier_up_b3_02": "7791e02e12ec9f57ef5acda3f32ba3e216079a07",
+     "r9_tier_up_b3_03": "01a78f14c5a506ece366e64f5d4a22646004437a",
+     "r9_tier_up_b3_04": "9afc080512cff573ee9bdc0d47308e371a8a9e78"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "tier_up_b4": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_tier_up_b4_01",
+       "r9_tier_up_b4_02",
+       "r9_tier_up_b4_03",
+       "r9_tier_up_b4_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_tier_up_b4_01": "3c36d7fa49e0c012eea18e4aa579c1296bb09386",
+     "r9_tier_up_b4_02": "02aec32c6484706ef4e30ce75712491806d72b3d",
+     "r9_tier_up_b4_03": "4bbe4a39fab794ca1bf5eab32d3d4bfc5fcb4972",
+     "r9_tier_up_b4_04": "ab494f47cd66160244ea812024f7a9bf2979a194"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "greaves_kick": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r10_greaves_kick_01",
+       "r10_greaves_kick_02",
+       "r10_greaves_kick_03"
+      ],
+      "db": -14.0
+     }
+    ],
+    "sha1": {
+     "r10_greaves_kick_01": "b33bc3c04c4a24f0fed94784eb590d984a343469",
+     "r10_greaves_kick_02": "5a8d94582ed4647600193fe8083ef908a1bf079d",
+     "r10_greaves_kick_03": "5fd77ad8390627609c28205b19ff79ccef1338f4"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "warp_out": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_dagger_dash_01",
+       "fx_whoosh_dagger_dash_02",
+       "fx_whoosh_dagger_dash_03",
+       "fx_whoosh_dagger_dash_04"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_dagger_dash_01": "a290f9d92c2b58bef01d81541f52f95fbf2bbf38",
+     "fx_whoosh_dagger_dash_02": "27641e306ed298a9094bfb9898cb453eb5713240",
+     "fx_whoosh_dagger_dash_03": "e57ab30289052bce4d0d84c240337fc3695abd49",
+     "fx_whoosh_dagger_dash_04": "e24796231e684cf579436be0b60097e33d183340"
+    },
+    "trim_db": 4.0
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "warp_in": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_air_01",
+       "fx_cast_magic_air_02",
+       "fx_cast_magic_air_03",
+       "fx_cast_magic_air_04"
+      ],
+      "db": -11.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_air_01": "84f7f07be5ca424ee17ae9c16dc75f2f731ac864",
+     "fx_cast_magic_air_02": "6a830d31bd30a3cc4efaa3f3927f7a6468096bd4",
+     "fx_cast_magic_air_03": "7109214f63f4fff05f84bafad2edc057de9a71af",
+     "fx_cast_magic_air_04": "faab3e2d837b4f5e7d95f45569d87e8114e9370a"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "bow_laser": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_beam_01",
+       "fx_cast_magic_beam_02",
+       "fx_cast_magic_beam_03",
+       "fx_cast_magic_beam_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_beam_01": "59944829fa70cb8115a859b8d565ce1993460c79",
+     "fx_cast_magic_beam_02": "71db27740b4aaeb13fc0500e8413317809ef6499",
+     "fx_cast_magic_beam_03": "094737ee0b83ba43640590a8c4f32c7d12bb28e4",
+     "fx_cast_magic_beam_04": "9455197b422b1388d696086ee43391f4ee993f97"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11."
+  },
+  "foot_stone": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "fx_foot_stone_01",
+       "fx_foot_stone_02",
+       "fx_foot_stone_03",
+       "fx_foot_stone_04",
+       "fx_foot_stone_05"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_foot_stone_01": "6df88e2eac9a9cc3fc03fff25e2cc159ae64f1c5",
+     "fx_foot_stone_02": "cb845229bf28b6883ee7add212d29d1442042110",
+     "fx_foot_stone_03": "0318b59602fbec9e8fc540bfdc755e40d9618791",
+     "fx_foot_stone_04": "3489ba69110bdaad915d109d9bee399e35a63572",
+     "fx_foot_stone_05": "bfe9b024a92a842f0691965894569cb49558d994"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov morning after Run 10 (V3_RUN_11.md): 'a lot of the sound effects are really, really good, almost no complaints'; 'the parry sounds are great'. Brief Step 0.2: lock the parry sounds and every non-sword sound; only the sword's attack sounds may change in Run 11. The live foot_stone is the data/sfx_map.json event (it wins over attack_sounds)."
+  },
+  "r11_sword_whoosh_light_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_whoosh_light_b_01",
+       "r11_sw_whoosh_light_b_02",
+       "r11_sw_whoosh_light_b_03"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_whoosh_light_b_01": "00d554a70b0e90f9b871314978d3df31d048823b",
+     "r11_sw_whoosh_light_b_02": "a41e4f7ef46474f611991d928bfcf00fc1dc7673",
+     "r11_sw_whoosh_light_b_03": "8e55704fa6da64c3ead16796323c210f8abf37be"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_whoosh_medium_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_whoosh_medium_b_01",
+       "r11_sw_whoosh_medium_b_02",
+       "r11_sw_whoosh_medium_b_03"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_whoosh_medium_b_01": "fbadf985f9802f86378695db0d45eb7d65855242",
+     "r11_sw_whoosh_medium_b_02": "2b209dec8fd4a660a987862520abec1d780a12ff",
+     "r11_sw_whoosh_medium_b_03": "f82fee94a61d27473bd2257a565bfcd8cfe79165"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_whoosh_heavy_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_whoosh_heavy_b_01",
+       "r11_sw_whoosh_heavy_b_02",
+       "r11_sw_whoosh_heavy_b_03"
+      ],
+      "db": -6.5
+     }
+    ],
+    "sha1": {
+     "r11_sw_whoosh_heavy_b_01": "5103826b95f768e0c5be0cfa50cd812375979e0f",
+     "r11_sw_whoosh_heavy_b_02": "1426299dde799b47367cdcd245cb5306e814c8e3",
+     "r11_sw_whoosh_heavy_b_03": "4b2a4c970ea0537f2e3004dae4bae7fc41d90886"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_hit_light_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_hit_light_b_01",
+       "r11_sw_hit_light_b_02",
+       "r11_sw_hit_light_b_03"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_hit_light_b_01": "012aacc468ff3a8dabaacc4fa8d818d32f046be7",
+     "r11_sw_hit_light_b_02": "e4b99ce4477f918cbe76fd2f427ef07c4993d61f",
+     "r11_sw_hit_light_b_03": "92c55ffca59f12b5c84668c4ab3f0a20563ba850"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_hit_heavy_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_hit_heavy_b_01",
+       "r11_sw_hit_heavy_b_02",
+       "r11_sw_hit_heavy_b_03"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_hit_heavy_b_01": "885fb87d37f37c6cb791c323304075a968625ff8",
+     "r11_sw_hit_heavy_b_02": "699d5a3362aa276449e724e5ebd3710a340224a1",
+     "r11_sw_hit_heavy_b_03": "3528626249635b6fda22516e149aa17a98ac75b8"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_hit_crit_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_hit_crit_b_01",
+       "r11_sw_hit_crit_b_02",
+       "r11_sw_hit_crit_b_03"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_hit_crit_b_01": "d5f20d14ff15c31c78c4cc0549492ed9b4a13775",
+     "r11_sw_hit_crit_b_02": "118ca409ed4b15af1695df222b90f5dc439b156e",
+     "r11_sw_hit_crit_b_03": "6da9d4fc07a93f3d580f0a1d0350e4c56d43177e"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "r11_sword_cleave_slam_b": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r11_sw_cleave_slam_b_01",
+       "r11_sw_cleave_slam_b_02",
+       "r11_sw_cleave_slam_b_03"
+      ],
+      "db": -5.0
+     }
+    ],
+    "sha1": {
+     "r11_sw_cleave_slam_b_01": "d53f636a2692bacb7d0a09096d604ef35aea039f",
+     "r11_sw_cleave_slam_b_02": "1a52a0a54a651549bdcd8e31dd2da5d4b8a27fa6",
+     "r11_sw_cleave_slam_b_03": "2d5d687820608454ec5482ebf43b69593688aa31"
+    }
+   },
+   "date": "2026-11-10",
+   "why": "GG, 10 Nov after Run 11 (V3_RUN_12.md answer 1): 'Sword sound set B: keep. Lock it.'"
+  },
+  "whoosh_ferrum_slash_1": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_light_01",
+       "fx_whoosh_sword_light_02",
+       "fx_whoosh_sword_light_03",
+       "fx_whoosh_sword_light_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_light_01": "121d7089f7c048e15184598d6b5dd3449c05edb9",
+     "fx_whoosh_sword_light_02": "d8ba3df88e4cd923008caff056dcedf46c857c46",
+     "fx_whoosh_sword_light_03": "dbd63e12d71ae67f705b356140b2194f61bc11a3",
+     "fx_whoosh_sword_light_04": "a3081b9b780e40fe9650208ea3c3c849b3c94653"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_slash_2": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_medium_01",
+       "fx_whoosh_sword_medium_02",
+       "fx_whoosh_sword_medium_03",
+       "fx_whoosh_sword_medium_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_medium_01": "49b210cb0f4fad3a096174e88594b462bd5be384",
+     "fx_whoosh_sword_medium_02": "193ca3cda5f39f2eb2d716926ee18566ec961ff0",
+     "fx_whoosh_sword_medium_03": "0251fc16dc4f1a1cf85683e70bff016e5576261c",
+     "fx_whoosh_sword_medium_04": "5146bd95d496d37c280d4b0fc77228b37eb697a8"
+    },
+    "trim_db": -1.3
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_slash_3": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_heavy_01",
+       "fx_whoosh_sword_heavy_02",
+       "fx_whoosh_sword_heavy_03",
+       "fx_whoosh_sword_heavy_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_heavy_01": "11bf02f5348d62b2d80767ec0f30ec0488822c4d",
+     "fx_whoosh_sword_heavy_02": "e089a7dca5e5a201da085daf09ad165f26f4d8bd",
+     "fx_whoosh_sword_heavy_03": "21a36cfcc45948f1e411666cf1f4de501a8c965a",
+     "fx_whoosh_sword_heavy_04": "f8d5cb3831e053449f68cfca9cf33fa8b7f72407"
+    },
+    "trim_db": -2.1
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_air_slash": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_light_01",
+       "fx_whoosh_sword_light_02",
+       "fx_whoosh_sword_light_03",
+       "fx_whoosh_sword_light_04"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_light_01": "121d7089f7c048e15184598d6b5dd3449c05edb9",
+     "fx_whoosh_sword_light_02": "d8ba3df88e4cd923008caff056dcedf46c857c46",
+     "fx_whoosh_sword_light_03": "dbd63e12d71ae67f705b356140b2194f61bc11a3",
+     "fx_whoosh_sword_light_04": "a3081b9b780e40fe9650208ea3c3c849b3c94653"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_up_slash": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_medium_01",
+       "fx_whoosh_sword_medium_02",
+       "fx_whoosh_sword_medium_03",
+       "fx_whoosh_sword_medium_04"
+      ],
+      "db": -8.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_medium_01": "49b210cb0f4fad3a096174e88594b462bd5be384",
+     "fx_whoosh_sword_medium_02": "193ca3cda5f39f2eb2d716926ee18566ec961ff0",
+     "fx_whoosh_sword_medium_03": "0251fc16dc4f1a1cf85683e70bff016e5576261c",
+     "fx_whoosh_sword_medium_04": "5146bd95d496d37c280d4b0fc77228b37eb697a8"
+    },
+    "trim_db": -1.3
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_pogo": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_down_01",
+       "fx_whoosh_sword_down_02",
+       "fx_whoosh_sword_down_03"
+      ],
+      "db": -9.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_down_01": "39cd594fa13ed57d9cf87d40f66157b41a7eb2b7",
+     "fx_whoosh_sword_down_02": "7d6aebdc1b3a143e34579d1d9e5df34f14123cbf",
+     "fx_whoosh_sword_down_03": "79bac52d9b00e3e2c19bf550c14946d8eae0ef52"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "whoosh_ferrum_dash_slash": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_heavy_01",
+       "fx_whoosh_sword_heavy_02",
+       "fx_whoosh_sword_heavy_03",
+       "fx_whoosh_sword_heavy_04"
+      ],
+      "db": -7.0
+     },
+     {
+      "files": [
+       "fx_whoosh_sword_dash_01",
+       "fx_whoosh_sword_dash_02",
+       "fx_whoosh_sword_dash_03"
+      ],
+      "db": -10.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_heavy_01": "11bf02f5348d62b2d80767ec0f30ec0488822c4d",
+     "fx_whoosh_sword_heavy_02": "e089a7dca5e5a201da085daf09ad165f26f4d8bd",
+     "fx_whoosh_sword_heavy_03": "21a36cfcc45948f1e411666cf1f4de501a8c965a",
+     "fx_whoosh_sword_heavy_04": "f8d5cb3831e053449f68cfca9cf33fa8b7f72407",
+     "fx_whoosh_sword_dash_01": "8133247ca9d3991c100c035da657252d3688f7c4",
+     "fx_whoosh_sword_dash_02": "b5aaed3cf520fe64643a7e507b7d9cdd7e8a336b",
+     "fx_whoosh_sword_dash_03": "8112c3a136e3c64975299d05d64bfd3d94a67a1d"
+    },
+    "trim_db": -3.7
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_spin_whoosh": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_medium_01",
+       "fx_whoosh_sword_medium_02",
+       "fx_whoosh_sword_medium_03",
+       "fx_whoosh_sword_medium_04"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "fx_whoosh_sword_light_01",
+       "fx_whoosh_sword_light_02",
+       "fx_whoosh_sword_light_03",
+       "fx_whoosh_sword_light_04"
+      ],
+      "db": -13.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_medium_01": "49b210cb0f4fad3a096174e88594b462bd5be384",
+     "fx_whoosh_sword_medium_02": "193ca3cda5f39f2eb2d716926ee18566ec961ff0",
+     "fx_whoosh_sword_medium_03": "0251fc16dc4f1a1cf85683e70bff016e5576261c",
+     "fx_whoosh_sword_medium_04": "5146bd95d496d37c280d4b0fc77228b37eb697a8",
+     "fx_whoosh_sword_light_01": "121d7089f7c048e15184598d6b5dd3449c05edb9",
+     "fx_whoosh_sword_light_02": "d8ba3df88e4cd923008caff056dcedf46c857c46",
+     "fx_whoosh_sword_light_03": "dbd63e12d71ae67f705b356140b2194f61bc11a3",
+     "fx_whoosh_sword_light_04": "a3081b9b780e40fe9650208ea3c3c849b3c94653"
+    },
+    "trim_db": -1.6
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_spin_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_medium_01",
+       "fx_hit_sword_medium_02",
+       "fx_hit_sword_medium_03",
+       "fx_hit_sword_medium_04"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_medium_01": "12d72a88c011d8e23618c76adacc1ddaa1fe755f",
+     "fx_hit_sword_medium_02": "dd197ab2cddb7586ddb57b73f1ea72c452a6299d",
+     "fx_hit_sword_medium_03": "23ec85a371e81afdf28345a9b44b22beb4f12c0f",
+     "fx_hit_sword_medium_04": "62ee8e787cb63fede62617cb596b37588f24b22c"
+    },
+    "trim_db": -6.9
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_cleave_whoosh": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_heavy_01",
+       "fx_whoosh_sword_heavy_02",
+       "fx_whoosh_sword_heavy_03",
+       "fx_whoosh_sword_heavy_04"
+      ],
+      "db": -7.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_heavy_01": "11bf02f5348d62b2d80767ec0f30ec0488822c4d",
+     "fx_whoosh_sword_heavy_02": "e089a7dca5e5a201da085daf09ad165f26f4d8bd",
+     "fx_whoosh_sword_heavy_03": "21a36cfcc45948f1e411666cf1f4de501a8c965a",
+     "fx_whoosh_sword_heavy_04": "f8d5cb3831e053449f68cfca9cf33fa8b7f72407"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_cleave_slam": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_finisher_01",
+       "fx_hit_sword_finisher_02",
+       "fx_hit_sword_finisher_03",
+       "fx_hit_sword_finisher_04"
+      ],
+      "db": -5.0
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -8.0
+     },
+     {
+      "files": [
+       "fx_hit_sword_crack_01",
+       "fx_hit_sword_crack_02",
+       "fx_hit_sword_crack_03",
+       "fx_hit_sword_crack_04"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_finisher_01": "0d0bc3b7e941e22a94575548a39543c422a20350",
+     "fx_hit_sword_finisher_02": "62c4f264b53cfe7adc52d4e07baea05f9cfae34c",
+     "fx_hit_sword_finisher_03": "71c34c3db1b11b4fabdb38ed2e831c57ffe45b76",
+     "fx_hit_sword_finisher_04": "00018c35d5c91470cb72b7b16f753532bba24b35",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd",
+     "fx_hit_sword_crack_01": "30e86bca9959fd84007dd3fe0bcbfbdeafcb6e78",
+     "fx_hit_sword_crack_02": "8e0ec24572c84c70ee4acdba7c98e833bd13afef",
+     "fx_hit_sword_crack_03": "efadfb417c3bfccab4ee8205524676d3a049341c",
+     "fx_hit_sword_crack_04": "6be10f9d7a492b11d95fce56ca25b31e695171d5"
+    },
+    "trim_db": -8.4
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_reaper_whoosh": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_whoosh_sword_heavy_01",
+       "fx_whoosh_sword_heavy_02",
+       "fx_whoosh_sword_heavy_03",
+       "fx_whoosh_sword_heavy_04"
+      ],
+      "db": -9.0
+     },
+     {
+      "files": [
+       "fx_whoosh_sword_light_01",
+       "fx_whoosh_sword_light_02",
+       "fx_whoosh_sword_light_03",
+       "fx_whoosh_sword_light_04"
+      ],
+      "db": -15.0
+     }
+    ],
+    "sha1": {
+     "fx_whoosh_sword_heavy_01": "11bf02f5348d62b2d80767ec0f30ec0488822c4d",
+     "fx_whoosh_sword_heavy_02": "e089a7dca5e5a201da085daf09ad165f26f4d8bd",
+     "fx_whoosh_sword_heavy_03": "21a36cfcc45948f1e411666cf1f4de501a8c965a",
+     "fx_whoosh_sword_heavy_04": "f8d5cb3831e053449f68cfca9cf33fa8b7f72407",
+     "fx_whoosh_sword_light_01": "121d7089f7c048e15184598d6b5dd3449c05edb9",
+     "fx_whoosh_sword_light_02": "d8ba3df88e4cd923008caff056dcedf46c857c46",
+     "fx_whoosh_sword_light_03": "dbd63e12d71ae67f705b356140b2194f61bc11a3",
+     "fx_whoosh_sword_light_04": "a3081b9b780e40fe9650208ea3c3c849b3c94653"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "alt_reaper_hit": {
+   "value": {
+    "layers": [
+     {
+      "files": [
+       "fx_hit_sword_bodyheavy_01",
+       "fx_hit_sword_bodyheavy_02",
+       "fx_hit_sword_bodyheavy_03"
+      ],
+      "db": -6.0
+     }
+    ],
+    "sha1": {
+     "fx_hit_sword_bodyheavy_01": "f73021b82974f0e0f39205b05c79142b2e6936b6",
+     "fx_hit_sword_bodyheavy_02": "57cd7eede386b26ee11d895d1f3e765466499b4c",
+     "fx_hit_sword_bodyheavy_03": "27b2362bcb88c9bbc979d5805352642421d01340"
+    },
+    "trim_db": -1.5
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "mana_empty": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "fx_cast_magic_fizzle_02",
+       "fx_cast_magic_fizzle_01",
+       "fx_cast_magic_fizzle_02"
+      ],
+      "db": -12.0
+     }
+    ],
+    "sha1": {
+     "fx_cast_magic_fizzle_02": "7d22f57174a1ace450a4fe2eb4189648299a27d1",
+     "fx_cast_magic_fizzle_01": "6b9df27ec8ae529f5aaf5607eca9a0aab565dac3"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "bow_release": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_bow_release_01",
+       "r9_bow_release_02",
+       "r9_bow_release_03",
+       "r9_bow_release_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_bow_release_01": "78e59ac48ef76da6eee2d7602be00ce359fc41df",
+     "r9_bow_release_02": "6b2abb96df1719681a31062e9692400e103868a6",
+     "r9_bow_release_03": "fae70f65534cdea9d0fbac2e691c12a2fbc99c89",
+     "r9_bow_release_04": "46498792997ecefc214af0c8b403752cee4f3556"
+    },
+    "trim_db": -9.9
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "arrow_hit": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_arrow_hit_01",
+       "r9_arrow_hit_02",
+       "r9_arrow_hit_03",
+       "r9_arrow_hit_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_arrow_hit_01": "36af92c95f3b2392d04d085b9c1529655906ede4",
+     "r9_arrow_hit_02": "7e17878a527ea2957d9b46d06699c9d0b52e6ada",
+     "r9_arrow_hit_03": "da117c8cfc5b7f3c71cc9fa6eeb3305cdc280174",
+     "r9_arrow_hit_04": "f968c57f6edab70ecc7c0adb2ba3d6994f482e66"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "bow_charged_release": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_bow_charged_release_01",
+       "r9_bow_charged_release_02",
+       "r9_bow_charged_release_03",
+       "r9_bow_charged_release_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_bow_charged_release_01": "f56070495a8d1782465e4628021aba3886f1a37e",
+     "r9_bow_charged_release_02": "5955b0ecced5a399be95590066283b25979a5aa2",
+     "r9_bow_charged_release_03": "87e5d7fa4b2a8b5e6b842ad2febada9957a717e5",
+     "r9_bow_charged_release_04": "52e16ed2a7e680477df48bea8ba2877889a37c85"
+    },
+    "trim_db": -11.6
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "hit_light": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_hit_light_01",
+       "r9_hit_light_02",
+       "r9_hit_light_03",
+       "r9_hit_light_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_hit_light_01": "444773614e6408fb731c046d295bf68077b28af9",
+     "r9_hit_light_02": "7b77364d2aa35c866744628d93451049ad461b0c",
+     "r9_hit_light_03": "568f5ce25a10f7c5e5bf5bae60a6cb13f2ba1151",
+     "r9_hit_light_04": "b73cf211650cb1fd6cd687f64d39f82925456975"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "hit_heavy": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_hit_heavy_01",
+       "r9_hit_heavy_02",
+       "r9_hit_heavy_03",
+       "r9_hit_heavy_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_hit_heavy_01": "45b341c97123b7441c680e1caf234888010d09b7",
+     "r9_hit_heavy_02": "ddab63dddc496571d3d3a64b363b2576576e2f76",
+     "r9_hit_heavy_03": "3904ae2dd4f6a1e918c33f57b1c18a12c4db4904",
+     "r9_hit_heavy_04": "6d3789ffa0a8d46691f9158f928f9fb8658d95a8"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "hit_crit": {
+   "value": {
+    "source": "sfx_map",
+    "layers": [
+     {
+      "files": [
+       "r9_hit_crit_01",
+       "r9_hit_crit_02",
+       "r9_hit_crit_03",
+       "r9_hit_crit_04"
+      ],
+      "db": 0.0
+     }
+    ],
+    "sha1": {
+     "r9_hit_crit_01": "9292290a6a20b57aa8e960734bf318b35bf1b5b0",
+     "r9_hit_crit_02": "3cc8b0bf45c6f76638698b88b8a30409f9d6cccb",
+     "r9_hit_crit_03": "3b10685910622eccf14ffc46697b89365ff0b861",
+     "r9_hit_crit_04": "8e56e09a1a0663bf823d9c01822d6cf2556f1048"
+    },
+    "trim_db": -2.2
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "parry_gold": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -2.0,
+      "pitch": 1.3
+     },
+     {
+      "files": [
+       "impactGlass_heavy_001"
+      ],
+      "db": -4.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960",
+     "impactGlass_heavy_001": "ece66431f90a41f6dabad50ddb6ba50d6c2fc1d4"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "parry_late": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_block_chip_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_block_chip_01": "a9fa23a6e4f7c8ea30a59b744bc97d4b152de4d0"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "special_ferrum": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_swing_heavy_02"
+      ],
+      "db": 0.0,
+      "pitch": 0.9
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -9.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_swing_heavy_02": "5fd7689b1b28294c9da6672bc6062ec6e28bbb4a",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "special_arcanum": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_swing_heavy_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.25
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -9.0,
+      "pitch": 0.8
+     }
+    ],
+    "sha1": {
+     "sfx_swing_heavy_01": "8164c71dc865bd25c1fe7f4bd6b5ae6445892e82",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "special_sagitta": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_swing_heavy_02"
+      ],
+      "db": 0.0,
+      "pitch": 1.15
+     }
+    ],
+    "sha1": {
+     "sfx_swing_heavy_02": "5fd7689b1b28294c9da6672bc6062ec6e28bbb4a"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "special_umbra": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_swing_heavy_01"
+      ],
+      "db": 0.0,
+      "pitch": 0.85
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -12.0,
+      "pitch": 0.7
+     }
+    ],
+    "sha1": {
+     "sfx_swing_heavy_01": "8164c71dc865bd25c1fe7f4bd6b5ae6445892e82",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "ferrum_hit_1": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_light_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_hit_light_01": "e2e8a9a00dc4f17a29b5cf05769edcdadc2cc226"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "ferrum_hit_2": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_light_01"
+      ],
+      "db": 0.0,
+      "pitch": 0.9
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -14.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_hit_light_01": "e2e8a9a00dc4f17a29b5cf05769edcdadc2cc226",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "ferrum_hit_3_finisher": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_01"
+      ],
+      "db": 0.0,
+      "pitch": 0.95
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -6.0,
+      "pitch": 0.9
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -12.0,
+      "pitch": 0.8
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_01": "e8efecbd8029a1b88d3a91948b2a7074c8e9f6eb",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "dagger_hit": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_light_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.15
+     }
+    ],
+    "sha1": {
+     "sfx_hit_light_01": "e2e8a9a00dc4f17a29b5cf05769edcdadc2cc226"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "dagger_hit_3": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.1
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -9.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_01": "e8efecbd8029a1b88d3a91948b2a7074c8e9f6eb",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "arcanum_impact": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_light_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.25
+     }
+    ],
+    "sha1": {
+     "sfx_hit_light_01": "e2e8a9a00dc4f17a29b5cf05769edcdadc2cc226"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "bow_hit": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_light_01"
+      ],
+      "db": 0.0,
+      "pitch": 0.95
+     }
+    ],
+    "sha1": {
+     "sfx_hit_light_01": "e2e8a9a00dc4f17a29b5cf05769edcdadc2cc226"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "ferrum_dash_slash_hit": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_02"
+      ],
+      "db": 0.0,
+      "pitch": 0.9
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -4.0,
+      "pitch": 0.85
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -8.0,
+      "pitch": 0.9
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_02": "bc97de4bb6c12cd301d4d8f5e8735876cba416ca",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "bow_plasma_charged": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.1
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -8.0,
+      "pitch": 1.2
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -10.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_01": "e8efecbd8029a1b88d3a91948b2a7074c8e9f6eb",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "arcanum_sigil_burst": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_01"
+      ],
+      "db": 0.0,
+      "pitch": 0.9
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -6.0,
+      "pitch": 0.8
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -10.0,
+      "pitch": 1.1
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_01": "e8efecbd8029a1b88d3a91948b2a7074c8e9f6eb",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "arcanum_beam_hit": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.05
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -10.0,
+      "pitch": 1.3
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_01": "e8efecbd8029a1b88d3a91948b2a7074c8e9f6eb",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "umbra_blink_hit": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_hit_medium_02"
+      ],
+      "db": 0.0,
+      "pitch": 1.05
+     },
+     {
+      "files": [
+       "layer_transient_crack_01"
+      ],
+      "db": -8.0,
+      "pitch": 1.1
+     },
+     {
+      "files": [
+       "layer_body_thump_01"
+      ],
+      "db": -10.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_hit_medium_02": "bc97de4bb6c12cd301d4d8f5e8735876cba416ca",
+     "layer_transient_crack_01": "5202529b2934bf4f7e86601145779968f1c72960",
+     "layer_body_thump_01": "16db0853e5f2214e58bc025e949d7fd575c6e6dd"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  },
+  "hero_hurt": {
+   "value": {
+    "source": "sound_cues",
+    "layers": [
+     {
+      "files": [
+       "sfx_player_hurt_01"
+      ],
+      "db": 0.0,
+      "pitch": 1.0
+     }
+    ],
+    "sha1": {
+     "sfx_player_hurt_01": "f53939baa0a485e3a5e023ed11df4e7fd84a03c6"
+    }
+   },
+   "date": "2026-11-11",
+   "why": "GG, 11 Nov (Run 13 brief): \"Lock all the movement and attack sounds right now. I don't want them changed, even by accident.\""
+  }
+ }
+}

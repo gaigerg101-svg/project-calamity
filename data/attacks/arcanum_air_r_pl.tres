@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"arcanum_air_r_pl"
+source = "Run 07 lane B: the full-body twin of arcanum_air_r (F2 BODY > HERO BODY NEW, ATTACK BODY NEW): clip magic_cast_r, one drawing per tick, 15 ticks from the holds [2, 2, 2, 2, 2, 2, 3]."
+type = &"arcanum"
+input_kind = &"attack"
+situation = &"air"
+next_id = &"arcanum_air_l"
+startup_f = 4
+active_f = 1
+recovery_f = 10
+cancel_from_f = 14
+dash_cancel_from_f = 7
+damage = 3
+hitstop_tier = 2
+impact_tier = &"light"
+knockback_px_s = Vector2(120, -30)
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 12
+air_gravity_mult = 0.15
+sprite_anim = &"magic_cast_r"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"cast"
+grip_mode = &"none"
+fx_id = &"arcanum_palm_rune"
+fx_socket = &"cast_r"
+fx_spawn_f = 4
+impact_fx_id = &"hit_impact_arcanum"
+release_f = 4
+projectile_id = &"arcanum_laser"
+projectile_socket = &"cast_r"
+projectile_speed_px_f = 6.0
+projectile_gravity = 0.0
+projectile_angle_deg = 0.0
+projectile_half = 3.0
+projectile_life_f = 48
+mana_cost = 5
+fizzle_id = &"arcanum_fizzle"
+sfx = &"sfx_swing_light_01"
+sfx_f = 4
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"arcanum_impact"
+combo_grace_f = 60
+repeat_from_f = 14
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 4,
+"sound": &"cast_arcanum_air_r"
+}])
+body_clip = &"magic_cast_r"
+layer = &"full"
+dirs = 8
+plant = false
+body_holds = PackedInt32Array(2, 2, 2, 2, 2, 2, 3)
+run_speed_mult = 1.0

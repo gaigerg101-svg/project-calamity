@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/wasteland/wasteland_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/wasteland/r41/play_18.png" id="2_play"]
+
+[node name="P18" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 520.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 470.0, 12.0, 470.0, 55.0, 470.0, 90.0, 470.0, 125.0, 464.0, 168.0, 461.0, 194.0, 461.0, 219.0, 466.0, 266.0, 463.0, 282.0, 467.0, 325.0, 467.0, 347.0, 469.0, 386.0, 470.0, 428.0, 470.0, 474.0, 469.0, 488.0, 470.0, 512.0, 470.0, 523.0, 470.0, 532.0, 471.0, 538.0, 474.0, 541.0, 479.0, 531.0, 516.0, 523.0, 520.0, 0.0, 520.0), PackedVector2Array(0.0, 390.0, 24.0, 390.0, 37.0, 390.0, 33.0, 433.0, 24.0, 441.0, 20.0, 459.0, 26.0, 464.0, 33.0, 489.0, 21.0, 495.0, 15.0, 517.0, 26.0, 520.0, 0.0, 520.0), PackedVector2Array(361.0, 320.0, 380.0, 320.0, 394.0, 320.0, 439.0, 320.0, 466.0, 320.0, 509.0, 320.0, 548.0, 320.0, 582.0, 320.0, 597.0, 319.0, 639.0, 313.0, 640.0, 313.0, 640.0, 520.0, 398.0, 520.0, 390.0, 511.0, 392.0, 499.0, 386.0, 494.0, 380.0, 474.0, 370.0, 468.0, 367.0, 448.0, 381.0, 440.0, 374.0, 406.0, 386.0, 401.0, 379.0, 374.0, 384.0, 365.0, 377.0, 344.0, 367.0, 340.0)])
+platforms = Array[Rect2]([Rect2(333.0, 420.0, 64.0, 8.0), Rect2(249.0, 370.0, 64.0, 8.0), Rect2(147.0, 165.0, 280.0, 8.0)])
+walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "lantern", "x": 541.0, "y": 320.0, "id": "w3_rest"}])
+greybox = false
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+texture_filter = 1

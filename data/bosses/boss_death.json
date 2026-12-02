@@ -1,0 +1,77 @@
+{
+ "_about": "Run 45 lane B: the ONE boss death (game/bosses/boss_death.gd). Every number is whole ticks (60 Hz, boss time: it freezes with the boss). Law: docs/goal45/research/boss_death_and_ai.md rules 1-9. tests/r45_b_death_system_test.gd holds the limits (freeze 14-24, shots cleared on tick 0, slow-mo <= 60 ticks at >= 0.25x easing back over <= 20, control back at a stated tick, a collapse of >= 3 drawn poses with none held > 30 ticks).",
+ "limits": {
+  "freeze_min_f": 14,
+  "freeze_max_f": 24,
+  "slow_max_f": 60,
+  "slow_ease_max_f": 20,
+  "slow_min_scale": 0.25,
+  "pose_hold_max_f": 30,
+  "min_poses": 3,
+  "shake_px_max": 6,
+  "flash_max_f": 3
+ },
+ "default": {
+  "freeze_f": 16,
+  "flash_f": 3,
+  "shake_px": 6,
+  "shake_f": 20,
+  "shake_weight": "boss_kill",
+  "slow_at_f": 0,
+  "slow_beat": "boss_kill",
+  "slow_steps": [[0.4, 30], [0.65, 8], [0.85, 8]],
+  "pose_at_f": [0, 30, 62],
+  "dissolve_at_f": 92,
+  "dissolve_f": 56,
+  "ichor_at_f": 100,
+  "ichor": 0,
+  "control_back_f": 112,
+  "gone_at_f": 150,
+  "spark": "boss_big"
+ },
+ "rot_serpent": {
+  "pose_at_f": [0, 28, 58],
+  "dissolve_at_f": 86,
+  "dissolve_f": 60,
+  "ichor_at_f": 100,
+  "control_back_f": 112,
+  "gone_at_f": 150
+ },
+ "sapheart": {
+  "pose_at_f": [0, 30, 60],
+  "dissolve_at_f": 90,
+  "dissolve_f": 56,
+  "ichor_at_f": 104,
+  "control_back_f": 116,
+  "gone_at_f": 156
+ },
+ "rimefang": {
+  "freeze_f": 18,
+  "pose_at_f": [0, 24, 52, 80],
+  "dissolve_at_f": 104,
+  "dissolve_f": 56,
+  "ichor_at_f": 112,
+  "control_back_f": 120,
+  "gone_at_f": 164
+ },
+ "warden_eye": {
+  "pose_at_f": [0, 30, 60],
+  "dissolve_at_f": 90,
+  "dissolve_f": 50,
+  "ichor_at_f": 96,
+  "control_back_f": 108,
+  "gone_at_f": 142
+ },
+ "mini": {
+  "freeze_f": 14,
+  "shake_px": 4,
+  "shake_f": 12,
+  "slow_steps": [[0.5, 12], [0.8, 6]],
+  "pose_at_f": [0, 16, 36],
+  "dissolve_at_f": 52,
+  "dissolve_f": 36,
+  "ichor_at_f": 60,
+  "control_back_f": 36,
+  "gone_at_f": 92
+ }
+}

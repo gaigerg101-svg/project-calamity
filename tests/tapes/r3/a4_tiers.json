@@ -1,0 +1,131 @@
+{
+ "scene": "combat",
+ "preset": "crisp",
+ "spawn": [
+  300,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "dummy_hp": 100000,
+ "slot_a": "ferrum",
+ "playtest": {
+  "show_reach": true
+ },
+ "tiers": {
+  "ferrum": [
+   [
+    0,
+    1
+   ],
+   [
+    84,
+    4
+   ]
+  ],
+  "arcanum": [
+   [
+    0,
+    1
+   ],
+   [
+    260,
+    4
+   ]
+  ],
+  "sagitta": [
+   [
+    0,
+    1
+   ],
+   [
+    436,
+    4
+   ]
+  ],
+  "umbra": [
+   [
+    0,
+    1
+   ],
+   [
+    612,
+    4
+   ]
+  ]
+ },
+ "name": "r3_a4_tiers",
+ "_about": "Run 03 A4 reel tape for res://rooms/combat/combat_lab.tscn (scene key: combat), about 12 s: each weapon swings or shoots at the dummy for 1 s at tier 1, then the tier changes to 4 (the tape key \"tiers\" = [frame, tier] steps per weapon, read by WeaponTiers.tier_of) and it does the same again. Order: sword, magic, bow, daggers. Watch: the weapon in his hand grows (longer blade, bigger recurve, curved blades) and gets its glowing edge, the arc / arrow / cut gets the bigger look, the red SHOW REACH outline is longer, the magic bolt splits in two where it ends. Palette tiers 2-8: set tier_ferrum etc. in the F2 tab TIERS.",
+ "length": 718,
+ "straw_a_x": 358,
+ "straw_b_x": 520,
+ "mouse": [
+  [
+   0,
+   718,
+   110.0,
+   0.0
+  ]
+ ],
+ "holds": {
+  "weapon_1": [
+   [
+    4,
+    6
+   ]
+  ],
+  "weapon_2": [
+   [
+    180,
+    182
+   ]
+  ],
+  "weapon_3": [
+   [
+    356,
+    358
+   ]
+  ],
+  "weapon_4": [
+   [
+    532,
+    534
+   ]
+  ],
+  "attack_a": [
+   [
+    18,
+    78
+   ],
+   [
+    98,
+    158
+   ],
+   [
+    194,
+    254
+   ],
+   [
+    274,
+    334
+   ],
+   [
+    370,
+    430
+   ],
+   [
+    450,
+    510
+   ],
+   [
+    546,
+    606
+   ],
+   [
+    626,
+    686
+   ]
+  ]
+ }
+}

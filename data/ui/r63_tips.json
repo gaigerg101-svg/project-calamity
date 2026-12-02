@@ -1,0 +1,21 @@
+{
+ "_about": "Run 63 lane K (C6; GG 1 Dec: 'remind to use tab to upgrade things' + 'more general tips shown duing the game'). ONE tip line (game/ui/r63/r63_tips.gd): a tip is at most 6 words, shows at most max_shows times per profile (user://r63_tips.cfg), show_f ticks, in the goal plate's place (the plate gives way; one plate at a time), never over an area title, never in a fight's first second (first_fight_f ticks after a foe or a boss first comes near), never over the Tab cue or a cutscene. {KEY:<action>} is that action's bound key's name. Words are GG's to edit. Other lanes send a tip as one line here and call R63Tips.request(&\"<id>\") from their own code. Behind FEEL > R63 COMBAT (the SWITCH tip behind SKILLS > R63 THREE WEAPONS).",
+ "max_shows": 3,
+ "show_f": 180,
+ "first_fight_f": 60,
+ "tab_idle_s": 60,
+ "again_after_s": 45,
+ "tips": {
+  "tab": "{KEY:skills}: SPEND ICHOR",
+  "switch": "SWITCH: 1 2 3",
+  "parry_gold": "{KEY:parry}: PARRY THE GOLD",
+  "procession_parry": "PARRY BREAKS ITS ARMOUR",
+  "special": "RIGHT CLICK: SPECIAL",
+  "where": "FOLLOW THE LIGHT"
+ },
+ "switch_fits": {
+  "_about": "a foe kind -> the weapon that fits it better (a flyer: the bow; a shield or shell: magic). The SWITCH tip shows when such a foe is near and another weapon is in hand.",
+  "forest_rot_crow": "sagitta", "forest_sporemoth": "sagitta", "snow_wisp": "sagitta", "wl_kite": "sagitta", "mote_moth": "sagitta",
+  "warded_pilgrim": "arcanum", "thrall_lancer": "arcanum", "snow_tortoise": "arcanum", "hollow_acolyte": "arcanum"
+ }
+}

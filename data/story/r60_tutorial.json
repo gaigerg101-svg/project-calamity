@@ -1,0 +1,799 @@
+{
+ "_about": "Run 60 O (STORY > R60 OPENING, docs/goal60/OPENING_PAPER.md): Run 59's 11 rooms in Run 59's order (the talk cut before the yard brings every beat in), with the first living foe in ATTACK and the readers' repairs (entry spots left of every plate; the weapon room's ATTACK plate off the bag). Written by tools/r60o/make_table.py from data/story/r59_tutorial.json (never edited). Read by tutorial58.gd ONLY while R60 OPENING and R59 TUTORIAL PASS are ON. Run 59 T (WORLD > R59 TUTORIAL PASS, docs/goal59/TUTORIAL_PASS.md): the yard cut to 11 rooms of 3 lamps each (GG 30 Nov 18:20: \"3 examples not 5\", \"way too long\"). Read by tutorial58.gd ONLY while the row is ON; OFF reads data/story/r58_tutorial.json exactly. Same fields as Run 58's table, plus: steps = the room's repetitions in order, [piece id, judge] (the judge decides what counts: stand, land, log, cross, rise, drop, strike, string, air, dash, parry, use, special); plates = more than one plate in a room (a merged room shows each key's plate); thrower = the parry trainer that throws a slow gold shot (after = active once this many lamps are lit); log x_end = where its roll ends (room-local).",
+ "room_w": 640,
+ "floor_y": 320,
+ "rise": 95,
+ "rooms": [
+  {
+   "id": "move",
+   "lesson": 1,
+   "floor": 320,
+   "entry": [
+    320,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "mark",
+     "id": "L",
+     "at": [
+      60,
+      320
+     ],
+     "w": 40
+    },
+    {
+     "kind": "mark",
+     "id": "R",
+     "at": [
+      540,
+      320
+     ],
+     "w": 40
+    },
+    {
+     "kind": "mark",
+     "id": "M",
+     "at": [
+      300,
+      320
+     ],
+     "w": 40
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      300,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "steps": [
+    [
+     "L",
+     "stand"
+    ],
+    [
+     "R",
+     "stand"
+    ],
+    [
+     "M",
+     "stand"
+    ]
+   ],
+   "plate": {
+    "cap": "move",
+    "action": "move_right",
+    "picto": "walk",
+    "at": [
+     384,
+     320
+    ]
+   }
+  },
+  {
+   "id": "jump",
+   "lesson": 2,
+   "floor": 320,
+   "entry": [
+    28,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "solids": [
+    [
+     150,
+     288,
+     40,
+     32
+    ]
+   ],
+   "pits": [
+    [
+     260,
+     340
+    ]
+   ],
+   "things": [
+    {
+     "kind": "block",
+     "id": "B",
+     "at": [
+      170,
+      288
+     ],
+     "w": 40
+    },
+    {
+     "kind": "lip",
+     "id": "P1R",
+     "pit": [
+      260,
+      340
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "log",
+     "id": "log",
+     "at": [
+      600,
+      320
+     ],
+     "x_end": 360
+    }
+   ],
+   "steps": [
+    [
+     "B",
+     "land"
+    ],
+    [
+     "P1R",
+     "cross"
+    ],
+    [
+     "log",
+     "log"
+    ]
+   ],
+   "plates": [
+    {
+     "cap": "jump",
+     "action": "jump",
+     "picto": "jump",
+     "at": [
+      96,
+      320
+     ]
+    },
+    {
+     "cap": "r56_jump_gap",
+     "action": "jump",
+     "picto": "jump_across",
+     "at": [
+      222,
+      320
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hold_jump",
+   "lesson": 3,
+   "floor": 344,
+   "entry": [
+    40,
+    344
+   ],
+   "gate": {
+    "bottom": 59,
+    "lamps": 3,
+    "wall_below": true
+   },
+   "solids": [
+    [
+     440,
+     249,
+     176,
+     95
+    ],
+    [
+     260,
+     154,
+     160,
+     66
+    ],
+    [
+     440,
+     59,
+     200,
+     51
+    ]
+   ],
+   "things": [
+    {
+     "kind": "ledge",
+     "id": "L1",
+     "top": 249,
+     "x0": 440,
+     "x1": 616
+    },
+    {
+     "kind": "ledge",
+     "id": "L2",
+     "top": 154,
+     "x0": 260,
+     "x1": 420
+    },
+    {
+     "kind": "ledge",
+     "id": "L3",
+     "top": 59,
+     "x0": 440,
+     "x1": 640
+    }
+   ],
+   "steps": [
+    [
+     "L1",
+     "rise"
+    ],
+    [
+     "L2",
+     "rise"
+    ],
+    [
+     "L3",
+     "rise"
+    ]
+   ],
+   "plate": {
+    "cap": "hold_jump",
+    "action": "jump",
+    "picto": "high_jump",
+    "at": [
+     150,
+     344
+    ]
+   }
+  },
+  {
+   "id": "drop",
+   "lesson": 4,
+   "floor": 344,
+   "entry": [
+    200,
+    89
+   ],
+   "gate": {
+    "bottom": 344,
+    "lamps": 3
+   },
+   "layers": [
+    {
+     "y": 89,
+     "door": 520
+    },
+    {
+     "y": 169,
+     "door": 80
+    },
+    {
+     "y": 249,
+     "door": 520
+    }
+   ],
+   "things": [
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      300,
+      177
+     ],
+     "rope": 70
+    }
+   ],
+   "steps": [
+    [
+     "D0",
+     "drop"
+    ],
+    [
+     "D1",
+     "drop"
+    ],
+    [
+     "D2",
+     "drop"
+    ]
+   ],
+   "plate": {
+    "cap": "drop",
+    "action": "move_down",
+    "picto": "drop",
+    "at": [
+     262,
+     89
+    ]
+   },
+   "plates": [
+    {
+     "cap": "drop",
+     "action": "move_down",
+     "picto": "drop",
+     "at": [
+      200,
+      169
+     ]
+    },
+    {
+     "cap": "drop",
+     "action": "move_down",
+     "picto": "drop",
+     "at": [
+      430,
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "attack",
+   "lesson": 5,
+   "floor": 320,
+   "entry": [
+    60,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "target",
+     "id": "T1",
+     "at": [
+      210,
+      320
+     ]
+    },
+    {
+     "kind": "post",
+     "id": "post",
+     "at": [
+      350,
+      320
+     ]
+    },
+    {
+     "kind": "thrall",
+     "id": "thrall",
+     "at": [
+      540,
+      320
+     ]
+    }
+   ],
+   "steps": [
+    [
+     "T1",
+     "strike"
+    ],
+    [
+     "post",
+     "string"
+    ],
+    [
+     "thrall",
+     "felled"
+    ]
+   ],
+   "plates": [
+    {
+     "cap": "attack",
+     "action": "attack_a",
+     "picto": "attack",
+     "at": [
+      130,
+      320
+     ]
+    },
+    {
+     "cap": "combo",
+     "action": "attack_a",
+     "picto": "combo",
+     "at": [
+      284,
+      320
+     ]
+    }
+   ]
+  },
+  {
+   "id": "air_attack",
+   "lesson": 6,
+   "floor": 320,
+   "entry": [
+    160,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "sack",
+     "id": "S1",
+     "at": [
+      300,
+      240
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S4",
+     "at": [
+      410,
+      228
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S3",
+     "at": [
+      520,
+      240
+     ],
+     "swing": 16
+    }
+   ],
+   "steps": [
+    [
+     "S1",
+     "air"
+    ],
+    [
+     "S4",
+     "air"
+    ],
+    [
+     "S3",
+     "air"
+    ]
+   ],
+   "plate": {
+    "cap": "r56_air_attack",
+    "action": "attack_a",
+    "picto": "air_attack",
+    "at": [
+     236,
+     320
+    ]
+   }
+  },
+  {
+   "id": "dash",
+   "lesson": 7,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "pits": [
+    [
+     220,
+     420
+    ]
+   ],
+   "things": [
+    {
+     "kind": "lip",
+     "id": "DR",
+     "pit": [
+      220,
+      420
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "lip",
+     "id": "DL",
+     "pit": [
+      220,
+      420
+     ],
+     "dir": -1
+    },
+    {
+     "kind": "lip",
+     "id": "DR2",
+     "pit": [
+      220,
+      420
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      320,
+      150
+     ],
+     "rope": 70
+    }
+   ],
+   "steps": [
+    [
+     "DR",
+     "dash"
+    ],
+    [
+     "DL",
+     "dash"
+    ],
+    [
+     "DR2",
+     "dash"
+    ]
+   ],
+   "plate": {
+    "cap": "dash",
+    "action": "dash",
+    "picto": "dash",
+    "at": [
+     170,
+     320
+    ]
+   }
+  },
+  {
+   "id": "parry",
+   "lesson": 8,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "thrower",
+     "id": "thrower",
+     "at": [
+      520,
+      320
+     ],
+     "first_gap_f": 10
+    },
+    {
+     "kind": "mark",
+     "id": "spot",
+     "at": [
+      340,
+      320
+     ],
+     "w": 40
+    }
+   ],
+   "steps": [
+    [
+     "thrower",
+     "parry"
+    ],
+    [
+     "thrower",
+     "parry"
+    ],
+    [
+     "thrower",
+     "parry"
+    ]
+   ],
+   "plate": {
+    "cap": "parry",
+    "action": "parry",
+    "picto": "parry",
+    "at": [
+     250,
+     320
+    ]
+   }
+  },
+  {
+   "id": "touch",
+   "lesson": 9,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "solids": [
+    [
+     100,
+     288,
+     64,
+     32
+    ]
+   ],
+   "things": [
+    {
+     "kind": "lever",
+     "id": "lever",
+     "at": [
+      300,
+      320
+     ]
+    },
+    {
+     "kind": "crank",
+     "id": "crank",
+     "at": [
+      132,
+      288
+     ]
+    },
+    {
+     "kind": "bell",
+     "id": "bell",
+     "at": [
+      480,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      480,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "steps": [
+    [
+     "lever",
+     "use"
+    ],
+    [
+     "crank",
+     "use"
+    ],
+    [
+     "bell",
+     "use"
+    ]
+   ],
+   "plate": {
+    "cap": "r56_touch",
+    "action": "interact",
+    "picto": "touch",
+    "at": [
+     230,
+     320
+    ]
+   }
+  },
+  {
+   "id": "spar",
+   "lesson": 10,
+   "floor": 320,
+   "entry": [
+    80,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "markers": {
+    "SackSpot": [
+     380,
+     320
+    ],
+    "SerenSpot": [
+     470,
+     320
+    ]
+   }
+  },
+  {
+   "id": "weapon",
+   "lesson": 11,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "iron",
+     "id": "iron",
+     "at": [
+      100,
+      320
+     ],
+     "bands": 2
+    },
+    {
+     "kind": "target",
+     "id": "T1",
+     "at": [
+      320,
+      320
+     ]
+    },
+    {
+     "kind": "hollow",
+     "id": "hollow",
+     "at": [
+      440,
+      320
+     ]
+    },
+    {
+     "kind": "thrower",
+     "id": "thrower",
+     "at": [
+      600,
+      320
+     ],
+     "after": 2
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      260,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "steps": [
+    [
+     "T1",
+     "strike"
+    ],
+    [
+     "iron",
+     "special"
+    ],
+    [
+     "iron",
+     "special"
+    ]
+   ],
+   "plates": [
+    {
+     "cap": "attack",
+     "action": "attack_a",
+     "picto": "attack",
+     "at": [
+      380,
+      320
+     ]
+    },
+    {
+     "cap": "r58_special",
+     "action": "attack_b",
+     "picto": "special",
+     "at": [
+      150,
+      320
+     ]
+    }
+   ]
+  }
+ ]
+}

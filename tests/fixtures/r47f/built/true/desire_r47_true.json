@@ -1,0 +1,273 @@
+{
+ "anchor": [
+  73,
+  156
+ ],
+ "animations": {
+  "true_hover": {
+   "count": 5,
+   "first": 0,
+   "kind": "idle",
+   "loop": true,
+   "r16": {
+    "starts": [
+     0
+    ]
+   },
+   "r47": true,
+   "source": "R47 (tools/r47f/extend_atlas.py): true family, segments ['fx_true_hover_0']",
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ticks": 64
+  }
+ },
+ "atlas_cols": 8,
+ "base": 72,
+ "cell": [
+  176,
+  168
+ ],
+ "frame_names": [
+  "r47_fx_true_hover_0_0",
+  "r47_fx_true_hover_0_1",
+  "r47_fx_true_hover_0_2"
+ ],
+ "frames": [
+  {
+   "filename": "r47_fx_true_hover_0_0",
+   "frame": {
+    "h": 168,
+    "w": 176,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "filename": "r47_fx_true_hover_0_1",
+   "frame": {
+    "h": 168,
+    "w": 176,
+    "x": 176,
+    "y": 0
+   }
+  },
+  {
+   "filename": "r47_fx_true_hover_0_2",
+   "frame": {
+    "h": 168,
+    "w": 176,
+    "x": 352,
+    "y": 0
+   }
+  }
+ ],
+ "phases": {
+  "true": [
+   "true_hover"
+  ]
+ },
+ "provenance": [
+  "true/fx_true_hover_0#0",
+  "true/fx_true_hover_0#1",
+  "true/fx_true_hover_0#2"
+ ],
+ "schema": "r47-ext-1",
+ "sheet": [
+  1408,
+  168
+ ],
+ "sockets": {
+  "r47_fx_true_hover_0_0": {
+   "chest": [
+    86,
+    69
+   ],
+   "cradle": [
+    137,
+    81
+   ],
+   "feet": [
+    72,
+    156
+   ],
+   "halo": [
+    140,
+    87
+   ],
+   "hand_l": [
+    123,
+    95
+   ],
+   "hand_r": [
+    133,
+    103
+   ],
+   "head": [
+    140,
+    95
+   ],
+   "palm": [
+    133,
+    103
+   ],
+   "pelvis": [
+    72,
+    89
+   ],
+   "wrist_r": [
+    125,
+    100
+   ]
+  },
+  "r47_fx_true_hover_0_1": {
+   "chest": [
+    79,
+    68
+   ],
+   "cradle": [
+    138,
+    80
+   ],
+   "feet": [
+    71,
+    156
+   ],
+   "halo": [
+    103,
+    72
+   ],
+   "hand_l": [
+    120,
+    92
+   ],
+   "hand_r": [
+    130,
+    100
+   ],
+   "head": [
+    103,
+    80
+   ],
+   "palm": [
+    130,
+    100
+   ],
+   "pelvis": [
+    65,
+    88
+   ],
+   "wrist_r": [
+    122,
+    97
+   ]
+  },
+  "r47_fx_true_hover_0_2": {
+   "chest": [
+    84,
+    69
+   ],
+   "cradle": [
+    135,
+    81
+   ],
+   "feet": [
+    70,
+    156
+   ],
+   "halo": [
+    138,
+    87
+   ],
+   "hand_l": [
+    121,
+    95
+   ],
+   "hand_r": [
+    131,
+    103
+   ],
+   "head": [
+    138,
+    95
+   ],
+   "palm": [
+    131,
+    103
+   ],
+   "pelvis": [
+    70,
+    89
+   ],
+   "wrist_r": [
+    123,
+    100
+   ]
+  }
+ },
+ "source": "tools/r47f/extend_atlas.py",
+ "tall_only": []
+}

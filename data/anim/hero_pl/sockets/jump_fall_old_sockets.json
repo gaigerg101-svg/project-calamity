@@ -1,0 +1,76 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "jump_fall_old",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "jump_fall_old": {
+   "dir": "",
+   "mask": "masks/jump_fall_old.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      24,
+      58
+     ],
+     "foot_r": [
+      34,
+      59
+     ],
+     "head": [
+      33,
+      24
+     ],
+     "back": [
+      21,
+      34
+     ],
+     "hand": [
+      36,
+      38
+     ],
+     "hand_back": [
+      24,
+      56
+     ],
+     "boots_px": 43,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      35,
+      29
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      26,
+      59
+     ],
+     "foot_r": [
+      36,
+      59
+     ],
+     "head": [
+      33,
+      17
+     ],
+     "back": [
+      21,
+      29
+     ],
+     "boots_px": 47,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      35,
+      23
+     ]
+    }
+   ]
+  }
+ }
+}

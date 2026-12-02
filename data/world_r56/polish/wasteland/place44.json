@@ -1,0 +1,10 @@
+{
+"_about": "Run 56 lane P (R56Polish; F2 WORLD > R56 ASSET POLISH). One piece per line; delete a line = that fix is cut; delete the file = Run 55 here. Audit rows: docs/goal56/ASSET_AUDIT.md.",
+"pieces": [
+{"op": "swap", "tex": "r44a/p44/play_28.png", "path": "res://art/arenas/wasteland/r56p/p44/play_28.png", "why": "W5-GROUND: the drawn earth carried past x 18149 (the soil | mosaic seam)"},
+{"op": "swap", "tex": "r44/play_29.png", "path": "res://art/arenas/wasteland/r56p/p44/play_29.png", "why": "W5-GROUND: w5's earth = the place's drawn material, not Run 41's cobble mosaic"},
+{"op": "swap", "tex": "r44/play_30.png", "path": "res://art/arenas/wasteland/r56p/p44/play_30.png", "why": "W5-GROUND: w5's earth = the place's drawn material, not Run 41's cobble mosaic"},
+{"op": "swap", "tex": "r42/mid_arr.png", "path": "res://art/arenas/wasteland/r56p/mid_arr_r56p.png", "why": "W5-MAST: the dark mast's flat black box (it floated over the mast) redrawn as a bolted lookout on it (PixelLab inpaint P01b, the band's own colours)"},
+{"op": "swap", "name": "mid_0", "tex": "r41/mid.png", "path": "res://art/arenas/wasteland/r56p/mid_r56p.png", "why": "WL-FORTWALL: the fort wall on its crag at the mid band's end was its lightest block (L 118, the band's p95 83): the brightest thing behind the fighters in w3-w4; squeezed to 94 in its own colours"}
+]
+}

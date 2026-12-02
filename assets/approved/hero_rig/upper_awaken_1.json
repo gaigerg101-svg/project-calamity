@@ -1,0 +1,15 @@
+{
+ "schema": "rig-1",
+ "page_of": "upper_awaken.json",
+ "page": 1,
+ "cell": [
+  104,
+  96
+ ],
+ "anchor": [
+  45,
+  85
+ ],
+ "atlas_cols": 19,
+ "exempt": "pixel-ok: awakening data mask (R = whitening rank, G = tone, B = eye / vein / rim flag), read by hero_awaken_rig.gdshader, never drawn as it is"
+}

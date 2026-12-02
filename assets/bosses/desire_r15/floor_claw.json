@@ -1,0 +1,101 @@
+{
+ "about": "Run 17 B (tools/r17b/grasp_claw.py): the Grasp's floor claw, a bone hand with an eye in its palm rising from a crimson crack (mock-up 11), 7 drawings; the root sits on `anchor` (the floor). burst = burst_a, burst_b; it stands on open, flex_a, flex_b (loop); it goes with sink_a, sink_b. `box` = each drawing's hand (with its rim) from the anchor; the crack lies on the floor outside it.",
+ "sheet": "floor_claw.png",
+ "cell": [
+  48,
+  96
+ ],
+ "anchor": [
+  24,
+  95
+ ],
+ "frames": [
+  {
+   "name": "burst_a",
+   "ticks": 2,
+   "box": [
+    -8,
+    -21,
+    21,
+    21
+   ]
+  },
+  {
+   "name": "burst_b",
+   "ticks": 2,
+   "box": [
+    -14,
+    -35,
+    28,
+    35
+   ]
+  },
+  {
+   "name": "open",
+   "ticks": 6,
+   "box": [
+    -12,
+    -41,
+    29,
+    41
+   ]
+  },
+  {
+   "name": "flex_a",
+   "ticks": 6,
+   "box": [
+    -14,
+    -40,
+    28,
+    40
+   ]
+  },
+  {
+   "name": "flex_b",
+   "ticks": 6,
+   "box": [
+    -15,
+    -38,
+    31,
+    38
+   ]
+  },
+  {
+   "name": "sink_a",
+   "ticks": 3,
+   "box": [
+    -15,
+    -33,
+    31,
+    33
+   ]
+  },
+  {
+   "name": "sink_b",
+   "ticks": 3,
+   "box": [
+    -10,
+    -19,
+    24,
+    19
+   ]
+  }
+ ],
+ "animations": {
+  "burst": [
+   0,
+   1
+  ],
+  "stand": [
+   2,
+   3,
+   4,
+   3
+  ],
+  "sink": [
+   5,
+   6
+  ]
+ },
+ "max_height_px": 41
+}

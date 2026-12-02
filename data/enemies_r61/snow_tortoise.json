@@ -1,0 +1,5 @@
+{
+ "_note": "Run 61 D (N20, WORLD > R61 SNOW ON only): TODAY_D: 24 px/s and engage 92 px: a walker passes it. It walks at 40 px/s and snaps from 120 px (its snap's tell, 36 ticks drawn, unchanged). The snap is redrawn (assets/enemies_r52/snow/tortoise/tortoise_r61.png: the neck stretched, jaws open), its head 8 px further out, so the bite's box reaches 8 px further (x 22..72 from the feet, was 22..64).",
+ "data": {"speed_px_s": 40, "engage_px": 120},
+ "attacks": {"snap": {"rect": [22, -32, 50, 22]}}
+}

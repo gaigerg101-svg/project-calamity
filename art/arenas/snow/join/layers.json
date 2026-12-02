@@ -1,0 +1,40 @@
+{
+ "_about": "Run 37 A: the Rib Gate join's painted bands (cam_top 0, camera travel 640): night snow -> ash + the Wasteland's dusk.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/join/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/join/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/join/far.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/join/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/join/near.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

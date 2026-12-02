@@ -1,0 +1,143 @@
+{
+ "_about": "Run 36 K (rules K4-K8): the skill tree v2 rows. Weapon rows list a line (<= 10 words) per node id (t1 t2 t3 a4 a8 b4 b8); names come from WeaponTiers / UpgradePaths (R35Tree.node_name). The move row's node ids fill the same 7 places in order. Every node has icon assets/ui/r36/icons/<icon>.png and clip assets/ui/r36/clips/<icon>.png (a strip, data/tree_clips.json).",
+ "rows": [
+  {
+   "id": "ferrum",
+   "family": "weapons",
+   "weapon": "ferrum",
+   "lines": {
+    "t1": "A quick three-hit combo with a steel blade.",
+    "t2": "Tempered steel hits a little harder.",
+    "t3": "A crimson edge: longer reach, harder blows.",
+    "a4": "Hits make foes bleed. Bleeding foes heal you.",
+    "a8": "A huge finisher that smites the foe.",
+    "b4": "Hits set foes alight. Burning foes take more.",
+    "b8": "A pillar of fire finishes the combo."
+   }
+  },
+  {
+   "id": "arcanum",
+   "family": "weapons",
+   "weapon": "arcanum",
+   "lines": {
+    "t1": "A bolt of violet magic leaves the staff.",
+    "t2": "Brighter bolts that hit harder.",
+    "t3": "Pale bolts that fly farther.",
+    "a4": "Bolts chain from foe to foe with lightning.",
+    "a8": "A storm of chained lightning follows each cast.",
+    "b4": "Stars fall from the sky onto your foes.",
+    "b8": "A meteor rain finishes each cast."
+   }
+  },
+  {
+   "id": "sagitta",
+   "family": "weapons",
+   "weapon": "sagitta",
+   "lines": {
+    "t1": "Draw and loose an arrow from a distance.",
+    "t2": "Waxed limbs give a faster draw.",
+    "t3": "Teal limbs: arrows fly farther and truer.",
+    "a4": "Frost arrows chill foes and slow them.",
+    "a8": "A great frost arrow freezes foes solid.",
+    "b4": "Spirit arrows pass through every foe.",
+    "b8": "Spirits follow each arrow to its target."
+   }
+  },
+  {
+   "id": "move",
+   "family": "movement",
+   "nodes": [
+    {
+     "id": "jump",
+     "name": "JUMP",
+     "key": "",
+     "line": "Leap from the ground. Hold for a higher jump."
+    },
+    {
+     "id": "double_jump",
+     "name": "DOUBLE JUMP",
+     "key": "double_jump",
+     "line": "Jump again in the air."
+    },
+    {
+     "id": "grapple",
+     "name": "GRAPPLE",
+     "key": "grapple",
+     "line": "Hook a wall or ceiling and pull yourself in."
+    },
+    {
+     "id": "dash",
+     "name": "DASH",
+     "key": "dash",
+     "line": "A burst forward. Back in one breath, even airborne."
+    },
+    {
+     "id": "dash2",
+     "name": "DASH TWICE",
+     "key": "dash2",
+     "line": "A second dash is ready before the breath."
+    },
+    {
+     "id": "float",
+     "name": "FLOAT",
+     "key": "float",
+     "line": "Hold jump to fall slowly."
+    },
+    {
+     "id": "wings",
+     "name": "WINGS",
+     "key": "wings",
+     "line": "Hold jump to fly for a second, then glide."
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "family": "gear",
+   "nodes": [
+    {
+     "id": "gear_coat",
+     "name": "ACADEMY COAT",
+     "gear": "academy_robes",
+     "line": "What you wore to the academy. Plain and warm."
+    },
+    {
+     "id": "gear_gale",
+     "name": "GALE BOOTS",
+     "gear": "gale_boots",
+     "line": "One more air dash. Hits give your air dashes back."
+    },
+    {
+     "id": "gear_ember",
+     "name": "EMBER GREAVES",
+     "gear": "ember_greaves",
+     "line": "Keep running and reach one and a half times speed."
+    },
+    {
+     "id": "gear_anchor",
+     "name": "ANCHOR GREAVES",
+     "gear": "anchor_greaves",
+     "line": "Slam down from the air: a shockwave, then a bounce."
+    },
+    {
+     "id": "gear_veil",
+     "name": "VEILWALKERS",
+     "gear": "veilwalkers",
+     "line": "Run off a ledge and keep running on air."
+    },
+    {
+     "id": "gear_wings",
+     "name": "SERAPH WINGS",
+     "gear": "seraph_wings",
+     "line": "Hold jump in the air to fly, then glide."
+    },
+    {
+     "id": "gear_lantern",
+     "name": "GRAVE LANTERN",
+     "gear": "grave_lantern",
+     "line": "A hard landing shakes the ground."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  61
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 4,
+   "loop": true
+  },
+  "hurt": {
+   "row": 1,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 2,
+   "frames": 4,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 45 M: the Lantern Bloom's idle / hurt / death recoloured to the parry gold (tools/r45m/rigs/gold_bloom.py); the new clips are in the extra sheet",
+ "extra": [
+  {
+   "png": "gold_bloom_r45.png",
+   "cell": [
+    96,
+    96
+   ],
+   "anchor": [
+    48,
+    93
+   ],
+   "clips": {
+    "seed_tell": {
+     "row": 0,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "raw": false
+    },
+    "seed_spit": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      2,
+      2
+     ],
+     "raw": false
+    },
+    "seed_recover": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      5,
+      5
+     ],
+     "raw": false
+    }
+   }
+  }
+ ]
+}

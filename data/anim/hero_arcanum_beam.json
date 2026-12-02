@@ -1,0 +1,91 @@
+{
+  "about": "Night 02 A4 pose table: the ARCANUM charged beam (RMB special, hold to charge, release fires). Empty hands, aimed at the mouse at 16 angles. 'beam_charge' = arcanum_beam_charge (24 ticks: the hand pulled in with the rune gathering, then the arm out and held on the aim while the button is held), 'beam_fire' = the release and the follow-through (arcanum_beam / arcanum_beam_small, 24 ticks).",
+  "source": "tools/pixelfx/src/fx/arcane/arcane-beam.js (PULL: the hands drawn back and in, AIM: the arm thrust out), retimed to our frames",
+  "units": "pose fields are the rig's stock units at aim 0 (forward; y negative = up), sa / sb in radians (0 = forward, negative = up), lean in stock px; the exporter turns every key to each of the 16 aims (hands round the near shoulder) with hero_poses.aimed",
+  "weapon": null,
+  "aimed": true,
+  "anims": {
+    "beam_charge": {
+      "move": "arcanum_beam_charge",
+      "hold": [
+        4,
+        6,
+        60
+      ],
+      "poses": [
+        {
+          "label": "pull: the casting hand drawn back and in, the body coils",
+          "role": "anticipation",
+          "lean": -2.5,
+          "fx": 2.0,
+          "fy": -24.0,
+          "bx": 6.0,
+          "by": -22.0,
+          "hair": 0.2
+        },
+        {
+          "label": "gather: the hand forward again, palm to the aim, the rune turning",
+          "role": "draw",
+          "lean": 0.0,
+          "fx": 10.0,
+          "fy": -28.0,
+          "bx": 4.0,
+          "by": -21.0,
+          "hair": 0.4
+        },
+        {
+          "label": "hold: the arm straight out on the aim, bracing",
+          "role": "hold",
+          "lean": 1.5,
+          "fx": 13.5,
+          "fy": -28.5,
+          "bx": 3.0,
+          "by": -20.0,
+          "hair": 0.6,
+          "coat": 0.3
+        }
+      ]
+    },
+    "beam_fire": {
+      "move": "arcanum_beam",
+      "hold": [
+        3,
+        5,
+        24
+      ],
+      "poses": [
+        {
+          "label": "fire: thrust, the whole body leans into the beam",
+          "role": "contact",
+          "lean": 3.5,
+          "fx": 14.5,
+          "fy": -28.5,
+          "bx": 1.5,
+          "by": -19.0,
+          "hair": 0.8,
+          "coat": 0.5
+        },
+        {
+          "label": "hold the beam: the arm steady, the hair streaming",
+          "role": "follow",
+          "lean": 2.5,
+          "fx": 14.0,
+          "fy": -28.5,
+          "bx": 3.0,
+          "by": -20.0,
+          "hair": 0.6,
+          "coat": 0.35
+        },
+        {
+          "label": "settle into the cast stance",
+          "role": "recovery",
+          "lean": 1.2,
+          "fx": 13.5,
+          "fy": -28.0,
+          "bx": 3.5,
+          "by": -19.0
+        }
+      ]
+    }
+  }
+}

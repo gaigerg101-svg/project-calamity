@@ -1,0 +1,55 @@
+{
+ "name": "a_loco",
+ "preset": "crisp",
+ "spawn": [
+  80,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "slot_a": "ferrum",
+ "no_ui": true,
+ "dummy_hp": 9999,
+ "length": 420,
+ "follow": 70,
+ "holds": {
+  "move_right": [
+   [
+    30,
+    110
+   ],
+   [
+    330,
+    380
+   ]
+  ],
+  "move_left": [
+   [
+    160,
+    230
+   ]
+  ],
+  "jump": [
+   [
+    260,
+    290
+   ],
+   [
+    298,
+    301
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   0,
+   420,
+   100,
+   -8
+  ]
+ ],
+ "relics": [
+  "sigh"
+ ]
+}

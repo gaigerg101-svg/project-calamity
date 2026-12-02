@@ -1,0 +1,28 @@
+{
+ "preset": "crisp",
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "no_ui": true,
+ "dummy_hp": 99999,
+ "follow": 70,
+ "name": "r6b_clap",
+ "_about": "Run 06 B s3: Storm Choker. Three PERFECT parries (parry pressed, a gold blow lands 3 ticks later); each releases the violet thunderclap. Scene: tools/r6b_s3_proof.tscn --lab=combat --weapon=ferrum --acc=storm_choker --clap=60,150,240",
+ "spawn": [
+  300,
+  320
+ ],
+ "slot_a": "ferrum",
+ "straw_a_x": 350,
+ "straw_b_x": 1900,
+ "length": 330,
+ "mouse": [
+  [
+   0,
+   330,
+   100,
+   -8
+  ]
+ ],
+ "holds": {}
+}

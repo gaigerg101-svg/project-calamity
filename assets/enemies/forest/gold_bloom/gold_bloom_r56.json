@@ -1,0 +1,45 @@
+{
+ "_about": "Run 56 lane A: the Gold Bloom's idle re-timed (row 0: the shipped idle drawings, held 12) and a DRAWN death (row 1: 8 of a 16-candidate 'the same figure dying, in order' batch, its own colours, the bulb taken to its spent browns from the first drawing (gold means parry only: the lead 20:00); the shipped death was 4 drawings with the last held 39). Read only while R56Scope.anim() acts.",
+ "png": "gold_bloom_r56.png",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  61
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 5,
+   "loop": true,
+   "holds": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "raw": true,
+   "loop_from": 0
+  },
+  "death": {
+   "row": 1,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    8,
+    12
+   ],
+   "raw": true
+  }
+ }
+}

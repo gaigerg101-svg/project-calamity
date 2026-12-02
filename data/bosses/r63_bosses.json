@@ -1,0 +1,36 @@
+{
+ "_about": "Run 63 lane B: BOSSES > R63 FOREST + SNOW BOSS (r63_boss_fs). Read by game/bosses/r63b_boss.gd (R63BBoss) only while the row is ON. Ticks at 60 Hz, world px. Papers: docs/goal63/MOMENTS_serpent.md, MOMENTS_rimefang.md. Every number here is read on 24 real-damage fights before it stays (docs/goal63/ITER_B.md).",
+ "serpent": {
+  "_about": "B1: the body hurts on touch in every move and in the swim. By HUMP: the head's rise out of the floor starts the hump's clock at that x; its beads draw a dithered crimson-magenta edge from then and a solid one (and hurt) after arm_f ticks (>= 30: the first-met rule). The head in the swim hurts on the same clock (the lead's call). grace_f: no second touch inside it; quiet_f: the coil a move leaves lying does not hurt (dithered edge) for that many ticks, nor the body sinking in a move's first leg.",
+  "on": true,
+  "hp": 270,
+  "contact_damage": 1,
+  "arm_f": 30,
+  "grace_f": 90,
+  "touch_iframes_f": 60,
+  "touch_stagger": false,
+  "touch_mode": "push_only",
+  "solid_hurt_f": 30,
+  "hurt_every_f": 240,
+  "quiet_f": 60,
+  "hit_r_k": 0.82,
+  "knock": [140, -160],
+  "gap_mult": 1.15,
+  "camp_high_f": 150,
+  "camp_far_f": 180,
+  "edge": "c02a5a"
+ },
+ "rimefang": {
+  "_about": "B2: the pounce's px a tick by phase (the lead's call over Run 50's 7.5 cap: phase 1 = today; every tell the table's, never shorter); the ice shards and the health live in data/bosses/rimefang_r63.json (the R50-R52 overlay chain, bit 64); the phase-3 pit: the collapse and floors it takes, a fall costs pit_damage (Hero.take_hazard lethal), the far rim, iframes_f after the blink, quiet_f ticks with no new move.",
+  "flight_px_f": [7.5, 8.5, 9.5],
+  "pit_damage": 2,
+  "pit": {"collapse": "crown", "floors": ["floor_c", "floor_cx"], "rim_in_px": 28, "iframes_f": 60, "quiet_f": 40, "ledges": [[800, 64], [1024, 64]]}
+ },
+ "kill_beat": {
+  "_about": "B6: the last blow on a route boss: hit-stop per entity (never Engine.time_scale = 0), the instant integer 2x smash zoom (an authored beat), the bar shatters, ichor rains; then R63Grades.boss_beat_done(id) (G's results card).",
+  "hitstop_f": 20,
+  "zoom_f": 36,
+  "rain_f": 90,
+  "rain_n": 40
+ }
+}

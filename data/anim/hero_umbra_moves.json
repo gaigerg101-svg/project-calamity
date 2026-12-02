@@ -1,0 +1,25 @@
+{
+  "about": "Night 02 A5 pose table: the two dagger moves that had no rig drawings (they showed the plain fall / dash body): the DIVE STAB (down + attack in the air, data/attacks/umbra_dive.tres, 3 + 8 + 6 = 17 ticks) and the DASH-THROUGH (attack during a dash, umbra_dash.tres, 2 + 8 + 8 = 18 ticks). Both are reachable in play with the daggers in hand (key 4, then S + attack in the air, or attack while dashing). Upper body only, not aimed (the dive goes straight down, the dash goes the way the dash goes): the legs follow movement (tucked air legs under the dive, the run legs under the dash). Written before drawing.",
+  "source": "melee/dagger-flurry.js (the daggers' guard and thrust poses), the A4 hero_umbra.json grips; the dive is a reverse-grip plunge, the dash-through a two-dagger thrust with the body flat",
+  "units": "same as hero_umbra.json: the rig's stock units (y negative = up), sa / sb the near / far dagger angle in radians (0 = forward, negative = up, 1.57 = straight down, 3.14 = back), lean in stock px",
+  "weapon": "dagger", "offWeapon": "dagger", "aimed": false,
+  "anims": {
+    "dive_stab": {
+      "move": "umbra_dive", "hold": [3, 8, 6],
+      "poses": [
+        { "label": "raise: both daggers snatched up over the head, points down (the plunge about to start)", "role": "anticipation", "lean": 0.5, "fx": 4.0, "fy": -35.0, "sa": 1.57, "bx": 6.5, "by": -33.0, "sb": 1.57, "hy": -0.4, "hair": 0.9, "coat": 0.8 },
+        { "label": "plunge: both arms straight down, the daggers under the feet, hair and coat blown up", "role": "contact", "lean": 1.5, "fx": 5.5, "fy": -14.0, "sa": 1.57, "bx": 7.5, "by": -13.5, "sb": 1.5, "hy": 0.5, "hair": 1.6, "coat": 1.1 },
+        { "label": "settle: the arms come in a little, the daggers still low (the bounce)", "role": "recovery", "lean": 0.8, "fx": 5.0, "fy": -19.0, "sa": 1.35, "bx": 6.5, "by": -18.5, "sb": 1.3, "hy": 0.2, "hair": 0.9, "coat": 0.6 }
+      ]
+    },
+    "dash_through": {
+      "move": "umbra_dash", "hold": [2, 8, 4, 4],
+      "poses": [
+        { "label": "wind: both daggers drawn back at the hips for the lunge", "role": "anticipation", "lean": 6.0, "fx": -8.0, "fy": -22.0, "sa": 3.0, "bx": -6.0, "by": -24.0, "sb": 3.0, "hy": 0.4, "hairX": 2.0, "coatX": 2.4 },
+        { "label": "through: both daggers thrust forward at the chest, the body flat, hair and coat streaming straight back", "role": "contact", "lean": 8.0, "fx": 16.0, "fy": -25.0, "sa": 0.0, "bx": 14.0, "by": -23.0, "sb": 0.12, "hy": 0.6, "hair": 0.3, "hairX": 3.0, "coat": 0.3, "coatX": 3.4 },
+        { "label": "carry: the arms still forward, coming out of the lunge", "role": "follow", "lean": 5.0, "fx": 13.0, "fy": -24.0, "sa": 0.1, "bx": 11.0, "by": -22.0, "sb": 0.2, "hy": 0.4, "hairX": 2.2, "coatX": 2.6 },
+        { "label": "guard: the daggers cross back to a low guard", "role": "recovery", "lean": 2.5, "fx": 9.0, "fy": -20.0, "sa": -0.3, "bx": 7.0, "by": -18.0, "sb": -0.2, "hy": 0.1, "hairX": 1.0, "coatX": 1.2 }
+      ]
+    }
+  }
+}

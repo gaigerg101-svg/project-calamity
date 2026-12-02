@@ -1,0 +1,48 @@
+{
+ "png": "cub_r54.png",
+ "cell": [
+  84,
+  55
+ ],
+ "anchor": [
+  45,
+  54
+ ],
+ "clips": {
+  "pounce_tell_r54": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    4,
+    4,
+    3,
+    2,
+    11
+   ],
+   "raw": true
+  },
+  "pounce_strike_r54": {
+   "row": 1,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 54 lane E: tools/r54e/cub54.py (the pounce redone on cub52's rig); loaded by EnemyArt only with F2 WORLD > R54 ENEMY ATTACKS ON (key |r54)"
+}

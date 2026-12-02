@@ -1,0 +1,27 @@
+{
+ "cast_r": {
+  "src": "assets/wip/hero_pl_b/clips", "release": 2,
+  "holds": [3, 2, 4, 4, 2],
+  "for": {"bolt_r": [3, 2, 4, 4, 2], "air_bolt_r": [3, 2, 4, 4, 2], "down_bolt": {"holds": [3, 2, 4, 4, 2], "dir": "down"}}
+ },
+ "cast_l": {
+  "src": "assets/wip/hero_pl_b/clips", "release": 2,
+  "holds": [3, 2, 4, 4, 2],
+  "for": {"bolt_l": [3, 2, 4, 4, 2], "air_bolt_l": [3, 2, 4, 4, 2]}
+ },
+ "cast_two": {
+  "src": "assets/wip/hero_pl_b/clips", "release": 2,
+  "holds": [4, 4, 8, 12, 8],
+  "for": {"sigil_burst": [4, 4, 8, 12, 8]}
+ },
+ "beam_charge": {
+  "src": "assets/wip/hero_pl_b/clips", "release": 0,
+  "holds": [5, 5, 5, 5, 5, 5],
+  "for": {"beam_charge": [5, 5, 5, 5, 5, 5]}
+ },
+ "beam_fire": {
+  "src": "assets/wip/hero_pl_b/clips", "release": 1,
+  "holds": [0, 4, 4, 4, 4, 9],
+  "for": {"beam_fire": [0, 4, 4, 4, 4, 9]}
+ }
+}

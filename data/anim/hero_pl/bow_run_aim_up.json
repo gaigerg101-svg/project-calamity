@@ -1,0 +1,427 @@
+{
+ "cell": [
+  80,
+  80
+ ],
+ "anchor": [
+  36,
+  75
+ ],
+ "drawings": [
+  {
+   "name": "aim_0",
+   "src": "takes/r21_aimup_bow_a/warm/f00.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_1",
+   "src": "takes/r21_aimup_bow_a/warm/f01.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_2",
+   "src": "takes/r21_aimup_bow_a/warm/f02.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_3",
+   "src": "takes/r21_aimup_bow_a/warm/f03.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_4",
+   "src": "takes/r21_aimup_bow_a/warm/f04.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_5",
+   "src": "takes/r21_aimup_bow_a/warm/f05.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_6",
+   "src": "takes/r21_aimup_bow_a/warm/f06.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_7",
+   "src": "takes/r21_aimup_bow_a/warm/f07.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_8",
+   "src": "takes/r21_aimup_bow_a/warm/f08.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_9",
+   "src": "takes/r21_aimup_bow_a/warm/f09.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_10",
+   "src": "takes/r21_aimup_bow_a/warm/f10.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_11",
+   "src": "takes/r21_aimup_bow_a/warm/f11.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_12",
+   "src": "takes/r21_aimup_bow_a/warm/f12.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_13",
+   "src": "takes/r21_aimup_bow_a/warm/f13.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_14",
+   "src": "takes/r21_aimup_bow_a/warm/f14.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  },
+  {
+   "name": "aim_15",
+   "src": "takes/r21_aimup_bow_a/warm/f15.png",
+   "hold": 1,
+   "shift": [
+    -16,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks": 16,
+ "clip": "bow_run_aim_up",
+ "feet_x": [
+  23.5,
+  20.0,
+  39.0,
+  34.0,
+  31.0,
+  26.5,
+  20.0,
+  44.5,
+  38.5,
+  32.0,
+  26.0,
+  20.0,
+  43.5,
+  26.5,
+  32.0,
+  27.0
+ ],
+ "front_foot_x": [
+  45.5,
+  42.5,
+  39.0,
+  34.0,
+  31.0,
+  38.0,
+  48.0,
+  44.5,
+  38.5,
+  32.0,
+  42.5,
+  48.0,
+  43.5,
+  37.5,
+  32.0,
+  48.5
+ ],
+ "stride": [
+  3.0,
+  3.5,
+  5.0,
+  3.0,
+  4.5,
+  6.0,
+  3.0,
+  6.0,
+  6.5,
+  5.0,
+  5.0,
+  4.0,
+  6.0,
+  5.5,
+  5.0,
+  3.5
+ ],
+ "run_phase0": 0.0,
+ "bow": [
+  {
+   "frame": 0,
+   "name": "aim_0",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 30
+  },
+  {
+   "frame": 1,
+   "name": "aim_1",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 30
+  },
+  {
+   "frame": 2,
+   "name": "aim_2",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  },
+  {
+   "frame": 3,
+   "name": "aim_3",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 28
+  },
+  {
+   "frame": 4,
+   "name": "aim_4",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 28
+  },
+  {
+   "frame": 5,
+   "name": "aim_5",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  },
+  {
+   "frame": 6,
+   "name": "aim_6",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 30
+  },
+  {
+   "frame": 7,
+   "name": "aim_7",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 30
+  },
+  {
+   "frame": 8,
+   "name": "aim_8",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  },
+  {
+   "frame": 9,
+   "name": "aim_9",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 28
+  },
+  {
+   "frame": 10,
+   "name": "aim_10",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  },
+  {
+   "frame": 11,
+   "name": "aim_11",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 30
+  },
+  {
+   "frame": 12,
+   "name": "aim_12",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  },
+  {
+   "frame": 13,
+   "name": "aim_13",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 28
+  },
+  {
+   "frame": 14,
+   "name": "aim_14",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 28
+  },
+  {
+   "frame": 15,
+   "name": "aim_15",
+   "lock": true,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "x": 43,
+   "y": 29
+  }
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall) | Run 21 A: tools/r21/a_run_up.py (the up band on the run)"
+}

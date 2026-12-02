@@ -1,0 +1,43 @@
+{
+ "id": "warded_pilgrim",
+ "cell": [
+  59,
+  52
+ ],
+ "anchor": [
+  28,
+  52
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 5,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 9,
+   "fps": 9,
+   "loop": true
+  },
+  "shove": {
+   "row": 2,
+   "frames": 9,
+   "fps": 12,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 7,
+   "fps": 14,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 9,
+   "fps": 12,
+   "loop": false
+  }
+ }
+}

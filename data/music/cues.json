@@ -1,0 +1,127 @@
+{
+ "_about": "Run 19 lane C (GG's docs/design/MUSIC_PLAN.md): every music moment by name, for Music.cue(&\"<name>\") from any scene; later areas (the sister fight, echoes) reuse the motif cues. Sections are in data/music/finale_map.json (the Lullaby) and desire_map.json (The Golden Invitation); GG's data/music/finale_sections.json wins over both.",
+ "cues": {
+  "motif_full": {
+   "play": "climax",
+   "xfade": 0.4,
+   "_doc": "the main motif whole, from the Lullaby (its climax quotes it; the hand catch, the motif's climax moments)"
+  },
+  "motif_fragment": {
+   "sound": "cue_motif_fragment_broken.wav",
+   "level": 0.55,
+   "_doc": "a lone music box: the motif's first notes, slowing and going flat, stopping one note short (the kill)"
+  },
+  "motif_resolve": {
+   "play": "outro",
+   "xfade": 1.5,
+   "_doc": "the motif finally resolves: the Lullaby's outro (the spare)"
+  },
+  "opening_start": {
+   "role": "entrance",
+   "_doc": "(unused: OPENING plays the Lullaby from its intro via OpeningMusic)"
+  },
+  "hand_close": {
+   "cut": true,
+   "_doc": "OPENING: the hand closing: near-silence on the next downbeat"
+  },
+  "awaken_hush": {
+   "cut": true,
+   "_doc": "Run 27 T: the spar's awakening, the hush: near-silence on the next downbeat (the Lullaby's intro has looped under the stills, home and the spar)"
+  },
+  "awaken_ignite": {
+   "play": "a",
+   "xfade": 0.05,
+   "_doc": "Run 27 T: his eye ignites in the street: the Lullaby's first big hit (0:09.31, the first beat of A); the hand catch later lands on it again"
+  },
+  "hand_catch": {
+   "play": "a",
+   "xfade": 0.05,
+   "_doc": "OPENING: the catch lands on the Lullaby's first big hit (0:09.31, the first beat of A)"
+  },
+  "desire_reveal": {
+   "play": "reveal",
+   "xfade": 0.05,
+   "_doc": "the entrance: Desire's reveal and name card on the first big hit of its theme"
+  },
+  "window_break": {
+   "cut": true,
+   "_doc": "the transformation: near-silence on the next downbeat as the rose window breaks"
+  },
+  "transform_slam": {
+   "play_downbeat": "p2",
+   "xfade": 0.02,
+   "_doc": "the monster crashes out: the theme slams back in on a downbeat (phase 2)"
+  },
+  "final_impact": {
+   "play": "impact",
+   "xfade": 0.05,
+   "_doc": "the kill: the impact section; the blade lands on its hit (Music.seconds_to_hit())"
+  },
+  "kill_break": {
+   "stop_sounds": true,
+   "then": [
+    "motif_fragment"
+   ],
+   "_doc": "after the impact's fade: the broken music box (BeginRun adds the drone and the rain when it has played out)"
+  },
+  "drone": {
+   "sound": "cue_drone_low.wav",
+   "loop": true,
+   "level": 0.45,
+   "_doc": "a low G drone (the kill's end)"
+  },
+  "rain": {
+   "sound": "cue_rain_loop.wav",
+   "loop": true,
+   "level": 0.35,
+   "_doc": "rain (the kill's end)"
+  },
+  "choice_hold": {
+   "play": "choice",
+   "xfade": 0.3,
+   "_doc": "the choice: the theme's near-silent bars, looped until the player chooses"
+  },
+  "p1_calm": {
+   "restore": true,
+   "_doc": "the old beats' cue after their 'cut' (finale_intro): the music comes back, no jump"
+  },
+  "fall_theme": {
+   "restore": true,
+   "_doc": "finale_t2's cue after its 'cut': back, no jump (BeginRun plays the section)"
+  },
+  "swell_1": {
+   "restore": true,
+   "_doc": "the Cloister's swell (BeginRun plays the section): back, no jump"
+  },
+  "swell_1_open": {
+   "restore": true,
+   "_doc": "the ledge reveal's swell: back, no jump"
+  },
+  "sfx_window_break": {
+   "sfx": "",
+   "level": 0.8,
+   "_doc": "SILENT HOOK until GG picks a sound: put a WAV/OGG in audio/sfx/world/ and its file name here. the transformation: the rose window breaks (BeginRun, the breach); its music cut is window_break"
+  },
+  "sfx_transform_slam": {
+   "sfx": "",
+   "level": 0.8,
+   "_doc": "SILENT HOOK until GG picks a sound: put a WAV/OGG in audio/sfx/world/ and its file name here. the monster crashes out into the Cloister (BeginRun, with transform_slam)"
+  },
+  "sfx_edge_crack": {
+   "sfx": "",
+   "level": 0.8,
+   "_doc": "SILENT HOOK until GG picks a sound: put a WAV/OGG in audio/sfx/world/ and its file name here. the Cloister's edge cracks and drops him into the Fall (BeginRun, stage t2)"
+  },
+  "sfx_storm_break": {
+   "sfx": "",
+   "level": 0.8,
+   "_doc": "SILENT HOOK until GG picks a sound: put a WAV/OGG in audio/sfx/world/ and its file name here. a storm sky breaks open (the arena's sky leaves its storm picture: ArenaStack.set_stage)"
+  },
+  "sfx_shore_impact": {
+   "sfx": "",
+   "level": 0.8,
+   "_doc": "SILENT HOOK until GG picks a sound: put a WAV/OGG in audio/sfx/world/ and its file name here. he lands on the Bottom's shore after the ride (BeginRun, the first landing once the fight is over)"
+  }
+ },
+ "_sfx": "Run 19 lane C: cues with an \"sfx\" key are world sound hooks on the SFX bus (audio/sfx/world/<file>); an empty name is silent but still logged (Music.world_sound_log)."
+}

@@ -1,0 +1,33 @@
+{
+ "_about": "Run 43 A N1: the kept PixelLab rock pictures (create_image_pro 128x128, style = our ridge rock, Snow + hollow ramps). jobs: n1a1 4fdba586, n1a2 7ec22132, n1a3 2d112662, n1b1 59a02535, n1b2 6f863d78",
+ "rock": [
+  {
+   "name": "fr_dense",
+   "w": 1.2
+  },
+  {
+   "name": "fr_big",
+   "w": 1.0
+  },
+  {
+   "name": "fr_tilt",
+   "w": 1.0
+  },
+  {
+   "name": "fr_vein",
+   "w": 1.2
+  },
+  {
+   "name": "fr_col",
+   "w": 0.35
+  }
+ ],
+ "veins": [
+  {
+   "name": "vn_a"
+  },
+  {
+   "name": "vn_c"
+  }
+ ]
+}

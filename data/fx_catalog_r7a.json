@@ -1,0 +1,436 @@
+{
+ "arc_r7_sword_hit1": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   81,
+   75
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit1 (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit1_upfwd": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   81,
+   75
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_upfwd.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_upfwd.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_upfwd.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit1_upfwd (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit2": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   63,
+   75
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit2 (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit2_upfwd": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   63,
+   75
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_upfwd.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_upfwd.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_upfwd.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit2_upfwd (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit3": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   44,
+   74
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit3 (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_air": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   81,
+   81
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_air.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_air.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_air.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_air (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_air_upfwd": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   64,
+   100
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_upfwd.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_upfwd.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_upfwd.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_air_upfwd (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_air_downfwd": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   64,
+   79
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_downfwd.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_downfwd.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_downfwd.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_air_downfwd (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_up": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   71,
+   93
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_up.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_up.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_up.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_up (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit1_run": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   83,
+   88
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_run.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_run.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit1_run.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit1_run (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_air_air": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   62,
+   93
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_air.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_air.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_air_air.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_air_air (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit2_run": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   89,
+   85
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_run.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_run.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit2_run.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit2_run (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_hit3_run": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   83,
+   88
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3_run.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3_run.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_hit3_run.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_hit3_run (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ },
+ "arc_r7_sword_up_air": {
+  "pixelfx_id": "calamity/r7a-arc-follow",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   160,
+   160
+  ],
+  "fps": 60,
+  "pivot": [
+   75,
+   86
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_r7/arc_r7_sword_up_air.png",
+  "json": "res://assets/approved/fx/arc_r7/arc_r7_sword_up_air.png",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.016666666666666666
+   ],
+   "freeze": 0.1,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_r7/arc_r7_sword_up_air.tres",
+  "about": "Run 07 A: baked from the sword keys of sword_up_air (tools/pixellab/arc_follow.py); one sheet frame per tick, starts on the smear drawing"
+ }
+}

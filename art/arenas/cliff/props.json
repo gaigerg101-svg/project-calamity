@@ -1,0 +1,40 @@
+{
+ "room": "cliff",
+ "made_by": "tools/r27/w_spaces.py cliff (Run 27 lane W, take 1 + notes: no lamp post, ragged castle foot, undersides)",
+ "room_w": 640,
+ "floor_y": 320,
+ "plates": {
+  "far": 640
+ },
+ "sky": true,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "ledge_1",
+   "piece": "gen:cliff_edge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    0,
+    316,
+    412,
+    284
+   ]
+  },
+  {
+   "id": "cairnspire",
+   "piece": "gen:cliff_cairnspire + code:crag",
+   "class": "structure",
+   "rule": "building",
+   "layer": "far",
+   "rect": [
+    404,
+    96,
+    236,
+    504
+   ]
+  }
+ ],
+ "edge_x": 412
+}

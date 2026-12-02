@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/sagitta_full_draw/sagitta_full_draw.png" id="1_sk52t"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uq0e5"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(0, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0j3v"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(30, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8mma"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(60, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l7adc"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(90, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsb74"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(120, 0, 30, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irfmb"]
+atlas = ExtResource("1_sk52t")
+region = Rect2(150, 0, 30, 30)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_uq0e5")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_y0j3v")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_v8mma")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_l7adc")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_bsb74")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_irfmb")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

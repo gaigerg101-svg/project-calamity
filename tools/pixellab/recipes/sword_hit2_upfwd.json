@@ -1,0 +1,59 @@
+{
+ "clip": "sword_hit2_upfwd",
+ "canvas": [
+  96,
+  72
+ ],
+ "baseline": 66,
+ "pivot_x": 32,
+ "align": "rear",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "windup",
+   "src": "takes/r7_h2_b/raw/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "smear",
+   "src": "takes/r7_h2_b/raw/f03.png",
+   "hold": 1
+  },
+  {
+   "name": "contact",
+   "src": "takes/r7_h2_b/raw/f06.png",
+   "hold": 1
+  },
+  {
+   "name": "contact_b",
+   "src": "takes/r7_h2_b/raw/f07.png",
+   "hold": 1
+  },
+  {
+   "name": "contact_c",
+   "src": "takes/r7_h2_b/raw/f08.png",
+   "hold": 1
+  },
+  {
+   "name": "follow",
+   "src": "takes/r7_h2_b/raw/f08.png",
+   "hold": 3
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/r7_h2_rec/raw/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/r7_h2_rec/raw/f04.png",
+   "hold": 4
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/r7_h2_rec/raw/f05.png",
+   "hold": 5
+  }
+ ]
+}

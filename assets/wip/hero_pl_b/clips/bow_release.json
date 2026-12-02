@@ -1,0 +1,64 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "ticks": 14,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "bow_release_fwd.png",
+  "upfwd": "bow_release_upfwd.png",
+  "up": "bow_release_up.png",
+  "downfwd": "bow_release_downfwd.png",
+  "down": "bow_release_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "bow_release",
+ "names": {
+  "fwd": [
+   "bow_fwd_v2/f06 dx-1",
+   "bow_fwd_v2/f07",
+   "bow_fwd_v2/f08",
+   "bow_fwd_v2/f02"
+  ],
+  "upfwd": [
+   "bow_upfwd_v3/f05 dx-2",
+   "bow_upfwd_v3/f08",
+   "bow_upfwd_v3/f07",
+   "bow_upfwd_v3/f02"
+  ],
+  "up": [
+   "bow_up_v5/f06 dx-2",
+   "bow_up_v5/f06 dx-1",
+   "bow_up_v5/f07",
+   "bow_up_v5/f08"
+  ],
+  "downfwd": [
+   "bow_downfwd/f06 dx-2",
+   "bow_downfwd/f06 dx-1",
+   "bow_downfwd/f03",
+   "bow_downfwd/f01"
+  ],
+  "down": [
+   "bow_down_v3/f06 dx-1",
+   "bow_down_v3/f07",
+   "bow_down_v3/f08",
+   "bow_down_v3/f08"
+  ]
+ },
+ "note": "Sagitta bow, the release and recoil: 0 the string lets go (the hold drawing kicked back 1-2 px), 1 recoil / right hand comes up, 2 recover, 3 ready again. For the moment the arrow leaves (sagitta_quick active frames and recovery). weapon_baked",
+ "weapon_baked": true
+}

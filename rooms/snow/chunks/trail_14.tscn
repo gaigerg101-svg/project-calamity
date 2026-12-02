@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="TRAIL_14" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, -40.0, 50.0, -40.0, 50.0, -240.0, 250.0, -240.0, 250.0, -40.0, 390.0, -40.0, 640.0, -40.0, 640.0, 420.0, 0.0, 420.0)])
+walls = Array[Rect2]([])
+platforms = Array[Rect2]([Rect2(0.0, -90.0, 28.0, 8.0), Rect2(0.0, -190.0, 28.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([])
+greybox = true

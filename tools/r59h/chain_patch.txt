@@ -1,0 +1,22 @@
+Run 59 lane H -> lane F: ONE # R59H hunk (+ its helper) for rooms/showcase/chain.gd (F's file). It calls lane H's R59Route BY PATH, so chain.gd
+parses before or after H merges. With BOSSES > R59 FINAL BOSS OFF no checkpoint ever has step "cairnspire", so continue_run is exactly as today.
+(The route's hand-over itself is NOT in chain.gd: the critic moved it to ForestRoute.after_card's card_then_hall branch, H's own # R59H hunk.)
+
+(1) in Chain.continue_run, right before `if String(cp.get("step", "")) == "finale":`
+
+	# R59H begin
+	if _r59h_call(&"continue_from", [tree, cp]):  # Run 59 H: a checkpoint written at Cairnspire (step "cairnspire": only with BOSSES > R59 FINAL BOSS ON); row OFF later -> the Hall
+		return true
+	# R59H end
+	if String(cp.get("step", "")) == "finale":
+
+(2) the helper, at the end of the file:
+
+# R59H begin
+## Run 59 H: a static of lane H's R59Route (game/bosses/r59/r59_route.gd), by path: false when the file is not there or the call says no.
+static func _r59h_call(method: StringName, args: Array) -> bool:
+	if not ResourceLoader.exists("res://game/bosses/r59/r59_route.gd"):
+		return false
+	var s: Script = load("res://game/bosses/r59/r59_route.gd") as Script
+	return s != null and s.has_method(method) and bool(s.callv(method, args))
+# R59H end

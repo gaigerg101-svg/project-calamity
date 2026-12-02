@@ -1,0 +1,485 @@
+{
+ "_about": "Run 29 lane F: the pixelfx pass (tools/r29/f_fx_build.py writes this; picks in data/fx_picks.json rows F..).",
+ "r29f_hit_light": {
+  "effect": "impacts/hit-spark",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_hit_heavy": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_hit_kill": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_punch": {
+  "effect": "impacts/blunt-hit",
+  "opts": {
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "bone,white",
+  "ramp": "bone",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false,
+  "last": 5
+ },
+ "r29f_kick_rise": {
+  "effect": "calamity/dash-wind",
+  "opts": {
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "bone,white",
+  "ramp": "bone",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_kick_land": {
+  "effect": "impacts/heavy-landing",
+  "opts": {
+   "palette": [
+    "#1a1526",
+    "#23202b",
+    "#3b221f",
+    "#4a4e5c"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "night,golem_char,leather_dark,golem_slate",
+  "ramp": "f_ground",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_dash_dust": {
+  "effect": "calamity/dust-puff",
+  "opts": {
+   "palette": [
+    "#9c6a42",
+    "#b8a58a",
+    "#d9cbb0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "leather_tan,bone_tan,golem_ivory",
+  "ramp": "f_dust",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_dash_wind": {
+  "effect": "calamity/dash-wind",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_ricochet": {
+  "effect": "impacts/ricochet",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_drip": {
+  "effect": "water/drip",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#4a4e5c",
+    "#14808a"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "sagitta_1,golem_slate,sagitta_2",
+  "ramp": "f_mould",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_leaf": {
+  "effect": "calamity/world_leaf",
+  "opts": {
+   "palette": [
+    "#1f4420",
+    "#6b4230",
+    "#9c6a42",
+    "#8a4410"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "enemy_1,leather_mid,leather_tan,ichor_1",
+  "ramp": "f_leaf",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_spore_flare": {
+  "effect": "impacts/hit-spark",
+  "opts": {
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "desire_wine,ferrum_2,ferrum_3,ferrum_4",
+  "ramp": "f_danger",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_root_burst": {
+  "effect": "nature/root-snare",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "speed": 2,
+  "last": 9
+ },
+ "r29f_pod_thorns": {
+  "effect": "nature/thorns",
+  "opts": {
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "desire_wine,ferrum_2,ferrum_3,ferrum_4",
+  "ramp": "f_danger",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "crop": [
+   40,
+   70,
+   40,
+   8
+  ],
+  "speed": 2,
+  "last": 8
+ },
+ "r29f_tear": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_kill_leaves": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_spare_bloom": {
+  "effect": "nature/healing-bloom",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "sagitta_1,sagitta_2,sagitta_3,sagitta_4",
+  "ramp": "f_teal",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "speed": 2
+ },
+ "r29f_maw_bite": {
+  "effect": "melee/claw-swipe",
+  "opts": {
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "desire_wine,ferrum_2,ferrum_3,ferrum_4",
+  "ramp": "f_danger",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_log_land": {
+  "effect": "nature/quake",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "crop": [
+   56,
+   16,
+   56,
+   10
+  ],
+  "speed": 2
+ },
+ "r29f_crow_dive": {
+  "effect": "calamity/dash-wind",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 30,
+  "tail_min": 4,
+  "outline": false
+ },
+ "r29f_bark_death": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "ink,leather_dark,leather_mid,leather_tan",
+  "ramp": "f_bark",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "speed": 2,
+  "last": 10
+ },
+ "r29f_husk_burst": {
+  "effect": "nature/acid-splash",
+  "opts": {
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "pad": 1,
+  "snap": "desire_wine,ferrum_2,ferrum_3,ferrum_4",
+  "ramp": "f_danger",
+  "fps": 15,
+  "tail_min": 4,
+  "outline": false,
+  "speed": 2,
+  "last": 10
+ }
+}

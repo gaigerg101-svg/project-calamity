@@ -1,0 +1,126 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "clash",
+ "cell_size": [
+  96,
+  64
+ ],
+ "strips": {
+  "clash": {
+   "dir": "",
+   "mask": "masks/clash.png",
+   "drawings": [
+    {
+     "i": 0,
+     "head": [
+      64,
+      19
+     ],
+     "back": [
+      58,
+      25
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      66,
+      20
+     ]
+    },
+    {
+     "i": 1,
+     "head": [
+      51,
+      12
+     ],
+     "back": [
+      37,
+      26
+     ],
+     "hand": [
+      64,
+      24
+     ],
+     "hand_back": [
+      34,
+      40
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      53,
+      13
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      34,
+      59
+     ],
+     "foot_r": [
+      49,
+      55
+     ],
+     "head": [
+      51,
+      12
+     ],
+     "back": [
+      44,
+      26
+     ],
+     "hand": [
+      64,
+      24
+     ],
+     "hand_back": [
+      34,
+      40
+     ],
+     "boots_px": 28,
+     "feet_show": true,
+     "ankle_y": 49,
+     "eye": [
+      53,
+      13
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      32,
+      58
+     ],
+     "foot_r": [
+      32,
+      58
+     ],
+     "head": [
+      40,
+      11
+     ],
+     "back": [
+      36,
+      24
+     ],
+     "hand": [
+      44,
+      34
+     ],
+     "hand_back": [
+      42,
+      25
+     ],
+     "boots_px": 14,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      42,
+      12
+     ]
+    }
+   ]
+  }
+ }
+}

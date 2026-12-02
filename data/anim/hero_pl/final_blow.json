@@ -1,0 +1,123 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "gather",
+   "src": "takes/r13_blow_a/warm/f03.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "raise",
+   "src": "takes/r13_blow_b/warm/f00.png",
+   "hold": 22,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "coil",
+   "src": "takes/r13_blow_b/warm/f04.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/r13_blow_b/warm/f06_clean.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "plunge",
+   "src": "takes/r13_blow_b/warm/f08.png",
+   "hold": 40,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  4,
+  22,
+  3,
+  2,
+  40
+ ],
+ "ticks": 71,
+ "clip": "final_blow",
+ "feet_x": [
+  19.0,
+  24.5,
+  22.5,
+  36.0,
+  33.5
+ ],
+ "front_foot_x": [
+  30.5,
+  24.5,
+  44.5,
+  36.0,
+  33.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)",
+ "sword": [
+  {
+   "frame": 0,
+   "x": 47,
+   "y": 16,
+   "angle": 270.0,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 22,
+   "y": 14,
+   "angle": 225.0,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 15,
+   "y": 10,
+   "angle": 225.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 37,
+   "y": 58,
+   "angle": 67.5,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 34,
+   "y": 56,
+   "angle": 90.0,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 13 B: the final blow; the sword layer draws the blade (r13_clips.sword_keys)"
+ }
+}

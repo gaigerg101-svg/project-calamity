@@ -1,0 +1,164 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "clips": {
+  "tell": {
+   "row": 0,
+   "frames": 5,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 1,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "r52_bar": "full",
+ "air": true,
+ "_about": "Run 52 lane E: tools/r52e/wisp52.py: a hovering ghost (air: no feet row); idle / walk / the throw clips / hurt / death are in the extra sheet (rig-baked on the ONE approved drawing; idle and walk at 4 ticks a drawing: a bob can rise above the 64 px base cell).",
+ "extra": [
+  {
+   "png": "wisp_r52.png",
+   "cell": [
+    69,
+    66
+   ],
+   "anchor": [
+    31,
+    64
+   ],
+   "clips": {
+    "idle": {
+     "row": 0,
+     "frames": 8,
+     "fps": 15,
+     "loop": true,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "walk": {
+     "row": 1,
+     "frames": 8,
+     "fps": 15,
+     "loop": true,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "needle_tell": {
+     "row": 2,
+     "frames": 8,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12
+     ],
+     "raw": true
+    },
+    "needle_strike": {
+     "row": 3,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      2,
+      2
+     ],
+     "raw": true
+    },
+    "needle_recover": {
+     "row": 4,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+     ],
+     "raw": true,
+     "loop_from": 6
+    },
+    "hurt": {
+     "row": 5,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 6,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 7,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

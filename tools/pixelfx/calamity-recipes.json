@@ -1,0 +1,1510 @@
+{
+ "_about": "Calamity render recipes for tools/pixelfx/tools/game-export.mjs. One entry per in-game effect id. `python tools/fx_import.py --recipe <game_id>` (or `--recipe all`) renders the raw sheet into assets/wip/fx/<game_id>/ and then imports it (validate, lint, copy to assets/approved/fx/<game_id>/, update data/fx_catalog.json). Keys: effect = pixelfx id (src/fx/<id>.js); opts = effect options (palette is the ramp, dark to bright); angles = degrees clockwise on screen, rendered as separate rows; angle_opt = angle (painter rotation about the effect origin) or aim (the effect's own direction option, radians); snap = ramps or master colour names from art/palette.json the pixels are snapped to; ramp = the catalog palette_ramp; kind = size budget class (spark 8-24, impact 24-48, arc 48-96, charged <=128, boss <=320, kickoff 7.5); max = largest allowed cell side; pad = transparent pixels kept around the art; tail_min = drop trailing frames with fewer opaque pixels than this; fps must divide 60.",
+ "ferrum_slash_arc": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 32,
+   "spark": 0.5
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_impact": {
+  "effect": "calamity/hit-impact",
+  "opts": {},
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "dust_jump": {
+  "effect": "calamity/dust-puff",
+  "opts": {
+   "kind": "jump"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "steel,white",
+  "ramp": "steel",
+  "kind": "spark",
+  "max": 24,
+  "pad": 0,
+  "fps": 30,
+  "tail_min": 10
+ },
+ "dust_land": {
+  "effect": "calamity/dust-puff",
+  "opts": {
+   "kind": "land"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "steel,white",
+  "ramp": "steel",
+  "kind": "spark",
+  "max": 24,
+  "pad": 0,
+  "fps": 30,
+  "tail_min": 10
+ },
+ "parry_flash": {
+  "effect": "calamity/parry-flash",
+  "opts": {
+   "height": 14
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "crit_hit": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "height": 14
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_spark": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "height": 12
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "ferrum_double_slash": {
+  "effect": "melee/double-slash",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#ff7a66",
+    "#f8f2e0",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "ferrum_thrust": {
+  "effect": "melee/thrust",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#ff7a66",
+    "#f8f2e0",
+    "#e0314a",
+    "#9a1d3c"
+   ],
+   "reach": 40
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "ferrum_spin_slash": {
+  "effect": "melee/spin-slash",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "ferrum_cleave": {
+  "effect": "melee/heavy-cleave",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_impact_steel": {
+  "effect": "calamity/hit-impact",
+  "opts": {
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "steel,white",
+  "ramp": "steel",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_impact_sagitta": {
+  "effect": "calamity/hit-impact",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_impact_arcanum": {
+  "effect": "calamity/hit-impact",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_impact_umbra": {
+  "effect": "calamity/hit-impact",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "sagitta_arrow": {
+  "effect": "calamity/sagitta-arrow",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "len": 22,
+   "heavy": 0
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "sagitta_arrow_heavy": {
+  "effect": "calamity/sagitta-arrow",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "len": 30,
+   "heavy": 1
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "sagitta_charge": {
+  "effect": "calamity/charge-motes",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "sagitta_full_draw": {
+  "effect": "calamity/draw-flash",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "arcanum_bolt": {
+  "effect": "calamity/arcane-bolt",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "arcanum_palm_rune": {
+  "effect": "calamity/palm-rune",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "spark",
+  "max": 32,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "arcanum_sigil_burst": {
+  "effect": "calamity/sigil-burst",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "reach": 52
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4
+ },
+ "arcanum_fizzle": {
+  "effect": "calamity/fizzle-puff",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "spark",
+  "max": 32,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "ferrum_arc_s1": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 40.7,
+   "spark": 0.35,
+   "a0": -141.5,
+   "a1": 27.7,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 31,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 02: fitted to Morcant's slash_1 (pixelfx sword-combo poses) tip path round the chest (-141.5 -> 27.7 deg, r 40.7); 16 aim rows, -90..+90 deg aims (tools/hero_art/export_hero.mjs arc_fit); timed to the drawings (spawned tick 1, blade at a0 on ticks 0-1, at a1 on tick 4: delay 0.0 s, sweep 0.05 s); Day 02 skill pass (render, look, fix): the pixelfx sword-slash look kept on our chest pivot: 13 px crescent, white-gold edge, gold sparks, whip timing (lag -1) so the crescent holds ~5 frames"
+ },
+ "ferrum_arc_s2": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 46.1,
+   "spark": 0.35,
+   "a0": 39.5,
+   "a1": -44.7,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0333,
+   "sweep": 0.0667,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 29,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 02: fitted to Morcant's slash_2 (pixelfx sword-combo poses) tip path round the chest (39.5 -> -44.7 deg, r 46.1); 16 aim rows, -90..+90 deg aims (tools/hero_art/export_hero.mjs arc_fit); timed to the drawings (spawned tick 1, blade at a0 on ticks 0-3, at a1 on tick 7: delay 0.0333 s, sweep 0.0667 s); Day 02 skill pass (render, look, fix): the pixelfx sword-slash look kept on our chest pivot: 13 px crescent, white-gold edge, gold sparks, whip timing (lag -1) so the crescent holds ~5 frames"
+ },
+ "ferrum_arc_s3": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 41.6,
+   "spark": 0.35,
+   "a0": -115.3,
+   "a1": 33.5,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 31,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 02: fitted to Morcant's slash_3 (pixelfx sword-combo poses) tip path round the chest (-115.3 -> 33.5 deg, r 41.6); 16 aim rows, -90..+90 deg aims (tools/hero_art/export_hero.mjs arc_fit); timed to the drawings (spawned tick 1, blade at a0 on ticks 0-1, at a1 on tick 4: delay 0.0 s, sweep 0.05 s); Day 02 skill pass (render, look, fix): the pixelfx sword-slash look kept on our chest pivot: 13 px crescent, white-gold edge, gold sparks, whip timing (lag -1) so the crescent holds ~5 frames"
+ },
+ "ferrum_arc_air": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 36.9,
+   "spark": 0.35,
+   "a0": -144.9,
+   "a1": 40.0,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 9,
+   "delay": 0.025,
+   "sweep": 0.05,
+   "lag": 0.0167,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 01: fitted to the air_slash blade path (move_proof --fit-arcs: a0 -145 from the strike ticks); a1 set by hand to 40 deg, the end of the swing the drawings show in the recovery, so the 3 active frames hit (and the smear crosses) the whole drawn arc"
+ },
+ "ferrum_arc_up": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 37.0,
+   "spark": 0.35,
+   "a0": 127.2,
+   "a1": -33.6,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.02,
+   "sweep": 0.0667,
+   "lag": 0.0222,
+   "glow": 12,
+   "ground": 32,
+   "clip": 27
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 01: fitted to the up_slash blade path (move_proof --fit-arcs); the tip runs from r 27 at the floor to r 47 overhead, so the radius is set by hand to 37 with a 13 px crescent to cover both ends"
+ },
+ "ferrum_arc_pogo": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 36.7,
+   "spark": 0.35,
+   "a0": -35.0,
+   "a1": 84.8,
+   "sy": 1.0,
+   "rot": 0,
+   "width": 9,
+   "delay": 0,
+   "sweep": 0.1333,
+   "lag": 0.0444,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 01: fitted to the pogo blade path (-40 -> 72 deg, r 37), spawned 2 ticks before the strike drawing"
+ },
+ "umbra_cut_l": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "radius": 22,
+   "spark": 0.3,
+   "a0": -60,
+   "a1": 25,
+   "sy": 0.75,
+   "rot": 0,
+   "width": 8,
+   "delay": 0,
+   "sweep": 0.07,
+   "lag": 0.03,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 8,
+  "_note": "Day 01 C2: the left-hand stab of the Umbra flurry (high front to low front around the chest), spawned 2 ticks before the strike Night 02 A4: re-rendered at the 16 aim angles (the stabs aim at the mouse)"
+ },
+ "umbra_cut_r": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "radius": 22,
+   "spark": 0.3,
+   "a0": 35,
+   "a1": -40,
+   "sy": 0.75,
+   "rot": 0,
+   "width": 8,
+   "delay": 0,
+   "sweep": 0.07,
+   "lag": 0.03,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999,
+   "seed": 9
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 8,
+  "_note": "Day 01 C2: the right-hand stab of the Umbra flurry (a rising cut, low front to high front) Night 02 A4: re-rendered at the 16 aim angles (the stabs aim at the mouse)"
+ },
+ "umbra_cut_up": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "radius": 22,
+   "spark": 0.3,
+   "a0": -15,
+   "a1": -165,
+   "sy": 0.75,
+   "rot": 0,
+   "width": 8,
+   "delay": 0,
+   "sweep": 0.07,
+   "lag": 0.03,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999,
+   "seed": 4
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 8,
+  "_note": "Day 01 C2: the Umbra up attack (both daggers cross over the head, front to back)"
+ },
+ "umbra_cut_down": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "radius": 22,
+   "spark": 0.3,
+   "a0": 20,
+   "a1": 160,
+   "sy": 0.75,
+   "rot": 0,
+   "width": 8,
+   "delay": 0,
+   "sweep": 0.07,
+   "lag": 0.03,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999,
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 8,
+  "_note": "Day 01 C2: the Umbra dive stab (both daggers under the feet, front to back)"
+ },
+ "umbra_dash_strike": {
+  "effect": "melee/thrust",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "reach": 40
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Day 01 C2: the Umbra dash-through strike (the Ferrum thrust recipe, Umbra ramp), spawned at the feet socket"
+ },
+ "brooch_glint": {
+  "effect": "calamity/parry-flash",
+  "opts": {
+   "height": 0,
+   "spark": 0.15,
+   "seed": 21
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Day 01 C2: A1 Mirror-Tongue Brooch tell, a small brass flash at the collar on each Brooch parry (pivot = the flash centre, spawned at the chest socket)"
+ },
+ "brooch_ricochet": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "height": 0,
+   "spark": 0.3,
+   "seed": 22
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Day 01 C2: A1 Brooch, where the parried shot turns back toward its shooter (aimed along the new flight)"
+ },
+ "vial_pour": {
+  "effect": "calamity/parry-flash",
+  "opts": {
+   "height": 4,
+   "spark": 0.6,
+   "seed": 23
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 40,
+  "_note": "Day 01 C2: A2 Open Vial, the Ichor burst on the ground when the vial is poured (holy/sunburst is a 4 s loop, not a burst; the calamity parry flash in Ichor gold is)"
+ },
+ "arcanum_charge": {
+  "effect": "calamity/charge-motes",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "r": 3,
+   "seed": 8
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Day 02 D: the spell-charge aura at the casting palm (Arcanum bolts, fx event on the thrust drawing; MoveRunner stops the loop when the cast ends)"
+ },
+ "arcanum_laser": {
+  "effect": "calamity/arcane-laser",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "length": 20,
+   "reach": 0.4,
+   "width": 4.6,
+   "headr": 5,
+   "core": 0.3
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: pixelfx projectiles/laser-bolt (white-hot core, tapering bands, pulses, a shimmering tail) in the Arcanum ramp, at the 16 aim angles"
+ },
+ "arcanum_ray": {
+  "effect": "calamity/arcane-ray",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "length": 40,
+   "width": 5.2
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: a seamless 40 px SOLID segment of pixelfx arcane/arcane-beam's body (white core, pale band, two violet bands, no dither) at the 16 aim angles; the game lays segments end to end along the aim"
+ },
+ "sagitta_plasma": {
+  "effect": "calamity/plasma-bolt",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "size": 4,
+   "streak": 14,
+   "reach": 0.3,
+   "speed": 60
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: pixelfx projectiles/plasma-shot in the Sagitta ramp, at the 16 aim angles (the bow's charged shot, pierces)"
+ },
+ "umbra_cut_3": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ],
+   "radius": 27,
+   "spark": 0.45,
+   "a0": -75,
+   "a1": 40,
+   "sy": 0.9,
+   "rot": 0,
+   "width": 11,
+   "delay": 0,
+   "sweep": 0.07,
+   "lag": 0.03,
+   "glow": 12,
+   "ground": 32,
+   "clip": 999,
+   "seed": 9
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 8,
+  "_note": "Night 02 A4: the cross cut that ends the 3-hit dagger string (a wider, longer crescent than the stabs), 16 aim angles"
+ },
+ "umbra_blink_out": {
+  "effect": "calamity/hero_blink",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "dir": "out"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: the light of the dagger blink strike (a fork of lane B's world_blink, in the manner of pixelfx arcane/blink-out and blink-in without the stand-in character), Umbra ramp"
+ },
+ "umbra_blink_in": {
+  "effect": "calamity/hero_blink",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "dir": "in"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: the light of the dagger blink strike (a fork of lane B's world_blink, in the manner of pixelfx arcane/blink-out and blink-in without the stand-in character), Umbra ramp"
+ },
+ "arcanum_ward": {
+  "effect": "calamity/palm-rune",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white",
+  "ramp": "arcanum",
+  "kind": "spark",
+  "max": 32,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: the magic parry ward with a gold edge (gold = parry): the outer ring, ticks and diamond in Ichor gold, the inner ring and the heart still Arcanum violet"
+ },
+ "arcanum_ray_source": {
+  "effect": "calamity/arcane-ray-flare",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "end": 0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: the palm flare of the Arcanum beam (pixelfx arcane-beam's source / end flare), solid pixels"
+ },
+ "arcanum_ray_end": {
+  "effect": "calamity/arcane-ray-flare",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "end": 1
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Night 02 A4: the impact at the far end of the Arcanum beam (pixelfx arcane-beam's source / end flare), solid pixels"
+ }
+}

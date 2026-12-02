@@ -1,0 +1,29 @@
+{
+ "hit_spark_warm": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "ferrum",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_spark_warm/hit_spark_warm.png",
+  "json": "res://assets/approved/fx/hit_spark_warm/hit_spark_warm.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_spark_warm/hit_spark_warm.tres"
+ }
+}

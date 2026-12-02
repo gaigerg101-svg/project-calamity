@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"arcanum_void_orb_pl"
+next_id = &""
+alt_of = &"arcanum_beam_charge"
+source = "Run 07 lane B (B2, tools/r7b_special_attacks.py): Void Orb: both hands push a slow dark orb out (it appears on tick 9); four pulls, each drags what is in it back toward him. 42 ticks"
+type = &"arcanum"
+input_kind = &"up_attack"
+situation = &"any"
+startup_f = 8
+active_f = 22
+recovery_f = 12
+dash_cancel_from_f = 30
+damage = 2
+hitstop_tier = 1
+impact_tier = &"special"
+knockback_px_s = Vector2(-210, -40)
+hit_rects = Array[Rect2]([Rect2(14, -80, 92, 100), Rect2(14, -80, 92, 100), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(14, -80, 92, 100), Rect2(14, -80, 92, 100), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(14, -80, 92, 100), Rect2(14, -80, 92, 100), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0), Rect2(14, -80, 92, 100), Rect2(14, -80, 92, 100), Rect2(0, 0, 0, 0), Rect2(0, 0, 0, 0)])
+push_px = 0
+radial = false
+move_mode = &"free"
+sprite_anim = &"magic_void"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"cast"
+grip_mode = &"none"
+fx_id = &"alt_void_orb"
+fx_socket = &"chest"
+fx_spawn_f = 6
+fx_event_ids = PackedStringArray("arcanum_palm_rune")
+fx_event_sockets = PackedStringArray("ward")
+fx_event_frames = PackedInt32Array(0)
+fx_event_angles = PackedFloat32Array(0.0)
+impact_fx_id = &"hit_impact_arcanum"
+mana_cost = 0
+fizzle_id = &"arcanum_fizzle"
+sfx = &"sfx_swing_heavy_01"
+sfx_f = 8
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"arcanum_sigil_burst"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 6,
+"sound": &"alt_void_cast"
+}])
+"db": 0.0,
+"frame": 7,
+"sound": &"whoosh_arcanum_burst"
+}, {
+"db": 0.0,
+"frame": 8,
+"sound": &"hit_arcanum_burst"
+}])
+cancel_from_f = -1
+fx_offset = Vector2(56, 62)
+fx_offset_note = "the sheet's pivot sits on the chest; the offset puts it where the move was drawn"
+body_clip = &"magic_void"
+body_holds = PackedInt32Array(3, 3, 6, 6, 8, 6, 5, 5)
+layer = &"full"
+plant = false
+cancel_all = false

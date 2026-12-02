@@ -1,0 +1,179 @@
+{
+ "_about": "Run 44 lane E: every enemy of place44 (docs/goal44/LADDERS.md slots, D's cards docs/goal44/WL_ROOMS.md). tools/r44d/wl_build44.py reads this file and places each row (it skips its own spawn calls when the file exists); a row's props dict is set on the enemy (wasteland_items.gd). x/y = place44 world px from D's build (r44d 9167fbb8c, 03:10), y = the floor under it. Every wake >= 360 (Mule 420/460); w3_spit wakes at 800 so its show lob can fire when he stands on the left lip (x >= 12000): the lead's note, the heat lob's first look is safe (it lands in the empty pit at 12300).",
+ "spawns": [
+  {
+   "id": "w1_a",
+   "kind": "trooper",
+   "room": "w1_a",
+   "slot": 1,
+   "x": 1040,
+   "y": 268,
+   "wake": 360,
+   "props": {
+    "first_tell_f": 48
+   }
+  },
+  {
+   "id": "w1_b",
+   "kind": "trooper",
+   "room": "w1_c",
+   "slot": 2,
+   "x": 3320,
+   "y": 312,
+   "wake": 360
+  },
+  {
+   "id": "w2_a",
+   "kind": "trooper",
+   "room": "w2_a",
+   "slot": 4,
+   "x": 3870,
+   "y": 320,
+   "wake": 360
+  },
+  {
+   "id": "w2_g",
+   "kind": "grenadier",
+   "room": "w2_g",
+   "slot": 1,
+   "x": 4627,
+   "y": 290,
+   "wake": 360,
+   "props": {
+    "wake_cd_f": 60
+   }
+  },
+  {
+   "id": "w2_lip",
+   "kind": "trooper",
+   "room": "w2_b",
+   "slot": 2,
+   "x": 6127,
+   "y": 290,
+   "wake": 360
+  },
+  {
+   "id": "w2_c",
+   "kind": "trooper",
+   "room": "w2_c",
+   "slot": 3,
+   "x": 6441,
+   "y": 320,
+   "wake": 360
+  },
+  {
+   "id": "w2_n",
+   "kind": "grenadier",
+   "room": "w2_c",
+   "slot": 3,
+   "x": 6921,
+   "y": 230,
+   "wake": 360
+  },
+  {
+   "id": "w2_kite",
+   "kind": "kite",
+   "room": "w2_d",
+   "slot": 1,
+   "x": 7660,
+   "y": 320,
+   "wake": 360,
+   "props": {
+    "leash_override_px": 60
+   }
+  },
+  {
+   "id": "w3_kite",
+   "kind": "kite",
+   "room": "w3_a",
+   "slot": 2,
+   "x": 8173,
+   "y": 430,
+   "wake": 360
+  },
+  {
+   "id": "w3_a",
+   "kind": "trooper",
+   "room": "w3_a",
+   "slot": 2,
+   "x": 8421,
+   "y": 320,
+   "wake": 360
+  },
+  {
+   "id": "w3_spit",
+   "kind": "grenadier",
+   "room": "w3_s",
+   "slot": 4,
+   "x": 12435,
+   "y": 220,
+   "wake": 800,
+   "props": {
+    "lob_any_foot": true,
+    "show_lob_x": 12321,
+    "show_lob_y": 440,
+    "show_lob_at": 12150
+   }
+  },
+  {
+   "id": "w4_m",
+   "kind": "mule",
+   "room": "w4_b",
+   "slot": 1,
+   "x": 16300,
+   "y": 440,
+   "wake": 380,
+   "props": {
+    "leash_px": 1
+   }
+  },
+  {
+   "id": "w4_kite",
+   "kind": "kite",
+   "room": "w4_x",
+   "slot": 6,
+   "x": 17040,
+   "y": 330,
+   "wake": 360,
+   "props": {
+    "leash_override_px": 50
+   }
+  },
+  {
+   "id": "w4_m2",
+   "kind": "mule",
+   "room": "w4_x",
+   "slot": 6,
+   "x": 17121,
+   "y": 440,
+   "wake": 460
+  },
+  {
+   "id": "w4_t",
+   "kind": "trooper",
+   "room": "w4_x",
+   "slot": 6,
+   "x": 17201,
+   "y": 440,
+   "wake": 400
+  },
+  {
+   "id": "w4_t2",
+   "kind": "trooper",
+   "room": "w4_x",
+   "slot": 6,
+   "x": 16981,
+   "y": 330,
+   "wake": 360
+  },
+  {
+   "id": "w5_kite",
+   "kind": "kite",
+   "room": "w5",
+   "slot": 5,
+   "x": 19200,
+   "y": 254,
+   "wake": 360
+  }
+ ]
+}

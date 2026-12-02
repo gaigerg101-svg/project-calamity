@@ -1,0 +1,53 @@
+{
+ "clip": "wall_jump",
+ "canvas": [
+  80,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "r12/keys/warm/wall_slide_costume.png",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "coil",
+   "src": "takes/r12_walljump_a/warm/f02.png",
+   "hold": 1,
+   "dx": 15
+  },
+  {
+   "name": "push",
+   "src": "takes/r12_walljump_a/warm/f03.png",
+   "hold": 2,
+   "dx": 15
+  },
+  {
+   "name": "launch",
+   "src": "takes/r12_walljump_a/warm/f04.png",
+   "hold": 2,
+   "dx": 23
+  },
+  {
+   "name": "stretch",
+   "src": "takes/r12_walljump_a/warm/f05.png",
+   "hold": 2,
+   "dx": 21
+  },
+  {
+   "name": "fly_a",
+   "src": "takes/r12_walljump_a/warm/f06.png",
+   "hold": 2,
+   "dx": 18
+  },
+  {
+   "name": "fly_b",
+   "src": "takes/r12_walljump_a/warm/f07.png",
+   "hold": 3,
+   "dx": 15
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

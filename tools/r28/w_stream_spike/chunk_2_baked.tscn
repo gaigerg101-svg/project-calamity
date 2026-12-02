@@ -1,0 +1,281 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tools/r28/w_stream_chunk.gd" id="1_343nk"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/cistern/mid_r24.png" id="2_byri2"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/cistern/play.png" id="3_5cknv"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/cistern/play_r24.png" id="4_bd65j"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/cistern/play_r26.png" id="5_ra4tu"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/gallery/far.png" id="6_56gue"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/gallery/far_r24.png" id="7_gekmn"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/gallery/far_r26.png" id="8_tbl4g"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/loft/bell_light_lip_bell_2.png" id="9_u24dv"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/loft/bell_light_lip_bell_3.png" id="10_i83vj"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/yard/brazier_a.png" id="11_7e5m1"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/yard/brazier_b.png" id="12_r4s01"]
+[ext_resource type="Texture2D" path="res://art/arenas/trials/yard/brazier_c.png" id="13_h5k03"]
+[ext_resource type="Texture2D" path="res://art/arenas/bottom/storm/05_academy.png" id="14_wyn6i"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/balcony_t2.png" id="15_fprdc"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/banner.png" id="16_b7adg"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/candelabrum.png" id="17_fi6hv"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/chandelier.png" id="18_qgyfi"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/chandelier_down.png" id="19_qok7d"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/lectern.png" id="20_7jspe"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/pew.png" id="21_0allm"]
+[ext_resource type="Texture2D" path="res://art/arenas/chamber/pieces/pew_broken.png" id="22_qjksh"]
+[ext_resource type="Texture2D" path="res://art/arenas/entrance/doors/40_door_l.png" id="23_6waw5"]
+[ext_resource type="Texture2D" path="res://art/arenas/entrance/doors/41_door_r.png" id="24_xx1oe"]
+[ext_resource type="Texture2D" path="res://art/arenas/landing/pit.png" id="25_p3qf3"]
+[ext_resource type="Texture2D" path="res://art/arenas/ledge/pieces/balustrade.png" id="26_iurjn"]
+[ext_resource type="Texture2D" path="res://art/arenas/ledge/pieces/deck.png" id="27_7pjho"]
+[ext_resource type="Texture2D" path="res://art/arenas/ledge/pieces/plinth.png" id="28_bekny"]
+[ext_resource type="Texture2D" path="res://tools/r28/w_stream_spike/chunk_2_light_0.res" id="29_2uqo8"]
+[ext_resource type="Texture2D" path="res://tools/r28/w_stream_spike/chunk_2_light_1.res" id="30_i4npm"]
+[ext_resource type="Texture2D" path="res://tools/r28/w_stream_spike/chunk_2_light_2.res" id="31_ilyy0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x87v1"]
+size = Vector2(640, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ftacg"]
+size = Vector2(96, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fv37i"]
+size = Vector2(96, 8)
+
+[node name="Chunk2" type="Node2D" unique_id=20824179]
+position = Vector2(1280, 0)
+script = ExtResource("1_343nk")
+screen_index = 2
+light_sizes = PackedInt32Array()
+
+[node name="@Sprite2D@70" type="Sprite2D" parent="." unique_id=1963140185]
+z_index = -10
+texture_filter = 1
+position = Vector2(-180, 0)
+texture = ExtResource("2_byri2")
+centered = false
+metadata/pf = 0.1
+
+[node name="@Sprite2D@71" type="Sprite2D" parent="." unique_id=593467923]
+z_index = -9
+texture_filter = 1
+position = Vector2(-360, 0)
+texture = ExtResource("3_5cknv")
+centered = false
+metadata/pf = 0.25
+
+[node name="@Sprite2D@72" type="Sprite2D" parent="." unique_id=142999577]
+z_index = -8
+texture_filter = 1
+position = Vector2(-360, 0)
+texture = ExtResource("4_bd65j")
+centered = false
+metadata/pf = 0.45
+
+[node name="@Sprite2D@73" type="Sprite2D" parent="." unique_id=368072755]
+z_index = -7
+texture_filter = 1
+position = Vector2(-360, 0)
+texture = ExtResource("5_ra4tu")
+centered = false
+metadata/pf = 0.65
+
+[node name="@Sprite2D@74" type="Sprite2D" parent="." unique_id=805757873]
+z_index = -6
+texture_filter = 1
+position = Vector2(-120, 0)
+texture = ExtResource("6_56gue")
+centered = false
+metadata/pf = 0.85
+
+[node name="@Sprite2D@75" type="Sprite2D" parent="." unique_id=1591291094]
+z_index = -5
+texture_filter = 1
+position = Vector2(-120, 0)
+texture = ExtResource("7_gekmn")
+centered = false
+metadata/pf = 1.0
+
+[node name="@Sprite2D@76" type="Sprite2D" parent="." unique_id=1106203414]
+modulate = Color(0.08, 0.07, 0.09, 1)
+texture_filter = 1
+position = Vector2(-120, 0)
+texture = ExtResource("8_tbl4g")
+centered = false
+metadata/pf = 1.2
+
+[node name="@Sprite2D@77" type="Sprite2D" parent="." unique_id=420185166]
+z_index = 1
+texture_filter = 1
+position = Vector2(0, 194)
+texture = ExtResource("9_u24dv")
+centered = false
+
+[node name="@Sprite2D@78" type="Sprite2D" parent="." unique_id=2033672367]
+z_index = 1
+texture_filter = 1
+position = Vector2(31, 195)
+texture = ExtResource("10_i83vj")
+centered = false
+
+[node name="@Sprite2D@79" type="Sprite2D" parent="." unique_id=1506942136]
+z_index = 1
+texture_filter = 1
+position = Vector2(62, 233)
+texture = ExtResource("11_7e5m1")
+centered = false
+
+[node name="@Sprite2D@80" type="Sprite2D" parent="." unique_id=1701003210]
+z_index = 1
+texture_filter = 1
+position = Vector2(93, 233)
+texture = ExtResource("12_r4s01")
+centered = false
+
+[node name="@Sprite2D@81" type="Sprite2D" parent="." unique_id=908513456]
+z_index = 1
+texture_filter = 1
+position = Vector2(124, 234)
+texture = ExtResource("13_h5k03")
+centered = false
+
+[node name="@Sprite2D@82" type="Sprite2D" parent="." unique_id=1385329280]
+z_index = 1
+texture_filter = 1
+position = Vector2(155, 178)
+texture = ExtResource("14_wyn6i")
+centered = false
+
+[node name="@Sprite2D@83" type="Sprite2D" parent="." unique_id=1804185183]
+z_index = 1
+texture_filter = 1
+position = Vector2(186, 250)
+texture = ExtResource("15_fprdc")
+centered = false
+
+[node name="@Sprite2D@84" type="Sprite2D" parent="." unique_id=2013483478]
+z_index = 1
+texture_filter = 1
+position = Vector2(217, 256)
+texture = ExtResource("16_b7adg")
+centered = false
+
+[node name="@Sprite2D@85" type="Sprite2D" parent="." unique_id=506610826]
+z_index = 1
+texture_filter = 1
+position = Vector2(248, 256)
+texture = ExtResource("17_fi6hv")
+centered = false
+
+[node name="@Sprite2D@86" type="Sprite2D" parent="." unique_id=1288054711]
+z_index = 1
+texture_filter = 1
+position = Vector2(279, 228)
+texture = ExtResource("18_qgyfi")
+centered = false
+
+[node name="@Sprite2D@87" type="Sprite2D" parent="." unique_id=809712138]
+z_index = 1
+texture_filter = 1
+position = Vector2(310, 266)
+texture = ExtResource("19_qok7d")
+centered = false
+
+[node name="@Sprite2D@88" type="Sprite2D" parent="." unique_id=1569793009]
+z_index = 1
+texture_filter = 1
+position = Vector2(341, 266)
+texture = ExtResource("20_7jspe")
+centered = false
+
+[node name="@Sprite2D@89" type="Sprite2D" parent="." unique_id=1329072195]
+z_index = 1
+texture_filter = 1
+position = Vector2(372, 278)
+texture = ExtResource("21_0allm")
+centered = false
+
+[node name="@Sprite2D@90" type="Sprite2D" parent="." unique_id=119889498]
+z_index = 1
+texture_filter = 1
+position = Vector2(403, 278)
+texture = ExtResource("22_qjksh")
+centered = false
+
+[node name="@Sprite2D@91" type="Sprite2D" parent="." unique_id=772877183]
+z_index = 1
+texture_filter = 1
+position = Vector2(434, 170)
+texture = ExtResource("23_6waw5")
+centered = false
+
+[node name="@Sprite2D@92" type="Sprite2D" parent="." unique_id=230460525]
+z_index = 1
+texture_filter = 1
+position = Vector2(465, 171)
+texture = ExtResource("24_xx1oe")
+centered = false
+
+[node name="@Sprite2D@93" type="Sprite2D" parent="." unique_id=1743801637]
+z_index = 1
+texture_filter = 1
+position = Vector2(496, 260)
+texture = ExtResource("25_p3qf3")
+centered = false
+
+[node name="@Sprite2D@94" type="Sprite2D" parent="." unique_id=757228261]
+z_index = 1
+texture_filter = 1
+position = Vector2(527, 278)
+texture = ExtResource("26_iurjn")
+centered = false
+
+[node name="@Sprite2D@95" type="Sprite2D" parent="." unique_id=2144795233]
+z_index = 1
+texture_filter = 1
+position = Vector2(558, 168)
+texture = ExtResource("27_7pjho")
+centered = false
+
+[node name="@Sprite2D@96" type="Sprite2D" parent="." unique_id=404571111]
+z_index = 1
+texture_filter = 1
+position = Vector2(589, 218)
+texture = ExtResource("28_bekny")
+centered = false
+
+[node name="@StaticBody2D@97" type="StaticBody2D" parent="." unique_id=114556208]
+
+[node name="@CollisionShape2D@98" type="CollisionShape2D" parent="@StaticBody2D@97" unique_id=1840411742]
+position = Vector2(320, 320)
+shape = SubResource("RectangleShape2D_x87v1")
+
+[node name="@CollisionShape2D@99" type="CollisionShape2D" parent="@StaticBody2D@97" unique_id=1757271343]
+position = Vector2(180, 230)
+shape = SubResource("RectangleShape2D_ftacg")
+one_way_collision = true
+
+[node name="@CollisionShape2D@100" type="CollisionShape2D" parent="@StaticBody2D@97" unique_id=1720422534]
+position = Vector2(440, 230)
+shape = SubResource("RectangleShape2D_fv37i")
+one_way_collision = true
+
+[node name="@PointLight2D@101" type="PointLight2D" parent="." unique_id=268816070]
+texture_filter = 1
+position = Vector2(90, 250)
+color = Color(0.78431374, 0.5411765, 0.23529412, 1)
+energy = 0.8
+texture = ExtResource("29_2uqo8")
+
+[node name="@PointLight2D@102" type="PointLight2D" parent="." unique_id=203366198]
+texture_filter = 1
+position = Vector2(260, 250)
+color = Color(0.56078434, 0.6901961, 0.78431374, 1)
+energy = 0.8
+texture = ExtResource("30_i4npm")
+
+[node name="@PointLight2D@103" type="PointLight2D" parent="." unique_id=1609094442]
+texture_filter = 1
+position = Vector2(430, 250)
+color = Color(0.78431374, 0.5411765, 0.23529412, 1)
+energy = 0.8
+texture = ExtResource("31_ilyy0")

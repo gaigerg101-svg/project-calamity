@@ -1,0 +1,15 @@
+{
+  "_about": "Run 11 lane D. Chapter 1 gates (docs/design/PROGRESSION.md section 2). Read by game/progression/progression.gd (Progression). FREE MODE (Esc > CHEATS, default ON) opens everything; so do test mode and the SHOWCASE start. With FREE MODE OFF the player starts with `start` and each step's key opens when the game grants it (Progression.grant(key); F2 TEST > PROGRESSION has one switch per key). Weapons switch freely once owned.",
+  "start": ["ferrum", "jump", "dash", "parry"],
+  "steps": [
+    {"key": "grapple", "name": "LEVIATHAN LINE (GRAPPLE)", "minute": "5-12", "how": "a hook shrine; the Pilgrim needs it"},
+    {"key": "arcanum", "name": "ARCANUM (MAGIC)", "minute": "10-15", "how": "the grimoire wakes after the first Duelist mini-fight"},
+    {"key": "double_jump", "name": "DOUBLE JUMP", "minute": "15-25", "how": "a shrine"},
+    {"key": "sagitta", "name": "SAGITTA (BOW)", "minute": "20-28", "how": "taken from the fallen Lens Warden captain"},
+    {"key": "wings", "name": "SERAPH WINGS", "minute": "28-40", "how": "bought in the Grimoire (30 Ichor)"},
+    {"key": "dash_warp", "name": "WARP DASH", "minute": "28-40", "how": "a MOVE page bought in the Grimoire"},
+    {"key": "float", "name": "FLOAT", "minute": "20-30", "how": "a shrine: a slow, controlled descent while holding Jump"}
+  ],
+  "aliases": {"magic": "arcanum", "bow": "sagitta", "sword": "ferrum", "warp": "dash_warp"},
+  "showcase": {"ichor": 200, "weapons": ["ferrum", "arcanum", "sagitta"]}
+}

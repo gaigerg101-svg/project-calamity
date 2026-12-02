@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/umbra_blink_out/umbra_blink_out.png" id="1_oq5f2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_266sw"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(0, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dv1uk"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(50, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bqo42"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(100, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rucvb"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(150, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lq7nq"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(200, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rtgwl"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(250, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g5ap"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(300, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_caw1j"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(350, 0, 50, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5cdy"]
+atlas = ExtResource("1_oq5f2")
+region = Rect2(400, 0, 50, 58)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_266sw")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_dv1uk")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_bqo42")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_rucvb")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_lq7nq")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_rtgwl")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_2g5ap")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_caw1j")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_e5cdy")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

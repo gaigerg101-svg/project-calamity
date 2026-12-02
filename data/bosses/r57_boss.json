@@ -1,0 +1,576 @@
+{
+ "_about": "Run 57 lane W: THE IRON PROCESSION (working name), the Wasteland's new boss (docs/goal57/BOSS_DESIGN.md v2: the contract). Every number the fight uses; ticks at 60 Hz; px in the world. Tells >= 30 first met (F1), marks from tick 8 (F2), gold only on the ram's end and the turret's bolt (F9). Damage 1 for every move (section 7). Boxes: D's drawn boxes at stand (facing right, origin = the floor under the hull's centre).",
+ "id": "r57_boss",
+ "name": "THE IRON PROCESSION",
+ "max_hp": 850,
+ "plea_hp": 1,
+ "phase_lines": [
+  0.6,
+  0.25
+ ],
+ "parts": {
+  "turret": {
+   "hp": 72,
+   "rect": [
+    26,
+    -139,
+    36,
+    22
+   ]
+  },
+  "pod": {
+   "hp": 72,
+   "rect": [
+    -70,
+    -134,
+    32,
+    28
+   ]
+  }
+ },
+ "hull_rect": [
+  -74,
+  -118,
+  148,
+  50
+ ],
+ "legs_rect": [
+  -62,
+  -68,
+  124,
+  68
+ ],
+ "plate_rect": [
+  76,
+  -112,
+  20,
+  52
+ ],
+ "walk_px_tick": [
+  1.2,
+  1.6,
+  3.0
+ ],
+ "range_px": [
+  120,
+  220
+ ],
+ "gap_f": [
+  54,
+  44,
+  37
+ ],
+ "first_gap_f": 60,
+ "after_hit_gap_f": 45,
+ "kneel_mult": 2,
+ "shed_f": 60,
+ "break_flash_f": 6,
+ "spare_hold_f": 60,
+ "spare_range_px": 110,
+ "kill_f": 100,
+ "spare_f": 120,
+ "seed": 57,
+ "moves": {
+  "sweep": {
+   "phases": [
+    1
+   ],
+   "owner": "turret",
+   "pose": "aim",
+   "tell_f": 80,
+   "mark_from": 8,
+   "lock_f": 20,
+   "active_f": 48,
+   "recover_f": 36,
+   "arc_deg": 50,
+   "damage": 1,
+   "weight": 3,
+   "sound": "enemy_pilgrim_tell",
+   "dip_deg": 25
+  },
+  "bolt": {
+   "phases": [
+    1,
+    2
+   ],
+   "owner": "turret",
+   "pose": "aim",
+   "tell_f": 40,
+   "mark_from": 8,
+   "gold_from": 22,
+   "active_f": 1,
+   "recover_f": 30,
+   "speed_px_tick": 4.4,
+   "life_f": 300,
+   "parry_damage": 8,
+   "kneel_f": 60,
+   "damage": 1,
+   "weight": 3,
+   "lock_f": 24,
+   "sound": "enemy_duelist_tell",
+   "max_px": 420,
+   "min_range_px": 120,
+   "hop_speed": 6.0,
+   "want_px": 200,
+   "hop_max_f": 40
+  },
+  "mortar": {
+   "phases": [
+    1,
+    2
+   ],
+   "owner": "pod",
+   "pose": "brace",
+   "tell_f": 46,
+   "mark_from": 8,
+   "fill_f": 30,
+   "lands_f": [
+    46,
+    52,
+    58
+   ],
+   "ring_w": 32,
+   "ring_gap_px": 72,
+   "recover_f": 30,
+   "damage": 1,
+   "weight": 2,
+   "lock_f": 8,
+   "sound": "enemy_miner_tell"
+  },
+  "ram": {
+   "phases": [
+    1,
+    2,
+    3
+   ],
+   "owner": "hull",
+   "pose": "ram",
+   "tell_f": 40,
+   "mark_from": 8,
+   "back_px": 130,
+   "back_max_f": 60,
+   "speed_px_tick": 7.5,
+   "stop_past_px": 24,
+   "seal_pocket_px": 72,
+   "gold_last_f": 14,
+   "gold_after_f": 6,
+   "recover_f": 40,
+   "kneel_f": 90,
+   "damage": 1,
+   "weight": 2,
+   "back_speed": 2.2,
+   "want_px": 270,
+   "front_min_px": 130,
+   "sound": "enemy_hound_tell",
+   "blade_f": 8,
+   "hop_speed": 6.0,
+   "hop_max_px": 260,
+   "hop_max_f": 60,
+   "min_run_px": 200,
+   "r58b": "Run 58 B: the ram also in P3 (charge_stomp's string dropped: its stomp at the stop landed 0 of 9; the ram's gold end stays P3's parry beat)"
+  },
+  "stomp": {
+   "phases": [
+    1,
+    2,
+    3
+   ],
+   "owner": "hull",
+   "pose": "stomp",
+   "tell_f": 46,
+   "mark_from": 8,
+   "wave_h": 14,
+   "wave_px": 160,
+   "wave_speed": 4.0,
+   "feet_x": [
+    -54,
+    37
+   ],
+   "recover_f": 30,
+   "damage": 1,
+   "weight": 2,
+   "lock_f": 8,
+   "sound": "enemy_ox_tell"
+  },
+  "belly_drop": {
+   "phases": [
+    1,
+    2,
+    3
+   ],
+   "owner": "hull",
+   "pose": "squat",
+   "tell_f": 52,
+   "mark_from": 8,
+   "active_f": 8,
+   "low_rect": [
+    -74,
+    -54,
+    148,
+    50
+   ],
+   "recover_f": 40,
+   "slide_px_tick": 4,
+   "perch_f": 120,
+   "sound": "enemy_ox_tell",
+   "damage": 1,
+   "weight": 2
+  },
+  "vent_burst": {
+   "phases": [],
+   "owner": "hull",
+   "pose": "brace",
+   "tell_f": 46,
+   "mark_from": 8,
+   "active_f": 30,
+   "column": [
+    -30,
+    -280,
+    44,
+    162
+   ],
+   "jet_px": 120,
+   "recover_f": 30,
+   "damage": 1,
+   "weight": 2,
+   "sound": "enemy_pilgrim_tell",
+   "r58b": "Run 58 B: CUT (0 of 67-90 against the person bot: it only reached a hero above the roof, and the roof throws him off; the planks are answered by mortar, bolt and vent_fan). Code kept for its probes; no phase picks it"
+  },
+  "leg_sweep": {
+   "phases": [
+    2
+   ],
+   "owner": "hull",
+   "pose": "sweep",
+   "tell_f": 46,
+   "mark_from": 8,
+   "active_f": 16,
+   "recover_f": 34,
+   "damage": 1,
+   "weight": 2,
+   "lock_f": 8,
+   "wave_h": 14,
+   "wave_px": 150,
+   "wave_speed": 4.0,
+   "sound": "enemy_ox_tell",
+   "dir": "under",
+   "r58b": "Run 58 B: REBUILT as the UNDER SWEEP: its own drawing (rig pose sweep: the rear foot cocks back, then scrapes forward), a low wave from the rear foot forward under the belly at 4 px/tick, the lane ahead of it marked (shape sweep); the belly's second answer (jump it or walk out); started only while he stands in its lane. Forward it landed 0 of 60"
+  },
+  "leap_slam": {
+   "phases": [
+    3
+   ],
+   "owner": "hull",
+   "pose": "coil",
+   "tell_f": 36,
+   "mark_from": 8,
+   "lock_f": 24,
+   "air_f": 48,
+   "peak_px": 110,
+   "max_dx_tick": 7.5,
+   "mark_w": 120,
+   "wave_px": 80,
+   "wave_h": 14,
+   "wave_speed": 4.0,
+   "recover_f": 40,
+   "damage": 1,
+   "weight": 3,
+   "sound": "enemy_ox_slam"
+  },
+  "charge_stomp": {
+   "phases": [],
+   "owner": "hull",
+   "string": [
+    "ram",
+    "stomp"
+   ],
+   "string_gap_f": 0,
+   "stomp_tell_f": 46,
+   "weight": 2,
+   "sound": "enemy_hound_tell",
+   "r58b": "Run 58 B: CUT, the string dropped (its stomp came when he was already past the line: 0 of 9); P3 plays the plain ram"
+  },
+  "vent_fan": {
+   "phases": [
+    3
+   ],
+   "owner": "hull",
+   "pose": "brace",
+   "tell_f": 58,
+   "mark_from": 8,
+   "count": 5,
+   "mark_w": 28,
+   "gap_px": 48,
+   "lands_step_f": 5,
+   "recover_f": 30,
+   "damage": 1,
+   "weight": 2,
+   "lock_f": 20,
+   "spots_dx": [
+    0,
+    -76,
+    76,
+    -152,
+    152
+   ],
+   "sound": "enemy_pilgrim_tell",
+   "lands_f": [
+    58,
+    63,
+    68,
+    73,
+    78
+   ]
+  }
+ },
+ "tells": {
+  "lamp_cone": {
+   "pose": "aim",
+   "shape": "cone",
+   "kind": "red",
+   "move": "sweep"
+  },
+  "bolt_backing": {
+   "pose": "hop",
+   "shape": "glint",
+   "kind": "red",
+   "move": "bolt"
+  },
+  "red_glint": {
+   "pose": "aim",
+   "shape": "glint",
+   "kind": "red",
+   "move": "bolt"
+  },
+  "gold_glint": {
+   "pose": "aim",
+   "shape": "glint",
+   "kind": "gold",
+   "move": "bolt"
+  },
+  "gold_shot": {
+   "pose": "aim",
+   "shape": "shot",
+   "kind": "gold",
+   "move": "bolt"
+  },
+  "floor_rings": {
+   "pose": "brace",
+   "shape": "rings",
+   "kind": "red",
+   "move": "mortar"
+  },
+  "falling_shells": {
+   "pose": "brace",
+   "shape": "shell",
+   "kind": "red",
+   "move": "mortar"
+  },
+  "ram_stripe": {
+   "pose": "brace",
+   "shape": "stripe",
+   "kind": "red",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "ram_backing": {
+   "pose": "hop",
+   "shape": "backing",
+   "kind": "red",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "ram_run": {
+   "pose": "ram",
+   "shape": "stripe",
+   "kind": "red",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "red_plate": {
+   "pose": "ram",
+   "shape": "plate",
+   "kind": "red",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "gold_plate": {
+   "pose": "ram",
+   "shape": "plate",
+   "kind": "gold",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "gold_skid": {
+   "pose": "ram_skid",
+   "shape": "plate",
+   "kind": "gold",
+   "move": "ram",
+   "also": [
+    "charge_stomp"
+   ]
+  },
+  "raised_foot": {
+   "pose": "stomp",
+   "shape": "foot",
+   "kind": "red",
+   "move": "stomp"
+  },
+  "belly_hiss": {
+   "pose": "squat",
+   "shape": "belly",
+   "kind": "red",
+   "move": "belly_drop"
+  },
+  "vent_column": {
+   "pose": "brace",
+   "shape": "column",
+   "kind": "red",
+   "move": "vent_burst"
+  },
+  "low_kick": {
+   "pose": "sweep",
+   "shape": "sweep",
+   "kind": "red",
+   "move": "leg_sweep"
+  },
+  "coil_mark": {
+   "pose": "coil",
+   "shape": "landing",
+   "kind": "red",
+   "move": "leap_slam"
+  },
+  "air_mark": {
+   "pose": "air",
+   "shape": "landing",
+   "kind": "red",
+   "move": "leap_slam"
+  },
+  "slam_mark": {
+   "pose": "stomp",
+   "shape": "landing",
+   "kind": "red",
+   "move": "leap_slam"
+  },
+  "coil_waves": {
+   "pose": "coil",
+   "shape": "landing_wave",
+   "kind": "red",
+   "move": "leap_slam"
+  },
+  "air_waves": {
+   "pose": "air",
+   "shape": "landing_wave",
+   "kind": "red",
+   "move": "leap_slam"
+  },
+  "fan_spots": {
+   "pose": "brace",
+   "shape": "fan_spot",
+   "kind": "red",
+   "move": "vent_fan"
+  },
+  "fan_shells": {
+   "pose": "brace",
+   "shape": "fan_shell",
+   "kind": "red",
+   "move": "vent_fan"
+  },
+  "lead_mark": {
+   "pose": "aim",
+   "shape": "lead_mark",
+   "kind": "red",
+   "move": "lead_shot"
+  }
+ },
+ "plate_raised": [
+  74,
+  -110,
+  23,
+  40
+ ],
+ "plate_lowered": [
+  74,
+  -110,
+  23,
+  106
+ ],
+ "turret_pivot": [
+  44,
+  -128
+ ],
+ "turret_limits_deg": [
+  -80,
+  25
+ ],
+ "belly_y": -68,
+ "trench_pad": 96,
+ "react_f": 30,
+ "break_sound": "enemy_ox_slam",
+ "r63": {
+  "_about": "Run 63 H (B3, docs/goal63/MOMENTS_procession.md s. 3 + 3v2): laid over the numbers above only with BOSSES > R63 WAR + HALL BOSS ON (R63BossData.merged). P1: three plates, only a PERFECT parry breaks one (the bar to its line); a plain blow chips x0.35 down to the standing plate line; a gold beat every second P1 move; the turret stands through P1. The lead shot at a camper (beyond far_px for far_f ticks, or a leaky count beyond away_px). The leap: two rings, 160 px each way (2x), 20 px tall, the second ring2_f ticks later. P2 / P3 gaps x0.8, P3 run 3.5.",
+  "gap_f": [
+   46,
+   27,
+   23
+  ],
+  "walk_px_tick": [
+   1.2,
+   1.6,
+   3.5
+  ],
+  "r63_plate_lines": [
+   0.867,
+   0.733,
+   0.6
+  ],
+  "r63_p1_chip": 0.35,
+  "r63_gold_every": 1,
+  "r63_p1_turret_floor": 1,
+  "moves": {
+   "lead_shot": {
+    "phases": [
+     1,
+     2
+    ],
+    "owner": "turret",
+    "pose": "aim",
+    "tell_f": 46,
+    "mark_from": 8,
+    "lock_f": 24,
+    "speed_px_tick": 6.0,
+    "lead_max_px": 240,
+    "max_px": 1400,
+    "max_f": 260,
+    "recover_f": 30,
+    "damage": 1,
+    "weight": 0,
+    "far_px": 360,
+    "far_f": 90,
+    "away_px": 300,
+    "away_f": 180,
+    "sound": "enemy_duelist_tell"
+   },
+   "leap_slam": {
+    "wave_px": 160,
+    "wave_h": 20,
+    "ring2_f": 34
+   }
+  },
+  "_reading1": "03:06 reading 1 (shipping rows: r63_boss_wh, r63_combat, r63_three_weapons; sword person bot; level 7, 7 HP): 14 of 24 (OUT by 2), ttk medians 124.5-167.0 s, min phase 0.27, 0 no-tell deaths, largest mortar 22 % of hits; winners end HP median 3. Knob 1 (gaps, the paper order): [54, 35, 30] -> [46, 30, 26]; no tell changes",
+  "r63_ramp_s": 30.0,
+  "_p1_rule": "05:25 (the lead: the walk stuck at 87 %): no clamp; the P1 chip multiplier rises 0.35 -> 1.0 over r63_ramp_s of P1; a line the chip passes cracks its plate; a perfect parry breaks the next plate at once",
+  "max_hp": 950,
+  "_reading4": "05:46 reading 4 (the P1 ramp, final rule; pace 0.94): 16/24 OUT high (wins 119.6-167.1 s, end HP median 2). Knobs (the paper order: gaps, then HP): P2/P3 gaps 30/26 -> 27/23, HP 850 -> 950"
+ }
+}

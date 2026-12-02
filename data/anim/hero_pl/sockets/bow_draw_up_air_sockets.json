@@ -1,0 +1,119 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "bow_draw_up_air",
+ "cell_size": [
+  96,
+  80
+ ],
+ "strips": {
+  "bow_draw_up_air": {
+   "dir": "",
+   "mask": "masks/bow_draw_up_air.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      41,
+      75
+     ],
+     "foot_r": [
+      49,
+      70
+     ],
+     "head": [
+      48,
+      22
+     ],
+     "back": [
+      44,
+      37
+     ],
+     "hand": [
+      52,
+      36
+     ],
+     "hand_back": [
+      49,
+      33
+     ],
+     "boots_px": 35,
+     "feet_show": true,
+     "ankle_y": 64,
+     "eye": [
+      49,
+      33
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      41,
+      75
+     ],
+     "foot_r": [
+      49,
+      70
+     ],
+     "head": [
+      48,
+      22
+     ],
+     "back": [
+      44,
+      37
+     ],
+     "hand": [
+      52,
+      36
+     ],
+     "hand_back": [
+      49,
+      33
+     ],
+     "boots_px": 35,
+     "feet_show": true,
+     "ankle_y": 64,
+     "eye": [
+      49,
+      33
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      41,
+      75
+     ],
+     "foot_r": [
+      49,
+      70
+     ],
+     "head": [
+      48,
+      22
+     ],
+     "back": [
+      44,
+      37
+     ],
+     "hand": [
+      52,
+      36
+     ],
+     "hand_back": [
+      49,
+      33
+     ],
+     "boots_px": 35,
+     "feet_show": true,
+     "ankle_y": 64,
+     "eye": [
+      49,
+      33
+     ]
+    }
+   ]
+  }
+ },
+ "about_r21_eye": "Run 21 A: tools/r21/a_up_eyes.py (the eye on his face, not on the raised bow fist)"
+}

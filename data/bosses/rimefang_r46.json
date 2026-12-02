@@ -1,0 +1,128 @@
+{
+ "_about": "RIMEFANG, Run 46 lane F (GG 22 Nov: 'a very fast movement precision kind of boss fight ... not spam attacks ... you gotta be very fast with your dodging and your grapples ... maybe you have to grapple onto him'). Read by game/bosses/snow/rimefang_r46.gd (RimefangR46) and its brain in game/bosses/snow/r46/. THE MOVE TABLE is 'moves': ticks at 60 Hz; tell = [first meeting, learned] (first time seen this session / from the third time; the second is the middle); every tell >= 30 first and >= 14 learned; a chain's finisher recovers >= 24 (the punish window); a link's gap never under 12. clip = the id lane A draws (RimefangClips; until then Run 45's strips through r46_look.gd). counter = how a person answers it. The base Rimefang keys (hp, plea_hp, speed, ...) are read by the Run 37/45 code that is kept (plea, kill, spare).",
+ "name": "RIMEFANG",
+ "hp": 260,
+ "plea_hp": 1,
+ "intro_f": 150,
+ "phase2_at": 0.0,
+ "ignite_f": 100,
+ "gap_f": [74, 52],
+ "p2_gap_f": [46, 32],
+ "pant_f": [66, 36],
+ "pant_parried_f": 120,
+ "pant_min_f": 30,
+ "tell_min_f": 30,
+ "crack_flare": true,
+ "link_min_f": 20,
+ "gap_min_f": 30,
+ "parry_damage": 16,
+ "opening_moves": [],
+ "zone_roof_margin": 10,
+ "speed": {"walk": 1.4, "run": 6.5, "bound_f": 22, "stalk_close": 0.7},
+ "colours": {"danger": "crimson", "parry": "gold", "rest": "amber", "anchor": "cyan"},
+ "ribbon_w": 16.0,
+ "smooth_ribbon": true,
+ "solid_body": false,
+ "camp": {"high_dy": 80, "high_f": 9999, "far_dx": 9999, "far_f": 9999, "reach_moves": ["ice_lances"]},
+
+ "floors": {"tell_first": 30, "tell_learned": 14, "recover": 20, "finisher_recover": 24, "link_gap": 12, "red_from": 8},
+ "phases": [
+  {"n": 1, "from": 1.0},
+  {"n": 2, "from": 0.66},
+  {"n": 3, "from": 0.33}
+ ],
+ "chain_len": [[2, 2], [2, 3], [2, 3]],
+ "link_gap_f": [18, 15, 14],
+ "chain_gap_f": [60, 50, 40],
+ "position_max_f": 60,
+ "think_f": 6,
+ "brain_camp": {"kite_f": 90, "melee_dx": 220, "camp_f": 150, "camp_px": 40, "ring_f": 120, "hug_f": 30, "hug_dx": 54, "high_dy": 90},
+ "break": {"calm_f": 300, "leap_f": 30, "roar_f": 70, "arrive_dy": 120},
+ "fx": {"_about": "lane A's pixelfx effects (assets/fx/r46a/<id>.png + .json); the letter is the lead's pick on proofs/fx_pick/r46_a_*.html", "claw": "claw_b", "slam": "slam_a", "roll": "roll_a", "lance": "lance_a"},
+ "ride": {"stagger_hits": 2, "stagger_dmg": 8, "open_f": 90, "ride_f": 120, "ride_mult": 2.0, "thrash_px_f": 2.5, "throw_v": [260, -380], "throw_iframes_f": 30, "fall_hold_f": 90, "ring_radius": 10.0},
+
+ "moves": {
+  "claw_string": {
+   "kind": "claws", "clip": "rake1", "attack": true,
+   "tell": [30, 16], "strike_f": 10, "active_f": 4, "link_f": [18, 14], "recover_f": 26,
+   "swipes": [2, 3, 3], "lunge_px": 24, "box_reach": 92, "box_h": 80, "gold_last": true,
+   "reach": [30, 170], "spot_dx": 104, "height": "ground", "footing": ["floor", "ledge"],
+   "tags": ["melee"], "weight": [3, 3, 2], "cooldown_f": 0,
+   "opener": true, "finisher": true, "links": ["line_pounce", "ground_slam", "wall_launch", "ice_lances"],
+   "counter": ["dash_through", "parry_gold"], "damage": 1, "knock": [220, -110]
+  },
+  "line_pounce": {
+   "kind": "pounce", "clip": "pounce", "attack": true,
+   "tell": [32, 18], "lock_f": 10, "strike_f": 16, "apex": 50, "box_w": 48, "box_h": 44, "lead_f": 12, "recover_f": 28,
+   "reach": [110, 440], "spot_dx": 260, "height": "any", "footing": ["floor", "ledge", "wall"],
+   "tags": ["closer"], "weight": [3, 3, 3], "cooldown_f": 0,
+   "opener": true, "finisher": true, "links": ["claw_string", "ice_lances", "tumble_roll", "chain_dive"],
+   "counter": ["grapple_out", "dash_through"], "damage": 1, "knock": [200, -150]
+  },
+  "wall_launch": {
+   "kind": "wall_launch", "clip": "cling", "attack": true,
+   "tell": [34, 18], "lock_f": 12, "run_px_f": 7.0, "climb_px_f": 6.0, "strike_f": 18, "launch_px_f": 14.0, "box_w": 56, "box_h": 40, "recover_f": 24,
+   "reach": [0, 9999], "spot_dx": 0, "height": "any", "footing": ["floor", "ledge", "wall"],
+   "tags": ["closer", "area"], "weight": [2, 3, 3], "cooldown_f": 120,
+   "opener": true, "finisher": true, "links": ["line_pounce", "claw_string"],
+   "counter": ["dash_through", "jump"], "damage": 1, "knock": [180, -120]
+  },
+  "tumble_roll": {
+   "kind": "roll", "clip": "roll", "attack": true,
+   "tell": [40, 26], "speed": [7.5, 8.5, 9.0], "bounces": [1, 2, 2], "r": 27, "recover_f": 30, "min_span": 300,
+   "reach": [160, 9999], "spot_dx": 0, "height": "ground", "footing": ["floor"],
+   "tags": ["area"], "weight": [2, 2, 0], "cooldown_f": 90,
+   "opener": true, "finisher": true, "links": ["line_pounce"],
+   "counter": ["jump", "grapple_out"], "damage": 1, "knock": [260, -140]
+  },
+  "ice_lances": {
+   "kind": "lances", "clip": "roar", "attack": true,
+   "tell": [36, 20], "count": [2, 3, 3], "stagger_f": 10, "warn_f": 20, "speed": 7.5, "spur_life_f": 120, "hold_f": 20, "recover_f": 24,
+   "reach": [0, 9999], "spot_dx": 0, "height": "any", "footing": ["floor", "ledge", "wall"],
+   "tags": ["ranged", "area"], "weight": [2, 3, 3], "cooldown_f": 150,
+   "opener": true, "finisher": true, "links": ["line_pounce", "wall_launch"],
+   "counter": ["grapple_out", "dash_through"], "damage": 1, "knock": [180, -120], "look": "lance_a"
+  },
+  "ground_slam": {
+   "kind": "slam", "clip": "slam", "attack": true,
+   "tell": [40, 24], "slam_f": 6, "wave_speed": 4.4, "wave_len": 520, "wave_h": 34, "wave_w": 44, "both_ways": [false, true, true], "recover_f": 30,
+   "reach": [0, 420], "spot_dx": 0, "height": "ground", "footing": ["floor", "ledge"],
+   "tags": ["area"], "weight": [2, 2, 1], "cooldown_f": 120,
+   "opener": true, "finisher": true, "links": ["claw_string", "line_pounce"],
+   "counter": ["jump", "grapple_out"], "damage": 1, "knock": [200, -170], "look": "wave_b"
+  },
+  "chain_dive": {
+   "kind": "dive", "clip": "pounce", "attack": true,
+   "tell": [36, 20], "climb_f": 20, "lock_f": 10, "dive_px_f": 11.0, "strike_f": 30, "box_w": 48, "box_h": 44, "recover_f": 28,
+   "reach": [0, 9999], "spot_dx": 0, "height": "high", "footing": ["floor", "ledge", "wall"],
+   "tags": ["closer", "ambush"], "weight": [1, 2, 3], "cooldown_f": 150,
+   "opener": true, "finisher": true, "links": ["claw_string", "ground_slam"],
+   "counter": ["dash_through", "grapple_out"], "damage": 1, "knock": [200, -150]
+  },
+  "back_leap": {
+   "kind": "hop", "clip": "pounce", "attack": false,
+   "tell": [0, 0], "strike_f": 16, "hop_px": 120, "apex": 34, "recover_f": 0,
+   "reach": [0, 9999], "spot_dx": 0, "height": "any", "footing": ["floor", "ledge"],
+   "tags": ["ambush"], "weight": [0, 0, 0], "cooldown_f": 0,
+   "opener": false, "finisher": false, "links": ["claw_string"],
+   "counter": [], "damage": 0, "knock": [0, 0]
+  }
+ },
+
+ "fallback_clips": {
+  "_about": "Until lane A's clips are in: Run 45's strips (assets/bosses/rimefang_r45/) cut into the same segments (frame indices). r46_look.gd reads this.",
+  "rake":    {"strip": "rake", "tell": [0, 4], "strike": [5, 7], "recover": [8, 11]},
+  "rake1":   {"strip": "rake", "tell": [0, 4], "strike": [5, 7], "recover": [8, 11]},
+  "pounce":  {"strip": "coil", "tell": [0, 3], "strike": [0, 0], "recover": [0, 3], "flight": "leap", "land": "land"},
+  "cling":   {"strip": "walk", "tell": [0, 7], "strike": [0, 0], "recover": [0, 1]},
+  "roll":    {"strip": "roll", "tell": [0, 2], "strike": [3, 10], "recover": [11, 14]},
+  "roar":    {"strip": "rear", "tell": [0, 5], "strike": [5, 7], "recover": [8, 11]},
+  "slam":    {"strip": "rear", "tell": [0, 5], "strike": [6, 8], "recover": [9, 11]},
+  "stagger": {"strip": "pant", "tell": [0, 3], "strike": [3, 7], "recover": [7, 0]},
+  "throw":   {"strip": "land", "tell": [0, 1], "strike": [2, 3], "recover": [3, 3]},
+  "ridden":  {"strip": "pant", "tell": [0, 7], "strike": [0, 7], "recover": [0, 7]},
+  "idle":    {"strip": "idle", "tell": [0, 7], "strike": [0, 7], "recover": [0, 7]},
+  "walk":    {"strip": "walk", "tell": [0, 7], "strike": [0, 7], "recover": [0, 7]},
+  "pant":    {"strip": "pant", "tell": [0, 7], "strike": [0, 7], "recover": [0, 7]}
+ }
+}

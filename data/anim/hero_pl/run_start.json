@@ -1,0 +1,117 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "run_start_0",
+   "src": "takes/s2_runstart_a/raw/f01.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_1",
+   "src": "takes/s2_runstart_a/raw/f02.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_2",
+   "src": "takes/s2_runstart_a/raw/f03.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_3",
+   "src": "takes/s2_runstart_a/raw/f04.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -7
+   ]
+  },
+  {
+   "name": "run_start_4",
+   "src": "takes/s2_runstart_a/raw/f05.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_5",
+   "src": "takes/s2_runstart_a/raw/f06.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_6",
+   "src": "takes/s2_runstart_a/raw/f07.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -8
+   ]
+  },
+  {
+   "name": "run_start_7",
+   "src": "takes/s2_runstart_a/raw/f08.png",
+   "hold": 2,
+   "shift": [
+    3,
+    -6
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "ticks": 16,
+ "clip": "run_start",
+ "feet_x": [
+  27.0,
+  30.5,
+  23.5,
+  46.0,
+  38.5,
+  28.5,
+  21.5,
+  49.5
+ ],
+ "front_foot_x": [
+  36.5,
+  30.5,
+  23.5,
+  46.0,
+  38.5,
+  28.5,
+  21.5,
+  49.5
+ ]
+}

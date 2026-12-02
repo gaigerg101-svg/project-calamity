@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/fx/light_shaft.gd" id="1_shaft"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="2_mover"]
+
+[node name="ALook" type="Node2D"]
+
+[node name="Drips" type="Node2D" parent="."]
+script = ExtResource("2_mover")
+kind = "drips"
+count = 5
+area = Rect2(60, -40, 520, 300)
+color = Color(0.35, 0.47, 0.5, 1)
+color2 = Color(0.25, 0.35, 0.4, 1)
+speed = 0.5
+seed_n = 11

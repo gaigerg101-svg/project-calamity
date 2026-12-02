@@ -1,0 +1,47 @@
+{
+ "id": "death",
+ "kind": "scene",
+ "label": "DEATH",
+ "desc": "2x on him, then the picture fades to ink",
+ "cooldown": 300,
+ "ends_fight": true,
+ "leads_into": [
+  "respawn"
+ ],
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -24
+  },
+  {
+   "op": "dip",
+   "db": -24,
+   "f": 70
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "silhouette",
+   "f": 16,
+   "inverse": true
+  },
+  {
+   "op": "wait",
+   "f": 16
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "double_jump_0",
+   "src": "takes/s2_dj_flip_a/raw/f01.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -3
+   ]
+  },
+  {
+   "name": "r10_flip_2",
+   "src": "r10/inbetween/dj_t2.png",
+   "hold": 3
+  },
+  {
+   "name": "r10_flip_3",
+   "src": "r10/inbetween/dj_t3.png",
+   "hold": 3
+  },
+  {
+   "name": "r10_flip_4",
+   "src": "r10/inbetween/dj_t4.png",
+   "hold": 3
+  },
+  {
+   "name": "r10_flip_6",
+   "src": "r10/inbetween/dj_t6.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_6",
+   "src": "takes/s2_dj_flip_a/raw/f08.png",
+   "hold": 2,
+   "shift": [
+    -2,
+    -3
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  3,
+  3,
+  3,
+  2,
+  2
+ ],
+ "ticks": 15,
+ "clip": "double_jump",
+ "feet_x": [
+  26.5,
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  43.0
+ ],
+ "front_foot_x": [
+  35.0,
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  43.0
+ ]
+}

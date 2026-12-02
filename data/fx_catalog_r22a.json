@@ -1,0 +1,704 @@
+{
+ "hit_r22a_arcanum_big": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   86,
+   108
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   66
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_arcanum_big/hit_r22a_arcanum_big.png",
+  "json": "res://assets/approved/fx/hit_r22a_arcanum_big/hit_r22a_arcanum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_arcanum_big/hit_r22a_arcanum_big.tres"
+ },
+ "hit_r22a_arcanum_rune_pillar": {
+  "pixelfx_id": "calamity/sigil-burst",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   60,
+   54
+  ],
+  "fps": 30,
+  "pivot": [
+   29,
+   28
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_arcanum_rune_pillar/hit_r22a_arcanum_rune_pillar.png",
+  "json": "res://assets/approved/fx/hit_r22a_arcanum_rune_pillar/hit_r22a_arcanum_rune_pillar.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_arcanum_rune_pillar/hit_r22a_arcanum_rune_pillar.tres"
+ },
+ "hit_r22a_arcanum_starfall": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   74,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   53
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_arcanum_starfall/hit_r22a_arcanum_starfall.png",
+  "json": "res://assets/approved/fx/hit_r22a_arcanum_starfall/hit_r22a_arcanum_starfall.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_arcanum_starfall/hit_r22a_arcanum_starfall.tres"
+ },
+ "hit_r22a_arcanum_void_orb": {
+  "pixelfx_id": "melee/dagger-flurry",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   104,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   7,
+   65
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_arcanum_void_orb/hit_r22a_arcanum_void_orb.png",
+  "json": "res://assets/approved/fx/hit_r22a_arcanum_void_orb/hit_r22a_arcanum_void_orb.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_arcanum_void_orb/hit_r22a_arcanum_void_orb.tres"
+ },
+ "hit_r22a_ferrum_big": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   86,
+   108
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   66
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_big/hit_r22a_ferrum_big.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_big/hit_r22a_ferrum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_big/hit_r22a_ferrum_big.tres"
+ },
+ "hit_r22a_ferrum_c": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   66,
+   54
+  ],
+  "fps": 30,
+  "pivot": [
+   33,
+   21
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_c/hit_r22a_ferrum_c.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_c/hit_r22a_ferrum_c.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_c/hit_r22a_ferrum_c.tres"
+ },
+ "hit_r22a_ferrum_charged_cleave": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   66,
+   64
+  ],
+  "fps": 30,
+  "pivot": [
+   33,
+   30
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_charged_cleave/hit_r22a_ferrum_charged_cleave.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_charged_cleave/hit_r22a_ferrum_charged_cleave.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_charged_cleave/hit_r22a_ferrum_charged_cleave.tres"
+ },
+ "hit_r22a_ferrum_cleave_full": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   68,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   26,
+   53
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_cleave_full/hit_r22a_ferrum_cleave_full.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_cleave_full/hit_r22a_ferrum_cleave_full.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_cleave_full/hit_r22a_ferrum_cleave_full.tres"
+ },
+ "hit_r22a_ferrum_cleave_tap": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   128,
+   122
+  ],
+  "fps": 30,
+  "pivot": [
+   54,
+   76
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_cleave_tap/hit_r22a_ferrum_cleave_tap.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_cleave_tap/hit_r22a_ferrum_cleave_tap.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_cleave_tap/hit_r22a_ferrum_cleave_tap.tres"
+ },
+ "hit_r22a_ferrum_reaper": {
+  "pixelfx_id": "melee/claw-swipe",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   5,
+   39
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_reaper/hit_r22a_ferrum_reaper.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_reaper/hit_r22a_ferrum_reaper.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_reaper/hit_r22a_ferrum_reaper.tres"
+ },
+ "hit_r22a_ferrum_spin_slash": {
+  "pixelfx_id": "melee/dagger-flurry",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   104,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   7,
+   65
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_ferrum_spin_slash/hit_r22a_ferrum_spin_slash.png",
+  "json": "res://assets/approved/fx/hit_r22a_ferrum_spin_slash/hit_r22a_ferrum_spin_slash.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_ferrum_spin_slash/hit_r22a_ferrum_spin_slash.tres"
+ },
+ "hit_r22a_sagitta_big": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   86,
+   108
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   66
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_sagitta_big/hit_r22a_sagitta_big.png",
+  "json": "res://assets/approved/fx/hit_r22a_sagitta_big/hit_r22a_sagitta_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_sagitta_big/hit_r22a_sagitta_big.tres"
+ },
+ "hit_r22a_sagitta_c": {
+  "pixelfx_id": "impacts/bullet-impact",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -30,
+   0,
+   30
+  ],
+  "size": [
+   104,
+   112
+  ],
+  "fps": 30,
+  "pivot": [
+   85,
+   68
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_sagitta_c/hit_r22a_sagitta_c.png",
+  "json": "res://assets/approved/fx/hit_r22a_sagitta_c/hit_r22a_sagitta_c.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_sagitta_c/hit_r22a_sagitta_c.tres"
+ },
+ "hit_r22a_sagitta_ice_lance": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   128,
+   122
+  ],
+  "fps": 30,
+  "pivot": [
+   54,
+   76
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_sagitta_ice_lance/hit_r22a_sagitta_ice_lance.png",
+  "json": "res://assets/approved/fx/hit_r22a_sagitta_ice_lance/hit_r22a_sagitta_ice_lance.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_sagitta_ice_lance/hit_r22a_sagitta_ice_lance.tres"
+ },
+ "hit_r22a_sagitta_spirit_arrows": {
+  "pixelfx_id": "melee/claw-swipe",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   5,
+   39
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_sagitta_spirit_arrows/hit_r22a_sagitta_spirit_arrows.png",
+  "json": "res://assets/approved/fx/hit_r22a_sagitta_spirit_arrows/hit_r22a_sagitta_spirit_arrows.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_sagitta_spirit_arrows/hit_r22a_sagitta_spirit_arrows.tres"
+ },
+ "hit_r22a_tierbig_arcanum": {
+  "pixelfx_id": "calamity/tier-burst",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   68,
+   76
+  ],
+  "fps": 20,
+  "pivot": [
+   35,
+   73
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierbig_arcanum/hit_r22a_tierbig_arcanum.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierbig_arcanum/hit_r22a_tierbig_arcanum.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierbig_arcanum/hit_r22a_tierbig_arcanum.tres"
+ },
+ "hit_r22a_tierbig_ferrum": {
+  "pixelfx_id": "calamity/tier-burst",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   68,
+   76
+  ],
+  "fps": 20,
+  "pivot": [
+   35,
+   73
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierbig_ferrum/hit_r22a_tierbig_ferrum.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierbig_ferrum/hit_r22a_tierbig_ferrum.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierbig_ferrum/hit_r22a_tierbig_ferrum.tres"
+ },
+ "hit_r22a_tierbig_sagitta": {
+  "pixelfx_id": "calamity/tier-burst",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   68,
+   76
+  ],
+  "fps": 20,
+  "pivot": [
+   35,
+   73
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierbig_sagitta/hit_r22a_tierbig_sagitta.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierbig_sagitta/hit_r22a_tierbig_sagitta.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierbig_sagitta/hit_r22a_tierbig_sagitta.tres"
+ },
+ "hit_r22a_tierup_arcanum": {
+  "pixelfx_id": "calamity/tier-burst",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   54,
+   72
+  ],
+  "fps": 20,
+  "pivot": [
+   26,
+   69
+  ],
+  "frames": 25,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierup_arcanum/hit_r22a_tierup_arcanum.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierup_arcanum/hit_r22a_tierup_arcanum.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierup_arcanum/hit_r22a_tierup_arcanum.tres"
+ },
+ "hit_r22a_tierup_ferrum": {
+  "pixelfx_id": "calamity/tier-burst",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   96
+  ],
+  "fps": 20,
+  "pivot": [
+   31,
+   94
+  ],
+  "frames": 29,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierup_ferrum/hit_r22a_tierup_ferrum.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierup_ferrum/hit_r22a_tierup_ferrum.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierup_ferrum/hit_r22a_tierup_ferrum.tres"
+ },
+ "hit_r22a_tierup_sagitta": {
+  "pixelfx_id": "holy/blessing",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   114
+  ],
+  "fps": 15,
+  "pivot": [
+   23,
+   109
+  ],
+  "frames": 45,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/hit_r22a_tierup_sagitta/hit_r22a_tierup_sagitta.png",
+  "json": "res://assets/approved/fx/hit_r22a_tierup_sagitta/hit_r22a_tierup_sagitta.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r22a_tierup_sagitta/hit_r22a_tierup_sagitta.tres"
+ },
+ "loco_r22a_heel_spark": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   34
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   22
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_r22a_heel_spark/loco_r22a_heel_spark.png",
+  "json": "res://assets/approved/fx/loco_r22a_heel_spark/loco_r22a_heel_spark.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_r22a_heel_spark/loco_r22a_heel_spark.tres"
+ },
+ "hit_r23a_block_steel": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "steel",
+  "kind": "hit",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   100,
+   118
+  ],
+  "fps": 30,
+  "pivot": [
+   28,
+   74
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r23a_block_steel/hit_r23a_block_steel.png",
+  "json": "res://assets/approved/fx/hit_r23a_block_steel/hit_r23a_block_steel.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r23a_block_steel/hit_r23a_block_steel.tres"
+ },
+ "hit_r23a_ferrum_big": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   80,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   37,
+   53
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r23a_ferrum_big/hit_r23a_ferrum_big.png",
+  "json": "res://assets/approved/fx/hit_r23a_ferrum_big/hit_r23a_ferrum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r23a_ferrum_big/hit_r23a_ferrum_big.tres"
+ },
+ "hit_r23a_arcanum_big": {
+  "pixelfx_id": "lightning/zap-hit",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   54,
+   54
+  ],
+  "fps": 30,
+  "pivot": [
+   26,
+   34
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r23a_arcanum_big/hit_r23a_arcanum_big.png",
+  "json": "res://assets/approved/fx/hit_r23a_arcanum_big/hit_r23a_arcanum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r23a_arcanum_big/hit_r23a_arcanum_big.tres"
+ },
+ "hit_r23a_sagitta_big": {
+  "pixelfx_id": "impacts/bullet-impact",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   106,
+   76
+  ],
+  "fps": 30,
+  "pivot": [
+   97,
+   41
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r23a_sagitta_big/hit_r23a_sagitta_big.png",
+  "json": "res://assets/approved/fx/hit_r23a_sagitta_big/hit_r23a_sagitta_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r23a_sagitta_big/hit_r23a_sagitta_big.tres"
+ },
+ "hit_r24a_sagitta_big": {
+  "pixelfx_id": "calamity/pierce-through",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   66,
+   74
+  ],
+  "fps": 30,
+  "pivot": [
+   27,
+   37
+  ],
+  "frames": 7,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r24a_sagitta_big/hit_r24a_sagitta_big.png",
+  "json": "res://assets/approved/fx/hit_r24a_sagitta_big/hit_r24a_sagitta_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r24a_sagitta_big/hit_r24a_sagitta_big.tres"
+ },
+ "parry_flash_r23": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "ichor",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   28,
+   24
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   20
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/parry_flash_r23/parry_flash_r23.png",
+  "json": "res://assets/approved/fx/parry_flash_r23/parry_flash_r23.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/parry_flash_r23/parry_flash_r23.tres"
+ }
+}

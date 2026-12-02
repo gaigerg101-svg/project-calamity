@@ -1,0 +1,729 @@
+{
+ "version": 1,
+ "master": [
+  {
+   "hex": "#0b0912",
+   "name": "ink"
+  },
+  {
+   "hex": "#1a1526",
+   "name": "night"
+  },
+  {
+   "hex": "#2e2742",
+   "name": "dusk"
+  },
+  {
+   "hex": "#4a4166",
+   "name": "cloth_mid"
+  },
+  {
+   "hex": "#766c98",
+   "name": "lavender"
+  },
+  {
+   "hex": "#b5b4d0",
+   "name": "steel"
+  },
+  {
+   "hex": "#f8f2e0",
+   "name": "white"
+  },
+  {
+   "hex": "#7a3f48",
+   "name": "skin_shade"
+  },
+  {
+   "hex": "#c07a62",
+   "name": "skin_mid"
+  },
+  {
+   "hex": "#efb893",
+   "name": "skin_light"
+  },
+  {
+   "hex": "#3b221f",
+   "name": "leather_dark"
+  },
+  {
+   "hex": "#6b4230",
+   "name": "leather_mid"
+  },
+  {
+   "hex": "#9c6a42",
+   "name": "leather_tan"
+  },
+  {
+   "hex": "#4e1030",
+   "name": "ferrum_1"
+  },
+  {
+   "hex": "#9a1d3c",
+   "name": "ferrum_2"
+  },
+  {
+   "hex": "#e0314a",
+   "name": "ferrum_3"
+  },
+  {
+   "hex": "#ff7a66",
+   "name": "ferrum_4"
+  },
+  {
+   "hex": "#0c3f4c",
+   "name": "sagitta_1"
+  },
+  {
+   "hex": "#14808a",
+   "name": "sagitta_2"
+  },
+  {
+   "hex": "#2ed0be",
+   "name": "sagitta_3"
+  },
+  {
+   "hex": "#9af5dc",
+   "name": "sagitta_4"
+  },
+  {
+   "hex": "#8a4410",
+   "name": "ichor_1"
+  },
+  {
+   "hex": "#e08a14",
+   "name": "ichor_2"
+  },
+  {
+   "hex": "#ffc934",
+   "name": "ichor_3"
+  },
+  {
+   "hex": "#fff08a",
+   "name": "ichor_4"
+  },
+  {
+   "hex": "#1f4420",
+   "name": "enemy_1"
+  },
+  {
+   "hex": "#3f9a2a",
+   "name": "enemy_2"
+  },
+  {
+   "hex": "#86e03a",
+   "name": "enemy_3"
+  },
+  {
+   "hex": "#d4ff86",
+   "name": "enemy_4"
+  },
+  {
+   "hex": "#b8a58a",
+   "name": "bone_tan"
+  },
+  {
+   "hex": "#ff3b2f",
+   "name": "danger_red"
+  },
+  {
+   "hex": "#4666e0",
+   "name": "ink_blue"
+  },
+  {
+   "hex": "#2e2273",
+   "name": "arcanum_1"
+  },
+  {
+   "hex": "#5b47c9",
+   "name": "arcanum_2"
+  },
+  {
+   "hex": "#8f80f0",
+   "name": "arcanum_3"
+  },
+  {
+   "hex": "#d0c8ff",
+   "name": "arcanum_4"
+  },
+  {
+   "hex": "#bf5700",
+   "name": "umbra_2"
+  },
+  {
+   "hex": "#e8823a",
+   "name": "umbra_3"
+  },
+  {
+   "hex": "#ffc890",
+   "name": "umbra_4"
+  },
+  {
+   "hex": "#23202b",
+   "name": "golem_char"
+  },
+  {
+   "hex": "#4a4e5c",
+   "name": "golem_slate"
+  },
+  {
+   "hex": "#7a2e3a",
+   "name": "golem_rust"
+  },
+  {
+   "hex": "#f2a93b",
+   "name": "golem_gold"
+  },
+  {
+   "hex": "#d9cbb0",
+   "name": "golem_ivory"
+  },
+  {
+   "hex": "#f4eee0",
+   "name": "desire_ivory"
+  },
+  {
+   "hex": "#b08d57",
+   "name": "desire_gold"
+  },
+  {
+   "hex": "#6b4c8a",
+   "name": "desire_violet"
+  },
+  {
+   "hex": "#5a1e2e",
+   "name": "desire_wine"
+  }
+ ],
+ "ramps": {
+  "outline": [
+   "#0b0912",
+   "#1a1526",
+   "#2e2742"
+  ],
+  "hero_skin": [
+   "#7a3f48",
+   "#c07a62",
+   "#efb893"
+  ],
+  "hero_cloth": [
+   "#1a1526",
+   "#2e2742",
+   "#4a4166",
+   "#766c98"
+  ],
+  "hero_leather": [
+   "#3b221f",
+   "#6b4230",
+   "#9c6a42"
+  ],
+  "steel": [
+   "#4a4166",
+   "#766c98",
+   "#b5b4d0",
+   "#f8f2e0"
+  ],
+  "ferrum": [
+   "#4e1030",
+   "#9a1d3c",
+   "#e0314a",
+   "#ff7a66"
+  ],
+  "sagitta": [
+   "#0c3f4c",
+   "#14808a",
+   "#2ed0be",
+   "#9af5dc"
+  ],
+  "arcanum": [
+   "#2e2273",
+   "#5b47c9",
+   "#8f80f0",
+   "#d0c8ff"
+  ],
+  "umbra": [
+   "#8a4410",
+   "#bf5700",
+   "#e8823a",
+   "#ffc890"
+  ],
+  "ichor": [
+   "#8a4410",
+   "#e08a14",
+   "#ffc934",
+   "#fff08a"
+  ],
+  "mercy": [
+   "#ffc934",
+   "#fff08a",
+   "#f8f2e0"
+  ],
+  "hunger": [
+   "#0b0912",
+   "#3b221f",
+   "#8a4410",
+   "#ffc934"
+  ],
+  "enemy": [
+   "#1f4420",
+   "#3f9a2a",
+   "#86e03a",
+   "#d4ff86"
+  ],
+  "bone": [
+   "#766c98",
+   "#b8a58a",
+   "#f8f2e0"
+  ],
+  "ember_copper": [
+   "#3b221f",
+   "#7a3f48",
+   "#c07a62",
+   "#ff7a66"
+  ],
+  "soul_ink": [
+   "#2e2742",
+   "#4a4166",
+   "#4666e0",
+   "#b5b4d0"
+  ],
+  "tell_parry": [
+   "#e08a14",
+   "#ffc934",
+   "#fff08a",
+   "#f8f2e0"
+  ],
+  "tell_dodge": [
+   "#9a1d3c",
+   "#ff3b2f",
+   "#ff7a66"
+  ],
+  "ui": [
+   "#1a1526",
+   "#2e2742",
+   "#766c98",
+   "#b5b4d0",
+   "#ffc934",
+   "#f8f2e0"
+  ],
+  "golem": [
+   "#23202b",
+   "#4a4e5c",
+   "#766c98",
+   "#d9cbb0"
+  ],
+  "golem_ichor": [
+   "#7a2e3a",
+   "#f2a93b",
+   "#fff08a",
+   "#f8f2e0"
+  ],
+  "desire_ivory": [
+   "#6b4c8a",
+   "#766c98",
+   "#b8a58a",
+   "#f4eee0"
+  ],
+  "desire_wine": [
+   "#4e1030",
+   "#5a1e2e",
+   "#7a3f48"
+  ],
+  "desire_gold": [
+   "#8a4410",
+   "#9c6a42",
+   "#b08d57",
+   "#ffc934"
+  ],
+  "desire_glow": [
+   "#e08a14",
+   "#ffc934",
+   "#fff08a",
+   "#f8f2e0"
+  ],
+  "f_bark": [
+   "#0b0912",
+   "#3b221f",
+   "#6b4230",
+   "#9c6a42"
+  ],
+  "f_sap": [
+   "#3b221f",
+   "#8a4410",
+   "#e08a14"
+  ],
+  "f_danger": [
+   "#5a1e2e",
+   "#9a1d3c",
+   "#e0314a",
+   "#ff7a66"
+  ],
+  "f_mould": [
+   "#0c3f4c",
+   "#4a4e5c",
+   "#14808a"
+  ],
+  "f_teal": [
+   "#0c3f4c",
+   "#14808a",
+   "#2ed0be",
+   "#9af5dc"
+  ],
+  "f_ground": [
+   "#1a1526",
+   "#23202b",
+   "#3b221f",
+   "#4a4e5c"
+  ],
+  "f_dust": [
+   "#6b4230",
+   "#9c6a42",
+   "#b8a58a"
+  ],
+  "f_leaf": [
+   "#1f4420",
+   "#6b4230",
+   "#9c6a42",
+   "#8a4410"
+  ],
+  "f_light": [
+   "#2e2742",
+   "#4a4166",
+   "#766c98"
+  ]
+ },
+ "extended": [
+  {
+   "hex": "#0d1024",
+   "name": "belltower_01"
+  },
+  {
+   "hex": "#131833",
+   "name": "belltower_02"
+  },
+  {
+   "hex": "#1a2142",
+   "name": "belltower_03"
+  },
+  {
+   "hex": "#222b54",
+   "name": "belltower_04"
+  },
+  {
+   "hex": "#2c3764",
+   "name": "belltower_05"
+  },
+  {
+   "hex": "#394572",
+   "name": "belltower_06"
+  },
+  {
+   "hex": "#4a577f",
+   "name": "belltower_07"
+  },
+  {
+   "hex": "#5e6a90",
+   "name": "belltower_08"
+  },
+  {
+   "hex": "#767f9e",
+   "name": "belltower_09"
+  },
+  {
+   "hex": "#8f8aa0",
+   "name": "belltower_10"
+  },
+  {
+   "hex": "#a8949c",
+   "name": "belltower_11"
+  },
+  {
+   "hex": "#b8957e",
+   "name": "belltower_12"
+  },
+  {
+   "hex": "#cf9d68",
+   "name": "belltower_13"
+  },
+  {
+   "hex": "#e6c28a",
+   "name": "belltower_14"
+  },
+  {
+   "hex": "#17122b",
+   "name": "yard_01"
+  },
+  {
+   "hex": "#221a3d",
+   "name": "yard_02"
+  },
+  {
+   "hex": "#31244f",
+   "name": "yard_03"
+  },
+  {
+   "hex": "#443060",
+   "name": "yard_04"
+  },
+  {
+   "hex": "#5b3d6e",
+   "name": "yard_05"
+  },
+  {
+   "hex": "#774a78",
+   "name": "yard_06"
+  },
+  {
+   "hex": "#94587a",
+   "name": "yard_07"
+  },
+  {
+   "hex": "#b0687a",
+   "name": "yard_08"
+  },
+  {
+   "hex": "#c97f6e",
+   "name": "yard_09"
+  },
+  {
+   "hex": "#dc9a64",
+   "name": "yard_10"
+  },
+  {
+   "hex": "#e8b66c",
+   "name": "yard_11"
+  },
+  {
+   "hex": "#f0cf8c",
+   "name": "yard_12"
+  },
+  {
+   "hex": "#f6e2ae",
+   "name": "yard_13"
+  },
+  {
+   "hex": "#1c1838",
+   "name": "dream_01"
+  },
+  {
+   "hex": "#2a2450",
+   "name": "dream_02"
+  },
+  {
+   "hex": "#3b3368",
+   "name": "dream_03"
+  },
+  {
+   "hex": "#50467f",
+   "name": "dream_04"
+  },
+  {
+   "hex": "#685b94",
+   "name": "dream_05"
+  },
+  {
+   "hex": "#8173a6",
+   "name": "dream_06"
+  },
+  {
+   "hex": "#9a8cb8",
+   "name": "dream_07"
+  },
+  {
+   "hex": "#b3a2c4",
+   "name": "dream_08"
+  },
+  {
+   "hex": "#cdb2c0",
+   "name": "dream_09"
+  },
+  {
+   "hex": "#e0b8a0",
+   "name": "dream_10"
+  },
+  {
+   "hex": "#eec59a",
+   "name": "dream_11"
+  },
+  {
+   "hex": "#f6d9a8",
+   "name": "dream_12"
+  },
+  {
+   "hex": "#13121c",
+   "name": "gate_01"
+  },
+  {
+   "hex": "#1d1b29",
+   "name": "gate_02"
+  },
+  {
+   "hex": "#292636",
+   "name": "gate_03"
+  },
+  {
+   "hex": "#383345",
+   "name": "gate_04"
+  },
+  {
+   "hex": "#4b4357",
+   "name": "gate_05"
+  },
+  {
+   "hex": "#5f5465",
+   "name": "gate_06"
+  },
+  {
+   "hex": "#75646f",
+   "name": "gate_07"
+  },
+  {
+   "hex": "#8d7578",
+   "name": "gate_08"
+  },
+  {
+   "hex": "#a58983",
+   "name": "gate_09"
+  },
+  {
+   "hex": "#bd9d8a",
+   "name": "gate_10"
+  },
+  {
+   "hex": "#d4b496",
+   "name": "gate_11"
+  },
+  {
+   "hex": "#e6cdaa",
+   "name": "gate_12"
+  },
+  {
+   "hex": "#070e15",
+   "name": "hollow_01"
+  },
+  {
+   "hex": "#0c1823",
+   "name": "hollow_02"
+  },
+  {
+   "hex": "#12242f",
+   "name": "hollow_03"
+  },
+  {
+   "hex": "#193340",
+   "name": "hollow_04"
+  },
+  {
+   "hex": "#21434d",
+   "name": "hollow_05"
+  },
+  {
+   "hex": "#2c545b",
+   "name": "hollow_06"
+  },
+  {
+   "hex": "#3b666a",
+   "name": "hollow_07"
+  },
+  {
+   "hex": "#507a76",
+   "name": "hollow_08"
+  },
+  {
+   "hex": "#6a8e83",
+   "name": "hollow_09"
+  },
+  {
+   "hex": "#8aa28f",
+   "name": "hollow_10"
+  },
+  {
+   "hex": "#aab394",
+   "name": "hollow_11"
+  },
+  {
+   "hex": "#c8b890",
+   "name": "hollow_12"
+  },
+  {
+   "hex": "#e0c488",
+   "name": "hollow_13"
+  }
+ ],
+ "biomes": {
+  "belltower": [
+   "#0d1024",
+   "#131833",
+   "#1a2142",
+   "#222b54",
+   "#2c3764",
+   "#394572",
+   "#4a577f",
+   "#5e6a90",
+   "#767f9e",
+   "#8f8aa0",
+   "#a8949c",
+   "#b8957e",
+   "#cf9d68",
+   "#e6c28a"
+  ],
+  "yard": [
+   "#17122b",
+   "#221a3d",
+   "#31244f",
+   "#443060",
+   "#5b3d6e",
+   "#774a78",
+   "#94587a",
+   "#b0687a",
+   "#c97f6e",
+   "#dc9a64",
+   "#e8b66c",
+   "#f0cf8c",
+   "#f6e2ae"
+  ],
+  "dream": [
+   "#1c1838",
+   "#2a2450",
+   "#3b3368",
+   "#50467f",
+   "#685b94",
+   "#8173a6",
+   "#9a8cb8",
+   "#b3a2c4",
+   "#cdb2c0",
+   "#e0b8a0",
+   "#eec59a",
+   "#f6d9a8"
+  ],
+  "gate": [
+   "#13121c",
+   "#1d1b29",
+   "#292636",
+   "#383345",
+   "#4b4357",
+   "#5f5465",
+   "#75646f",
+   "#8d7578",
+   "#a58983",
+   "#bd9d8a",
+   "#d4b496",
+   "#e6cdaa"
+  ],
+  "hollow": [
+   "#070e15",
+   "#0c1823",
+   "#12242f",
+   "#193340",
+   "#21434d",
+   "#2c545b",
+   "#3b666a",
+   "#507a76",
+   "#6a8e83",
+   "#8aa28f",
+   "#aab394",
+   "#c8b890",
+   "#e0c488"
+  ]
+ },
+ "notes": "Seeded from Demo 2 data/palette.json (effect hues), the approved Bell Tower style target (k-means in Lab: indigo #0e0f21..#7b97d5, lavender stone, bronze, gold #eec382, crimson #8c3a57) and REF_hero_snapped_density (the 32-colour snapped hero: ink-indigo #0d0f22, brown #483439..#8f593c, amber #df9047, cream #f2cc93). master = 32 colours for hero, enemies, FX, pickups and UI; ramps are dark->light lists of master hex values and may share colours. extended = 64 background-only colours, disjoint from master, grouped into biomes.* ramps (dark->light). Backgrounds may use extended and master, but biome ramps never use the master ink/night outline colours so sprite outlines always read against the world. Readability rule: the brightest and most saturated colours (ichor, ferrum, sagitta, enemy, tell, soul_ink) are reserved for hero, enemies, attacks and pickups; every biome colour is lower in saturation and its brightest steps are for sun, windows and moon only. Never k-means at apply time: snap to these lists. Regenerate with python art/build_palette.py (art/build_palette.py is the source of truth)."
+}

@@ -1,0 +1,17 @@
+{"canvas": [96, 96], "src": "proofs/r43/e/up/lurker_pad.png", "joints": [
+{"n":"r","p":null,"side":"mid","est":null,"x":50.0,"y":78.0,"z":1},
+{"n":"s1","p":"r","side":"mid","est":null,"x":52.0,"y":70.0,"z":1},
+{"n":"s2","p":"s1","side":"mid","est":null,"x":54.0,"y":60.0,"z":1},
+{"n":"s3","p":"s2","side":"mid","est":null,"x":60.0,"y":50.0,"z":1},
+{"n":"s4","p":"s3","side":"mid","est":null,"x":62.0,"y":40.0,"z":1},
+{"n":"st","p":"s4","side":"mid","est":null,"x":54.0,"y":33.0,"z":1},
+{"n":"sa","p":"st","side":"mid","est":null,"x":37.0,"y":35.0,"z":1},
+{"n":"br","p":"sa","side":"mid","est":null,"x":37.0,"y":41.0,"z":1},
+{"n":"bc","p":"br","side":"mid","est":null,"x":34.0,"y":50.0,"z":1},
+{"n":"bd","p":"bc","side":"mid","est":null,"x":35.0,"y":60.0,"z":1},
+{"n":"bt","p":"bd","side":"mid","est":null,"x":34.0,"y":65.0,"z":1},
+{"n":"th","p":"s4","side":"far","est":null,"x":70.0,"y":46.0,"z":0},
+{"n":"tb","p":"s1","side":"near","est":null,"x":63.0,"y":66.0,"z":2},
+{"n":"tm","p":"tb","side":"near","est":null,"x":67.0,"y":62.0,"z":2},
+{"n":"tt","p":"tm","side":"near","est":null,"x":70.0,"y":67.0,"z":2}
+]}

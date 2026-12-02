@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/fx/window_shafts.gd" id="1_shafts"]
+
+[node name="CanopyShafts" type="Node2D"]
+script = ExtResource("1_shafts")
+windows = PackedVector3Array(200, 40, 10, 520, 30, 8)
+floor_y = 320.0
+spill = 6.0
+lean = 0.28
+ray_color = Color(0.667, 0.702, 0.58, 1)
+alphas = Vector3(0.08, 0.13, 0.19)

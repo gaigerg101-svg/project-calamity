@@ -1,0 +1,90 @@
+{
+ "cell": [
+  39,
+  60
+ ],
+ "anchor": [
+  20,
+  58
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 10,
+   "loop": true
+  },
+  "hurt": {
+   "row": 1,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 2,
+   "frames": 4,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 52 lane E: the cheaper pass (tools/r52e/cheap_pass.py): the shipped drawings, retimed (4+ drawing loops), raw holds with a freeze and an end pose, feet lifted to the anchor row.",
+ "extra": [
+  {
+   "png": "gold_bloom_r45.png",
+   "cell": [
+    50,
+    62
+   ],
+   "anchor": [
+    20,
+    60
+   ],
+   "clips": {
+    "seed_tell": {
+     "row": 0,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      7,
+      7,
+      7,
+      7,
+      14
+     ],
+     "raw": true
+    },
+    "seed_spit": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      1,
+      1
+     ],
+     "raw": true
+    },
+    "seed_recover": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 4
+    }
+   }
+  }
+ ],
+ "r52_bar": "cheap"
+}

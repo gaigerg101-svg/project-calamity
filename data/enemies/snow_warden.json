@@ -1,0 +1,89 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 50,
+ "parry_stagger_f": 60,
+ "id": "snow_warden",
+ "name": "Cairn Warden",
+ "family": "amalgam",
+ "aura": "#8a4410",
+ "weight": "heavy",
+ "_note": "ENEMIES.md E2. A waymarker cairn that woke. Question: COMMIT: bait the beam, then rush in while its heart is open.",
+ "hp": 20,
+ "poise": 8,
+ "stagger_f": 60,
+ "speed_px_s": 0,
+ "ichor_drop": 4,
+ "ichor_burst": true,
+ "verb": "never moves; the cold Ichor seam between its stones swells crimson 60 ticks, then a beam runs along that row for 24; afterwards its heart-gap is open 64 ticks",
+ "answer": "stand off its row (a plank, a jump, a dash through), then run in and hit the open heart: full damage; closed stone takes 1 a blow",
+ "body": [
+  48,
+  60
+ ],
+ "hurtbox": [
+  -24,
+  -60,
+  48,
+  60
+ ],
+ "range_px": 300,
+ "dy_px": 90,
+ "beam_len_px": 260,
+ "beam_h_px": 14,
+ "beam_y_px": 42,
+ "sweep_f": 54,
+ "sweep_hold_f": 8,
+ "sweep_fade_f": 8,
+ "sweep_from_px": 70,
+ "sweep_to_px": 9,
+ "sweep_h_px": 12,
+ "r40_sweep": {"sweep_f": 16, "sweep_hold_f": 0, "sweep_fade_f": 8, "sweep_from_px": 28, "sweep_to_px": 18, "why": "Run 40 E (lead 20:55, F2 R40 SNOW FAIR ON): a low band (22-34 px, sliding to 12-24) live 16 ticks that a jump clears with room to spare, as ENEMIES.md and rule P4 promise; Run 38's 70 -> 9 px over 54 ticks crossed his whole standing height (S2 5.00, dies 3/3); 34 -> 26 over 24 ticks left a 3-6 tick jump window (S2 3.00); this: S2 2.00"},
+ "closed_dmg_cap": 1,
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M (GG 22 Nov: 'they don't even look like they're attacking'): the beam drawn for real (assets/enemies/snow/warden/warden_r45.png, tools/r45m/rigs/warden.py): the three top stones lift off on a glowing gap at the beam's own height (6 drawings over the 60-tick tell), slam back over a white-hot muzzle with a flare while the beam runs (3 drawings, the tail loops), the heart gap stays open warm and closes (5 drawings over 64 ticks). Per-kind switch: on=false puts this kind back to Run 44.",
+  "attacks": {
+   "beam": {"clip_tell": "beam_tell", "clip_attack": "beam_fire", "clip_recover": "beam_open"}
+  }
+ },
+ "attacks": {
+  "beam": {
+   "tell_f": 60,
+   "active_f": 24,
+   "recover_f": 64,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    18,
+    -42,
+    260,
+    14
+   ],
+   "knock": [
+    260,
+    -150
+   ],
+   "tell_at": [
+    10,
+    -52
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "open"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_armor_block",
+  "stagger": ""
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "cell": [
+  63,
+  63
+ ],
+ "anchor": [
+  31,
+  63
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 15,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "dive": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": true
+  },
+  "stuck": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": true
+  },
+  "fly": {
+   "row": 4,
+   "frames": 3,
+   "fps": 10,
+   "loop": true
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 6,
+   "frames": 5,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "_about": "Run 52 lane E: tools/r52e/crow52.py: a flier (air); the redone clips are rig-baked on the crow's own raised-wing drawing, the base clips are the cheaper pass's.",
+ "extra": [
+  {
+   "png": "rot_crow_r52.png",
+   "cell": [
+    107,
+    126
+   ],
+   "anchor": [
+    43,
+    120
+   ],
+   "clips": {
+    "idle_r45": {
+     "row": 0,
+     "frames": 8,
+     "fps": 15,
+     "loop": true,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "fly_r45": {
+     "row": 1,
+     "frames": 4,
+     "fps": 15,
+     "loop": true,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "dive_tell": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      14
+     ],
+     "raw": true
+    },
+    "dive_strike": {
+     "row": 3,
+     "frames": 3,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      4,
+      6,
+      6
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "dive_steep": {
+     "row": 4,
+     "frames": 3,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      4,
+      6,
+      6
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "dive_recover": {
+     "row": 5,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 5
+    },
+    "hurt_r45": {
+     "row": 6,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 7,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death_r45": {
+     "row": 8,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ],
+ "air": true,
+ "r52_bar": "full"
+}

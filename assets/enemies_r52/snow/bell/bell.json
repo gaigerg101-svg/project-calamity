@@ -1,0 +1,147 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 12,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 9,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 3,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "r52_bar": "full",
+ "_about": "Run 52 lane E: tools/r52e/bell52.py. idle is the rig's yoke swing (4 ticks a drawing); the toll clips are in the extra sheet; hurt and death are rig clips in the extra sheet (the frame tips over, the bell cracks).",
+ "extra": [
+  {
+   "png": "bell_r52.png",
+   "cell": [
+    70,
+    63
+   ],
+   "anchor": [
+    36,
+    61
+   ],
+   "clips": {
+    "toll_tell": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12
+     ],
+     "raw": true
+    },
+    "toll_strike": {
+     "row": 1,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "raw": true
+    },
+    "toll_settle": {
+     "row": 2,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      3,
+      3
+     ],
+     "raw": true
+    },
+    "hurt": {
+     "row": 3,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 4,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 5,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

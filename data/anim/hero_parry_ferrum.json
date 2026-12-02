@@ -1,0 +1,100 @@
+{
+  "about": "Night 02 A3 pose table: Morcant's parry with the Ferrum sword (cross-guard). Upper body only (the legs follow movement). Seven drawings; the AttackData ferrum_parry / ferrum_parry_catch (data/attacks/make_attacks.py) lay them over the frames: guard-up 0,0,1 (3 ticks), hold 2 for the rest of the guard, lowering 5, 6 over the whiff; the catch move: 3 for 4 ticks (the contact, it holds through the 4 f freeze), 4 for 10 ticks (riposte-ready), 5 for 3, 6 for 3.",
+  "anim": "parry_ferrum",
+  "source": "tools/pixelfx/src/fx/melee/sword-slash.js (the cocked blade of key 1 for riposte-ready), moves/sword-combo.js (guard), impacts/shield-block.js (the braced catch); same rig as the locomotion",
+  "units": "pose fields are the rig's stock units (y negative = up), sa in radians (0 = blade forward, negative = up), lean in stock px",
+  "weapon": "sword",
+  "hold": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "poses": [
+    {
+      "label": "draw: hand up at the hilt, blade back over the shoulder",
+      "role": "guard_up",
+      "lean": 0.6,
+      "fx": 0.5,
+      "fy": -32.5,
+      "sa": -2.3,
+      "bx": 3.0,
+      "by": -22.0,
+      "hy": -0.3,
+      "coat": 0.1
+    },
+    {
+      "label": "sweep up: blade comes round, second hand to the grip",
+      "role": "guard_up",
+      "lean": 0.4,
+      "fx": 5.0,
+      "fy": -27.5,
+      "sa": -1.55,
+      "two": true,
+      "hy": -0.2,
+      "coat": 0.2
+    },
+    {
+      "label": "cross-guard: blade up and forward across the body, both hands on the grip",
+      "role": "hold",
+      "lean": 0.0,
+      "fx": 8.5,
+      "fy": -23.5,
+      "sa": -1.1,
+      "two": true,
+      "hy": -0.2
+    },
+    {
+      "label": "catch: the blow lands on the blade, body braced back, hair and coat kick",
+      "role": "catch",
+      "lean": -3.0,
+      "fx": 6.0,
+      "fy": -25.5,
+      "sa": -0.8,
+      "two": true,
+      "hy": 0.5,
+      "hair": 1.0,
+      "coat": 0.9
+    },
+    {
+      "label": "riposte-ready: blade cocked back over the head, far hand forward as a sight",
+      "role": "follow",
+      "lean": 1.4,
+      "fx": -0.5,
+      "fy": -33.0,
+      "sa": -2.45,
+      "bx": 8.0,
+      "by": -27.0,
+      "hy": -0.4,
+      "hair": 0.2,
+      "coat": -0.1
+    },
+    {
+      "label": "lowering A: the blade sweeps down through the vertical",
+      "role": "lower",
+      "lean": 1.0,
+      "fx": 2.0,
+      "fy": -27.0,
+      "sa": -1.35,
+      "bx": 6.0,
+      "by": -21.0,
+      "hy": -0.2,
+      "coat": 0.05
+    },
+    {
+      "label": "lowering: blade drops to the low guard",
+      "role": "lower",
+      "lean": 0.6,
+      "fx": 4.0,
+      "fy": -20.5,
+      "sa": -0.25,
+      "bx": 4.5,
+      "by": -16.5,
+      "hy": 0.0,
+      "coat": 0.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "clip": "jump_rise",
+ "drawings": [
+  {
+   "name": "squash",
+   "src": "takes/jump_pmm/raw/f02.png",
+   "hold": 2,
+   "float": 0
+  },
+  {
+   "name": "launch",
+   "src": "takes/jump_pmm/raw/f05.png",
+   "hold": 3,
+   "float": 0
+  },
+  {
+   "name": "tuck_a",
+   "src": "takes/jump_pmm/raw/f06.png",
+   "hold": 3,
+   "float": 3
+  },
+  {
+   "name": "tuck_b",
+   "src": "takes/jump_pmm/raw/f07.png",
+   "hold": 4,
+   "float": 5
+  },
+  {
+   "name": "apex",
+   "src": "takes/jump_pmm/raw/f08.png",
+   "hold": 4,
+   "float": 6
+  }
+ ],
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false
+}

@@ -1,0 +1,291 @@
+{
+ "_about": "Run 31 W: the Snow-side join stub (greybox): the Rib Gate pillar, then the Ash Line. Built when the Snow exists.",
+ "floor_y": 320,
+ "top": 0,
+ "bottom": 360,
+ "exit_pad_px": 24,
+ "start_x": 140,
+ "rooms": [
+  [
+   "W1 the Ash Line",
+   0,
+   1280
+  ],
+  [
+   "W2 the Wire Field",
+   1280,
+   2560
+  ],
+  [
+   "W3 the Bleeding Pipe",
+   2560,
+   3840
+  ],
+  [
+   "W4 the Trench",
+   3840,
+   5120
+  ]
+ ],
+ "enemy_scenes": [
+  "res://game/enemies/wasteland/trooper.tscn",
+  "res://game/enemies/wasteland/grenadier.tscn",
+  "res://game/enemies/wasteland/mule.tscn"
+ ],
+ "layers": [
+  {
+   "id": "far_0",
+   "path": "res://art/arenas/wasteland/sky_far.png",
+   "scroll": 0.035,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "chunks": [
+  {
+   "id": "j0",
+   "path": "res://rooms/wasteland/chunks/j0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "c0",
+   "path": "res://rooms/wasteland/chunks/c0.tscn",
+   "x0": 640,
+   "x1": 1280
+  }
+ ],
+ "props": [
+  {
+   "name": "lantern_c0_170",
+   "texture": "props/lantern.png",
+   "collide": false,
+   "rect": [
+    144,
+    222,
+    197,
+    320
+   ]
+  },
+  {
+   "name": "soldier_s_c0_312",
+   "texture": "props/soldier_s.png",
+   "collide": false,
+   "rect": [
+    294,
+    281,
+    330,
+    320
+   ]
+  },
+  {
+   "name": "wire_s_c0_486",
+   "texture": "props/wire_s.png",
+   "collide": true,
+   "rect": [
+    466,
+    294,
+    506,
+    320
+   ]
+  },
+  {
+   "name": "lantern_c1_400",
+   "texture": "props/lantern.png",
+   "collide": false,
+   "rect": [
+    1014,
+    222,
+    1067,
+    320
+   ]
+  },
+  {
+   "name": "sandbags_s_c1_96",
+   "texture": "props/sandbags_s.png",
+   "collide": false,
+   "rect": [
+    716,
+    297,
+    757,
+    320
+   ]
+  },
+  {
+   "name": "wire_s_c2_104",
+   "texture": "props/wire_s.png",
+   "collide": true,
+   "rect": [
+    1364,
+    294,
+    1404,
+    320
+   ]
+  },
+  {
+   "name": "sandbags_s2_c2_236",
+   "texture": "props/sandbags_s2.png",
+   "collide": true,
+   "rect": [
+    1496,
+    297,
+    1537,
+    320
+   ]
+  },
+  {
+   "name": "wire_s2_c2_440",
+   "texture": "props/wire_s2.png",
+   "collide": true,
+   "rect": [
+    1700,
+    294,
+    1740,
+    320
+   ]
+  },
+  {
+   "name": "lorry_c3_130",
+   "texture": "props/lorry.png",
+   "collide": true,
+   "rect": [
+    1960,
+    241,
+    2141,
+    320
+   ]
+  },
+  {
+   "name": "lantern_c3_270",
+   "texture": "props/lantern.png",
+   "collide": false,
+   "rect": [
+    2164,
+    222,
+    2217,
+    320
+   ]
+  },
+  {
+   "name": "sandbags_s_c3_462",
+   "texture": "props/sandbags_s.png",
+   "collide": true,
+   "rect": [
+    2362,
+    297,
+    2403,
+    320
+   ]
+  },
+  {
+   "name": "sandbags_s3_c3_500",
+   "texture": "props/sandbags_s3.png",
+   "collide": true,
+   "rect": [
+    2400,
+    298,
+    2441,
+    320
+   ]
+  },
+  {
+   "name": "vent_c4_272",
+   "texture": "props/vent.png",
+   "collide": false,
+   "rect": [
+    2807,
+    295,
+    2858,
+    344
+   ]
+  },
+  {
+   "name": "vent3_c5_150",
+   "texture": "props/vent3.png",
+   "collide": false,
+   "rect": [
+    3323,
+    296,
+    3378,
+    344
+   ]
+  },
+  {
+   "name": "vent2_c5_362",
+   "texture": "props/vent2.png",
+   "collide": false,
+   "rect": [
+    3536,
+    294,
+    3588,
+    344
+   ]
+  },
+  {
+   "name": "pipe_c5_262",
+   "texture": "props/pipe.png",
+   "collide": true,
+   "rect": [
+    3361,
+    164,
+    3564,
+    261
+   ]
+  },
+  {
+   "name": "sandbags_s_c6_96",
+   "texture": "props/sandbags_s.png",
+   "collide": false,
+   "rect": [
+    3916,
+    227,
+    3957,
+    250
+   ]
+  },
+  {
+   "name": "soldier_s2_c6_300",
+   "texture": "props/soldier_s2.png",
+   "collide": false,
+   "rect": [
+    4121,
+    306,
+    4159,
+    344
+   ]
+  },
+  {
+   "name": "lantern_c6_200",
+   "texture": "props/lantern.png",
+   "collide": false,
+   "rect": [
+    4014,
+    246,
+    4067,
+    344
+   ]
+  },
+  {
+   "name": "wire_s2_c7_380",
+   "texture": "props/wire_s2.png",
+   "collide": true,
+   "rect": [
+    4840,
+    318,
+    4880,
+    344
+   ]
+  },
+  {
+   "name": "vent_c7_520",
+   "texture": "props/vent.png",
+   "collide": false,
+   "rect": [
+    4975,
+    295,
+    5026,
+    344
+   ]
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "room": "yard",
+ "made_by": "tools/r22/c_rooms.py yard (Run 25 lane C1)",
+ "room_w": 1440,
+ "floor_y": 320,
+ "plates": {
+  "far": 920,
+  "mid": 1200
+ },
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "rules": {
+  "brazier": "a brazier stands on the floor by the gate, clear of every ledge",
+  "door": "a door stands on the floor at the room's end (structure: not counted as a prop)",
+  "fountain": "a dry fountain stands on open ground, clear of every ledge",
+  "pier": "a nave pier stands on the floor line of its plate (architecture: structure, its rhythm may repeat)",
+  "platform": "a ledge is the room's geometry, drawn on its collision (structure: not counted, may repeat)",
+  "ruin": "a broken wall stub stands on the floor against the garden wall, clear of every ledge",
+  "shrine": "the shrine's plinth stands on the floor before the door (structure: not counted as a prop)"
+ },
+ "checks": "tools/r25/c_props_check.py: grounded (<= 1 px gap), no undeclared overlap, one piece never twice within 320 px, <= 6 props on any screen, nothing in the fighters' lane (the floor to 96 px above it) brighter than the calm band allows",
+ "items": [
+  {
+   "id": "platform_1",
+   "piece": "ledge:column",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    280,
+    276,
+    112,
+    45
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "support_w": 128
+  },
+  {
+   "id": "pier_1",
+   "piece": "ledge:pier",
+   "class": "structure",
+   "rule": "pier",
+   "layer": "play",
+   "rect": [
+    586,
+    268,
+    36,
+    53
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "platform_2",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    556,
+    260,
+    96,
+    24
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 260
+   }
+  },
+  {
+   "id": "pier_2",
+   "piece": "ledge:pier",
+   "class": "structure",
+   "rule": "pier",
+   "layer": "play",
+   "rect": [
+    737,
+    220,
+    36,
+    101
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "platform_3",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    690,
+    212,
+    96,
+    24
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 212
+   }
+  },
+  {
+   "id": "platform_4",
+   "piece": "ledge:column",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    886,
+    276,
+    112,
+    45
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "support_w": 128
+  },
+  {
+   "id": "pier_3",
+   "piece": "ledge:pier",
+   "class": "structure",
+   "rule": "pier",
+   "layer": "play",
+   "rect": [
+    1136,
+    268,
+    36,
+    53
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "platform_5",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    1106,
+    260,
+    96,
+    24
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 260
+   }
+  },
+  {
+   "id": "ruin_1",
+   "piece": "pl22_ywall_0",
+   "class": "prop",
+   "rule": "ruin",
+   "layer": "play",
+   "rect": [
+    109,
+    286,
+    83,
+    36
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "fountain_1",
+   "piece": "pl22_yfount_0",
+   "class": "prop",
+   "rule": "fountain",
+   "layer": "play",
+   "rect": [
+    675,
+    266,
+    58,
+    56
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "ruin_2",
+   "piece": "pl22_ywall_4",
+   "class": "prop",
+   "rule": "ruin",
+   "layer": "play",
+   "rect": [
+    1008,
+    280,
+    89,
+    42
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "door_1",
+   "piece": "pl19_double_door_0",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    1373,
+    201,
+    63,
+    119
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "door",
+    "x": 1404,
+    "y": 281,
+    "at": [
+     1404,
+     281
+    ],
+    "colour": "#e8b070",
+    "box": [
+     1388,
+     230,
+     31,
+     89
+    ],
+    "px": 0
+   }
+  },
+  {
+   "id": "door_2",
+   "piece": "pl19_arch_bay_3",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    0,
+    250,
+    56,
+    70
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "brazier_1",
+   "piece": "brazier_a",
+   "class": "light",
+   "rule": "brazier",
+   "layer": "play",
+   "rect": [
+    60,
+    258,
+    32,
+    64
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "brazier",
+    "x": 76,
+    "y": 273,
+    "colour": "#f09868",
+    "box": [
+     65,
+     258,
+     19,
+     25
+    ],
+    "px": 0,
+    "at": [
+     76,
+     273
+    ]
+   },
+   "mirrored": false,
+   "src": "art/arenas/trials/yard/brazier_a.png",
+   "src_rows": 64,
+   "pair": "brazier_2"
+  },
+  {
+   "id": "brazier_2",
+   "piece": "brazier_a",
+   "class": "light",
+   "rule": "brazier",
+   "layer": "play",
+   "rect": [
+    200,
+    258,
+    32,
+    64
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "brazier",
+    "x": 215,
+    "y": 273,
+    "colour": "#f09868",
+    "box": [
+     208,
+     258,
+     19,
+     25
+    ],
+    "px": 0,
+    "at": [
+     215,
+     273
+    ]
+   },
+   "mirrored": true,
+   "src": "art/arenas/trials/yard/brazier_a.png",
+   "src_rows": 64,
+   "pair": "brazier_1"
+  },
+  {
+   "id": "brazier_3",
+   "piece": "brazier_a",
+   "class": "light",
+   "rule": "brazier",
+   "layer": "play",
+   "rect": [
+    1294,
+    258,
+    32,
+    64
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "brazier",
+    "x": 1310,
+    "y": 273,
+    "colour": "#f09868",
+    "box": [
+     1299,
+     258,
+     19,
+     25
+    ],
+    "px": 0,
+    "at": [
+     1310,
+     273
+    ]
+   },
+   "mirrored": false,
+   "src": "art/arenas/trials/yard/brazier_a.png",
+   "src_rows": 64,
+   "pair": "brazier_4"
+  },
+  {
+   "id": "brazier_4",
+   "piece": "brazier_a",
+   "class": "light",
+   "rule": "brazier",
+   "layer": "play",
+   "rect": [
+    1338,
+    258,
+    32,
+    64
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "brazier",
+    "x": 1353,
+    "y": 273,
+    "colour": "#f09868",
+    "box": [
+     1346,
+     258,
+     19,
+     25
+    ],
+    "px": 0,
+    "at": [
+     1353,
+     273
+    ]
+   },
+   "mirrored": true,
+   "src": "art/arenas/trials/yard/brazier_a.png",
+   "src_rows": 64,
+   "pair": "brazier_3"
+  },
+  {
+   "id": "shrine_1",
+   "piece": "plinth",
+   "class": "structure",
+   "rule": "shrine",
+   "layer": "play",
+   "rect": [
+    1249,
+    291,
+    26,
+    29
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "shrine",
+    "x": 1262,
+    "y": 284,
+    "colour": "#ff9a3c",
+    "box": [
+     1258,
+     276,
+     8,
+     14
+    ],
+    "px": 0,
+    "at": [
+     1262,
+     284
+    ]
+   }
+  }
+ ]
+}

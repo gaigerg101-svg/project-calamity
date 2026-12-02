@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/world_bolt_c/world_bolt_c.png" id="1_xkcx6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bmexx"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(0, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymvyk"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(42, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6f4cm"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(84, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iuwe0"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(126, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qve44"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(168, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ij87q"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(210, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctgq4"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(252, 0, 42, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61hx1"]
+atlas = ExtResource("1_xkcx6")
+region = Rect2(294, 0, 42, 202)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_bmexx")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ymvyk")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_6f4cm")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_iuwe0")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_qve44")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ij87q")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ctgq4")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_61hx1")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

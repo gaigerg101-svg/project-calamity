@@ -1,0 +1,115 @@
+{
+  "_about": "Feel-fingerprint targets simulated from Demo 2's own integrators (Config.derive_profile + sim_hop, player.gd legacy dash model) by tools/port_tuning.py. Demo 2 itself was NOT run: running it would write import caches into the read-only Demo 2.",
+  "full_hop_apex_bodies": 1.6666,
+  "full_hop_apex_tol_frac": 0.02,
+  "full_hop_airtime_f": 42,
+  "short_hop_airtime_f": 30,
+  "airtime_tol_f": 1,
+  "frames_to_full_run": 5,
+  "frames_to_full_run_tol": 1,
+  "dash_distance_bodies": 0.7429,
+  "dash_distance_tol_frac": 0.05,
+  "skid_f": 7,
+  "coyote_f": 5,
+  "jump_buffer_f": 6,
+  "_about_night01": "Night 01 block B: the D2 numbers above are the D2 Port preset (tests/feel_fingerprint_test.gd). Crisp, Momentum and the dash have their own targets below (tests/movement_*_test.gd); nothing above was changed.",
+  "crisp": {
+    "run_px_per_f": 4.0,
+    "rest_to_full_run_f": [
+      3,
+      4
+    ],
+    "stop_f": [
+      3,
+      4
+    ],
+    "jump_response_f": 0,
+    "landing_lag_f": 0,
+    "turnaround_facing_latency_f": 0,
+    "air_reversal_f": [
+      7,
+      9
+    ],
+    "full_hop_airtime_f": 42,
+    "full_hop_apex_bodies": 1.6666,
+    "short_hop_airtime_f": [
+      28,
+      32
+    ],
+    "run_start_burst_f": 0
+  },
+  "momentum": {
+    "run_px_per_f": 5.0,
+    "rest_to_full_run_f": [
+      5,
+      7
+    ],
+    "stop_f": [
+      10,
+      14
+    ],
+    "jump_response_f": 0,
+    "landing_lag_f": 0
+  },
+  "dash": {
+    "bodies": [
+      2.5,
+      3.5
+    ],
+    "frames": [
+      10,
+      14
+    ],
+    "invulnerable_f": 4,
+    "cooldown_f": [
+      15,
+      20
+    ],
+    "tap_window_f": [
+      12,
+      15
+    ],
+    "constant_speed_whole_px_per_f": true,
+    "air_dashes_per_airtime": 1
+  },
+  "_about_day01": "Day 01: the Classic preset (Terraria-like feel reference, docs/day01/research_terraria.md 4, R1, R2) is the new default; its targets are below (tests/feel_fingerprint_test.gd, Classic block). Nothing above was changed.",
+  "classic": {
+    "run_px_per_f": 3.0,
+    "rest_to_full_run_f": [
+      36,
+      39
+    ],
+    "stop_f": [
+      14,
+      16
+    ],
+    "rise_px_per_f": 5.0,
+    "rise_f": 14,
+    "full_jump_apex_px": [
+      96.0,
+      99.5
+    ],
+    "full_jump_airtime_f": [
+      47,
+      50
+    ],
+    "tap_hop_apex_px": [
+      29.0,
+      34.0
+    ],
+    "max_fall_px_s": [
+      595.0,
+      605.0
+    ],
+    "air_turn_to_zero_f": [
+      10,
+      12
+    ],
+    "double_jump_apex_frac": [
+      0.76,
+      0.84
+    ],
+    "jump_response_f": 0,
+    "landing_lag_f": 0
+  }
+}

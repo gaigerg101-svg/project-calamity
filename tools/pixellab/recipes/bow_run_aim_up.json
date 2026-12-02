@@ -1,0 +1,113 @@
+{
+ "clip": "bow_run_aim_up",
+ "canvas": [
+  80,
+  80
+ ],
+ "baseline": 75,
+ "pivot_x": 36,
+ "align": "clip",
+ "take_ref": "",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "aim_0",
+   "src": "takes/r21_aimup_bow_a/warm/f00.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_1",
+   "src": "takes/r21_aimup_bow_a/warm/f01.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_2",
+   "src": "takes/r21_aimup_bow_a/warm/f02.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_3",
+   "src": "takes/r21_aimup_bow_a/warm/f03.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_4",
+   "src": "takes/r21_aimup_bow_a/warm/f04.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_5",
+   "src": "takes/r21_aimup_bow_a/warm/f05.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_6",
+   "src": "takes/r21_aimup_bow_a/warm/f06.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_7",
+   "src": "takes/r21_aimup_bow_a/warm/f07.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_8",
+   "src": "takes/r21_aimup_bow_a/warm/f08.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_9",
+   "src": "takes/r21_aimup_bow_a/warm/f09.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_10",
+   "src": "takes/r21_aimup_bow_a/warm/f10.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_11",
+   "src": "takes/r21_aimup_bow_a/warm/f11.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_12",
+   "src": "takes/r21_aimup_bow_a/warm/f12.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_13",
+   "src": "takes/r21_aimup_bow_a/warm/f13.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_14",
+   "src": "takes/r21_aimup_bow_a/warm/f14.png",
+   "hold": 1,
+   "dx": 0
+  },
+  {
+   "name": "aim_15",
+   "src": "takes/r21_aimup_bow_a/warm/f15.png",
+   "hold": 1,
+   "dx": 0
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "scene": "res://rooms/test/movement_lab.tscn",
+  "tape": "tests/tapes/final/a_moves.json",
+  "label": "Run to stop, jump, apex float, fall, hard land, grapple onto a platform"
+ },
+ {
+  "scene": "res://rooms/combat/combat_lab.tscn",
+  "tape": "tests/tapes/final/a_weapons.json",
+  "label": "Four weapons: tap, hold (mana), RMB special each"
+ },
+ {
+  "scene": "res://rooms/combat/combat_lab.tscn",
+  "tape": "tests/tapes/final/a_parry.json",
+  "label": "Perfect parry of a gold shot, then the riposte"
+ },
+ {
+  "scene": "res://rooms/light/bright_room.tscn",
+  "tape": "tests/tapes/final/b_bright.json",
+  "label": "Bright room: warm key light + rim, god rays"
+ },
+ {
+  "scene": "res://rooms/light/rain_room.tscn",
+  "tape": "tests/tapes/final/b_rain.json",
+  "label": "Rain room: wind, splashes, wet floor, lightning"
+ },
+ {
+  "scene": "res://rooms/light/pitch_room.tscn",
+  "tape": "tests/tapes/final/b_dark.json",
+  "label": "Pitch black: hero light, lanterns, effects light him"
+ },
+ {
+  "scene": "res://rooms/boss/golem_arena.tscn",
+  "tape": "tests/tapes/final/b_golem.json",
+  "label": "The Castoff: slam, fist, then the plea (hold = kill)"
+ },
+ {
+  "scene": "res://rooms/boss/desire_arena.tscn",
+  "tape": "tests/tapes/final/b_desire.json",
+  "label": "Desire: feather fan parried, then the time stop"
+ }
+]

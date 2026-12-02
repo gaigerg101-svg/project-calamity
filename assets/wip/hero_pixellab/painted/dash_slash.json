@@ -1,0 +1,66 @@
+{
+ "cell": [
+  128,
+  96
+ ],
+ "anchor": [
+  48,
+  91
+ ],
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "sword_hit1#2",
+   "hold": 4
+  },
+  {
+   "name": "d1",
+   "src": "sword_hit1#4",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "sword_hit1#6",
+   "hold": 6
+  },
+  {
+   "name": "d3",
+   "src": "sword_hit1#7",
+   "hold": 10
+  }
+ ],
+ "loop": false,
+ "holds": [
+  4,
+  2,
+  6,
+  10
+ ],
+ "ticks": 22,
+ "clip": "dash_slash",
+ "feet_x": [
+  48.0,
+  48.0,
+  48.5,
+  48.0
+ ],
+ "front_foot_x": [
+  75.5,
+  74.5,
+  72.5,
+  66.5
+ ],
+ "variant_of": "sword_hit1",
+ "angles": [
+  null,
+  0,
+  null,
+  null
+ ],
+ "order": [
+  2,
+  4,
+  6,
+  7
+ ]
+}

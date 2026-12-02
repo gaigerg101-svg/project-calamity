@@ -1,0 +1,287 @@
+{
+ "p1armup": [
+  "54a10594-e75b-4293-9968-1dad0c89a3b6",
+  4,
+  "key"
+ ],
+ "p1wingfan": [
+  "4b5117ef-e12c-4288-ad28-d72ea63f0c49",
+  4,
+  "key"
+ ],
+ "p1summon": [
+  "99810b7e-a1b1-4ea3-b293-5518e7ea9cb4",
+  4,
+  "key"
+ ],
+ "p1sag": [
+  "7d395a1b-824b-40bd-b755-4bcbc24fd480",
+  4,
+  "key"
+ ],
+ "p1coil": [
+  "b03287f6-eada-4f0c-8f85-b124d0f038c8",
+  4,
+  "key"
+ ],
+ "p1lunge": [
+  "d484b9a3-2bcf-4fc5-a49d-7552a0936c04",
+  4,
+  "key"
+ ],
+ "p1hurt": [
+  "b86a7c50-a556-4484-b8e2-3ec52f704bb9",
+  4,
+  "key"
+ ],
+ "p1slack": [
+  "b5308474-a861-4dab-b0bc-204eba3484a2",
+  4,
+  "key"
+ ],
+ "p1wrap": [
+  "968315df-d7bf-40d4-89db-4e21d7b48048",
+  4,
+  "key"
+ ],
+ "c_armup": [
+  "a3832d5d-1032-4ea0-a4ba-c199882ac1b6",
+  4,
+  "chain"
+ ],
+ "c_armdown": [
+  "efd6fe55-ccfe-4c8d-8e53-4b2e02e344b0",
+  4,
+  "chain"
+ ],
+ "c_fan": [
+  "5d29f6f4-adf4-46a1-a248-7cb15d731f72",
+  4,
+  "chain"
+ ],
+ "c_fanopen": [
+  "f891f90e-2228-4357-9b7d-1ea1e8b0f280",
+  4,
+  "chain"
+ ],
+ "c_summon": [
+  "4aba5837-e180-4d77-b811-da2e76590d59",
+  4,
+  "chain"
+ ],
+ "c_sagup": [
+  "626fc81d-0263-4b69-aa01-ede07b8b3e07",
+  4,
+  "chain"
+ ],
+ "c_summonsag": [
+  "1a9a99ca-f55a-4901-b2eb-a94b1be002ab",
+  4,
+  "chain"
+ ],
+ "c_sagin": [
+  "9c2faa40-0816-4790-9b0d-432881668ac4",
+  4,
+  "chain"
+ ],
+ "c_coil": [
+  "4cdf3f97-4609-4fc5-85cd-6031bfa00597",
+  4,
+  "chain"
+ ],
+ "c_coillunge": [
+  "f1663054-cc6d-4127-98a0-09bfb9217e0a",
+  4,
+  "chain"
+ ],
+ "c_lungeback": [
+  "f4e6c2ae-4677-45d9-89c3-aaeedb814802",
+  4,
+  "chain"
+ ],
+ "c_hurtback": [
+  "d4fab642-b95a-4613-bcd3-045c29f1ded0",
+  4,
+  "chain"
+ ],
+ "c_wrap": [
+  "4cb4cf54-d411-4961-8583-f09412ba47fd",
+  4,
+  "chain"
+ ],
+ "c_slackin": [
+  "d22dc17e-9daa-4443-b919-f0821814c533",
+  4,
+  "chain"
+ ],
+ "c_slackup": [
+  "ae75e2a4-a767-4304-8033-9171fd0de841",
+  4,
+  "chain"
+ ],
+ "c_slackbr": [
+  "55fb863f-49d3-4b09-8843-2626b43bdf81",
+  4,
+  "chain"
+ ],
+ "c_summonbr": [
+  "43b6ae2b-c90d-4244-aacd-71e3b38ba7c6",
+  4,
+  "chain"
+ ],
+ "t_convulse": [
+  "fbf41205-b6bc-4364-a75d-1ab1e509296d",
+  4,
+  "key"
+ ],
+ "t_fold": [
+  "8b597ef3-862f-4e16-a6bb-85cbfba508b4",
+  4,
+  "key"
+ ],
+ "t_unfold": [
+  "7b9af228-4c7d-4205-87b2-b863f6409e7b",
+  4,
+  "key"
+ ],
+ "h_open_a": [
+  "14af3cfc-741b-4aa2-be5e-b9cb317b9d71",
+  1,
+  "key"
+ ],
+ "h_open_b": [
+  "c839a2a6-0c25-4c10-ac8c-d71c1c1acfe9",
+  1,
+  "key"
+ ],
+ "tc_in": [
+  "a8f097ae-4a7e-4d52-b17f-e4e3edcfa032",
+  4,
+  "chain"
+ ],
+ "tc_jerk": [
+  "aa07c43f-be08-4139-b034-191e786cbe9f",
+  8,
+  "chain"
+ ],
+ "tc_fold": [
+  "58e1b074-0d9a-4427-b060-ecd5afd93a47",
+  8,
+  "chain"
+ ],
+ "tc_burst": [
+  "7b7a98af-a571-4269-958d-d0074c8c66d5",
+  4,
+  "chain"
+ ],
+ "tc_crouch": [
+  "7fe3bc23-7740-4b27-a9be-3ee3ceed4ac4",
+  4,
+  "chain"
+ ],
+ "h_close": [
+  "47cd2113-d059-45f4-b759-83cf05bb65f4",
+  6,
+  "chain"
+ ],
+ "t_hunger": [
+  "0b37255f-ab01-48ba-adfc-39d850236421",
+  4,
+  "key"
+ ],
+ "tc_long": [
+  "6d53aa33-b423-4b60-a7fb-ab8244a52c65",
+  4,
+  "chain"
+ ],
+ "tc_rise": [
+  "926a2d2b-f1e2-49ea-94db-a9bc9e97c5a3",
+  4,
+  "chain"
+ ],
+ "p3coil": [
+  "380bbcb9-015b-474d-adeb-bf3d5b2fda94",
+  4,
+  "key"
+ ],
+ "p3dive": [
+  "12a9c6fc-6672-4c4c-a054-dac49e272f8d",
+  4,
+  "key"
+ ],
+ "p3open": [
+  "2891c08e-2978-4930-85a1-33edb6c61971",
+  4,
+  "key"
+ ],
+ "p3eyes": [
+  "993328c9-cc2b-4873-9ce4-ea9c883bd40e",
+  4,
+  "key"
+ ],
+ "c3_coil": [
+  "6555be31-5e8e-4202-a070-8a905e3e8536",
+  4,
+  "chain"
+ ],
+ "c3_dive": [
+  "5bb166a2-8ae5-4a44-b423-7cd92e20f2d5",
+  4,
+  "chain"
+ ],
+ "c3_diveback": [
+  "7f3a694c-ce1f-49ae-bef0-dc2870c3cd3f",
+  4,
+  "chain"
+ ],
+ "c3_open": [
+  "1af7d29a-4d1b-41e2-8423-e3b0c8256149",
+  4,
+  "chain"
+ ],
+ "c3_openback": [
+  "3fa1bf9d-62df-4e64-800b-1fbb296b792b",
+  4,
+  "chain"
+ ],
+ "c3_eyes": [
+  "9ee7be7b-5b7b-4bee-89f3-b6adaf94f6bf",
+  4,
+  "chain"
+ ],
+ "c3_eyesback": [
+  "19c417e8-54c4-4415-9761-013ead284138",
+  4,
+  "chain"
+ ],
+ "t_limp": [
+  "186ae818-0213-443c-ae7d-106b4b80c3e4",
+  4,
+  "key"
+ ],
+ "tl_hit": [
+  "55e9aae7-d2c5-4168-a948-f95e73a69d6b",
+  4,
+  "chain"
+ ],
+ "tl_br": [
+  "05c8cfb1-dd94-4178-9145-63cf7fa5a678",
+  4,
+  "chain"
+ ],
+ "tl_up": [
+  "f9d7ec0e-f0dd-418d-8412-20d02a80ab0d",
+  4,
+  "chain"
+ ],
+ "crawlfree": [
+  "f79163cf-ee4d-4af1-add2-5a8760fa2b1b",
+  8,
+  "chain"
+ ],
+ "crawlloop": [
+  "78262976-6ad2-4323-8b69-9ab054f44362",
+  8,
+  "chain"
+ ]
+}

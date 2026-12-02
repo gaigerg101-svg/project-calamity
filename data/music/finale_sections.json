@@ -1,0 +1,170 @@
+{
+ "_about": "GG's override of the finale's sections (wins over data/music/*_map.json). Times in seconds, on bar lines (each map's 'bars'). Delete a row to fall back to the analysis. loop_*: where a looping section jumps back; hit_s: a marked hit (the kill's impact). GG's plan: docs/design/MUSIC_PLAN.md.",
+ "songs": [
+  {
+   "song": "mus_finale_desire.mp3",
+   "sections": [
+    {
+     "name": "entrance",
+     "start_s": 0.0,
+     "end_s": 12.7929,
+     "loop": false
+    },
+    {
+     "name": "reveal",
+     "start_s": 12.7929,
+     "end_s": 17.7781,
+     "loop": false
+    },
+    {
+     "name": "p1_early",
+     "start_s": 17.7781,
+     "end_s": 49.2044,
+     "loop": true,
+     "loop_start_s": 17.7781,
+     "loop_end_s": 47.5622
+    },
+    {
+     "name": "p1_late",
+     "start_s": 49.2044,
+     "end_s": 102.7631,
+     "loop": true,
+     "loop_start_s": 52.4765,
+     "loop_end_s": 101.1506
+    },
+    {
+     "name": "transform",
+     "start_s": 102.7631,
+     "end_s": 109.2105,
+     "loop": false
+    },
+    {
+     "name": "p2",
+     "start_s": 109.2105,
+     "end_s": 143.0143,
+     "loop": true,
+     "loop_start_s": 112.431,
+     "loop_end_s": 139.7487
+    },
+    {
+     "name": "p3",
+     "start_s": 143.0143,
+     "end_s": 191.3943,
+     "loop": true,
+     "loop_start_s": 154.4288,
+     "loop_end_s": 186.5904
+    },
+    {
+     "name": "p3_tail",
+     "start_s": 191.3943,
+     "end_s": 194.6516,
+     "loop": false
+    },
+    {
+     "name": "edge",
+     "start_s": 194.6516,
+     "end_s": 213.3759,
+     "loop": false
+    },
+    {
+     "name": "ride",
+     "start_s": 213.3759,
+     "end_s": 223.1483,
+     "loop": false
+    },
+    {
+     "name": "choice",
+     "start_s": 223.1483,
+     "end_s": 229.2158,
+     "loop": true,
+     "loop_start_s": 223.1483,
+     "loop_end_s": 229.2158
+    },
+    {
+     "name": "impact",
+     "start_s": 229.2158,
+     "end_s": 230.7999,
+     "loop": false,
+     "hit_s": 230.09
+    },
+    {
+     "name": "fade",
+     "start_s": 230.7999,
+     "end_s": 239.56,
+     "loop": false
+    }
+   ]
+  },
+  {
+   "song": "mus_finale_lullaby.mp3",
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 7.6232,
+     "loop": false
+    },
+    {
+     "name": "rise",
+     "start_s": 7.6232,
+     "end_s": 9.3125,
+     "loop": false
+    },
+    {
+     "name": "a",
+     "start_s": 9.3125,
+     "end_s": 81.8174,
+     "loop": true,
+     "loop_start_s": 15.7605,
+     "loop_end_s": 76.878
+    },
+    {
+     "name": "lift",
+     "start_s": 81.8174,
+     "end_s": 88.4764,
+     "loop": false
+    },
+    {
+     "name": "b",
+     "start_s": 88.4764,
+     "end_s": 144.3456,
+     "loop": true,
+     "loop_start_s": 88.4764,
+     "loop_end_s": 141.0819
+    },
+    {
+     "name": "breakdown",
+     "start_s": 144.3456,
+     "end_s": 155.9078,
+     "loop": false
+    },
+    {
+     "name": "rebuild",
+     "start_s": 155.9078,
+     "end_s": 177.483,
+     "loop": false
+    },
+    {
+     "name": "climax",
+     "start_s": 177.483,
+     "end_s": 223.1947,
+     "loop": true,
+     "loop_start_s": 180.8106,
+     "loop_end_s": 219.9304
+    },
+    {
+     "name": "final_hit",
+     "start_s": 223.1947,
+     "end_s": 226.5752,
+     "loop": false
+    },
+    {
+     "name": "outro",
+     "start_s": 226.5752,
+     "end_s": 253.36,
+     "loop": false
+    }
+   ]
+  }
+ ]
+}

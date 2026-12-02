@@ -1,0 +1,38 @@
+{
+ "name": "a_parry",
+ "scene": "combat",
+ "note": "Night 02 A4 for the final GIF (main captures it): combat lab, about 5 s. The turret's gold shot, a PERFECT parry (frame 235 of the tape = the 2nd guard frame), the gold flash and freeze, then the riposte hit on the dummy inside the 0.4 s counter window. Based on tests/tapes/combat/parry_gold.json.",
+ "preset": "crisp",
+ "length": 330,
+ "spawn": [
+  900,
+  320
+ ],
+ "facing": 1,
+ "turret": true,
+ "turret_x": 1100,
+ "straw_a_x": 940,
+ "slot_a": "ferrum",
+ "holds": {
+  "parry": [
+   [
+    235,
+    236
+   ]
+  ],
+  "attack_a": [
+   [
+    262,
+    264
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   0,
+   330,
+   60,
+   0
+  ]
+ ]
+}

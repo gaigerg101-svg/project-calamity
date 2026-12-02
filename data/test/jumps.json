@@ -1,0 +1,1563 @@
+{
+ "_about": "Run 34 T (docs/goal34/REPLAY_TOOLS.md): JUMP TO. Esc > JUMP TO (test mode) and `--jump=<id>` load a beat of BEGIN as if played up to there (game/test/jump_to.gd). kind: story (the story scene `step`, the kit as the story leaves it: empty-handed) | forest / deep (the Forest or the Deep Forest at world x, `clear_chunks` screens behind him put down) | sapheart | join | card | hall | finale (checkpoint `cp`) | ending (checkpoint 3, the end of the fall; `result` is the choice held for you). kit: the Kit keys owned (bundles expand: weapon = weapon+mana+glow, dash = dash+run_trail). class: the awakening's pick (default sword). xp / ichor: the level bar and the purse. flags: ForestLevel flags already done. desc: at most 6 words (the menu line). Seren and Corvin are placed by the story scenes themselves; the Forest's Seren is a voice from above (no place). no_capture: true = a beat on the far side of the Hall's gate: no still, take or probe tool may record it (GG: captures stop at the Hall's gate); the jump itself works.",
+ "version": 1,
+ "default_class": "sword",
+ "beats": [
+  {
+   "id": "home",
+   "label": "HOME",
+   "group": "STORY",
+   "kind": "story",
+   "step": "home",
+   "desc": "bare hands, the cot"
+  },
+  {
+   "id": "town",
+   "label": "TOWN",
+   "group": "STORY",
+   "kind": "story",
+   "step": "town",
+   "desc": "Seren walks ahead"
+  },
+  {
+   "id": "yard",
+   "label": "THE YARD",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "Seren's lessons"
+  },
+  {
+   "id": "spar",
+   "label": "THE SPAR",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the spar's end, Desire wakes"
+  },
+  {
+   "id": "t58_01",
+   "label": "T58 01 MOVE",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "left, right, stop",
+   "r58t": true
+  },
+  {
+   "id": "t58_02",
+   "label": "T58 02 JUMP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "up onto the blocks",
+   "r58t": true
+  },
+  {
+   "id": "t58_03",
+   "label": "T58 03 JUMP ACROSS",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "over the pits",
+   "r58t": true
+  },
+  {
+   "id": "t58_04",
+   "label": "T58 04 HOLD JUMP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the climb",
+   "r58t": true
+  },
+  {
+   "id": "t58_05",
+   "label": "T58 05 DROP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "through the trapdoors",
+   "r58t": true
+  },
+  {
+   "id": "t58_06",
+   "label": "T58 06 ATTACK",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "targets in order",
+   "r58t": true
+  },
+  {
+   "id": "t58_07",
+   "label": "T58 07 COMBO",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "strings on two posts",
+   "r58t": true
+  },
+  {
+   "id": "t58_08",
+   "label": "T58 08 AIR ATTACK",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the hung sacks",
+   "r58t": true
+  },
+  {
+   "id": "t58_09",
+   "label": "T58 09 DASH",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the dash pit",
+   "r58t": true
+  },
+  {
+   "id": "t58_10",
+   "label": "T58 10 PARRY",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the gold post",
+   "r58t": true
+  },
+  {
+   "id": "t58_11",
+   "label": "T58 11 TOUCH",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "lever, crank, bell",
+   "r58t": true
+  },
+  {
+   "id": "t58_12",
+   "label": "T58 12 THE COURSE",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "hold, climb, drop, dash",
+   "r58t": true
+  },
+  {
+   "id": "t58_13",
+   "label": "T58 13 THE EXAM",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "jump, dash, drop, parry",
+   "r58t": true
+  },
+  {
+   "id": "t58_14",
+   "label": "T58 14 FIGHT EXAM",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "blow, string, air, parry",
+   "r58t": true
+  },
+  {
+   "id": "t58_15",
+   "label": "T58 15 THE SPAR",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "Seren, then the waking",
+   "r58t": true
+  },
+  {
+   "id": "t58_16",
+   "label": "T58 16 WEAPON",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the weapon's attack",
+   "r58t": true
+  },
+  {
+   "id": "t58_17",
+   "label": "T58 17 SPECIAL",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the special and mana",
+   "r58t": true
+  },
+  {
+   "id": "t59_01",
+   "label": "T59 01 MOVE",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "left, right, a stop",
+   "r59t": true
+  },
+  {
+   "id": "t59_02",
+   "label": "T59 02 JUMP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "a block, a gap, the log",
+   "r59t": true
+  },
+  {
+   "id": "t59_03",
+   "label": "T59 03 HOLD JUMP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the climb",
+   "r59t": true
+  },
+  {
+   "id": "t59_04",
+   "label": "T59 04 DROP",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "three trapdoors",
+   "r59t": true
+  },
+  {
+   "id": "t59_05",
+   "label": "T59 05 ATTACK",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "targets and a combo",
+   "r59t": true
+  },
+  {
+   "id": "t59_06",
+   "label": "T59 06 AIR ATTACK",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "three sacks in the air",
+   "r59t": true
+  },
+  {
+   "id": "t59_07",
+   "label": "T59 07 DASH",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "across the pit",
+   "r59t": true
+  },
+  {
+   "id": "t59_08",
+   "label": "T59 08 PARRY",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "send the slow shot back",
+   "r59t": true
+  },
+  {
+   "id": "t59_09",
+   "label": "T59 09 TOUCH",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "lever, crank, bell",
+   "r59t": true
+  },
+  {
+   "id": "t59_10",
+   "label": "T59 10 THE SPAR",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "Seren, a short fight",
+   "r59t": true
+  },
+  {
+   "id": "t59_11",
+   "label": "T59 11 THE WEAPON",
+   "group": "STORY",
+   "kind": "story",
+   "step": "training",
+   "desc": "the weapon, the special",
+   "r59t": true
+  },
+  {
+   "id": "evening",
+   "label": "EVENING",
+   "group": "STORY",
+   "kind": "story",
+   "step": "evening",
+   "desc": "the doorstep"
+  },
+  {
+   "id": "two_weeks",
+   "label": "TWO WEEKS LATER",
+   "group": "STORY",
+   "kind": "story",
+   "step": "card",
+   "desc": "the card"
+  },
+  {
+   "id": "road",
+   "label": "THE ROAD",
+   "group": "STORY",
+   "kind": "story",
+   "step": "road",
+   "desc": "to the old bridge"
+  },
+  {
+   "id": "awakening",
+   "label": "AWAKENING",
+   "group": "STORY",
+   "kind": "story",
+   "step": "awakening",
+   "desc": "the fall, the pick"
+  },
+  {
+   "id": "forest_edge",
+   "label": "FOREST EDGE",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 0,
+   "class": "sword",
+   "kit": [
+    "weapon"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "weapon, no parry yet"
+  },
+  {
+   "id": "forest_wake",
+   "label": "THE MAWROOT",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 700,
+   "kit": [
+    "weapon"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "clear_chunks": 1,
+   "desc": "before the first enemy"
+  },
+  {
+   "id": "forest_shrine",
+   "label": "THE SHRINE",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 1280,
+   "kit": [
+    "weapon",
+    "ichor"
+   ],
+   "xp": 6,
+   "ichor": 6,
+   "clear_chunks": 1,
+   "killed": [
+    "Chunk1:0"
+   ],
+   "desc": "Ichor in hand, no parry yet"
+  },
+  {
+   "id": "forest_bloom",
+   "label": "THE GOLD BLOOM",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 1500,
+   "kit": [
+    "weapon",
+    "ichor",
+    "tab"
+   ],
+   "xp": 6,
+   "ichor": 6,
+   "clear_chunks": 1,
+   "killed": [
+    "Chunk1:0"
+   ],
+   "desc": "the parry is taught next"
+  },
+  {
+   "id": "forest_climb",
+   "label": "THE CLIMB",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 1960,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level"
+   ],
+   "xp": 8,
+   "ichor": 4,
+   "clear_chunks": 3,
+   "desc": "Tab and a level"
+  },
+  {
+   "id": "forest_pit",
+   "label": "THE PIT",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 2480,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 14,
+   "ichor": 10,
+   "clear_chunks": 4,
+   "flags": {
+    "dash_taken": true
+   },
+   "desc": "the dash is his"
+  },
+  {
+   "id": "forest_calm",
+   "label": "BEFORE THE DEEP",
+   "group": "FOREST",
+   "kind": "forest",
+   "x": 3500,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 18,
+   "ichor": 14,
+   "clear_chunks": 5,
+   "flags": {
+    "dash_taken": true,
+    "secret_taken": true
+   },
+   "desc": "the calm"
+  },
+  {
+   "id": "deep_start",
+   "label": "THE DEEP",
+   "group": "DEEP",
+   "kind": "deep",
+   "x": 40,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 20,
+   "ichor": 14,
+   "desc": "the glowcap hollow"
+  },
+  {
+   "id": "deep_mid",
+   "label": "DEEP, MIDDLE",
+   "group": "DEEP",
+   "kind": "deep",
+   "x": 2300,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 26,
+   "ichor": 18,
+   "desc": "past the first arenas"
+  },
+  {
+   "id": "deep_canopy",
+   "label": "DEEP, THE CANOPY",
+   "group": "DEEP",
+   "kind": "deep",
+   "x": 2900,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 28,
+   "ichor": 20,
+   "desc": "the canopy and its burl"
+  },
+  {
+   "id": "deep_end",
+   "label": "DEEP, THE END",
+   "group": "DEEP",
+   "kind": "deep",
+   "x": 3900,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 32,
+   "ichor": 22,
+   "desc": "the way to the heart"
+  },
+  {
+   "id": "sapheart",
+   "label": "THE SAPHEART",
+   "group": "BOSS",
+   "kind": "sapheart",
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash"
+   ],
+   "xp": 34,
+   "ichor": 22,
+   "desc": "the arena's mouth"
+  },
+  {
+   "id": "climb_out",
+   "label": "THE CLIMB OUT",
+   "group": "BOSS",
+   "kind": "join",
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 38,
+   "ichor": 26,
+   "desc": "double jump is his"
+  },
+  {
+   "id": "snow_s1",
+   "label": "S1 FIR LINE",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "trail",
+   "x": 200,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "first flakes, firs, slopes"
+  },
+  {
+   "id": "snow_crown",
+   "label": "CROWN ROAD",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "trail",
+   "x": 3400,
+   "y": -280,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "dash gaps between fir crowns"
+  },
+  {
+   "id": "snow_s2",
+   "label": "S2 CAIRN TRAIL",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "trail",
+   "x": 5200,
+   "y": -40,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "gusts, the hook shrine",
+   "x_r38": 5840,
+   "y_r38": -40
+  },
+  {
+   "id": "snow_shrine",
+   "label": "HOOK SHRINE",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "trail",
+   "x": 6980,
+   "y": -40,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "show, try, use the hook",
+   "x_r38": 7620,
+   "y_r38": -40
+  },
+  {
+   "id": "snow_gorge",
+   "label": "THE GORGE",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "trail",
+   "x": 10180,
+   "y": -40,
+   "x_r38": 10500,
+   "y_r38": -40,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "hook up, dash the high road"
+  },
+  {
+   "id": "snow_s3",
+   "label": "S3 FROZEN FALLS",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "falls",
+   "x": 200,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the ice climb, up"
+  },
+  {
+   "id": "snow_falls_top",
+   "label": "FALLS TOP",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "falls",
+   "x": 250,
+   "y": -1580,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "crumble wall, ring under the lip"
+  },
+  {
+   "id": "snow_s4",
+   "label": "S4 WAYSTATION",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "ridge",
+   "x": 100,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the breather, the fire"
+  },
+  {
+   "id": "snow_s5",
+   "label": "S5 AURORA RIDGE",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "ridge",
+   "x": 1300,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "night, thin ice, the ridge"
+  },
+  {
+   "id": "snow_yard",
+   "label": "S5 EXAM YARD",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "ridge",
+   "x": 9640,
+   "y": 130,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "a post, two lees, the lantern"
+  },
+  {
+   "id": "snow_s6",
+   "label": "S6 HOLLOW MOUNT",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "mountain",
+   "x": 200,
+   "y": -760,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "down the shaft and up"
+  },
+  {
+   "id": "snow_boss",
+   "label": "S7 RIMEFANG (R45)",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "boss",
+   "x": 80,
+   "y": 860,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "Run 45's shaft and fight"
+  },
+  {
+   "id": "snow_boss46",
+   "label": "R46 FROZEN SHAFT",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "boss46",
+   "x": 96,
+   "y": 1712,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the entrance, then the fight"
+  },
+  {
+   "id": "snow_boss49",
+   "label": "R49 BIG DEN",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "boss49",
+   "x": 300,
+   "y": 1000,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the big den: entrance, fight"
+  },
+  {
+   "id": "snow_ribgate",
+   "label": "THE RIB GATE",
+   "group": "SNOW",
+   "kind": "snow",
+   "scene": "join",
+   "x": 100,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "snow thins to ash"
+  },
+  {
+   "id": "wasteland_w1",
+   "label": "W1 ASH LINE",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 96,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the plain and the first soldier",
+   "x44": 96,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_sump",
+   "label": "W1 THE SUMP",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 1380,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the ground lifts him",
+   "x44": 1380,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_lamp",
+   "label": "W1 THE WIRE LAMP",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 2120,
+   "y": 260,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "a lit lamp, the ditch",
+   "x44": 2120,
+   "y44": 260
+  },
+  {
+   "id": "wasteland_w2",
+   "label": "W2 WIRE FIELD",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 3290,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "wire rows, a lorry, two soldiers",
+   "x44": 3290,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_crater",
+   "label": "W2 BREATHING",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 4380,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "a vent that breathes",
+   "x44": 4780,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_nest",
+   "label": "W2 THE NEST FLANK",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 5960,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "flank the gunner on the heat",
+   "x44": 6360,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_w3",
+   "label": "W3 THE PIPE",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 6900,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the pipeline over the ditch",
+   "x44": 7940,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_swing",
+   "label": "W3 TRESTLE SWING",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 7480,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "heat to height, hook to distance",
+   "x44": 8520,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_longswing",
+   "label": "W3 THE LONG SWING",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 8150,
+   "y": 170,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the swing he cannot stop halfway",
+   "x44": 9190,
+   "y44": 170
+  },
+  {
+   "id": "wasteland_quarry",
+   "label": "W3 THE QUARRY",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 9400,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "climbing on the ground's breath",
+   "x44": 10690,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_bellows",
+   "label": "W3 THE BELLOWS",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 10690,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "dash at a breath's top",
+   "x44": 13070,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_w4",
+   "label": "W4 THE TRENCH",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 12700,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "down into the army's line",
+   "x44": 15170,
+   "y44": 320
+  },
+  {
+   "id": "wasteland_rise",
+   "label": "W4 RAILHEAD RISE",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 14000,
+   "y": 440,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the heat lifts him out",
+   "x44": 16790,
+   "y44": 440
+  },
+  {
+   "id": "wasteland_approach",
+   "label": "W4b NIGHT PLAIN",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "x": 15380,
+   "y": 245,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the plain darkens, a mast ahead",
+   "x44": 18170,
+   "y44": 245
+  },
+  {
+   "id": "wasteland_eye",
+   "label": "W5 EYE APPROACH",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/wasteland_eye.tscn",
+   "x": 96,
+   "y": 248,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "night, the camera holds the mast"
+  },
+  {
+   "id": "wasteland_eye_trench",
+   "label": "W5 EYE TRENCH",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/wasteland_eye.tscn",
+   "x": 400,
+   "y": 336,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "two pits and a gantry"
+  },
+  {
+   "id": "wasteland_r57",
+   "label": "W5 R57 MOUTH",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/wasteland_r57.tscn",
+   "x": 96,
+   "y": 296,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the new boss, from its mouth"
+  },
+  {
+   "id": "wasteland_r57_trench",
+   "label": "W5 R57 TRENCH",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/wasteland_r57.tscn",
+   "x": 600,
+   "y": 296,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the new boss, at once"
+  },
+  {
+   "id": "cairnspire_r59",
+   "label": "CAIRNSPIRE",
+   "group": "BOSS",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/cairnspire_r59.tscn",
+   "x": 96,
+   "y": 296,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the last fight, from its mouth"
+  },
+  {
+   "id": "cairnspire_r59_hall",
+   "label": "CAIRNSPIRE HALL",
+   "group": "BOSS",
+   "kind": "wasteland",
+   "scene": "res://rooms/boss/cairnspire_r59.tscn",
+   "x": 700,
+   "y": 296,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the last fight, at once"
+  },
+  {
+   "id": "whard_crater",
+   "label": "W2 HARD CRATER",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 4780,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "a short breath, a soldier"
+  },
+  {
+   "id": "whard_kite",
+   "label": "W2 HARD KITE",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 7160,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "the Kite alone over open ground"
+  },
+  {
+   "id": "whard_longswing",
+   "label": "W3 HARD SWING",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 9190,
+   "y": 170,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "three rings, let go late"
+  },
+  {
+   "id": "whard_spit",
+   "label": "W3 SPITTING LEDGE",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 12071,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "a gunner over the heat"
+  },
+  {
+   "id": "whard_bellows",
+   "label": "W3 HARD BELLOWS",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 13070,
+   "y": 320,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "two hops at the edge"
+  },
+  {
+   "id": "whard_exam",
+   "label": "W4 THE EXAM",
+   "group": "WASTELAND",
+   "kind": "wasteland",
+   "scene": "res://rooms/wasteland/place44.tscn",
+   "x": 16671,
+   "y": 440,
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump",
+    "grapple"
+   ],
+   "xp": 0,
+   "ichor": 0,
+   "desc": "everything at once, then out"
+  },
+  {
+   "id": "cairnspire",
+   "label": "CAIRNSPIRE CARD",
+   "group": "BOSS",
+   "kind": "card",
+   "kit": [
+    "weapon",
+    "parry",
+    "ichor",
+    "tab",
+    "level",
+    "dash",
+    "double_jump"
+   ],
+   "xp": 38,
+   "ichor": 26,
+   "desc": "then the Hall",
+   "no_capture": true
+  },
+  {
+   "id": "hall",
+   "label": "THE HALL",
+   "group": "DESIRE",
+   "kind": "hall",
+   "xp": 40,
+   "ichor": 26,
+   "desc": "the entrance scene",
+   "no_capture": true
+  },
+  {
+   "id": "desire_1",
+   "label": "DESIRE: THE HALL",
+   "group": "DESIRE",
+   "kind": "finale",
+   "cp": 1,
+   "skip_beats": true,
+   "xp": 40,
+   "ichor": 26,
+   "desc": "phase one",
+   "no_capture": true
+  },
+  {
+   "id": "desire_2",
+   "label": "DESIRE: CLOISTER",
+   "group": "DESIRE",
+   "kind": "finale",
+   "cp": 2,
+   "skip_beats": true,
+   "xp": 40,
+   "ichor": 26,
+   "desc": "phase two",
+   "no_capture": true
+  },
+  {
+   "id": "desire_3",
+   "label": "DESIRE: THE FALL",
+   "group": "DESIRE",
+   "kind": "finale",
+   "cp": 3,
+   "skip_beats": true,
+   "xp": 40,
+   "ichor": 26,
+   "desc": "phase three",
+   "no_capture": true
+  },
+  {
+   "id": "ending_kill",
+   "label": "ENDING: KILL",
+   "group": "DESIRE",
+   "kind": "ending",
+   "result": "killed",
+   "xp": 40,
+   "ichor": 26,
+   "desc": "the choice, held for you",
+   "no_capture": true
+  },
+  {
+   "id": "ending_spare",
+   "label": "ENDING: SPARE",
+   "group": "DESIRE",
+   "kind": "ending",
+   "result": "spared",
+   "xp": 40,
+   "ichor": 26,
+   "desc": "the choice, held for you",
+   "no_capture": true
+  }
+ ]
+}

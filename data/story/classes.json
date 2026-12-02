@@ -1,0 +1,10 @@
+{
+ "_about": "Run 27 lane S: the class pick (STORY_SLICE.md). After the spar, in the awakening's slowed time, the hero picks the form Desire's power takes: the picked weapon is his starting weapon (it replaces ferrum in data/chain.json start) and the shrines give the other two (grants below replace chain.json grants for these rooms). Read through ClassPick (game/story/class_pick.gd). order: the silhouettes left to right (keys 1/2/3). default: no pick made (a cold CONTINUE, a test) plays as sword.",
+ "default": "sword",
+ "order": ["sword", "magic", "bow"],
+ "classes": {
+  "sword": {"weapon": "ferrum", "label": "SWORD", "grants": {"gallery": "arcanum", "cistern": "sagitta"}},
+  "magic": {"weapon": "arcanum", "label": "MAGIC", "grants": {"gallery": "sagitta", "cistern": "ferrum"}},
+  "bow": {"weapon": "sagitta", "label": "BOW", "grants": {"gallery": "arcanum", "cistern": "ferrum"}}
+ }
+}

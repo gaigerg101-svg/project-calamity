@@ -1,0 +1,64 @@
+{
+ "cell": [
+  256,
+  176
+ ],
+ "source": "assets/bosses/rimefang_r46/roll.png",
+ "parts": [
+  {
+   "name": "head",
+   "z": 4,
+   "pivot": [
+    133.6,
+    93.0
+   ],
+   "parent": "core",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "tail",
+   "z": 3,
+   "pivot": [
+    133.6,
+    93.0
+   ],
+   "parent": "core",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "spikes",
+   "z": -1,
+   "pivot": [
+    133.6,
+    93.0
+   ],
+   "parent": "core",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "core",
+   "z": 1,
+   "pivot": [
+    133.6,
+    93.0
+   ],
+   "parent": "hub",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hub",
+   "z": 0,
+   "pivot": [
+    133.6,
+    93.0
+   ],
+   "parent": null,
+   "joint": null,
+   "bone": null
+  }
+ ]
+}

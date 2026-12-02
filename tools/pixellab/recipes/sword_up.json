@@ -1,0 +1,69 @@
+{
+ "clip": "sword_up",
+ "drawings": [
+  {
+   "name": "anticipate_a",
+   "src": "takes/H2e/raw/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "anticipate_b",
+   "src": "takes/H2e/raw/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "smear",
+   "src": "takes/H2e/raw/f03.png",
+   "hold": 1,
+   "erase": [
+    [
+     61,
+     58,
+     95,
+     92
+    ]
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/H2e/raw/f05.png",
+   "hold": 2,
+   "erase": [
+    [
+     46,
+     3,
+     57,
+     30
+    ],
+    [
+     61,
+     3,
+     80,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/H2e/raw/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/R2i/raw/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/R2i/raw/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/R2i/raw/f04.png",
+   "hold": 7
+  }
+ ],
+ "colour_match": true,
+ "lift": "auto"
+}

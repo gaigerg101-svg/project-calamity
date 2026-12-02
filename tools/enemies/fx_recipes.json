@@ -1,0 +1,158 @@
+{
+ "_about": "Run 11 lane B: enemy effect candidates rendered by pixelfx (tools/enemies/build_fx.py -> assets/wip/fx/<id>/), cropped to <= 48 px tall. The lead picks by eye on proofs/r11b/pick_burst_acid.png.",
+ "enemy_burst_a": {
+  "effect": "pickups/collect-burst",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.4,
+  "tail_min": 4,
+  "crop": [
+   24,
+   40,
+   24,
+   8
+  ]
+ },
+ "enemy_burst_b": {
+  "effect": "spawn/poof",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.4,
+  "tail_min": 4,
+  "crop": [
+   24,
+   40,
+   24,
+   8
+  ]
+ },
+ "enemy_burst_c": {
+  "effect": "arcane/mana-burst",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ichor,white",
+  "ramp": "ichor",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.4,
+  "tail_min": 4,
+  "crop": [
+   24,
+   40,
+   24,
+   8
+  ]
+ },
+ "enemy_acid_a": {
+  "effect": "nature/acid-splash",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 80,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   32,
+   40,
+   32,
+   6
+  ]
+ },
+ "enemy_acid_b": {
+  "effect": "nature/toxic-puddle",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 80,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   32,
+   40,
+   32,
+   6
+  ]
+ },
+ "enemy_acid_c": {
+  "effect": "water/splash",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 80,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   32,
+   40,
+   32,
+   6
+  ]
+ },
+ "enemy_blast": {
+  "effect": "pickups/collect-burst",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "tell_dodge,white",
+  "ramp": "tell_dodge",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.4,
+  "tail_min": 4,
+  "crop": [
+   24,
+   40,
+   24,
+   8
+  ],
+  "_note": "pick 47 in the dodge red: the hound's attack burst (b2 critic: the blast you dodge reads red)"
+ }
+}

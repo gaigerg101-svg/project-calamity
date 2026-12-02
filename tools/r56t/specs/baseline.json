@@ -1,0 +1,78 @@
+{
+ "_about": "Run 56 T: the baseline round's lesson starts in the slow film (rows OFF, --reader=1, a still every 30 ticks). A tick is the cap's first still where a cap shows today (an ivory plate scan), else the lesson's try start (its line's start in walk_log.json timeline + the line's length). ATTACK and COMBO are one step today (one grid). The Forest's four come from tools/r56t/forest_probe (the film runs past them). Lessons with no cap today (the gap, the swing, the spar) start 60 ticks after their line starts (the bot is past them by the try's start).",
+ "stills": "C:/Users/gaige/calamity-demo-3/proofs/r56/baseline/slow/stills",
+ "lessons": [
+  {
+   "id": "H1_move",
+   "place": "home",
+   "input": "move: A / D or the arrows",
+   "tick": 690
+  },
+  {
+   "id": "H2_jump",
+   "place": "home",
+   "input": "jump: SPACE",
+   "tick": 1680
+  },
+  {
+   "id": "H3_look",
+   "place": "home",
+   "input": "look: Q at the thing",
+   "tick": 1200
+  },
+  {
+   "id": "Y1_jump_up",
+   "place": "yard",
+   "input": "jump: SPACE onto the crates",
+   "tick": 11130
+  },
+  {
+   "id": "Y2_jump_gap",
+   "place": "yard",
+   "input": "jump: SPACE over the ditch, running",
+   "tick": 11880
+  },
+  {
+   "id": "Y3_hold_jump",
+   "place": "yard",
+   "input": "jump held: hold SPACE",
+   "tick": 12540
+  },
+  {
+   "id": "Y4_wait_go",
+   "place": "yard",
+   "input": "wait, then jump when the dummy swings away",
+   "tick": 13890
+  },
+  {
+   "id": "Y5Y6_post",
+   "place": "yard",
+   "input": "attack: LMB (x3 = combo)",
+   "tick": 14610
+  },
+  {
+   "id": "Y7_air_attack",
+   "place": "yard",
+   "input": "jump, then LMB in the air",
+   "tick": 15600
+  },
+  {
+   "id": "Y8_spar",
+   "place": "yard",
+   "input": "attack her: LMB (move, jump)",
+   "tick": 16200
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1_town",
+   "tick": 7200,
+   "what": "the town walk, no cap"
+  },
+  {
+   "id": "C2_road",
+   "tick": 19800,
+   "what": "the road, no cap"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "_about": "Run 40 B: Run 37's ridge bands extended for the 9600 px R38 layout (tools/r40b/ridge_bands_r40.py); the sky bands as they were.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/ridge/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/ridge/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/ridge/far_r40.png",
+   "scroll": 0.125,
+   "x": 0,
+   "y": -115
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/ridge/mid_r40.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -110
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/ridge/near_r40.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": -150
+  }
+ ]
+}

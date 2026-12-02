@@ -1,0 +1,47 @@
+{
+ "_about": "Rimefang's Shaft (Run 37, lane E). World px, the arena's top-left is (0, 0). One file for the room (rooms/snow/boss/rimefang_arena.gd), the boss (game/bosses/snow/rimefang.gd), lane A's paintings and lane W's door. Hall = x 24-936, y 560-860 (the floor fight); Shaft = the open column x 340-620, y 40-560 (two ice faces to wall-jump between, ledges, chains). Everything the boss does stays inside the view of the hero's zone (the camera frames both).",
+ "rect": [0, 0, 960, 900],
+ "floor_y": 860,
+ "roof_y": 560,
+ "start": [80, 860],
+ "door": [40, 860],
+ "solids": [
+  [-40, 860, 1040, 80],
+  [-32, -200, 32, 1140],
+  [960, -200, 32, 1140],
+  [0, -40, 960, 80],
+  [24, 40, 316, 520],
+  [620, 40, 316, 520]
+ ],
+ "shaft": {"x0": 340, "x1": 620, "y0": 40, "y1": 560},
+ "ice_faces": [
+  {"x": 340, "y0": 60, "y1": 560, "side": "left"},
+  {"x": 620, "y0": 60, "y1": 560, "side": "right"}
+ ],
+ "hall_faces": [
+  {"x": 24, "y0": 580, "y1": 860, "side": "left"},
+  {"x": 936, "y0": 580, "y1": 860, "side": "right"}
+ ],
+ "lanes_shaft": [150, 250, 350, 450, 520],
+ "lanes_hall": [700, 770],
+ "platforms": [
+  [120, 780, 100, 8],
+  [740, 780, 100, 8],
+  [410, 700, 140, 8],
+  [340, 470, 56, 8],
+  [564, 410, 56, 8],
+  [340, 350, 56, 8],
+  [564, 290, 56, 8],
+  [340, 230, 56, 8],
+  [564, 170, 56, 8]
+ ],
+ "chains": [
+  {"x": 420, "top": 40, "ring": [420, 130]},
+  {"x": 540, "top": 40, "ring": [540, 250]},
+  {"x": 180, "top": 560, "ring": [180, 650]},
+  {"x": 780, "top": 560, "ring": [780, 650]}
+ ],
+ "braziers": [[200, 860], [760, 860], [368, 470], [592, 410]],
+ "icicle_cols": {"left": [44, 88, 132, 176, 220, 264, 308], "right": [652, 696, 740, 784, 828, 872, 916]},
+ "intro_at": [800, 860]
+}

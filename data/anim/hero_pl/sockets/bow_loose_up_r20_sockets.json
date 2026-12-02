@@ -1,0 +1,153 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "bow_loose_up_r20",
+ "cell_size": [
+  96,
+  80
+ ],
+ "strips": {
+  "bow_loose_up_r20": {
+   "dir": "",
+   "mask": "masks/bow_loose_up_r20.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      62,
+      75
+     ],
+     "head": [
+      58,
+      25
+     ],
+     "back": [
+      45,
+      40
+     ],
+     "hand": [
+      52,
+      40
+     ],
+     "hand_back": [
+      50,
+      36
+     ],
+     "boots_px": 47,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      50,
+      35
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      62,
+      75
+     ],
+     "head": [
+      58,
+      25
+     ],
+     "back": [
+      45,
+      40
+     ],
+     "hand": [
+      52,
+      40
+     ],
+     "hand_back": [
+      50,
+      36
+     ],
+     "boots_px": 47,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      50,
+      35
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      62,
+      75
+     ],
+     "head": [
+      58,
+      25
+     ],
+     "back": [
+      45,
+      40
+     ],
+     "hand": [
+      52,
+      40
+     ],
+     "hand_back": [
+      50,
+      36
+     ],
+     "boots_px": 47,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      50,
+      35
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      62,
+      75
+     ],
+     "head": [
+      58,
+      25
+     ],
+     "back": [
+      45,
+      40
+     ],
+     "hand": [
+      52,
+      40
+     ],
+     "hand_back": [
+      50,
+      36
+     ],
+     "boots_px": 47,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      50,
+      35
+     ]
+    }
+   ]
+  }
+ },
+ "about_r21_eye": "Run 21 A: tools/r21/a_up_eyes.py (the eye on his face, not on the raised bow fist)"
+}

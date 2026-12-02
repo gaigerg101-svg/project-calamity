@@ -1,0 +1,95 @@
+{
+ "clip": "magic_cast_r_up",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 15,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/cast_up/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/cast_up/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "takes/cast_up/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "takes/cast_up/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "d4",
+   "src": "takes/cast_up/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d5",
+   "src": "takes/cast_up/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "d6",
+   "src": "takes/cast_up/f08.png",
+   "hold": 3
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   35,
+   11
+  ],
+  [
+   35,
+   12
+  ],
+  [
+   26,
+   2
+  ],
+  [
+   29,
+   3
+  ],
+  [
+   27,
+   2
+  ],
+  [
+   27,
+   2
+  ],
+  [
+   30,
+   7
+  ]
+ ],
+ "release": 2,
+ "dir": "up",
+ "plant": false,
+ "note": "standing, straight up"
+}

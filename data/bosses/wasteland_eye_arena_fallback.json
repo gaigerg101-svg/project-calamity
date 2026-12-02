@@ -1,0 +1,461 @@
+{
+ "_about": "Run 42 A (builder A writes it with tools/r42a/eye_build.py, lane E reads it). THE WARDEN'S EYE arena, ONE scene (rooms/boss/wasteland_eye.tscn). World px, y down, x = scene x. The trench is 2 screens wide (1280) between its end walls; the walk-in ramp is to its left, the road out (opens after the fight) to its right. Floor y 336, pit floor y 400, view y 56..416 (fixed; the camera follows x only). `solids` holds the polygons E's rays test (the shaft, the beam, the shells' landing marks); the hero collides with the same. One-way planks are in `one_way` (rays pass them).",
+ "rect": [
+  0,
+  56,
+  2240,
+  360
+ ],
+ "trench": [
+  320,
+  1600
+ ],
+ "floor_y": 336,
+ "pit_floor_y": 400,
+ "hero_spawn": [
+  96,
+  257
+ ],
+ "fight_start_x": 380,
+ "camera": {
+  "fight_x": [
+   240,
+   1680
+  ],
+  "view_y": [
+   56,
+   416
+  ],
+  "approach_hold_mast": [
+   960,
+   200
+  ],
+  "approach_pan_ticks": 150
+ },
+ "mast": {
+  "plate": [
+   860,
+   0,
+   1060,
+   336
+  ],
+  "eye_rect": [
+   912,
+   72,
+   1008,
+   136
+  ],
+  "lens_centre": [
+   960,
+   104
+  ],
+  "beam_pivot": [
+   960,
+   104
+  ],
+  "gun_origin": [
+   960,
+   120
+  ],
+  "drone_bays": [
+   [
+    900,
+    100
+   ],
+   [
+    1020,
+    100
+   ]
+  ],
+  "lamp_dark_first": true
+ },
+ "gantry": {
+  "y": 184,
+  "x": [
+   700,
+   1220
+  ],
+  "one_way": true,
+  "trestles": [
+   720,
+   1200
+  ],
+  "note": "152 px over the floor; out of a double jump from the floor (143), so the way up is the pile under it (jump onto the pile, then a double jump: 135 up)"
+ },
+ "crate_steps": [],
+ "pits": [
+  {
+   "x": [
+    480,
+    620
+   ],
+   "floor_y": 400,
+   "note": "Searing Gaze cover: 64 deep; the Eye-side lip shades the torso within ~40 px of that wall (test: tests/r42_a_eye_arena_test.gd)"
+  },
+  {
+   "x": [
+    1300,
+    1440
+   ],
+   "floor_y": 400,
+   "note": "Searing Gaze cover: 64 deep; the Eye-side lip shades the torso within ~40 px of that wall (test: tests/r42_a_eye_arena_test.gd)"
+  }
+ ],
+ "cover_piles": [
+  {
+   "id": "pile_0",
+   "x": [
+    348,
+    412
+   ],
+   "top_y": 270,
+   "states": 3
+  },
+  {
+   "id": "pile_1",
+   "x": [
+    758,
+    822
+   ],
+   "top_y": 270,
+   "states": 3
+  },
+  {
+   "id": "pile_2",
+   "x": [
+    1098,
+    1162
+   ],
+   "top_y": 270,
+   "states": 3
+  },
+  {
+   "id": "pile_3",
+   "x": [
+    1468,
+    1532
+   ],
+   "top_y": 270,
+   "states": 3
+  }
+ ],
+ "pile_art": "res://art/arenas/wasteland/eye42/pile_<i>_<state>.png (state 0 intact, 1 sagging and smoking, 2 rubble)",
+ "pipe": {
+  "y": [
+   308,
+   332
+  ],
+  "x": [
+   320,
+   1600
+  ],
+  "plane": "back",
+  "geysers": [
+   [
+    440,
+    40,
+    332
+   ],
+   [
+    1480,
+    40,
+    332
+   ]
+  ]
+ },
+ "parapet_y": 56,
+ "rim_y": 210,
+ "mortar": {
+  "launch_y": 210,
+  "x": [
+   340,
+   1580
+  ],
+  "note": "the shells pop up from behind the rampart crown (y 210) and arc off the top of the view"
+ },
+ "gun_ports": [
+  [
+   400,
+   224
+  ],
+  [
+   640,
+   224
+  ],
+  [
+   1280,
+   224
+  ],
+  [
+   1520,
+   224
+  ]
+ ],
+ "mud": {
+  "rect": [
+   320,
+   316,
+   1600,
+   400
+  ],
+  "note": "50 % flood (slow, harmless): E applies the slow, A paints a dim amber surface at y 316"
+ },
+ "valve_wheel": [
+  1580,
+  308
+ ],
+ "exit_gate": [
+  1590,
+  216,
+  1620,
+  336
+ ],
+ "road": [
+  1600,
+  2240
+ ],
+ "solids": {
+  "floor": [
+   [
+    0,
+    250
+   ],
+   [
+    70,
+    250
+   ],
+   [
+    140,
+    268
+   ],
+   [
+    210,
+    300
+   ],
+   [
+    280,
+    328
+   ],
+   [
+    320,
+    336
+   ],
+   [
+    460,
+    336
+   ],
+   [
+    480,
+    336
+   ],
+   [
+    480,
+    348
+   ],
+   [
+    482,
+    362
+   ],
+   [
+    482,
+    378
+   ],
+   [
+    498,
+    400
+   ],
+   [
+    606,
+    400
+   ],
+   [
+    618,
+    382
+   ],
+   [
+    623,
+    366
+   ],
+   [
+    623,
+    350
+   ],
+   [
+    623,
+    336
+   ],
+   [
+    1280,
+    336
+   ],
+   [
+    1300,
+    336
+   ],
+   [
+    1301,
+    336
+   ],
+   [
+    1301,
+    348
+   ],
+   [
+    1303,
+    362
+   ],
+   [
+    1303,
+    378
+   ],
+   [
+    1318,
+    400
+   ],
+   [
+    1426,
+    400
+   ],
+   [
+    1437,
+    382
+   ],
+   [
+    1442,
+    366
+   ],
+   [
+    1442,
+    350
+   ],
+   [
+    1442,
+    336
+   ],
+   [
+    1600,
+    336
+   ],
+   [
+    1660,
+    336
+   ],
+   [
+    1740,
+    318
+   ],
+   [
+    1860,
+    282
+   ],
+   [
+    1960,
+    258
+   ],
+   [
+    2060,
+    248
+   ],
+   [
+    2160,
+    246
+   ],
+   [
+    2240,
+    246
+   ],
+   [
+    2240,
+    520
+   ],
+   [
+    0,
+    520
+   ]
+  ],
+  "piles": [
+   [
+    [
+     348,
+     336
+    ],
+    [
+     348,
+     270
+    ],
+    [
+     412,
+     270
+    ],
+    [
+     412,
+     336
+    ]
+   ],
+   [
+    [
+     758,
+     336
+    ],
+    [
+     758,
+     270
+    ],
+    [
+     822,
+     270
+    ],
+    [
+     822,
+     336
+    ]
+   ],
+   [
+    [
+     1098,
+     336
+    ],
+    [
+     1098,
+     270
+    ],
+    [
+     1162,
+     270
+    ],
+    [
+     1162,
+     336
+    ]
+   ],
+   [
+    [
+     1468,
+     336
+    ],
+    [
+     1468,
+     270
+    ],
+    [
+     1532,
+     270
+    ],
+    [
+     1532,
+     336
+    ]
+   ]
+  ],
+  "crate_steps": [],
+  "one_way": [
+   [
+    700,
+    184,
+    1220,
+    192
+   ]
+  ],
+  "mast_base": null
+ }
+}

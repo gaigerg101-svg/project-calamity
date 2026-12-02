@@ -1,0 +1,75 @@
+{
+ "clip": "magic_cast_two",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  8,
+  4,
+  10,
+  8,
+  6
+ ],
+ "ticks": 36,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/cast_two/f01.png",
+   "hold": 8
+  },
+  {
+   "name": "d1",
+   "src": "takes/cast_two/f02.png",
+   "hold": 4
+  },
+  {
+   "name": "d2",
+   "src": "takes/cast_two/f04.png",
+   "hold": 10
+  },
+  {
+   "name": "d3",
+   "src": "takes/cast_two/f06.png",
+   "hold": 8
+  },
+  {
+   "name": "d4",
+   "src": "takes/cast_two/f08.png",
+   "hold": 6
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   46,
+   32
+  ],
+  [
+   41,
+   24
+  ],
+  [
+   60,
+   24
+  ],
+  [
+   59,
+   24
+  ],
+  [
+   47,
+   33
+  ]
+ ],
+ "release": 1,
+ "dir": "fwd",
+ "plant": false,
+ "note": "two hands: gather, thrust, hold, recover (the sigil burst)"
+}

@@ -1,0 +1,451 @@
+{
+ "fall_dive": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   -90
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   10
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fall_dive/fall_dive.png",
+  "json": "res://assets/approved/fx/fall_dive/fall_dive.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/fall_dive/fall_dive.tres"
+ },
+ "fall_flare": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   -90
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   10
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fall_flare/fall_flare.png",
+  "json": "res://assets/approved/fx/fall_flare/fall_flare.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/fall_flare/fall_flare.tres"
+ },
+ "finale_clash": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "tell_parry",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   76
+  ],
+  "fps": 30,
+  "pivot": [
+   43,
+   73
+  ],
+  "frames": 26,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_clash/finale_clash.png",
+  "json": "res://assets/approved/fx/finale_clash/finale_clash.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_clash/finale_clash.tres"
+ },
+ "finale_debris_throw": {
+  "pixelfx_id": "explosions/dirt-explosion",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   250,
+   208
+  ],
+  "fps": 15,
+  "pivot": [
+   128,
+   191
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_debris_throw/finale_debris_throw.png",
+  "json": "res://assets/approved/fx/finale_debris_throw/finale_debris_throw.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_debris_throw/finale_debris_throw.tres"
+ },
+ "finale_dive_impact": {
+  "pixelfx_id": "impacts/ground-slam",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   188,
+   150
+  ],
+  "fps": 20,
+  "pivot": [
+   82,
+   125
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_dive_impact/finale_dive_impact.png",
+  "json": "res://assets/approved/fx/finale_dive_impact/finale_dive_impact.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_dive_impact/finale_dive_impact.tres"
+ },
+ "finale_final_blow": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   116,
+   80
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   76
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_final_blow/finale_final_blow.png",
+  "json": "res://assets/approved/fx/finale_final_blow/finale_final_blow.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_final_blow/finale_final_blow.tres"
+ },
+ "finale_form_crack": {
+  "pixelfx_id": "shadow/eclipse",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   152,
+   138
+  ],
+  "fps": 15,
+  "pivot": [
+   78,
+   67
+  ],
+  "frames": 15,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/finale_form_crack/finale_form_crack.png",
+  "json": "res://assets/approved/fx/finale_form_crack/finale_form_crack.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_form_crack/finale_form_crack.tres"
+ },
+ "finale_gift_palm": {
+  "pixelfx_id": "calamity/world_palm_light",
+  "palette_ramp": "tell_parry",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   6,
+   33
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_gift_palm/finale_gift_palm.png",
+  "json": "res://assets/approved/fx/finale_gift_palm/finale_gift_palm.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_gift_palm/finale_gift_palm.tres"
+ },
+ "finale_last_gift": {
+  "pixelfx_id": "calamity/world_sunburst",
+  "palette_ramp": "tell_parry",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   48,
+   48
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_last_gift/finale_last_gift.png",
+  "json": "res://assets/approved/fx/finale_last_gift/finale_last_gift.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_last_gift/finale_last_gift.tres"
+ },
+ "finale_shard_ring": {
+  "pixelfx_id": "calamity/sp-spin-ring",
+  "palette_ramp": "tell_parry",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   26
+  ],
+  "fps": 30,
+  "pivot": [
+   62,
+   14
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_shard_ring/finale_shard_ring.png",
+  "json": "res://assets/approved/fx/finale_shard_ring/finale_shard_ring.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_shard_ring/finale_shard_ring.tres"
+ },
+ "finale_sky_lance": {
+  "pixelfx_id": "calamity/sp-pillar-column",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   36,
+   74
+  ],
+  "fps": 30,
+  "pivot": [
+   17,
+   67
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_sky_lance/finale_sky_lance.png",
+  "json": "res://assets/approved/fx/finale_sky_lance/finale_sky_lance.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/finale_sky_lance/finale_sky_lance.tres"
+ },
+ "finale_wing_sweep": {
+  "pixelfx_id": "melee/scythe-reap",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   62
+  ],
+  "fps": 30,
+  "pivot": [
+   49,
+   59
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/finale_wing_sweep/finale_wing_sweep.png",
+  "json": "res://assets/approved/fx/finale_wing_sweep/finale_wing_sweep.json",
+  "act": {
+   "windup": 0.224,
+   "hits": [
+    0.056
+   ],
+   "freeze": 0.12,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/finale_wing_sweep/finale_wing_sweep.tres"
+ },
+ "world_desire_column_low_red": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   89
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_column_low_red/world_desire_column_low_red.png",
+  "json": "res://assets/approved/fx/world_desire_column_low_red/world_desire_column_low_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_column_low_red/world_desire_column_low_red.tres"
+ },
+ "world_desire_pillar_red": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   238
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   233
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_pillar_red/world_desire_pillar_red.png",
+  "json": "res://assets/approved/fx/world_desire_pillar_red/world_desire_pillar_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_pillar_red/world_desire_pillar_red.tres"
+ },
+ "world_desire_shield_ivory": {
+  "pixelfx_id": "holy/divine-shield",
+  "palette_ramp": "desire_ivory",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   80
+  ],
+  "fps": 10,
+  "pivot": [
+   39,
+   62
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_shield_ivory/world_desire_shield_ivory.png",
+  "json": "res://assets/approved/fx/world_desire_shield_ivory/world_desire_shield_ivory.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/world_desire_shield_ivory/world_desire_shield_ivory.tres"
+ },
+ "world_desire_sigil_burst_red": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "tell_dodge",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   238
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   233
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_sigil_burst_red/world_desire_sigil_burst_red.png",
+  "json": "res://assets/approved/fx/world_desire_sigil_burst_red/world_desire_sigil_burst_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sigil_burst_red/world_desire_sigil_burst_red.tres"
+ },
+ "world_desire_sigil_red": {
+  "pixelfx_id": "calamity/world_sigil",
+  "palette_ramp": "tell_dodge",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   58,
+   18
+  ],
+  "fps": 12,
+  "pivot": [
+   28,
+   9
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_sigil_red/world_desire_sigil_red.png",
+  "json": "res://assets/approved/fx/world_desire_sigil_red/world_desire_sigil_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sigil_red/world_desire_sigil_red.tres"
+ },
+ "world_desire_smite_hit_red": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "tell_dodge",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   100,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_smite_hit_red/world_desire_smite_hit_red.png",
+  "json": "res://assets/approved/fx/world_desire_smite_hit_red/world_desire_smite_hit_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_smite_hit_red/world_desire_smite_hit_red.tres"
+ },
+ "world_desire_sunburst_red": {
+  "pixelfx_id": "calamity/world_sunburst",
+  "palette_ramp": "tell_dodge",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   48,
+   48
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_sunburst_red/world_desire_sunburst_red.png",
+  "json": "res://assets/approved/fx/world_desire_sunburst_red/world_desire_sunburst_red.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sunburst_red/world_desire_sunburst_red.tres"
+ }
+}

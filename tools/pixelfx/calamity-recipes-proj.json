@@ -1,0 +1,906 @@
+{
+ "_doc": "Run 05 lane C: projectile and upgrade-path effects (rendered by tools/fx_import.py --recipe <id> --catalog data/fx_catalog_proj.json). Ids start with proj_ / path_.",
+ "proj_missile": {
+  "effect": "calamity/arcane-missile",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "length": 20,
+   "headr": 3.2
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 05 C2: the arcane missile flight sprite (loop) at the 16 aim angles"
+ },
+ "proj_chain_link": {
+  "effect": "calamity/chain-link",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "length": 32,
+   "jag": 3.2
+  },
+  "angles": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 05 C2: one 32 px chain lightning link (one-shot, 5 frames) at the 16 aim angles"
+ },
+ "path_blood": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "grow": 1.0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white,ink",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.02,
+   0.08
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: blood finisher at tier 4 (grow 1.0)"
+ },
+ "path_blood_g1": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "grow": 1.15
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white,ink",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.02,
+   0.08
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: blood finisher at tier 5 (grow 1.15)"
+ },
+ "path_blood_g2": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "grow": 1.3
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white,ink",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.02,
+   0.08
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: blood finisher at tier 6 (grow 1.3)"
+ },
+ "path_blood_g3": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "grow": 1.45
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white,ink",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.02,
+   0.08
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: blood finisher at tier 7 (grow 1.45)"
+ },
+ "path_blood_t8": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#8a4410",
+    "#e08a14",
+    "#e08a14",
+    "#ffc934",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "grow": 1.6
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white,ink",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.02,
+   0.08
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: blood finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_ember": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.08,
+   0.2
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: ember finisher at tier 4 (grow 1.0)"
+ },
+ "path_ember_g1": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.15
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.08,
+   0.2
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: ember finisher at tier 5 (grow 1.15)"
+ },
+ "path_ember_g2": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.3
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.08,
+   0.2
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: ember finisher at tier 6 (grow 1.3)"
+ },
+ "path_ember_g3": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.45
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.08,
+   0.2
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: ember finisher at tier 7 (grow 1.45)"
+ },
+ "path_ember_pillar": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.6,
+   "pillar": 1
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "hits": [
+   0.08,
+   0.2
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: ember finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_storm": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#4666e0",
+    "#4666e0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.0,
+   0.07
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: storm finisher at tier 4 (grow 1.0)"
+ },
+ "path_storm_g1": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#4666e0",
+    "#4666e0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.15
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.0,
+   0.07
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: storm finisher at tier 5 (grow 1.15)"
+ },
+ "path_storm_g2": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#4666e0",
+    "#4666e0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.3
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.0,
+   0.07
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: storm finisher at tier 6 (grow 1.3)"
+ },
+ "path_storm_g3": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#4666e0",
+    "#4666e0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.45
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.0,
+   0.07
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: storm finisher at tier 7 (grow 1.45)"
+ },
+ "path_storm_t8": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#8a4410",
+    "#e08a14",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.6
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.0,
+   0.07
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: storm finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_starfall": {
+  "effect": "calamity/path-starfall",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1,
+   0.17,
+   0.24
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: starfall finisher at tier 4 (grow 1.0)"
+ },
+ "path_starfall_g1": {
+  "effect": "calamity/path-starfall",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.15
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1,
+   0.17,
+   0.24
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: starfall finisher at tier 5 (grow 1.15)"
+ },
+ "path_starfall_g2": {
+  "effect": "calamity/path-starfall",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.3
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1,
+   0.17,
+   0.24
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: starfall finisher at tier 6 (grow 1.3)"
+ },
+ "path_starfall_g3": {
+  "effect": "calamity/path-starfall",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.45
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1,
+   0.17,
+   0.24
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: starfall finisher at tier 7 (grow 1.45)"
+ },
+ "path_starfall_t8": {
+  "effect": "calamity/path-starfall",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "grow": 1.6
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ichor,white,ink",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1,
+   0.17,
+   0.24
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: starfall finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "status_bleeding": {
+  "effect": "calamity/status-mark",
+  "opts": {
+   "palette": [
+    "#350711",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffb0a0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "kind": "bleeding"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white,ink",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 64,
+  "pad": 1,
+  "fps": 20,
+  "tail_min": 0,
+  "loop": true,
+  "_note": "Run 05 C3: the bleeding status loop on a body (feet at the pivot, 28x48)"
+ },
+ "status_burning": {
+  "effect": "calamity/status-mark",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "kind": "burning"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,umbra,ichor,white,ink",
+  "ramp": "umbra",
+  "kind": "arc",
+  "max": 64,
+  "pad": 1,
+  "fps": 20,
+  "tail_min": 0,
+  "loop": true,
+  "_note": "Run 05 C3: the burning status loop on a body (feet at the pivot, 28x48)"
+ },
+ "status_shocked": {
+  "effect": "calamity/status-mark",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#4666e0",
+    "#4666e0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "kind": "shocked"
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,ink_blue,white,ink",
+  "ramp": "arcanum",
+  "kind": "arc",
+  "max": 64,
+  "pad": 1,
+  "fps": 20,
+  "tail_min": 0,
+  "loop": true,
+  "_note": "Run 05 C3: the shocked status loop on a body (feet at the pivot, 28x48)"
+ },
+ "path_smite": {
+  "effect": "calamity/path-smite",
+  "opts": {
+   "palette": [
+    "#8a4410",
+    "#8a4410",
+    "#e08a14",
+    "#e08a14",
+    "#ffc934",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ichor,white,ink",
+  "ramp": "ichor",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 4,
+  "hits": [
+   0.1
+  ],
+  "freeze": 0.05,
+  "_note": "Run 05 C3: the Ichor extra (holy/smite fork) fired with every tier 8 path finisher"
+ },
+ "path_ichor_sigil": {
+  "effect": "calamity/path-ichor-sigil",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "hits": [
+   0.12
+  ],
+  "freeze": 0.0,
+  "_note": "Run 12 D: pick 49 B (arcane/rune-circle), the tier 8 Ichor extra of every path finisher; replaces path_smite (GG: the thin vertical beam)"
+ }
+}

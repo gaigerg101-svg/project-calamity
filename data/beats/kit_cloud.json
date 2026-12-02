@@ -1,0 +1,19 @@
+{
+ "id": "kit_cloud",
+ "kind": "scene",
+ "label": "KIT: CLOUD BANK CUT",
+ "desc": "a pale cloud bank rises, covers the frame for 8 ticks (a cut hides in it), tears open",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "cloud",
+   "rise": 14,
+   "hold": 8,
+   "open": 18
+  },
+  {
+   "op": "wait",
+   "f": 40
+  }
+ ]
+}

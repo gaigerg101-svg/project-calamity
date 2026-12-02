@@ -1,0 +1,12 @@
+{
+ "_about": "Run 45 W: how tools/r45w/float_check.gd reads each enemy class. stand = feet on a collider within 2 px; perch = a bird that starts on its home perch (the perch must be a collider: a branch, a post top); hang = held from above by a collider within 2 px of its top row, the anchor itself held; fly = passes (a free flyer: wisp, moth, kite). data/enemies/<id>.json may set float_mode (stand|perch|hang|fly) or flies:true (= fly); the class table wins over `flies` so a crow that FLIES but STARTS perched is still checked on its perch.",
+ "classes": {
+  "RotCrow": "perch",
+  "HangingHusk": "hang",
+  "MoteMoth": "fly",
+  "RimeWisp": "fly",
+  "FlareKite": "fly",
+  "LanternBloom": "stand",
+  "PrayerBell": "stand"
+ }
+}

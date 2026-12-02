@@ -1,0 +1,61 @@
+{
+ "name": "relic_grapple_combo",
+ "relics": [
+  "line",
+  "sigh"
+ ],
+ "length": 170,
+ "preset": "classic",
+ "spawn": [
+  6290,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "move_right": [
+   [
+    2,
+    160
+   ]
+  ],
+  "jump": [
+   [
+    16,
+    36
+   ],
+   [
+    50,
+    52
+   ],
+   [
+    76,
+    96
+   ]
+  ],
+  "grapple": [
+   [
+    33,
+    35
+   ]
+  ],
+  "dash": [
+   [
+    10,
+    12
+   ],
+   [
+    98,
+    100
+   ]
+  ]
+ },
+ "aim": [
+  [
+   33,
+   36,
+   6680,
+   232
+  ]
+ ],
+ "_r33": "Run 33 P: the ground dash is the dash key at 10 (was a double-tap at 6: a 12-frame dash still ran at the jump on 16; the 8-frame one had ended, and Run 33 turns double-tap off)"
+}

@@ -1,0 +1,44 @@
+{
+ "cell": [
+  40,
+  24
+ ],
+ "pivot": [
+  32,
+  12
+ ],
+ "pivot_m": [
+  7,
+  12
+ ],
+ "frames": 6,
+ "rows": 14,
+ "fps": 15,
+ "mode": "aim",
+ "angles": [
+  -60,
+  -40,
+  -20,
+  0,
+  20,
+  40,
+  60
+ ],
+ "mirrored": true,
+ "behaviour": "arc",
+ "source": "pixelfx projectiles/plasma-shot (cell A, picked by eye: proofs/fx_pick/r38_e_seed_mote.html)",
+ "opts": {
+  "palette": [
+   "#12081a",
+   "#1f3a2a",
+   "#3f6a3a",
+   "#86b04a",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffc890",
+   "#fff4ea"
+  ],
+  "size": 3,
+  "speed": 50
+ }
+}

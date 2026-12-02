@@ -1,0 +1,88 @@
+{
+ "id": "snow_tortoise",
+ "name": "Glacier Tortoise",
+ "family": "amalgam",
+ "aura": "#9cc4de",
+ "_note": "Run 42 lane E, enemy 2 (docs/goal42/ITER_E.md). A tortoise of black glacier ice, amber ichor in the cracks of its shell. Question: FLANK (none of the Snow's seven asks it). Its shell takes no blow from the front (a steel tink, nothing else changes); only its rump (a blow from behind) and its head (hanging out after a snap, x2) are open. It turns slowly (turn_f ticks after he is behind it). Tell 36 ticks: the head slides into the shell, the slit eyes glow crimson, steam rises, the cracks go crimson; then the head snaps out 62 px in front (12 ticks) and hangs out (60 ticks, x2).",
+ "hp": 20,
+ "poise": 4,
+ "stagger_f": 50,
+ "speed_px_s": 24,
+ "contact_dmg": 0,
+ "ichor_drop": 4,
+ "ichor_burst": true,
+ "weight": "heavy",
+ "verb": "plods at him, shell first; when he is within 92 px in front it pulls its head in (crimson eyes, steam, 36 ticks) and snaps it out 62 px",
+ "answer": "go OVER it (jump or dash through): it takes 40 ticks to turn, and its rump takes full blows; or bait the snap from just beyond 62 px and cut the head while it hangs out (x2)",
+ "body": [
+  50,
+  36
+ ],
+ "hurtbox": [
+  -27,
+  -38,
+  54,
+  38
+ ],
+ "engage_px": 92,
+ "dy_px": 50,
+ "stop_px": 56,
+ "turn_f": 40,
+ "cooldown_f": 90,
+ "open_mult": 2.0,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "snap": {
+   "tell_f": 36,
+   "active_f": 12,
+   "recover_f": 60,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    22,
+    -32,
+    42,
+    22
+   ],
+   "knock": [
+    220,
+    -120
+   ],
+   "tell_at": [
+    24,
+    -40
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "strike",
+   "clip_recover": "open"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "",
+  "block": "",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M: the snap drawn (PixelLab take of the tortoise: the head draws back into the shell while the lava cracks build to crimson, the neck shoots out with the jaws open, then it draws back with the shell still hot: the open window). F2 R45 REAL ATTACKS.",
+  "attacks": {
+   "snap": {
+    "tell_at": [
+     34,
+     -46
+    ],
+    "clip_tell": "snap_tell",
+    "clip_attack": "snap_strike",
+    "clip_recover": "snap_recover"
+   }
+  }
+ }
+}

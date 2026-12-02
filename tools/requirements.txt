@@ -1,0 +1,3 @@
+# Python 3.12; installed globally (no venv needed). Used by tools/pixel_lint.py, tools/bg_pipeline.py, art/build_palette.py
+Pillow>=12.0
+numpy>=2.0

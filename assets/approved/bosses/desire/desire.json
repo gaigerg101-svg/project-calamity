@@ -1,0 +1,6914 @@
+{
+ "schema": "boss-1",
+ "boss": "desire",
+ "source": "tools/boss_art/export_desire.mjs (desire_rig.mjs, data/anim/boss_desire_*.json)",
+ "cell": [
+  128,
+  112
+ ],
+ "anchor": [
+  64,
+  102
+ ],
+ "atlas_cols": 20,
+ "sheet": [
+  2560,
+  672
+ ],
+ "glow_sheets": [
+  "desire_glow.png"
+ ],
+ "standing_height_px": 72,
+ "frame_names": [
+  "idle_a",
+  "idle_b",
+  "idle_c",
+  "idle_d",
+  "talk_a",
+  "talk_b",
+  "talk_c",
+  "talk_d",
+  "talk_e",
+  "talk_f",
+  "drift_s0",
+  "drift_s1",
+  "drift_s2",
+  "drift_s3",
+  "drift_s4",
+  "drift_s5",
+  "vanish_v0",
+  "vanish_v1",
+  "vanish_v2",
+  "vanish_v3",
+  "appear_a0",
+  "appear_a1",
+  "appear_a2",
+  "appear_a3",
+  "tele_v0",
+  "tele_v1",
+  "tele_v2",
+  "tele_v3",
+  "tele_gone",
+  "tele_a0",
+  "tele_a1",
+  "tele_a2",
+  "tele_w0",
+  "tele_w1",
+  "tele_t0",
+  "tele_t1",
+  "tele_r0",
+  "tele_r1",
+  "tele_r2",
+  "tele_r3",
+  "fan_f0",
+  "fan_f1",
+  "fan_f2",
+  "fan_f3",
+  "fan_f3b",
+  "fan_f4",
+  "fan_f5",
+  "fan_f6",
+  "fan_f7",
+  "pillars_p0",
+  "pillars_p1",
+  "pillars_p2",
+  "pillars_p3",
+  "pillars_p3b",
+  "pillars_p4",
+  "pillars_p5",
+  "pillars_p6",
+  "pillars_p7",
+  "stop_in_s0",
+  "stop_in_s1",
+  "stop_in_s2",
+  "stop_in_s3",
+  "stop_hold_h0",
+  "stop_hold_h1",
+  "stop_hold_h2",
+  "stop_out_o0",
+  "stop_out_o1",
+  "stop_out_o2",
+  "hurt_h0",
+  "hurt_h1",
+  "withdraw_w0",
+  "withdraw_w1",
+  "withdraw_w2",
+  "withdraw_w3",
+  "withdraw_w4",
+  "catch_c0",
+  "calamity_idle_a",
+  "calamity_idle_b",
+  "calamity_idle_c",
+  "calamity_idle_d",
+  "calamity_throw_a",
+  "calamity_throw_b",
+  "calamity_throw_c",
+  "calamity_throw_d",
+  "calamity_slash_a",
+  "calamity_slash_b",
+  "calamity_slash_c",
+  "calamity_slash_d",
+  "grab_a",
+  "grab_b",
+  "grab_c",
+  "grab_d",
+  "grab_e",
+  "clash_a",
+  "clash_b",
+  "clash_c",
+  "clash_d",
+  "tumble_a",
+  "tumble_b",
+  "tumble_c",
+  "tumble_d",
+  "tumble_e",
+  "tumble_f",
+  "three_gifts_a",
+  "three_gifts_b",
+  "three_gifts_c",
+  "last_gift_a",
+  "last_gift_b",
+  "last_gift_c",
+  "dive_bomb_a",
+  "dive_bomb_b",
+  "dive_bomb_c",
+  "final_pose_a",
+  "final_pose_b"
+ ],
+ "frames": [
+  {
+   "filename": "idle_a",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "idle_b",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "idle_c",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "idle_d",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_a",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_b",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_c",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_d",
+   "frame": {
+    "x": 896,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_e",
+   "frame": {
+    "x": 1024,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "talk_f",
+   "frame": {
+    "x": 1152,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s0",
+   "frame": {
+    "x": 1280,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s1",
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s2",
+   "frame": {
+    "x": 1536,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s3",
+   "frame": {
+    "x": 1664,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s4",
+   "frame": {
+    "x": 1792,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "drift_s5",
+   "frame": {
+    "x": 1920,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "vanish_v0",
+   "frame": {
+    "x": 2048,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "vanish_v1",
+   "frame": {
+    "x": 2176,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "vanish_v2",
+   "frame": {
+    "x": 2304,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "vanish_v3",
+   "frame": {
+    "x": 2432,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "appear_a0",
+   "frame": {
+    "x": 0,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "appear_a1",
+   "frame": {
+    "x": 128,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "appear_a2",
+   "frame": {
+    "x": 256,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "appear_a3",
+   "frame": {
+    "x": 384,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_v0",
+   "frame": {
+    "x": 512,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_v1",
+   "frame": {
+    "x": 640,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_v2",
+   "frame": {
+    "x": 768,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_v3",
+   "frame": {
+    "x": 896,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_gone",
+   "frame": {
+    "x": 1024,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_a0",
+   "frame": {
+    "x": 1152,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_a1",
+   "frame": {
+    "x": 1280,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_a2",
+   "frame": {
+    "x": 1408,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_w0",
+   "frame": {
+    "x": 1536,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_w1",
+   "frame": {
+    "x": 1664,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_t0",
+   "frame": {
+    "x": 1792,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_t1",
+   "frame": {
+    "x": 1920,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_r0",
+   "frame": {
+    "x": 2048,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_r1",
+   "frame": {
+    "x": 2176,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_r2",
+   "frame": {
+    "x": 2304,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tele_r3",
+   "frame": {
+    "x": 2432,
+    "y": 112,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f0",
+   "frame": {
+    "x": 0,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f1",
+   "frame": {
+    "x": 128,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f2",
+   "frame": {
+    "x": 256,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f3",
+   "frame": {
+    "x": 384,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f3b",
+   "frame": {
+    "x": 512,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f4",
+   "frame": {
+    "x": 640,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f5",
+   "frame": {
+    "x": 768,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f6",
+   "frame": {
+    "x": 896,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "fan_f7",
+   "frame": {
+    "x": 1024,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p0",
+   "frame": {
+    "x": 1152,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p1",
+   "frame": {
+    "x": 1280,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p2",
+   "frame": {
+    "x": 1408,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p3",
+   "frame": {
+    "x": 1536,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p3b",
+   "frame": {
+    "x": 1664,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p4",
+   "frame": {
+    "x": 1792,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p5",
+   "frame": {
+    "x": 1920,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p6",
+   "frame": {
+    "x": 2048,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "pillars_p7",
+   "frame": {
+    "x": 2176,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_in_s0",
+   "frame": {
+    "x": 2304,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_in_s1",
+   "frame": {
+    "x": 2432,
+    "y": 224,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_in_s2",
+   "frame": {
+    "x": 0,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_in_s3",
+   "frame": {
+    "x": 128,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_hold_h0",
+   "frame": {
+    "x": 256,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_hold_h1",
+   "frame": {
+    "x": 384,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_hold_h2",
+   "frame": {
+    "x": 512,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_out_o0",
+   "frame": {
+    "x": 640,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_out_o1",
+   "frame": {
+    "x": 768,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "stop_out_o2",
+   "frame": {
+    "x": 896,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "hurt_h0",
+   "frame": {
+    "x": 1024,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "hurt_h1",
+   "frame": {
+    "x": 1152,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "withdraw_w0",
+   "frame": {
+    "x": 1280,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "withdraw_w1",
+   "frame": {
+    "x": 1408,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "withdraw_w2",
+   "frame": {
+    "x": 1536,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "withdraw_w3",
+   "frame": {
+    "x": 1664,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "withdraw_w4",
+   "frame": {
+    "x": 1792,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "catch_c0",
+   "frame": {
+    "x": 1920,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_idle_a",
+   "frame": {
+    "x": 2048,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_idle_b",
+   "frame": {
+    "x": 2176,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_idle_c",
+   "frame": {
+    "x": 2304,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_idle_d",
+   "frame": {
+    "x": 2432,
+    "y": 336,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_throw_a",
+   "frame": {
+    "x": 0,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_throw_b",
+   "frame": {
+    "x": 128,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_throw_c",
+   "frame": {
+    "x": 256,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_throw_d",
+   "frame": {
+    "x": 384,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_slash_a",
+   "frame": {
+    "x": 512,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_slash_b",
+   "frame": {
+    "x": 640,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_slash_c",
+   "frame": {
+    "x": 768,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "calamity_slash_d",
+   "frame": {
+    "x": 896,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "grab_a",
+   "frame": {
+    "x": 1024,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "grab_b",
+   "frame": {
+    "x": 1152,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "grab_c",
+   "frame": {
+    "x": 1280,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "grab_d",
+   "frame": {
+    "x": 1408,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "grab_e",
+   "frame": {
+    "x": 1536,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "clash_a",
+   "frame": {
+    "x": 1664,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "clash_b",
+   "frame": {
+    "x": 1792,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "clash_c",
+   "frame": {
+    "x": 1920,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "clash_d",
+   "frame": {
+    "x": 2048,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_a",
+   "frame": {
+    "x": 2176,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_b",
+   "frame": {
+    "x": 2304,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_c",
+   "frame": {
+    "x": 2432,
+    "y": 448,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_d",
+   "frame": {
+    "x": 0,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_e",
+   "frame": {
+    "x": 128,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "tumble_f",
+   "frame": {
+    "x": 256,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "three_gifts_a",
+   "frame": {
+    "x": 384,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "three_gifts_b",
+   "frame": {
+    "x": 512,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "three_gifts_c",
+   "frame": {
+    "x": 640,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "last_gift_a",
+   "frame": {
+    "x": 768,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "last_gift_b",
+   "frame": {
+    "x": 896,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "last_gift_c",
+   "frame": {
+    "x": 1024,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "dive_bomb_a",
+   "frame": {
+    "x": 1152,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "dive_bomb_b",
+   "frame": {
+    "x": 1280,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "dive_bomb_c",
+   "frame": {
+    "x": 1408,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "final_pose_a",
+   "frame": {
+    "x": 1536,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "final_pose_b",
+   "frame": {
+    "x": 1664,
+    "y": 560,
+    "w": 128,
+    "h": 112
+   }
+  }
+ ],
+ "animations": {
+  "idle": {
+   "first": 0,
+   "count": 4,
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "ticks": 72,
+   "source": "own: a hovering breath, 4 drawings; the robes and hair lag the body by one drawing (follow)"
+  },
+  "talk": {
+   "first": 4,
+   "count": 6,
+   "tick_to_frame": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "loop": true,
+   "ticks": 96,
+   "source": "own: the talking idle for the cutscenes: a slow nod, the near hand opens and lifts as if to explain, the head turns a little"
+  },
+  "drift": {
+   "first": 10,
+   "count": 6,
+   "tick_to_frame": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "loop": true,
+   "ticks": 48,
+   "source": "own: a glide with a lean into it: the feet barely step, the hem trails behind, the cloak and hair stream back (a beat late)"
+  },
+  "vanish": {
+   "first": 16,
+   "count": 4,
+   "tick_to_frame": [
+    16,
+    16,
+    16,
+    17,
+    17,
+    17,
+    17,
+    18,
+    18,
+    18,
+    18,
+    19,
+    19,
+    19
+   ],
+   "loop": false,
+   "ticks": 14,
+   "source": "pixelfx arcane/blink-out: the near hand rises, the halo flares, the body breaks up in an ordered dither and is gone (14 f)"
+  },
+  "appear": {
+   "first": 20,
+   "count": 4,
+   "tick_to_frame": [
+    20,
+    20,
+    20,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23
+   ],
+   "loop": false,
+   "ticks": 12,
+   "source": "pixelfx arcane/blink-in: the reverse: a dither of her fills in, the halo is already lit and dims (12 f)"
+  },
+  "tele": {
+   "first": 24,
+   "count": 16,
+   "tick_to_frame": [
+    24,
+    24,
+    24,
+    25,
+    25,
+    25,
+    25,
+    26,
+    26,
+    26,
+    26,
+    27,
+    27,
+    27,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    29,
+    29,
+    29,
+    30,
+    30,
+    30,
+    31,
+    31,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    34,
+    34,
+    35,
+    35,
+    35,
+    35,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    37,
+    37,
+    37,
+    37,
+    37,
+    37,
+    37,
+    37,
+    37,
+    37,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39
+   ],
+   "loop": false,
+   "ticks": 90,
+   "source": "pixelfx arcane/blink-out + blink-in + moves/holy-smite: she vanishes (14 f), is nowhere (10 f), steps out of the air next to you (8 f), draws the palm back with the halo lit (14 f = the tell: 22 f from her appearing to the blow, Night 02 B5), thrusts the open palm: a bolt of light (6 f), holds, and drifts back (38 f)"
+  },
+  "fan": {
+   "first": 40,
+   "count": 9,
+   "tick_to_frame": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    41,
+    41,
+    41,
+    41,
+    41,
+    41,
+    41,
+    41,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    43,
+    43,
+    43,
+    43,
+    43,
+    43,
+    44,
+    44,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48
+   ],
+   "loop": false,
+   "ticks": 72,
+   "source": "pixelfx holy/feather-burst: the arms cross low (8 f), sweep up and apart with the halo flaring (14 f), then both hands are thrown forward open and the feathers leave (f30), a long breath out (34 f)"
+  },
+  "pillars": {
+   "first": 49,
+   "count": 9,
+   "tick_to_frame": [
+    49,
+    49,
+    49,
+    49,
+    49,
+    49,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    53,
+    53,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57,
+    57
+   ],
+   "loop": false,
+   "ticks": 88,
+   "source": "pixelfx holy/holy-pillar (the pillar is the effect; her part is moves/holy-smite's raised hands): the halo flares gold and closes (14 f), both hands go up palms open with the head back (28 f), then they come down together and the pillars stand (f42), she holds, breathes out (40 f)"
+  },
+  "stop_in": {
+   "first": 58,
+   "count": 4,
+   "tick_to_frame": [
+    58,
+    58,
+    58,
+    58,
+    58,
+    58,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    59,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "pixelfx arcane/time-stop: the halo lights, the near hand lifts a clock to her chest, both arms open wide: everything but you holds still (30 f)"
+  },
+  "stop_hold": {
+   "first": 62,
+   "count": 3,
+   "tick_to_frame": [
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    63,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "loop": true,
+   "ticks": 36,
+   "source": "pixelfx arcane/time-stop: she hangs open-armed with the halo breathing while the sigils turn on the floor"
+  },
+  "stop_out": {
+   "first": 65,
+   "count": 3,
+   "tick_to_frame": [
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67
+   ],
+   "loop": false,
+   "ticks": 20,
+   "source": "time runs again: both palms snap shut towards you and the halo dims (20 f)"
+  },
+  "hurt": {
+   "first": 68,
+   "count": 2,
+   "tick_to_frame": [
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    69,
+    69,
+    69,
+    69
+   ],
+   "loop": false,
+   "ticks": 12,
+   "source": "own: a flinch, the head goes back, the robes jump forward"
+  },
+  "withdraw": {
+   "first": 70,
+   "count": 5,
+   "tick_to_frame": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    73,
+    73,
+    73,
+    73,
+    73,
+    73,
+    74,
+    74,
+    74,
+    74,
+    74,
+    74
+   ],
+   "loop": false,
+   "ticks": 40,
+   "source": "pixelfx arcane/blink-out, slowly: at no health left she bows her head, spreads her arms, the halo flares and she comes apart in a dither (40 f)"
+  },
+  "catch": {
+   "first": 75,
+   "count": 1,
+   "tick_to_frame": [
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "own, for the opening fall cutscene (contact sheet only): both arms out and a little down, palms up, as if to catch someone falling; the head tilts",
+   "from": 75,
+   "to": 75
+  },
+  "calamity_idle": {
+   "first": 76,
+   "count": 4,
+   "tick_to_frame": [
+    76,
+    76,
+    76,
+    76,
+    76,
+    76,
+    76,
+    76,
+    77,
+    77,
+    77,
+    77,
+    77,
+    77,
+    77,
+    77,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    78,
+    79,
+    79,
+    79,
+    79,
+    79,
+    79,
+    79,
+    79
+   ],
+   "loop": true,
+   "ticks": 32,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "calamity_throw": {
+   "first": 80,
+   "count": 4,
+   "tick_to_frame": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    81,
+    81,
+    81,
+    81,
+    82,
+    82,
+    82,
+    82,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83
+   ],
+   "loop": false,
+   "ticks": 82,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "calamity_slash": {
+   "first": 84,
+   "count": 4,
+   "tick_to_frame": [
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    86,
+    86,
+    86,
+    86,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87,
+    87
+   ],
+   "loop": false,
+   "ticks": 80,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "grab": {
+   "first": 88,
+   "count": 5,
+   "tick_to_frame": [
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    88,
+    89,
+    89,
+    89,
+    89,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    91,
+    91,
+    91,
+    91,
+    91,
+    91,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92,
+    92
+   ],
+   "loop": false,
+   "ticks": 116,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "clash": {
+   "first": 93,
+   "count": 4,
+   "tick_to_frame": [
+    93,
+    93,
+    93,
+    93,
+    93,
+    93,
+    94,
+    94,
+    94,
+    94,
+    94,
+    94,
+    94,
+    94,
+    94,
+    94,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96,
+    96
+   ],
+   "loop": false,
+   "ticks": 60,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "tumble": {
+   "first": 97,
+   "count": 6,
+   "tick_to_frame": [
+    97,
+    97,
+    97,
+    97,
+    97,
+    97,
+    98,
+    98,
+    98,
+    98,
+    98,
+    98,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    102,
+    102,
+    102,
+    102,
+    102,
+    102
+   ],
+   "loop": true,
+   "ticks": 36,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "three_gifts": {
+   "first": 103,
+   "count": 3,
+   "tick_to_frame": [
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    104,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105
+   ],
+   "loop": false,
+   "ticks": 152,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "last_gift": {
+   "first": 106,
+   "count": 3,
+   "tick_to_frame": [
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    106,
+    107,
+    107,
+    107,
+    107,
+    107,
+    107,
+    107,
+    107,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108,
+    108
+   ],
+   "loop": false,
+   "ticks": 158,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "dive_bomb": {
+   "first": 109,
+   "count": 3,
+   "tick_to_frame": [
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    109,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111,
+    111
+   ],
+   "loop": false,
+   "ticks": 94,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  },
+  "final_pose": {
+   "first": 112,
+   "count": 2,
+   "tick_to_frame": [
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113,
+    113
+   ],
+   "loop": false,
+   "ticks": 180,
+   "source": "Run 13 lane B: tools/pixellab/r13_desire.py"
+  }
+ },
+ "sockets": {
+  "idle_a": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "idle_b": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    50,
+    68
+   ],
+   "hand_l": [
+    78,
+    68
+   ],
+   "head": [
+    66,
+    34
+   ],
+   "chest": [
+    65,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    65,
+    30
+   ],
+   "palm": [
+    50,
+    66
+   ]
+  },
+  "idle_c": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    49,
+    65
+   ],
+   "hand_l": [
+    79,
+    65
+   ],
+   "head": [
+    68,
+    32
+   ],
+   "chest": [
+    66,
+    44
+   ],
+   "pelvis": [
+    65,
+    58
+   ],
+   "halo": [
+    67,
+    28
+   ],
+   "palm": [
+    49,
+    63
+   ]
+  },
+  "idle_d": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    50,
+    68
+   ],
+   "hand_l": [
+    78,
+    68
+   ],
+   "head": [
+    66,
+    34
+   ],
+   "chest": [
+    65,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    65,
+    30
+   ],
+   "palm": [
+    50,
+    66
+   ]
+  },
+  "talk_a": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "talk_b": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    49,
+    63
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    49,
+    61
+   ]
+  },
+  "talk_c": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    48,
+    54
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    65,
+    35
+   ],
+   "chest": [
+    65,
+    47
+   ],
+   "pelvis": [
+    64,
+    61
+   ],
+   "halo": [
+    64,
+    31
+   ],
+   "palm": [
+    48,
+    52
+   ]
+  },
+  "talk_d": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    48,
+    52
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    65,
+    35
+   ],
+   "chest": [
+    65,
+    47
+   ],
+   "pelvis": [
+    64,
+    61
+   ],
+   "halo": [
+    64,
+    31
+   ],
+   "palm": [
+    48,
+    50
+   ]
+  },
+  "talk_e": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    49,
+    62
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    49,
+    60
+   ]
+  },
+  "talk_f": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "drift_s0": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    51,
+    71
+   ],
+   "hand_l": [
+    77,
+    71
+   ],
+   "head": [
+    69,
+    37
+   ],
+   "chest": [
+    67,
+    49
+   ],
+   "pelvis": [
+    65,
+    63
+   ],
+   "halo": [
+    68,
+    33
+   ],
+   "palm": [
+    51,
+    69
+   ]
+  },
+  "drift_s1": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    49,
+    70
+   ],
+   "hand_l": [
+    76,
+    70
+   ],
+   "head": [
+    70,
+    36
+   ],
+   "chest": [
+    68,
+    48
+   ],
+   "pelvis": [
+    65,
+    62
+   ],
+   "halo": [
+    69,
+    32
+   ],
+   "palm": [
+    49,
+    68
+   ]
+  },
+  "drift_s2": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    52,
+    71
+   ],
+   "hand_l": [
+    79,
+    71
+   ],
+   "head": [
+    70,
+    37
+   ],
+   "chest": [
+    68,
+    49
+   ],
+   "pelvis": [
+    65,
+    63
+   ],
+   "halo": [
+    69,
+    33
+   ],
+   "palm": [
+    52,
+    69
+   ]
+  },
+  "drift_s3": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    51,
+    71
+   ],
+   "hand_l": [
+    77,
+    71
+   ],
+   "head": [
+    69,
+    37
+   ],
+   "chest": [
+    67,
+    49
+   ],
+   "pelvis": [
+    65,
+    63
+   ],
+   "halo": [
+    68,
+    33
+   ],
+   "palm": [
+    51,
+    69
+   ]
+  },
+  "drift_s4": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    52,
+    70
+   ],
+   "hand_l": [
+    79,
+    70
+   ],
+   "head": [
+    70,
+    36
+   ],
+   "chest": [
+    68,
+    48
+   ],
+   "pelvis": [
+    65,
+    62
+   ],
+   "halo": [
+    69,
+    32
+   ],
+   "palm": [
+    52,
+    68
+   ]
+  },
+  "drift_s5": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    49,
+    71
+   ],
+   "hand_l": [
+    76,
+    71
+   ],
+   "head": [
+    70,
+    37
+   ],
+   "chest": [
+    68,
+    49
+   ],
+   "pelvis": [
+    65,
+    63
+   ],
+   "halo": [
+    69,
+    33
+   ],
+   "palm": [
+    49,
+    69
+   ]
+  },
+  "vanish_v0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    67,
+    53
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    62,
+    36
+   ],
+   "chest": [
+    63,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    61,
+    32
+   ],
+   "palm": [
+    67,
+    51
+   ]
+  },
+  "vanish_v1": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    69,
+    49
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    60,
+    35
+   ],
+   "chest": [
+    62,
+    47
+   ],
+   "pelvis": [
+    63,
+    61
+   ],
+   "halo": [
+    59,
+    31
+   ],
+   "palm": [
+    69,
+    47
+   ]
+  },
+  "vanish_v2": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    69,
+    47
+   ],
+   "hand_l": [
+    77,
+    67
+   ],
+   "head": [
+    60,
+    33
+   ],
+   "chest": [
+    62,
+    45
+   ],
+   "pelvis": [
+    63,
+    59
+   ],
+   "halo": [
+    59,
+    29
+   ],
+   "palm": [
+    69,
+    45
+   ]
+  },
+  "vanish_v3": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    69,
+    46
+   ],
+   "hand_l": [
+    77,
+    66
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    69,
+    44
+   ]
+  },
+  "appear_a0": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    69,
+    46
+   ],
+   "hand_l": [
+    77,
+    66
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    69,
+    44
+   ]
+  },
+  "appear_a1": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    69,
+    49
+   ],
+   "hand_l": [
+    77,
+    67
+   ],
+   "head": [
+    62,
+    33
+   ],
+   "chest": [
+    63,
+    45
+   ],
+   "pelvis": [
+    64,
+    59
+   ],
+   "halo": [
+    61,
+    29
+   ],
+   "palm": [
+    69,
+    47
+   ]
+  },
+  "appear_a2": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    64,
+    57
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    64,
+    35
+   ],
+   "chest": [
+    64,
+    47
+   ],
+   "pelvis": [
+    64,
+    61
+   ],
+   "halo": [
+    63,
+    31
+   ],
+   "palm": [
+    64,
+    55
+   ]
+  },
+  "appear_a3": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    57,
+    67
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    57,
+    65
+   ]
+  },
+  "tele_v0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    67,
+    53
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    62,
+    36
+   ],
+   "chest": [
+    63,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    61,
+    32
+   ],
+   "palm": [
+    67,
+    51
+   ]
+  },
+  "tele_v1": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    69,
+    49
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    60,
+    35
+   ],
+   "chest": [
+    62,
+    47
+   ],
+   "pelvis": [
+    63,
+    61
+   ],
+   "halo": [
+    59,
+    31
+   ],
+   "palm": [
+    69,
+    47
+   ]
+  },
+  "tele_v2": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    69,
+    47
+   ],
+   "hand_l": [
+    77,
+    67
+   ],
+   "head": [
+    60,
+    33
+   ],
+   "chest": [
+    62,
+    45
+   ],
+   "pelvis": [
+    63,
+    59
+   ],
+   "halo": [
+    59,
+    29
+   ],
+   "palm": [
+    69,
+    45
+   ]
+  },
+  "tele_v3": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    69,
+    46
+   ],
+   "hand_l": [
+    77,
+    66
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    69,
+    44
+   ]
+  },
+  "tele_gone": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    51,
+    68
+   ],
+   "hand_l": [
+    77,
+    68
+   ],
+   "head": [
+    64,
+    34
+   ],
+   "chest": [
+    64,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    63,
+    30
+   ],
+   "palm": [
+    51,
+    66
+   ]
+  },
+  "tele_a0": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    69,
+    49
+   ],
+   "hand_l": [
+    77,
+    67
+   ],
+   "head": [
+    60,
+    33
+   ],
+   "chest": [
+    62,
+    45
+   ],
+   "pelvis": [
+    63,
+    59
+   ],
+   "halo": [
+    59,
+    29
+   ],
+   "palm": [
+    69,
+    47
+   ]
+  },
+  "tele_a1": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    69,
+    50
+   ],
+   "hand_l": [
+    77,
+    68
+   ],
+   "head": [
+    60,
+    34
+   ],
+   "chest": [
+    62,
+    46
+   ],
+   "pelvis": [
+    63,
+    60
+   ],
+   "halo": [
+    59,
+    30
+   ],
+   "palm": [
+    69,
+    48
+   ]
+  },
+  "tele_a2": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    61,
+    46
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    59,
+    35
+   ],
+   "chest": [
+    61,
+    47
+   ],
+   "pelvis": [
+    63,
+    61
+   ],
+   "halo": [
+    58,
+    31
+   ],
+   "palm": [
+    61,
+    44
+   ]
+  },
+  "tele_w0": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    57,
+    42
+   ],
+   "hand_l": [
+    74,
+    60
+   ],
+   "head": [
+    55,
+    35
+   ],
+   "chest": [
+    58,
+    47
+   ],
+   "pelvis": [
+    62,
+    60
+   ],
+   "halo": [
+    54,
+    31
+   ],
+   "palm": [
+    57,
+    40
+   ]
+  },
+  "tele_w1": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    54,
+    37
+   ],
+   "hand_l": [
+    72,
+    60
+   ],
+   "head": [
+    54,
+    34
+   ],
+   "chest": [
+    57,
+    46
+   ],
+   "pelvis": [
+    62,
+    59
+   ],
+   "halo": [
+    53,
+    30
+   ],
+   "palm": [
+    54,
+    35
+   ]
+  },
+  "tele_t0": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    95,
+    46
+   ],
+   "hand_l": [
+    69,
+    64
+   ],
+   "head": [
+    71,
+    39
+   ],
+   "chest": [
+    69,
+    51
+   ],
+   "pelvis": [
+    65,
+    64
+   ],
+   "halo": [
+    70,
+    35
+   ],
+   "palm": [
+    95,
+    44
+   ]
+  },
+  "tele_t1": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    100,
+    48
+   ],
+   "hand_l": [
+    62,
+    67
+   ],
+   "head": [
+    76,
+    41
+   ],
+   "chest": [
+    71,
+    53
+   ],
+   "pelvis": [
+    66,
+    65
+   ],
+   "halo": [
+    75,
+    37
+   ],
+   "palm": [
+    100,
+    46
+   ]
+  },
+  "tele_r0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    97,
+    49
+   ],
+   "hand_l": [
+    67,
+    68
+   ],
+   "head": [
+    73,
+    37
+   ],
+   "chest": [
+    70,
+    49
+   ],
+   "pelvis": [
+    66,
+    62
+   ],
+   "halo": [
+    72,
+    33
+   ],
+   "palm": [
+    97,
+    47
+   ]
+  },
+  "tele_r1": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    87,
+    58
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    70,
+    36
+   ],
+   "chest": [
+    67,
+    48
+   ],
+   "pelvis": [
+    65,
+    62
+   ],
+   "halo": [
+    69,
+    32
+   ],
+   "palm": [
+    87,
+    56
+   ]
+  },
+  "tele_r2": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    57,
+    67
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    66,
+    36
+   ],
+   "chest": [
+    65,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    65,
+    32
+   ],
+   "palm": [
+    57,
+    65
+   ]
+  },
+  "tele_r3": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "fan_f0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    59,
+    73
+   ],
+   "hand_l": [
+    69,
+    73
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    59,
+    71
+   ]
+  },
+  "fan_f1": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    70,
+    71
+   ],
+   "hand_l": [
+    58,
+    70
+   ],
+   "head": [
+    62,
+    36
+   ],
+   "chest": [
+    63,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    61,
+    32
+   ],
+   "palm": [
+    70,
+    69
+   ]
+  },
+  "fan_f2": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    36,
+    38
+   ],
+   "hand_l": [
+    92,
+    38
+   ],
+   "head": [
+    58,
+    34
+   ],
+   "chest": [
+    61,
+    46
+   ],
+   "pelvis": [
+    63,
+    60
+   ],
+   "halo": [
+    57,
+    30
+   ],
+   "palm": [
+    36,
+    36
+   ]
+  },
+  "fan_f3": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    33,
+    31
+   ],
+   "hand_l": [
+    93,
+    31
+   ],
+   "head": [
+    57,
+    33
+   ],
+   "chest": [
+    59,
+    45
+   ],
+   "pelvis": [
+    63,
+    59
+   ],
+   "halo": [
+    56,
+    29
+   ],
+   "palm": [
+    33,
+    29
+   ]
+  },
+  "fan_f3b": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    67,
+    40
+   ],
+   "hand_l": [
+    67,
+    42
+   ],
+   "head": [
+    64,
+    34
+   ],
+   "chest": [
+    64,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    63,
+    30
+   ],
+   "palm": [
+    67,
+    38
+   ]
+  },
+  "fan_f4": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    96,
+    48
+   ],
+   "hand_l": [
+    103,
+    52
+   ],
+   "head": [
+    73,
+    36
+   ],
+   "chest": [
+    70,
+    48
+   ],
+   "pelvis": [
+    66,
+    61
+   ],
+   "halo": [
+    72,
+    32
+   ],
+   "palm": [
+    96,
+    46
+   ]
+  },
+  "fan_f5": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    91,
+    54
+   ],
+   "hand_l": [
+    95,
+    58
+   ],
+   "head": [
+    69,
+    36
+   ],
+   "chest": [
+    67,
+    48
+   ],
+   "pelvis": [
+    65,
+    62
+   ],
+   "halo": [
+    68,
+    32
+   ],
+   "palm": [
+    91,
+    52
+   ]
+  },
+  "fan_f6": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    74,
+    65
+   ],
+   "hand_l": [
+    81,
+    67
+   ],
+   "head": [
+    66,
+    36
+   ],
+   "chest": [
+    65,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    65,
+    32
+   ],
+   "palm": [
+    74,
+    63
+   ]
+  },
+  "fan_f7": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "pillars_p0": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    56,
+    61
+   ],
+   "hand_l": [
+    72,
+    61
+   ],
+   "head": [
+    64,
+    35
+   ],
+   "chest": [
+    64,
+    47
+   ],
+   "pelvis": [
+    64,
+    61
+   ],
+   "halo": [
+    63,
+    31
+   ],
+   "palm": [
+    56,
+    59
+   ]
+  },
+  "pillars_p1": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    49,
+    45
+   ],
+   "hand_l": [
+    79,
+    45
+   ],
+   "head": [
+    62,
+    34
+   ],
+   "chest": [
+    63,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    61,
+    30
+   ],
+   "palm": [
+    49,
+    43
+   ]
+  },
+  "pillars_p2": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    51,
+    25
+   ],
+   "hand_l": [
+    77,
+    25
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    51,
+    23
+   ]
+  },
+  "pillars_p3": {
+   "feet": [
+    64,
+    93
+   ],
+   "hand_r": [
+    54,
+    15
+   ],
+   "hand_l": [
+    74,
+    15
+   ],
+   "head": [
+    58,
+    31
+   ],
+   "chest": [
+    61,
+    43
+   ],
+   "pelvis": [
+    63,
+    57
+   ],
+   "halo": [
+    57,
+    27
+   ],
+   "palm": [
+    54,
+    13
+   ]
+  },
+  "pillars_p3b": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    54,
+    53
+   ],
+   "hand_l": [
+    74,
+    53
+   ],
+   "head": [
+    68,
+    34
+   ],
+   "chest": [
+    66,
+    46
+   ],
+   "pelvis": [
+    65,
+    60
+   ],
+   "halo": [
+    67,
+    30
+   ],
+   "palm": [
+    54,
+    51
+   ]
+  },
+  "pillars_p4": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    57,
+    76
+   ],
+   "hand_l": [
+    74,
+    81
+   ],
+   "head": [
+    73,
+    41
+   ],
+   "chest": [
+    70,
+    53
+   ],
+   "pelvis": [
+    66,
+    66
+   ],
+   "halo": [
+    72,
+    37
+   ],
+   "palm": [
+    57,
+    74
+   ]
+  },
+  "pillars_p5": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    56,
+    74
+   ],
+   "hand_l": [
+    74,
+    79
+   ],
+   "head": [
+    71,
+    39
+   ],
+   "chest": [
+    69,
+    51
+   ],
+   "pelvis": [
+    65,
+    64
+   ],
+   "halo": [
+    70,
+    35
+   ],
+   "palm": [
+    56,
+    72
+   ]
+  },
+  "pillars_p6": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    54,
+    73
+   ],
+   "hand_l": [
+    74,
+    73
+   ],
+   "head": [
+    66,
+    36
+   ],
+   "chest": [
+    65,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    65,
+    32
+   ],
+   "palm": [
+    54,
+    71
+   ]
+  },
+  "pillars_p7": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "stop_in_s0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    64,
+    36
+   ],
+   "chest": [
+    64,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    63,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "stop_in_s1": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    59,
+    54
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    62,
+    35
+   ],
+   "chest": [
+    63,
+    47
+   ],
+   "pelvis": [
+    64,
+    61
+   ],
+   "halo": [
+    61,
+    31
+   ],
+   "palm": [
+    59,
+    52
+   ]
+  },
+  "stop_in_s2": {
+   "feet": [
+    64,
+    95
+   ],
+   "hand_r": [
+    36,
+    46
+   ],
+   "hand_l": [
+    92,
+    46
+   ],
+   "head": [
+    60,
+    33
+   ],
+   "chest": [
+    62,
+    45
+   ],
+   "pelvis": [
+    63,
+    59
+   ],
+   "halo": [
+    59,
+    29
+   ],
+   "palm": [
+    36,
+    44
+   ]
+  },
+  "stop_in_s3": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    29,
+    41
+   ],
+   "hand_l": [
+    97,
+    41
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    29,
+    39
+   ]
+  },
+  "stop_hold_h0": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    29,
+    41
+   ],
+   "hand_l": [
+    97,
+    41
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    29,
+    39
+   ]
+  },
+  "stop_hold_h1": {
+   "feet": [
+    64,
+    93
+   ],
+   "hand_r": [
+    28,
+    39
+   ],
+   "hand_l": [
+    98,
+    38
+   ],
+   "head": [
+    60,
+    31
+   ],
+   "chest": [
+    62,
+    43
+   ],
+   "pelvis": [
+    63,
+    57
+   ],
+   "halo": [
+    59,
+    27
+   ],
+   "palm": [
+    28,
+    37
+   ]
+  },
+  "stop_hold_h2": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    29,
+    43
+   ],
+   "hand_l": [
+    97,
+    43
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    29,
+    41
+   ]
+  },
+  "stop_out_o0": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    89,
+    47
+   ],
+   "hand_l": [
+    89,
+    50
+   ],
+   "head": [
+    71,
+    34
+   ],
+   "chest": [
+    69,
+    46
+   ],
+   "pelvis": [
+    65,
+    60
+   ],
+   "halo": [
+    70,
+    30
+   ],
+   "palm": [
+    89,
+    45
+   ]
+  },
+  "stop_out_o1": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    79,
+    57
+   ],
+   "hand_l": [
+    81,
+    61
+   ],
+   "head": [
+    68,
+    35
+   ],
+   "chest": [
+    66,
+    47
+   ],
+   "pelvis": [
+    65,
+    61
+   ],
+   "halo": [
+    67,
+    31
+   ],
+   "palm": [
+    79,
+    55
+   ]
+  },
+  "stop_out_o2": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    66,
+    36
+   ],
+   "chest": [
+    65,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    65,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "hurt_h0": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    54,
+    68
+   ],
+   "hand_l": [
+    80,
+    66
+   ],
+   "head": [
+    57,
+    34
+   ],
+   "chest": [
+    59,
+    46
+   ],
+   "pelvis": [
+    63,
+    60
+   ],
+   "halo": [
+    56,
+    30
+   ],
+   "palm": [
+    54,
+    66
+   ]
+  },
+  "hurt_h1": {
+   "feet": [
+    64,
+    97
+   ],
+   "hand_r": [
+    51,
+    69
+   ],
+   "hand_l": [
+    77,
+    69
+   ],
+   "head": [
+    60,
+    35
+   ],
+   "chest": [
+    62,
+    47
+   ],
+   "pelvis": [
+    63,
+    61
+   ],
+   "halo": [
+    59,
+    31
+   ],
+   "palm": [
+    51,
+    67
+   ]
+  },
+  "withdraw_w0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    51,
+    70
+   ],
+   "hand_l": [
+    77,
+    70
+   ],
+   "head": [
+    66,
+    36
+   ],
+   "chest": [
+    65,
+    48
+   ],
+   "pelvis": [
+    64,
+    62
+   ],
+   "halo": [
+    65,
+    32
+   ],
+   "palm": [
+    51,
+    68
+   ]
+  },
+  "withdraw_w1": {
+   "feet": [
+    64,
+    96
+   ],
+   "hand_r": [
+    36,
+    50
+   ],
+   "hand_l": [
+    92,
+    50
+   ],
+   "head": [
+    62,
+    34
+   ],
+   "chest": [
+    63,
+    46
+   ],
+   "pelvis": [
+    64,
+    60
+   ],
+   "halo": [
+    61,
+    30
+   ],
+   "palm": [
+    36,
+    48
+   ]
+  },
+  "withdraw_w2": {
+   "feet": [
+    64,
+    94
+   ],
+   "hand_r": [
+    33,
+    43
+   ],
+   "hand_l": [
+    95,
+    43
+   ],
+   "head": [
+    60,
+    32
+   ],
+   "chest": [
+    62,
+    44
+   ],
+   "pelvis": [
+    63,
+    58
+   ],
+   "halo": [
+    59,
+    28
+   ],
+   "palm": [
+    33,
+    41
+   ]
+  },
+  "withdraw_w3": {
+   "feet": [
+    64,
+    92
+   ],
+   "hand_r": [
+    33,
+    41
+   ],
+   "hand_l": [
+    95,
+    41
+   ],
+   "head": [
+    60,
+    30
+   ],
+   "chest": [
+    62,
+    42
+   ],
+   "pelvis": [
+    63,
+    56
+   ],
+   "halo": [
+    59,
+    26
+   ],
+   "palm": [
+    33,
+    39
+   ]
+  },
+  "withdraw_w4": {
+   "feet": [
+    64,
+    92
+   ],
+   "hand_r": [
+    51,
+    64
+   ],
+   "hand_l": [
+    77,
+    64
+   ],
+   "head": [
+    64,
+    30
+   ],
+   "chest": [
+    64,
+    42
+   ],
+   "pelvis": [
+    64,
+    56
+   ],
+   "halo": [
+    63,
+    26
+   ],
+   "palm": [
+    51,
+    62
+   ]
+  },
+  "catch_c0": {
+   "feet": [
+    64,
+    98
+   ],
+   "hand_r": [
+    89,
+    60
+   ],
+   "hand_l": [
+    93,
+    65
+   ],
+   "head": [
+    70,
+    36
+   ],
+   "chest": [
+    67,
+    48
+   ],
+   "pelvis": [
+    65,
+    62
+   ],
+   "halo": [
+    69,
+    32
+   ],
+   "palm": [
+    89,
+    58
+   ]
+  },
+  "calamity_idle_a": {
+   "feet": [
+    61,
+    99
+   ],
+   "hand_r": [
+    83,
+    71
+   ],
+   "hand_l": [
+    42,
+    64
+   ],
+   "head": [
+    61,
+    29
+   ],
+   "chest": [
+    62,
+    47
+   ],
+   "pelvis": [
+    61,
+    67
+   ],
+   "halo": [
+    61,
+    25
+   ],
+   "palm": [
+    83,
+    69
+   ]
+  },
+  "calamity_idle_b": {
+   "feet": [
+    55,
+    97
+   ],
+   "hand_r": [
+    83,
+    61
+   ],
+   "hand_l": [
+    39,
+    63
+   ],
+   "head": [
+    62,
+    30
+   ],
+   "chest": [
+    63,
+    46
+   ],
+   "pelvis": [
+    62,
+    66
+   ],
+   "halo": [
+    62,
+    26
+   ],
+   "palm": [
+    83,
+    59
+   ]
+  },
+  "calamity_idle_c": {
+   "feet": [
+    61,
+    98
+   ],
+   "hand_r": [
+    83,
+    62
+   ],
+   "hand_l": [
+    38,
+    65
+   ],
+   "head": [
+    61,
+    31
+   ],
+   "chest": [
+    62,
+    47
+   ],
+   "pelvis": [
+    63,
+    67
+   ],
+   "halo": [
+    61,
+    27
+   ],
+   "palm": [
+    83,
+    60
+   ]
+  },
+  "calamity_idle_d": {
+   "feet": [
+    74,
+    99
+   ],
+   "hand_r": [
+    83,
+    71
+   ],
+   "hand_l": [
+    40,
+    69
+   ],
+   "head": [
+    61,
+    31
+   ],
+   "chest": [
+    63,
+    48
+   ],
+   "pelvis": [
+    61,
+    67
+   ],
+   "halo": [
+    61,
+    27
+   ],
+   "palm": [
+    83,
+    69
+   ]
+  },
+  "calamity_throw_a": {
+   "feet": [
+    52,
+    89
+   ],
+   "hand_r": [
+    62,
+    32
+   ],
+   "hand_l": [
+    20,
+    41
+   ],
+   "head": [
+    43,
+    24
+   ],
+   "chest": [
+    39,
+    40
+   ],
+   "pelvis": [
+    42,
+    59
+   ],
+   "halo": [
+    43,
+    20
+   ],
+   "palm": [
+    62,
+    30
+   ]
+  },
+  "calamity_throw_b": {
+   "feet": [
+    57,
+    84
+   ],
+   "hand_r": [
+    109,
+    62
+   ],
+   "hand_l": [
+    29,
+    44
+   ],
+   "head": [
+    58,
+    34
+   ],
+   "chest": [
+    64,
+    45
+   ],
+   "pelvis": [
+    75,
+    60
+   ],
+   "halo": [
+    58,
+    30
+   ],
+   "palm": [
+    109,
+    60
+   ]
+  },
+  "calamity_throw_c": {
+   "feet": [
+    57,
+    84
+   ],
+   "hand_r": [
+    109,
+    68
+   ],
+   "hand_l": [
+    46,
+    67
+   ],
+   "head": [
+    72,
+    36
+   ],
+   "chest": [
+    71,
+    46
+   ],
+   "pelvis": [
+    80,
+    60
+   ],
+   "halo": [
+    72,
+    32
+   ],
+   "palm": [
+    109,
+    66
+   ]
+  },
+  "calamity_throw_d": {
+   "feet": [
+    61,
+    99
+   ],
+   "hand_r": [
+    105,
+    66
+   ],
+   "hand_l": [
+    54,
+    45
+   ],
+   "head": [
+    71,
+    36
+   ],
+   "chest": [
+    74,
+    51
+   ],
+   "pelvis": [
+    77,
+    69
+   ],
+   "halo": [
+    71,
+    32
+   ],
+   "palm": [
+    105,
+    64
+   ]
+  },
+  "calamity_slash_a": {
+   "feet": [
+    65,
+    91
+   ],
+   "hand_r": [
+    77,
+    43
+   ],
+   "hand_l": [
+    32,
+    42
+   ],
+   "head": [
+    45,
+    30
+   ],
+   "chest": [
+    57,
+    44
+   ],
+   "pelvis": [
+    54,
+    62
+   ],
+   "halo": [
+    45,
+    26
+   ],
+   "palm": [
+    77,
+    41
+   ]
+  },
+  "calamity_slash_b": {
+   "feet": [
+    67,
+    90
+   ],
+   "hand_r": [
+    76,
+    43
+   ],
+   "hand_l": [
+    29,
+    36
+   ],
+   "head": [
+    50,
+    25
+   ],
+   "chest": [
+    58,
+    41
+   ],
+   "pelvis": [
+    51,
+    60
+   ],
+   "halo": [
+    50,
+    21
+   ],
+   "palm": [
+    76,
+    41
+   ]
+  },
+  "calamity_slash_c": {
+   "feet": [
+    96,
+    99
+   ],
+   "hand_r": [
+    101,
+    76
+   ],
+   "hand_l": [
+    20,
+    28
+   ],
+   "head": [
+    28,
+    19
+   ],
+   "chest": [
+    57,
+    40
+   ],
+   "pelvis": [
+    63,
+    63
+   ],
+   "halo": [
+    28,
+    15
+   ],
+   "palm": [
+    101,
+    74
+   ]
+  },
+  "calamity_slash_d": {
+   "feet": [
+    59,
+    89
+   ],
+   "hand_r": [
+    99,
+    74
+   ],
+   "hand_l": [
+    40,
+    75
+   ],
+   "head": [
+    78,
+    45
+   ],
+   "chest": [
+    75,
+    53
+   ],
+   "pelvis": [
+    74,
+    67
+   ],
+   "halo": [
+    78,
+    41
+   ],
+   "palm": [
+    99,
+    72
+   ]
+  },
+  "grab_a": {
+   "feet": [
+    64,
+    99
+   ],
+   "hand_r": [
+    91,
+    36
+   ],
+   "hand_l": [
+    31,
+    75
+   ],
+   "head": [
+    67,
+    27
+   ],
+   "chest": [
+    65,
+    45
+   ],
+   "pelvis": [
+    52,
+    66
+   ],
+   "halo": [
+    67,
+    23
+   ],
+   "palm": [
+    91,
+    34
+   ]
+  },
+  "grab_b": {
+   "feet": [
+    58,
+    95
+   ],
+   "hand_r": [
+    85,
+    32
+   ],
+   "hand_l": [
+    25,
+    71
+   ],
+   "head": [
+    62,
+    23
+   ],
+   "chest": [
+    59,
+    41
+   ],
+   "pelvis": [
+    46,
+    62
+   ],
+   "halo": [
+    62,
+    19
+   ],
+   "palm": [
+    85,
+    30
+   ]
+  },
+  "grab_c": {
+   "feet": [
+    41,
+    79
+   ],
+   "hand_r": [
+    109,
+    63
+   ],
+   "hand_l": [
+    20,
+    60
+   ],
+   "head": [
+    66,
+    34
+   ],
+   "chest": [
+    68,
+    43
+   ],
+   "pelvis": [
+    61,
+    57
+   ],
+   "halo": [
+    66,
+    30
+   ],
+   "palm": [
+    109,
+    61
+   ]
+  },
+  "grab_d": {
+   "feet": [
+    44,
+    82
+   ],
+   "hand_r": [
+    109,
+    62
+   ],
+   "hand_l": [
+    22,
+    66
+   ],
+   "head": [
+    68,
+    35
+   ],
+   "chest": [
+    67,
+    44
+   ],
+   "pelvis": [
+    66,
+    59
+   ],
+   "halo": [
+    68,
+    31
+   ],
+   "palm": [
+    109,
+    60
+   ]
+  },
+  "grab_e": {
+   "feet": [
+    43,
+    81
+   ],
+   "hand_r": [
+    88,
+    53
+   ],
+   "hand_l": [
+    22,
+    65
+   ],
+   "head": [
+    63,
+    35
+   ],
+   "chest": [
+    70,
+    44
+   ],
+   "pelvis": [
+    59,
+    58
+   ],
+   "halo": [
+    63,
+    31
+   ],
+   "palm": [
+    88,
+    51
+   ]
+  },
+  "clash_a": {
+   "feet": [
+    63,
+    99
+   ],
+   "hand_r": [
+    92,
+    54
+   ],
+   "hand_l": [
+    48,
+    40
+   ],
+   "head": [
+    65,
+    31
+   ],
+   "chest": [
+    69,
+    48
+   ],
+   "pelvis": [
+    64,
+    67
+   ],
+   "halo": [
+    65,
+    27
+   ],
+   "palm": [
+    92,
+    52
+   ]
+  },
+  "clash_b": {
+   "feet": [
+    70,
+    99
+   ],
+   "hand_r": [
+    91,
+    55
+   ],
+   "hand_l": [
+    55,
+    79
+   ],
+   "head": [
+    72,
+    32
+   ],
+   "chest": [
+    75,
+    48
+   ],
+   "pelvis": [
+    70,
+    68
+   ],
+   "halo": [
+    72,
+    28
+   ],
+   "palm": [
+    91,
+    53
+   ]
+  },
+  "clash_c": {
+   "feet": [
+    70,
+    99
+   ],
+   "hand_r": [
+    91,
+    55
+   ],
+   "hand_l": [
+    55,
+    79
+   ],
+   "head": [
+    72,
+    32
+   ],
+   "chest": [
+    75,
+    48
+   ],
+   "pelvis": [
+    70,
+    68
+   ],
+   "halo": [
+    72,
+    28
+   ],
+   "palm": [
+    91,
+    53
+   ]
+  },
+  "clash_d": {
+   "feet": [
+    70,
+    85
+   ],
+   "hand_r": [
+    87,
+    56
+   ],
+   "hand_l": [
+    29,
+    65
+   ],
+   "head": [
+    52,
+    28
+   ],
+   "chest": [
+    54,
+    41
+   ],
+   "pelvis": [
+    61,
+    58
+   ],
+   "halo": [
+    52,
+    24
+   ],
+   "palm": [
+    87,
+    54
+   ]
+  },
+  "tumble_a": {
+   "feet": [
+    83,
+    90
+   ],
+   "hand_r": [
+    96,
+    74
+   ],
+   "hand_l": [
+    33,
+    40
+   ],
+   "head": [
+    55,
+    37
+   ],
+   "chest": [
+    62,
+    49
+   ],
+   "pelvis": [
+    67,
+    64
+   ],
+   "halo": [
+    55,
+    33
+   ],
+   "palm": [
+    96,
+    72
+   ]
+  },
+  "tumble_b": {
+   "feet": [
+    63,
+    95
+   ],
+   "hand_r": [
+    91,
+    45
+   ],
+   "hand_l": [
+    35,
+    61
+   ],
+   "head": [
+    74,
+    32
+   ],
+   "chest": [
+    67,
+    47
+   ],
+   "pelvis": [
+    57,
+    65
+   ],
+   "halo": [
+    74,
+    28
+   ],
+   "palm": [
+    91,
+    43
+   ]
+  },
+  "tumble_c": {
+   "feet": [
+    38,
+    77
+   ],
+   "hand_r": [
+    98,
+    52
+   ],
+   "hand_l": [
+    26,
+    57
+   ],
+   "head": [
+    58,
+    42
+   ],
+   "chest": [
+    63,
+    47
+   ],
+   "pelvis": [
+    66,
+    59
+   ],
+   "halo": [
+    58,
+    38
+   ],
+   "palm": [
+    98,
+    50
+   ]
+  },
+  "tumble_d": {
+   "feet": [
+    79,
+    87
+   ],
+   "hand_r": [
+    92,
+    69
+   ],
+   "hand_l": [
+    31,
+    37
+   ],
+   "head": [
+    58,
+    34
+   ],
+   "chest": [
+    58,
+    46
+   ],
+   "pelvis": [
+    66,
+    61
+   ],
+   "halo": [
+    58,
+    30
+   ],
+   "palm": [
+    92,
+    67
+   ]
+  },
+  "tumble_e": {
+   "feet": [
+    65,
+    92
+   ],
+   "hand_r": [
+    93,
+    52
+   ],
+   "hand_l": [
+    37,
+    68
+   ],
+   "head": [
+    81,
+    29
+   ],
+   "chest": [
+    70,
+    44
+   ],
+   "pelvis": [
+    58,
+    62
+   ],
+   "halo": [
+    81,
+    25
+   ],
+   "palm": [
+    93,
+    50
+   ]
+  },
+  "tumble_f": {
+   "feet": [
+    44,
+    82
+   ],
+   "hand_r": [
+    102,
+    48
+   ],
+   "hand_l": [
+    30,
+    57
+   ],
+   "head": [
+    66,
+    47
+   ],
+   "chest": [
+    62,
+    52
+   ],
+   "pelvis": [
+    61,
+    64
+   ],
+   "halo": [
+    66,
+    43
+   ],
+   "palm": [
+    102,
+    46
+   ]
+  },
+  "three_gifts_a": {
+   "feet": [
+    65,
+    98
+   ],
+   "hand_r": [
+    93,
+    44
+   ],
+   "hand_l": [
+    52,
+    57
+   ],
+   "head": [
+    67,
+    34
+   ],
+   "chest": [
+    71,
+    49
+   ],
+   "pelvis": [
+    66,
+    68
+   ],
+   "halo": [
+    67,
+    30
+   ],
+   "palm": [
+    93,
+    42
+   ]
+  },
+  "three_gifts_b": {
+   "feet": [
+    57,
+    98
+   ],
+   "hand_r": [
+    79,
+    45
+   ],
+   "hand_l": [
+    29,
+    63
+   ],
+   "head": [
+    51,
+    34
+   ],
+   "chest": [
+    51,
+    49
+   ],
+   "pelvis": [
+    46,
+    68
+   ],
+   "halo": [
+    51,
+    30
+   ],
+   "palm": [
+    79,
+    43
+   ]
+  },
+  "three_gifts_c": {
+   "feet": [
+    59,
+    98
+   ],
+   "hand_r": [
+    107,
+    47
+   ],
+   "hand_l": [
+    30,
+    79
+   ],
+   "head": [
+    75,
+    40
+   ],
+   "chest": [
+    74,
+    53
+   ],
+   "pelvis": [
+    61,
+    70
+   ],
+   "halo": [
+    75,
+    36
+   ],
+   "palm": [
+    107,
+    45
+   ]
+  },
+  "last_gift_a": {
+   "feet": [
+    67,
+    98
+   ],
+   "hand_r": [
+    67,
+    78
+   ],
+   "hand_l": [
+    20,
+    43
+   ],
+   "head": [
+    42,
+    37
+   ],
+   "chest": [
+    47,
+    51
+   ],
+   "pelvis": [
+    51,
+    69
+   ],
+   "halo": [
+    42,
+    33
+   ],
+   "palm": [
+    67,
+    76
+   ]
+  },
+  "last_gift_b": {
+   "feet": [
+    67,
+    98
+   ],
+   "hand_r": [
+    107,
+    38
+   ],
+   "hand_l": [
+    32,
+    78
+   ],
+   "head": [
+    82,
+    32
+   ],
+   "chest": [
+    72,
+    48
+   ],
+   "pelvis": [
+    61,
+    67
+   ],
+   "halo": [
+    82,
+    28
+   ],
+   "palm": [
+    107,
+    36
+   ]
+  },
+  "last_gift_c": {
+   "feet": [
+    67,
+    98
+   ],
+   "hand_r": [
+    107,
+    38
+   ],
+   "hand_l": [
+    32,
+    74
+   ],
+   "head": [
+    82,
+    32
+   ],
+   "chest": [
+    71,
+    48
+   ],
+   "pelvis": [
+    59,
+    67
+   ],
+   "halo": [
+    82,
+    28
+   ],
+   "palm": [
+    107,
+    36
+   ]
+  },
+  "dive_bomb_a": {
+   "feet": [
+    63,
+    98
+   ],
+   "hand_r": [
+    82,
+    43
+   ],
+   "hand_l": [
+    44,
+    60
+   ],
+   "head": [
+    71,
+    38
+   ],
+   "chest": [
+    63,
+    52
+   ],
+   "pelvis": [
+    60,
+    70
+   ],
+   "halo": [
+    71,
+    34
+   ],
+   "palm": [
+    82,
+    41
+   ]
+  },
+  "dive_bomb_b": {
+   "feet": [
+    85,
+    85
+   ],
+   "hand_r": [
+    94,
+    56
+   ],
+   "hand_l": [
+    36,
+    36
+   ],
+   "head": [
+    46,
+    32
+   ],
+   "chest": [
+    60,
+    44
+   ],
+   "pelvis": [
+    74,
+    59
+   ],
+   "halo": [
+    46,
+    28
+   ],
+   "palm": [
+    94,
+    54
+   ]
+  },
+  "dive_bomb_c": {
+   "feet": [
+    85,
+    85
+   ],
+   "hand_r": [
+    94,
+    56
+   ],
+   "hand_l": [
+    31,
+    37
+   ],
+   "head": [
+    48,
+    34
+   ],
+   "chest": [
+    58,
+    45
+   ],
+   "pelvis": [
+    75,
+    60
+   ],
+   "halo": [
+    48,
+    30
+   ],
+   "palm": [
+    94,
+    54
+   ]
+  },
+  "final_pose_a": {
+   "feet": [
+    54,
+    99
+   ],
+   "hand_r": [
+    95,
+    42
+   ],
+   "hand_l": [
+    25,
+    67
+   ],
+   "head": [
+    63,
+    31
+   ],
+   "chest": [
+    58,
+    48
+   ],
+   "pelvis": [
+    50,
+    67
+   ],
+   "halo": [
+    63,
+    27
+   ],
+   "palm": [
+    95,
+    40
+   ]
+  },
+  "final_pose_b": {
+   "feet": [
+    47,
+    99
+   ],
+   "hand_r": [
+    99,
+    39
+   ],
+   "hand_l": [
+    29,
+    68
+   ],
+   "head": [
+    78,
+    29
+   ],
+   "chest": [
+    76,
+    47
+   ],
+   "pelvis": [
+    60,
+    67
+   ],
+   "halo": [
+    78,
+    25
+   ],
+   "palm": [
+    99,
+    37
+   ]
+  }
+ }
+}

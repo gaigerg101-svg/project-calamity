@@ -1,0 +1,498 @@
+{
+ "room": "loft",
+ "made_by": "tools/r25/c_props_r24.py (the Run 24 placements, for F2 WORLD > R25 ROOM PROPS OFF)",
+ "room_w": 1120,
+ "floor_y": 320,
+ "plates": {
+  "far": 800,
+  "mid": 1000
+ },
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "rules": {
+  "deck_item": "a thing painted on the deck's top (sacks, a rope coil): one of each per room, never two alike on one screen",
+  "door": "a door stands on the floor at the room's end (structure: not counted as a prop)",
+  "lantern": "a lantern hangs on a chain from the ceiling, over open floor, above the fighters' lane (a light source)",
+  "platform": "a ledge is the room's geometry, drawn on its collision (structure: not counted, may repeat)",
+  "window": "a window is part of the wall plate (far): its glass is a light source for shafts"
+ },
+ "checks": "tools/r25/c_props_check.py: grounded (<= 1 px gap), no undeclared overlap, one piece never twice within 320 px, <= 6 props on any screen, nothing in the fighters' lane (the floor to 96 px above it) brighter than the calm band allows",
+ "items": [
+  {
+   "id": "window_1",
+   "piece": "pl22_tlouvre_1",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    38,
+    76,
+    79,
+    111
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 187
+   },
+   "light": {
+    "x": 71,
+    "y": 110,
+    "colour": "#29232e",
+    "box": [
+     38,
+     76,
+     79,
+     102
+    ],
+    "px": 863,
+    "kind": "window",
+    "at": [
+     71,
+     110
+    ]
+   }
+  },
+  {
+   "id": "window_2",
+   "piece": "pl22_tlouvre_0",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    228,
+    90,
+    80,
+    112
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 202
+   },
+   "light": {
+    "x": 272,
+    "y": 140,
+    "colour": "#24212d",
+    "box": [
+     232,
+     90,
+     76,
+     108
+    ],
+    "px": 520,
+    "kind": "window",
+    "at": [
+     272,
+     140
+    ]
+   }
+  },
+  {
+   "id": "window_3",
+   "piece": "pl22_tlouvre_3",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    418,
+    76,
+    80,
+    112
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 188
+   },
+   "light": {
+    "x": 460,
+    "y": 114,
+    "colour": "#26222f",
+    "box": [
+     418,
+     76,
+     79,
+     109
+    ],
+    "px": 1120,
+    "kind": "window",
+    "at": [
+     460,
+     114
+    ]
+   }
+  },
+  {
+   "id": "window_4",
+   "piece": "pl22_tlouvre_2",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    608,
+    90,
+    78,
+    112
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 202
+   },
+   "light": {
+    "x": 650,
+    "y": 129,
+    "colour": "#2d293b",
+    "box": [
+     608,
+     90,
+     78,
+     111
+    ],
+    "px": 526,
+    "kind": "window",
+    "at": [
+     650,
+     129
+    ]
+   }
+  },
+  {
+   "id": "lantern_1",
+   "piece": "lantern",
+   "class": "light",
+   "rule": "lantern",
+   "layer": "mid",
+   "rect": [
+    325,
+    56,
+    11,
+    105
+   ],
+   "surface": {
+    "kind": "beam",
+    "y": 56
+   },
+   "light": {
+    "kind": "lantern",
+    "x": 330,
+    "y": 155,
+    "colour": "#9b4f17",
+    "box": [
+     327,
+     152,
+     7,
+     7
+    ],
+    "px": 0,
+    "at": [
+     330,
+     155
+    ]
+   }
+  },
+  {
+   "id": "lantern_2",
+   "piece": "lantern",
+   "class": "light",
+   "rule": "lantern",
+   "layer": "mid",
+   "rect": [
+    695,
+    56,
+    11,
+    105
+   ],
+   "surface": {
+    "kind": "beam",
+    "y": 56
+   },
+   "light": {
+    "kind": "lantern",
+    "x": 700,
+    "y": 155,
+    "colour": "#9b4f17",
+    "box": [
+     697,
+     152,
+     7,
+     7
+    ],
+    "px": 0,
+    "at": [
+     700,
+     155
+    ]
+   }
+  },
+  {
+   "id": "deck_item_1",
+   "piece": "deck:lantern_0",
+   "class": "light",
+   "rule": "deck_item",
+   "layer": "play",
+   "rect": [
+    84,
+    320,
+    20,
+    22
+   ],
+   "surface": {
+    "kind": "deck",
+    "y": 320
+   },
+   "light": {
+    "x": 97,
+    "y": 330,
+    "colour": "#c09153",
+    "box": [
+     84,
+     320,
+     20,
+     22
+    ],
+    "px": 91,
+    "kind": "lantern",
+    "at": [
+     97,
+     330
+    ]
+   }
+  },
+  {
+   "id": "deck_item_2",
+   "piece": "deck:lantern_2",
+   "class": "light",
+   "rule": "deck_item",
+   "layer": "play",
+   "rect": [
+    212,
+    320,
+    20,
+    22
+   ],
+   "surface": {
+    "kind": "deck",
+    "y": 320
+   },
+   "light": {
+    "x": 222,
+    "y": 337,
+    "colour": "#a87344",
+    "box": [
+     212,
+     326,
+     20,
+     16
+    ],
+    "px": 103,
+    "kind": "lantern",
+    "at": [
+     222,
+     337
+    ]
+   }
+  },
+  {
+   "id": "deck_item_3",
+   "piece": "deck:lantern_0",
+   "class": "light",
+   "rule": "deck_item",
+   "layer": "play",
+   "rect": [
+    724,
+    320,
+    20,
+    22
+   ],
+   "surface": {
+    "kind": "deck",
+    "y": 320
+   },
+   "light": {
+    "x": 737,
+    "y": 330,
+    "colour": "#c09153",
+    "box": [
+     724,
+     320,
+     20,
+     22
+    ],
+    "px": 91,
+    "kind": "lantern",
+    "at": [
+     737,
+     330
+    ]
+   }
+  },
+  {
+   "id": "deck_item_4",
+   "piece": "deck:lantern_2",
+   "class": "light",
+   "rule": "deck_item",
+   "layer": "play",
+   "rect": [
+    852,
+    320,
+    20,
+    22
+   ],
+   "surface": {
+    "kind": "deck",
+    "y": 320
+   },
+   "light": {
+    "x": 862,
+    "y": 337,
+    "colour": "#a87344",
+    "box": [
+     852,
+     326,
+     20,
+     16
+    ],
+    "px": 103,
+    "kind": "lantern",
+    "at": [
+     862,
+     337
+    ]
+   }
+  },
+  {
+   "id": "platform_1",
+   "piece": "ledge:beam",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    112,
+    260,
+    114,
+    31
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 262
+   }
+  },
+  {
+   "id": "platform_2",
+   "piece": "ledge:beam",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    896,
+    262,
+    114,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 262
+   }
+  },
+  {
+   "id": "platform_3",
+   "piece": "ledge:beam",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    338,
+    212,
+    114,
+    31
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 214
+   }
+  },
+  {
+   "id": "platform_4",
+   "piece": "ledge:beam",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    670,
+    214,
+    114,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 214
+   }
+  },
+  {
+   "id": "platform_5",
+   "piece": "ledge:beam",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    504,
+    158,
+    114,
+    31
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 160
+   }
+  },
+  {
+   "id": "door_1",
+   "piece": "pl19_door_leaf",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    1037,
+    131,
+    94,
+    189
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "door",
+    "x": 1084,
+    "y": 257,
+    "at": [
+     1084,
+     257
+    ],
+    "colour": "#e8b070",
+    "box": [
+     1060,
+     178,
+     47,
+     141
+    ],
+    "px": 0
+   }
+  },
+  {
+   "id": "door_2",
+   "piece": "pl19_door_leaf_entry",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    -7,
+    131,
+    94,
+    189
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  }
+ ],
+ "pictures": "<layer>_r24.png"
+}

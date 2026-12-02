@@ -1,0 +1,96 @@
+{
+ "move": "stop_hold",
+ "source": "pixelfx arcane/time-stop: she hangs open-armed with the halo breathing while the sigils turn on the floor",
+ "loop": true,
+ "poses": {
+  "h0": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -21,
+   "fy": -32,
+   "fz": 2.5,
+   "bx": 21,
+   "by": -32,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -8,
+   "halo": 1.0,
+   "lean": -2,
+   "hy": -0.35,
+   "cl": -0.87,
+   "cu": 2.93,
+   "hr": -2.6,
+   "hu": 3.0,
+   "pn": -1.0,
+   "sl": 0.9
+  },
+  "h1": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -22,
+   "fy": -33,
+   "fz": 2.5,
+   "bx": 22,
+   "by": -33,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -9,
+   "halo": 0.85,
+   "lean": -2,
+   "hy": -0.3,
+   "cl": -0.93,
+   "cu": 2.95,
+   "hr": -2.6,
+   "hu": 3.04,
+   "pn": -1.0,
+   "sl": 0.82
+  },
+  "h2": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -21,
+   "fy": -31,
+   "fz": 2.5,
+   "bx": 21,
+   "by": -31,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -8,
+   "halo": 1.0,
+   "lean": -2,
+   "hy": -0.35,
+   "cl": -0.87,
+   "cu": 2.95,
+   "hr": -2.6,
+   "hu": 3.02,
+   "pn": -1.0,
+   "sl": 0.9
+  }
+ },
+ "timeline": [
+  [
+   "h0",
+   12
+  ],
+  [
+   "h1",
+   12
+  ],
+  [
+   "h2",
+   12
+  ]
+ ]
+}

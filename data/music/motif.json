@@ -1,0 +1,90 @@
+{
+ "_about": "Run 19 lane C, tools/r19/motif_match.py: the main motif in the Lullaby and where Desire's theme quotes it (2-bar chroma windows).",
+ "lullaby_motif_s": [
+  143.94,
+  147.21
+ ],
+ "desire_hits": [
+  {
+   "start_s": 43.03,
+   "end_s": 51.25,
+   "peak_s": 46.74,
+   "score": 0.795
+  },
+  {
+   "start_s": 50.02,
+   "end_s": 53.3,
+   "peak_s": 50.02,
+   "score": 0.63
+  },
+  {
+   "start_s": 88.64,
+   "end_s": 93.49,
+   "peak_s": 89.45,
+   "score": 0.731
+  },
+  {
+   "start_s": 100.34,
+   "end_s": 105.99,
+   "peak_s": 101.55,
+   "score": 0.735
+  },
+  {
+   "start_s": 123.27,
+   "end_s": 126.47,
+   "peak_s": 123.27,
+   "score": 0.689
+  },
+  {
+   "start_s": 206.41,
+   "end_s": 210.44,
+   "peak_s": 206.41,
+   "score": 0.683
+  },
+  {
+   "start_s": 221.58,
+   "end_s": 224.67,
+   "peak_s": 221.58,
+   "score": 0.63
+  },
+  {
+   "start_s": 230.4,
+   "end_s": 239.24,
+   "peak_s": 234.43,
+   "score": 0.949
+  }
+ ],
+ "threshold": 0.62,
+ "chat_claims_found": {
+  "14": false,
+  "65": false,
+  "138": false,
+  "166": false
+ },
+ "chat_claims_best_match": {
+  "14": {
+   "best_score": 0.826,
+   "percentile": 54.2,
+   "lullaby_at_s": 188.63,
+   "desire_at_s": 15.69
+  },
+  "65": {
+   "best_score": 0.919,
+   "percentile": 91.4,
+   "lullaby_at_s": 216.3,
+   "desire_at_s": 63.49
+  },
+  "138": {
+   "best_score": 0.935,
+   "percentile": 97.6,
+   "lullaby_at_s": 192.33,
+   "desire_at_s": 138.12
+  },
+  "166": {
+   "best_score": 0.831,
+   "percentile": 55.6,
+   "lullaby_at_s": 81.82,
+   "desire_at_s": 164.54
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "png": "ox_carrier_r55.png",
+ "cell": [
+  97,
+  80
+ ],
+ "anchor": [
+  54,
+  78
+ ],
+ "clips": {
+  "slam_tell_r55": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    8,
+    3
+   ],
+   "raw": true,
+   "loop_from": 5
+  },
+  "slam_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    2
+   ],
+   "raw": true
+  },
+  "slam_recover_r55": {
+   "row": 2,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    4
+   ],
+   "raw": true
+  },
+  "hurt_r55": {
+   "row": 3,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "collapse_r55": {
+   "row": 4,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  }
+ },
+ "aliases": {
+  "rear": "collapse_r55"
+ },
+ "_about": "Run 55 lane A: tools/r55a/ox55.py (the slam on its own rig) + trials55.py (hurt / collapse); loaded only while R55Scope.enemy_anim()"
+}

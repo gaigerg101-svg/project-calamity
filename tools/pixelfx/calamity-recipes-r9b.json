@@ -1,0 +1,143 @@
+{
+ "_about": "Run 09 lane B: pick 15 (fire/fireball, umbra) at half size for the Ember Greaves heel trail (GG: a carpet of flames; brief: half size, at most 3 alive). Re-rendered small with the effect own options, never scaled.",
+ "acc_greaves_fire": {
+  "effect": "fire/fireball",
+  "opts": {
+   "radius": 2.5,
+   "speed": 60
+  },
+  "angles": [
+   0
+  ],
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 72,
+  "pad": 1,
+  "fps": 30
+ },
+ "cand_jq_a": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 72,
+  "once": true,
+  "effect": "calamity/dash-wind",
+  "ramp": "steel",
+  "snap": "steel,white",
+  "opts": {},
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "cand_jq_b": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/world_feather",
+  "ramp": "steel",
+  "snap": "steel,white",
+  "opts": {},
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "cand_jq_c": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/dust-puff",
+  "ramp": "steel",
+  "snap": "steel,white",
+  "opts": {},
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "cand_js_a": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/sigil-burst",
+  "ramp": "sagitta",
+  "snap": "sagitta,white",
+  "opts": {
+   "reach": 14
+  },
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "cand_js_b": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/fizzle-puff",
+  "ramp": "sagitta",
+  "snap": "sagitta,white",
+  "opts": {},
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "cand_js_c": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/hit-spark",
+  "ramp": "sagitta",
+  "snap": "sagitta,white",
+  "opts": {},
+  "_note": "Run 09 B5 jump puff candidate (lead picks by eye)"
+ },
+ "acc_gale_puff": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/dust-puff",
+  "ramp": "steel",
+  "snap": "steel,white",
+  "opts": {},
+  "_note": "Run 09 B5: Gale Quill air-jump puff (lead pick from proofs/r9/b5/jump_puffs_pick.png, candidate C; GG to confirm)"
+ },
+ "acc_skystep_ring": {
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "impact",
+  "max": 64,
+  "once": true,
+  "effect": "calamity/sigil-burst",
+  "ramp": "sagitta",
+  "snap": "sagitta,white",
+  "opts": {
+   "reach": 14
+  },
+  "_note": "Run 09 B5: Skystep Anklet air-jump ring (lead pick from proofs/r9/b5/jump_puffs_pick.png, candidate A; GG to confirm)"
+ }
+}

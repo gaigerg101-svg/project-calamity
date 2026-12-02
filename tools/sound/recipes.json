@@ -1,0 +1,687 @@
+{
+ "note": "Layers: stem = folder under audio/_source/elevenlabs, gain_db, offset_ms (from the start of the sound), pitch (1 = same), trim_ms (max length of that layer), fade_ms. drive = saturation (1 clean, 2.5 crunchy). len = seconds. Rule: transient first and loudest-feeling, body for weight, sub for the gut punch, tail short (games repeat sounds). Heavier hit = more sub, more drive, longer tail, longer hit-stop.",
+ "recipes": {
+  "ferrum_hit_1": {
+   "use": "sword hit 1 (light), contact frame, hit-stop 3 f",
+   "len": 0.35,
+   "drive": 1.6,
+   "compare": "audio/sfx/combat/sfx_hit_light_01.wav",
+   "layers": [
+    {
+     "stem": "stems/transients/crack_bright",
+     "gain_db": 0,
+     "trim_ms": 200
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -2,
+     "offset_ms": 4,
+     "trim_ms": 260
+    },
+    {
+     "stem": "stems/transients/sword_shing",
+     "gain_db": -9,
+     "pitch": 1.1,
+     "trim_ms": 250
+    }
+   ]
+  },
+  "ferrum_hit_2": {
+   "use": "sword hit 2 (medium), hit-stop 4 f",
+   "len": 0.42,
+   "drive": 1.8,
+   "compare": "audio/sfx/combat/sfx_hit_medium_01.wav",
+   "layers": [
+    {
+     "stem": "stems/bodies/crunch_hit",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -2,
+     "offset_ms": 3,
+     "trim_ms": 300
+    },
+    {
+     "stem": "ferrum_sword/ferrum_hit_flesh",
+     "gain_db": -5,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/transients/sword_shing",
+     "gain_db": -8,
+     "trim_ms": 280
+    }
+   ]
+  },
+  "ferrum_hit_3_finisher": {
+   "use": "sword hit 3 (finisher): stun + hit-stop 10 f + shake",
+   "len": 0.9,
+   "drive": 2.2,
+   "compare": "audio/sfx/combat/sfx_hit_medium_02.wav",
+   "layers": [
+    {
+     "stem": "stems/bodies/crunch_hit",
+     "gain_db": 0,
+     "trim_ms": 320
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -1,
+     "offset_ms": 6,
+     "trim_ms": 320
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -3,
+     "offset_ms": 8,
+     "pitch": 0.9,
+     "trim_ms": 500
+    },
+    {
+     "stem": "stems/transients/sword_shing",
+     "gain_db": -6,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/tails/metal_ringout",
+     "gain_db": -12,
+     "offset_ms": 30,
+     "trim_ms": 700,
+     "fade_ms": 250
+    },
+    {
+     "stem": "stems/tails/sparks",
+     "gain_db": -14,
+     "offset_ms": 20,
+     "trim_ms": 500,
+     "fade_ms": 200
+    }
+   ]
+  },
+  "ferrum_swing_light": {
+   "use": "sword swings 1-2 (whoosh WITH steel ring, quiet under the hit)",
+   "len": 0.32,
+   "drive": 1.2,
+   "compare": "audio/sfx/combat/sfx_swing_light_01.wav",
+   "layers": [
+    {
+     "stem": "signatures/ferrum_hit/sword_swing_ring",
+     "gain_db": 0,
+     "trim_ms": 320
+    },
+    {
+     "stem": "ferrum_sword/ferrum_swing_light",
+     "gain_db": -6,
+     "trim_ms": 300
+    }
+   ]
+  },
+  "ferrum_swing_finisher": {
+   "use": "sword swing 3 (heavier, longer ring)",
+   "len": 0.6,
+   "drive": 1.3,
+   "compare": "audio/sfx/combat/sfx_swing_heavy_01.wav",
+   "layers": [
+    {
+     "stem": "signatures/ferrum_hit/sword_finisher_ring",
+     "gain_db": 0,
+     "trim_ms": 600
+    },
+    {
+     "stem": "ferrum_sword/ferrum_finisher_swing",
+     "gain_db": -5,
+     "trim_ms": 550
+    }
+   ]
+  },
+  "ferrum_dash_slash_hit": {
+   "use": "sword RMB dash slash connects: stun + hit-stop 12 f",
+   "len": 1.0,
+   "drive": 2.3,
+   "layers": [
+    {
+     "stem": "stems/transients/metal_clank",
+     "gain_db": -2,
+     "trim_ms": 250
+    },
+    {
+     "stem": "stems/bodies/crunch_hit",
+     "gain_db": 0,
+     "offset_ms": 2,
+     "trim_ms": 320
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -2,
+     "offset_ms": 8,
+     "pitch": 0.85,
+     "trim_ms": 600
+    },
+    {
+     "stem": "stems/tails/sparks",
+     "gain_db": -10,
+     "offset_ms": 20,
+     "trim_ms": 700,
+     "fade_ms": 300
+    },
+    {
+     "stem": "stems/tails/metal_ringout",
+     "gain_db": -13,
+     "offset_ms": 40,
+     "trim_ms": 800,
+     "fade_ms": 300
+    }
+   ]
+  },
+  "dagger_hit": {
+   "use": "dagger hit 1-2: fast, bright, short (hit-stop 2 f)",
+   "len": 0.25,
+   "drive": 1.7,
+   "layers": [
+    {
+     "stem": "stems/transients/crack_bright",
+     "gain_db": 0,
+     "pitch": 1.25,
+     "trim_ms": 120
+    },
+    {
+     "stem": "umbra_daggers/dagger_hit",
+     "gain_db": -3,
+     "trim_ms": 220
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -6,
+     "pitch": 1.2,
+     "trim_ms": 150
+    }
+   ]
+  },
+  "dagger_hit_3": {
+   "use": "dagger hit 3 (finisher): stun + hit-stop 8 f",
+   "len": 0.5,
+   "drive": 2.0,
+   "layers": [
+    {
+     "stem": "umbra_daggers/backstab_crit",
+     "gain_db": 0,
+     "trim_ms": 400
+    },
+    {
+     "stem": "stems/bodies/crunch_hit",
+     "gain_db": -2,
+     "pitch": 1.1,
+     "trim_ms": 250
+    },
+    {
+     "stem": "stems/sweeteners/violet_zap",
+     "gain_db": -9,
+     "offset_ms": 15,
+     "trim_ms": 300
+    }
+   ]
+  },
+  "dagger_blink": {
+   "use": "dagger RMB blink strike: whoosh + cut on each target",
+   "len": 0.5,
+   "drive": 1.6,
+   "layers": [
+    {
+     "stem": "stems/sweeteners/dash_whoosh_cloth",
+     "gain_db": 0,
+     "trim_ms": 350
+    },
+    {
+     "stem": "stems/sweeteners/violet_zap",
+     "gain_db": -6,
+     "offset_ms": 10,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/transients/crack_bright",
+     "gain_db": -3,
+     "offset_ms": 90,
+     "pitch": 1.3,
+     "trim_ms": 120
+    }
+   ]
+  },
+  "arcanum_cast": {
+   "use": "magic bolt leaves the palm",
+   "len": 0.35,
+   "drive": 1.3,
+   "layers": [
+    {
+     "stem": "stems/sweeteners/magic_cast_whoosh",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "arcanum_magic/bolt_cast",
+     "gain_db": -4,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/sweeteners/violet_pop",
+     "gain_db": -8,
+     "offset_ms": 15,
+     "trim_ms": 200
+    }
+   ]
+  },
+  "arcanum_impact": {
+   "use": "magic bolt hits (hit-stop 2 f)",
+   "len": 0.35,
+   "drive": 1.7,
+   "layers": [
+    {
+     "stem": "stems/sweeteners/violet_pop",
+     "gain_db": 0,
+     "trim_ms": 250
+    },
+    {
+     "stem": "stems/transients/crack_bright",
+     "gain_db": -4,
+     "pitch": 0.9,
+     "trim_ms": 150
+    },
+    {
+     "stem": "arcanum_magic/bolt_impact",
+     "gain_db": -4,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/sweeteners/violet_zap",
+     "gain_db": -9,
+     "offset_ms": 15,
+     "trim_ms": 250
+    }
+   ]
+  },
+  "arcanum_beam": {
+   "use": "magic RMB beam fires (loop the middle while held)",
+   "len": 1.0,
+   "drive": 1.6,
+   "layers": [
+    {
+     "stem": "signatures/arcanum_bolt/magic_bolt_laser",
+     "gain_db": 0,
+     "trim_ms": 800
+    },
+    {
+     "stem": "stems/bodies/sub_swell_rise",
+     "gain_db": -6,
+     "trim_ms": 900
+    },
+    {
+     "stem": "stems/sweeteners/violet_aura_hum",
+     "gain_db": -8,
+     "trim_ms": 1000
+    }
+   ]
+  },
+  "arcanum_sigil_burst": {
+   "use": "magic big burst / charged hit: stun + hit-stop 10 f",
+   "len": 1.2,
+   "drive": 2.0,
+   "layers": [
+    {
+     "stem": "signatures/arcanum_bolt/sigil_burst",
+     "gain_db": 0,
+     "trim_ms": 1200
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -3,
+     "offset_ms": 5,
+     "trim_ms": 700
+    },
+    {
+     "stem": "stems/tails/glass_shimmer",
+     "gain_db": -11,
+     "offset_ms": 40,
+     "trim_ms": 1000,
+     "fade_ms": 400
+    }
+   ]
+  },
+  "bow_shot": {
+   "use": "bow tap shot",
+   "len": 0.35,
+   "drive": 1.3,
+   "layers": [
+    {
+     "stem": "sagitta_bow/bow_release",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "sagitta_bow/bow_quick_shot",
+     "gain_db": -4,
+     "trim_ms": 300
+    }
+   ]
+  },
+  "bow_hit": {
+   "use": "arrow hits (hit-stop 2 f)",
+   "len": 0.3,
+   "drive": 1.7,
+   "layers": [
+    {
+     "stem": "sagitta_bow/arrow_hit",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/transients/crack_bright",
+     "gain_db": -6,
+     "pitch": 1.2,
+     "trim_ms": 120
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -6,
+     "trim_ms": 200
+    }
+   ]
+  },
+  "bow_plasma_charged": {
+   "use": "bow RMB charged plasma shot fires; hit = stun + hit-stop 10 f",
+   "len": 0.7,
+   "drive": 1.8,
+   "layers": [
+    {
+     "stem": "signatures/arcanum_bolt/magic_bolt_laser",
+     "gain_db": 0,
+     "pitch": 1.2,
+     "trim_ms": 600
+    },
+    {
+     "stem": "sagitta_bow/bow_release",
+     "gain_db": -3,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -8,
+     "trim_ms": 500
+    }
+   ]
+  },
+  "parry_perfect": {
+   "use": "perfect parry (the gold signature): freeze 4 f",
+   "len": 1.0,
+   "drive": 1.4,
+   "compare": "audio/sfx/combat/sfx_block_chip_01.wav",
+   "layers": [
+    {
+     "stem": "stems/transients/metal_clank",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "signatures/parry/parry_clang",
+     "gain_db": -2,
+     "trim_ms": 400
+    },
+    {
+     "stem": "stems/sweeteners/gold_ping",
+     "gain_db": -4,
+     "offset_ms": 10,
+     "trim_ms": 600
+    },
+    {
+     "stem": "signatures/parry/parry_gold_sting",
+     "gain_db": -8,
+     "offset_ms": 20,
+     "trim_ms": 900,
+     "fade_ms": 300
+    },
+    {
+     "stem": "stems/tails/glass_shimmer",
+     "gain_db": -12,
+     "offset_ms": 40,
+     "trim_ms": 900,
+     "fade_ms": 400
+    }
+   ]
+  },
+  "parry_late": {
+   "use": "late parry (half damage)",
+   "len": 0.3,
+   "drive": 1.5,
+   "layers": [
+    {
+     "stem": "stems/transients/metal_clank",
+     "gain_db": 0,
+     "pitch": 0.9,
+     "trim_ms": 250
+    },
+    {
+     "stem": "stems/bodies/crunch_hit",
+     "gain_db": -6,
+     "trim_ms": 200
+    }
+   ]
+  },
+  "hit_on_stone": {
+   "use": "any hero hit landing on the Golem",
+   "len": 0.35,
+   "drive": 1.6,
+   "layers": [
+    {
+     "stem": "stems/bodies/stone_hit",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/transients/metal_clank",
+     "gain_db": -3,
+     "trim_ms": 200
+    },
+    {
+     "stem": "stems/transients/stone_snap",
+     "gain_db": -6,
+     "trim_ms": 150
+    }
+   ]
+  },
+  "hit_on_desire": {
+   "use": "any hero hit landing on Desire (holy, glassy)",
+   "len": 0.35,
+   "drive": 1.4,
+   "layers": [
+    {
+     "stem": "stems/transients/glass_tick",
+     "gain_db": 0,
+     "trim_ms": 150
+    },
+    {
+     "stem": "stems/sweeteners/gold_ping",
+     "gain_db": -6,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/bodies/flesh_thump",
+     "gain_db": -6,
+     "trim_ms": 200
+    }
+   ]
+  },
+  "shield_clink": {
+   "use": "hit on Desire's holy shield (no damage)",
+   "len": 0.4,
+   "drive": 1.2,
+   "layers": [
+    {
+     "stem": "stems/transients/glass_bell_strike",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/sweeteners/gold_ping",
+     "gain_db": -6,
+     "pitch": 1.2,
+     "trim_ms": 300
+    }
+   ]
+  },
+  "golem_slam": {
+   "use": "Golem slam lands",
+   "len": 1.2,
+   "drive": 2.0,
+   "layers": [
+    {
+     "stem": "stems/transients/stone_snap",
+     "gain_db": 0,
+     "trim_ms": 200
+    },
+    {
+     "stem": "stems/bodies/stone_hit",
+     "gain_db": -1,
+     "trim_ms": 400
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -2,
+     "offset_ms": 10,
+     "pitch": 0.8,
+     "trim_ms": 800
+    },
+    {
+     "stem": "stems/tails/stone_debris",
+     "gain_db": -10,
+     "offset_ms": 60,
+     "trim_ms": 1000,
+     "fade_ms": 400
+    }
+   ]
+  },
+  "stagger_sting": {
+   "use": "a boss is staggered (stun meter full)",
+   "len": 0.8,
+   "drive": 1.6,
+   "layers": [
+    {
+     "stem": "stems/transients/time_stop_crack",
+     "gain_db": 0,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/bodies/sub_boom",
+     "gain_db": -4,
+     "trim_ms": 600
+    },
+    {
+     "stem": "stems/sweeteners/gold_ping",
+     "gain_db": -8,
+     "offset_ms": 30,
+     "trim_ms": 600
+    }
+   ]
+  },
+  "x_sword_hit_power": {
+   "use": "batch 4 one-shot + extra punch layers (sword hits 1-2)",
+   "len": 0.4,
+   "drive": 1.7,
+   "layers": [
+    {
+     "stem": "impacts/sword_hit_heavy",
+     "gain_db": 0,
+     "trim_ms": 400
+    },
+    {
+     "stem": "impacts/bone_crack",
+     "gain_db": -6,
+     "trim_ms": 150
+    },
+    {
+     "stem": "impacts/sub_punch",
+     "gain_db": -6,
+     "offset_ms": 5,
+     "trim_ms": 300
+    }
+   ]
+  },
+  "x_sword_finisher_power": {
+   "use": "batch 4 finisher + sub + ring (sword hit 3, stun)",
+   "len": 0.9,
+   "drive": 2.0,
+   "layers": [
+    {
+     "stem": "impacts/sword_finisher_hit",
+     "gain_db": 0,
+     "trim_ms": 800
+    },
+    {
+     "stem": "impacts/sub_punch",
+     "gain_db": -4,
+     "offset_ms": 6,
+     "trim_ms": 400
+    },
+    {
+     "stem": "impacts/hitstop_snap",
+     "gain_db": -6,
+     "trim_ms": 200
+    },
+    {
+     "stem": "stems/tails/metal_ringout",
+     "gain_db": -12,
+     "offset_ms": 40,
+     "trim_ms": 700,
+     "fade_ms": 250
+    }
+   ]
+  },
+  "x_magic_hit_power": {
+   "use": "batch 4 magic hit + sub",
+   "len": 0.45,
+   "drive": 1.7,
+   "layers": [
+    {
+     "stem": "impacts/magic_bolt_hit",
+     "gain_db": 0,
+     "trim_ms": 450
+    },
+    {
+     "stem": "impacts/sub_punch",
+     "gain_db": -8,
+     "trim_ms": 300
+    },
+    {
+     "stem": "stems/sweeteners/violet_zap",
+     "gain_db": -10,
+     "offset_ms": 15,
+     "trim_ms": 250
+    }
+   ]
+  },
+  "x_parry_power": {
+   "use": "batch 4 parry + gold ping + shimmer",
+   "len": 1.0,
+   "drive": 1.4,
+   "layers": [
+    {
+     "stem": "impacts/parry_perfect",
+     "gain_db": 0,
+     "trim_ms": 1000
+    },
+    {
+     "stem": "stems/sweeteners/gold_ping",
+     "gain_db": -6,
+     "offset_ms": 10,
+     "trim_ms": 600
+    },
+    {
+     "stem": "stems/tails/glass_shimmer",
+     "gain_db": -12,
+     "offset_ms": 40,
+     "trim_ms": 900,
+     "fade_ms": 400
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,322 @@
+{
+    "safety":  {
+                   "fall_a":  [
+                                  "fall",
+                                  140
+                              ],
+                   "yard_a":  [
+                                  "spar",
+                                  300
+                              ],
+                   "spar_a":  [
+                                  "spar",
+                                  700
+                              ],
+                   "spar_b":  [
+                                  "spar",
+                                  990
+                              ],
+                   "spar_c":  [
+                                  "spar",
+                                  1300
+                              ],
+                   "spar_d":  [
+                                  "spar",
+                                  1400
+                              ],
+                   "wake_a":  [
+                                  "spar",
+                                  1590
+                              ],
+                   "wake_b":  [
+                                  "spar",
+                                  1665
+                              ],
+                   "pick":  [
+                                "spar",
+                                1741
+                            ],
+                   "sword":  [
+                                 "forest",
+                                 1088
+                             ],
+                   "staff":  [
+                                 "deep",
+                                 430
+                             ],
+                   "bow":  [
+                               "snow",
+                               250
+                           ],
+                   "road_a":  [
+                                  "forest",
+                                  300
+                              ],
+                   "road_b":  [
+                                  "forest",
+                                  500
+                              ],
+                   "forest_title":  [
+                                        "forest",
+                                        40
+                                    ],
+                   "forest_fight":  [
+                                        "forest",
+                                        900
+                                    ],
+                   "dj_unlock":  [
+                                     "forest",
+                                     1150
+                                 ],
+                   "grapple":  [
+                                   "deep",
+                                   200
+                               ],
+                   "snow_title":  [
+                                      "snow",
+                                      370
+                                  ],
+                   "aurora":  [
+                                  "snow",
+                                  450
+                              ],
+                   "snow_f1":  [
+                                   "snow",
+                                   560
+                               ],
+                   "snow_f2":  [
+                                   "snow",
+                                   620
+                               ],
+                   "waste_title":  [
+                                       "waste",
+                                       40
+                                   ],
+                   "waste_f1":  [
+                                    "waste",
+                                    330
+                                ],
+                   "waste_f2":  [
+                                    "waste",
+                                    450
+                                ],
+                   "waste_f3":  [
+                                    "waste",
+                                    600
+                                ],
+                   "waste_f4":  [
+                                    "waste",
+                                    200
+                                ],
+                   "serpent":  [
+                                   "serpent",
+                                   990
+                               ],
+                   "rimefang":  [
+                                    "rime",
+                                    1150
+                                ],
+                   "iron":  [
+                                "iron",
+                                1300
+                            ],
+                   "hm_a":  [
+                                "hm",
+                                1640
+                            ],
+                   "hm_b":  [
+                                "hm",
+                                2820
+                            ],
+                   "parry":  [
+                                 "parry",
+                                 1125
+                             ],
+                   "desire":  [
+                                  "fall",
+                                  505
+                              ],
+                   "kneel":  [
+                                 "kneel",
+                                 490
+                             ],
+                   "fall_b":  [
+                                  "fall",
+                                  95
+                              ],
+                   "fall_c":  [
+                                  "kneel",
+                                  690
+                              ]
+               },
+    "final":  {
+                  "fall_a":  [
+                                 "fall",
+                                 400
+                             ],
+                  "home_a":  [
+                                 "home",
+                                 30
+                             ],
+                  "town_b":  [
+                                 "town",
+                                 470
+                             ],
+                  "yard_a":  [
+                                 "spar",
+                                 150
+                             ],
+                  "spar_a":  [
+                                 "spar",
+                                 300
+                             ],
+                  "spar_b":  [
+                                 "rime",
+                                 180
+                             ],
+                  "spar_c":  [
+                                 "spar",
+                                 865
+                             ],
+                  "spar_d":  [
+                                 "serpent",
+                                 600
+                             ],
+                  "wake_a":  [
+                                 "spar",
+                                 1795
+                             ],
+                  "wake_b":  [
+                                 "spar",
+                                 1844
+                             ],
+                  "pick":  [
+                               "forest",
+                               850
+                           ],
+                  "sword":  [
+                                "waste",
+                                176
+                            ],
+                  "staff":  [
+                                "snow",
+                                450
+                            ],
+                  "bow":  [
+                              "forest",
+                              700
+                          ],
+                  "road_a":  [
+                                 "forest",
+                                 1080
+                             ],
+                  "road_b":  [
+                                 "forest",
+                                 1150
+                             ],
+                  "forest_title":  [
+                                       "forest",
+                                       40
+                                   ],
+                  "forest_fight":  [
+                                       "forest",
+                                       500
+                                   ],
+                  "dj_unlock":  [
+                                    "climb",
+                                    625
+                                ],
+                  "grapple":  [
+                                  "grapple",
+                                  705
+                              ],
+                  "snow_title":  [
+                                     "aurora",
+                                     60
+                                 ],
+                  "aurora":  [
+                                 "aurora",
+                                 198
+                             ],
+                  "snow_f1":  [
+                                  "snow",
+                                  200
+                              ],
+                  "snow_f2":  [
+                                  "snow",
+                                  400
+                              ],
+                  "waste_title":  [
+                                      "waste",
+                                      60
+                                  ],
+                  "waste_f1":  [
+                                   "waste",
+                                   700
+                               ],
+                  "waste_f2":  [
+                                   "waste",
+                                   560
+                               ],
+                  "waste_f3":  [
+                                   "iron",
+                                   150
+                               ],
+                  "waste_f4":  [
+                                   "waste",
+                                   895
+                               ],
+                  "serpent":  [
+                                  "serpent",
+                                  990
+                              ],
+                  "rimefang":  [
+                                   "rime",
+                                   1150
+                               ],
+                  "iron":  [
+                               "iron",
+                               1300
+                           ],
+                  "hm_a":  [
+                               "hm",
+                               1640
+                           ],
+                  "hm_b":  [
+                               "hm",
+                               2820
+                           ],
+                  "parry":  [
+                                "hm",
+                                1290
+                            ],
+                  "desire":  [
+                                 "fall",
+                                 505
+                             ],
+                  "kneel":  [
+                                "kneel",
+                                490
+                            ],
+                  "fall_b":  [
+                                 "fall",
+                                 90
+                             ],
+                  "fall_c":  [
+                                 "kneel",
+                                 690
+                             ],
+                  "cairn_open":  [
+                                     "hm",
+                                     30
+                                 ],
+                  "home_b":  [
+                                 "home",
+                                 100
+                             ],
+                  "town_a":  [
+                                 "town",
+                                 380
+                             ]
+              }
+}

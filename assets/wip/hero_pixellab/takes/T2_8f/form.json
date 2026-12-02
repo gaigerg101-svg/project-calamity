@@ -1,0 +1,141 @@
+{
+ "pass": false,
+ "fails": [
+  "frame 2: height 37 outside 38..54",
+  "frame 3: height 37 outside 38..54",
+  "frame 4: height 37 outside 38..54",
+  "frame 5: height 37 outside 38..54",
+  "frame 6: height 37 outside 38..54",
+  "frame 7: height 37 outside 38..54",
+  "frame 8: height 37 outside 38..54"
+ ],
+ "summary": {
+  "frames": 9,
+  "kind": "attack",
+  "baseline_spread_px": 0,
+  "hist_intersection": 0.739,
+  "max_count_jump": 0.884,
+  "max_centre_jump_px": 27.95,
+  "heights": [
+   42,
+   42,
+   37,
+   37,
+   37,
+   37,
+   37,
+   37,
+   37
+  ]
+ },
+ "per_frame": [
+  {
+   "frame": 0,
+   "alpha_ok": true,
+   "height": 42,
+   "bottom": 91,
+   "count": 815,
+   "centre": [
+    43.73,
+    70.07
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 1,
+   "alpha_ok": true,
+   "height": 42,
+   "bottom": 91,
+   "count": 836,
+   "centre": [
+    43.3,
+    69.58
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 2,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 1575,
+   "centre": [
+    71.11,
+    66.81
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 3,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 786,
+   "centre": [
+    56.64,
+    72.9
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 4,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 778,
+   "centre": [
+    56.13,
+    72.86
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 5,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 780,
+   "centre": [
+    56.01,
+    72.89
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 6,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 780,
+   "centre": [
+    56.01,
+    72.89
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 7,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 780,
+   "centre": [
+    56.01,
+    72.89
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 8,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 91,
+   "count": 780,
+   "centre": [
+    56.01,
+    72.89
+   ],
+   "palette": 1.0
+  }
+ ]
+}

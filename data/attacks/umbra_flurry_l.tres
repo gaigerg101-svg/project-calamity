@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"umbra_flurry_l"
+source = "Day 01 C2: Umbra flurry, the left-hand stab (2/3/6 = 11 f, hands alternate on a held button; point blank only)."
+type = &"umbra"
+input_kind = &"attack"
+situation = &"ground"
+next_id = &"umbra_flurry_r"
+chain_entry = true
+startup_f = 2
+active_f = 3
+recovery_f = 6
+cancel_from_f = 10
+dash_cancel_from_f = 5
+damage = 2
+hitstop_tier = 1
+impact_tier = &"light"
+knockback_px_s = Vector2(10, -20)
+hit_rects = Array[Rect2]([Rect2(3, -55, 23, 22), Rect2(5, -46, 22, 18), Rect2(5, -33, 22, 14)])
+move_mode = &"free"
+sprite_anim = &"dag_stab_l"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0)
+swing_kind = &"thrust"
+swing_dir = 1
+tip_socket = &"dagger_l"
+grip_mode = &"daggers"
+fx_id = &"umbra_cut_l"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_spawn_f = 0
+fx_windup_f = 24
+fx_hit_f = PackedInt32Array(3)
+fx_freeze_f = 1
+fx_recovery_f = 0
+impact_fx_id = &"hit_impact_umbra"
+sfx = &"sfx_swing_light_02"
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"dagger_hit"
+combo_grace_f = 30
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 1,
+"sound": &"whoosh_umbra_flurry_l"
+}, {
+"db": 0.0,
+"frame": 2,
+"sound": &"hit_umbra_flurry_l"
+}])
+layer = &"upper"
+dirs = 5
+plant = false

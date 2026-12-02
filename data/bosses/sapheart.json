@@ -1,0 +1,462 @@
+{
+ "_about": "Run 28 lane B: the Sapheart, the Ichor Forest's boss, phase 1 (docs/goal28/BOSSES.md section 1). Ticks at 60 Hz from the move's first tick. tell_f = the first damaging tick (>= 30 first met: fairness F1); colour_f = when the crimson (or gold) shows (>= 8: F2); lock_f = the aim is fixed (>= 8 before contact: F11); punish_f = the breath after the move ends (>= 30: F5). game/bosses/forest/sapheart.gd reads this file; tests/r28_b_sapheart_test.gd checks every number against the rules.",
+ "name": "THE SAPHEART",
+ "hp": 280,
+ "plea_hp": 1,
+ "intro_f": 90,
+ "hurt_quiet_f": 45,
+ "gap_f": [
+  90,
+  64
+ ],
+ "open_f": 120,
+ "open_mult": 2.0,
+ "opening_moves": [
+  "volley",
+  "pod",
+  "ring",
+  "pod"
+ ],
+ "moves": {
+  "volley": {
+   "tell_f": 36,
+   "colour_f": 8,
+   "lock_f": 26,
+   "punish_f": 36,
+   "damage": 1,
+   "count": 8,
+   "spread_deg": 130.0,
+   "speed": 1.5,
+   "turn_deg_s": 35.0,
+   "home_f": 30,
+   "life_f": 240,
+   "weight": 3,
+   "waves": 3,
+   "wave_gap_f": 14,
+   "accel_to": 3.0
+  },
+  "root_row": {
+   "tell_f": 40,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "count": 3,
+   "step_px": 48,
+   "link_f": 16,
+   "hot_f": 20,
+   "active_f": 10,
+   "lie_f": 24,
+   "w": 16,
+   "h": 54,
+   "weight": 3
+  },
+  "slam": {
+   "tell_f": 36,
+   "colour_f": 8,
+   "lock_f": 26,
+   "punish_f": 44,
+   "damage": 1,
+   "w": 24,
+   "active_f": 8,
+   "weight": 3
+  },
+  "lance": {
+   "tell_f": 48,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "active_f": 24,
+   "low_top": 22,
+   "low_bottom": 6,
+   "high_top": 72,
+   "high_bottom": 50,
+   "weight": 2
+  },
+  "pod": {
+   "tell_f": 36,
+   "colour_f": 22,
+   "gold_from": 22,
+   "lock_f": 4,
+   "punish_f": 36,
+   "damage": 1,
+   "launch_f": 4,
+   "flight_f": 22,
+   "burst_w": 64,
+   "burst_h": 30,
+   "weight": 2
+  },
+  "seedlings": {
+   "tell_f": 30,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 30,
+   "count": 2,
+   "every_f": 1200,
+   "max_alive": 4,
+   "weight": 1
+  },
+  "ring": {
+   "tell_f": 40,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "count": 9,
+   "speed": 1.5,
+   "turn_deg_s": 0.0,
+   "home_f": 0,
+   "life_f": 260,
+   "weight": 2,
+   "rings": 2,
+   "ring_gap_f": 20,
+   "accel_to": 2.6
+  },
+  "rain": {
+   "tell_f": 44,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "lane_px": 80,
+   "speed": 2.6,
+   "waves": 3,
+   "wave_gap_f": 26,
+   "turn_deg_s": 0.0,
+   "home_f": 0,
+   "life_f": 200,
+   "weight": 2,
+   "per_cluster": 3
+  },
+  "dash": {
+   "tell_f": 40,
+   "colour_f": 8,
+   "lock_f": 30,
+   "punish_f": 50,
+   "damage": 1,
+   "count": 1,
+   "link_f": 26,
+   "link_lock_f": 16,
+   "speed": 9.0,
+   "reach_px": 150,
+   "weight": 3,
+   "phase": 2
+  },
+  "triple_dash": {
+   "tell_f": 40,
+   "colour_f": 8,
+   "lock_f": 30,
+   "punish_f": 70,
+   "damage": 1,
+   "count": 3,
+   "link_f": 26,
+   "link_lock_f": 16,
+   "speed": 9.0,
+   "reach_px": 140,
+   "weight": 2,
+   "phase": 2
+  },
+  "spiral": {
+   "tell_f": 40,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "every_f": 6,
+   "spin_deg": 12.0,
+   "length_f": 90,
+   "speed": 1.1,
+   "turn_deg_s": 0.0,
+   "home_f": 0,
+   "life_f": 420,
+   "weight": 2,
+   "phase": 2,
+   "arms": 3,
+   "accel_to": 2.2
+  },
+  "cage": {
+   "tell_f": 44,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 60,
+   "damage": 1,
+   "step_px": 48,
+   "link_f": 14,
+   "gap_px": 96,
+   "hot_f": 20,
+   "active_f": 10,
+   "lie_f": 90,
+   "w": 16,
+   "h": 54,
+   "dash_link_f": 26,
+   "dash_lock_f": 16,
+   "speed": 9.0,
+   "reach_px": 140,
+   "weight": 2,
+   "phase": 2
+  },
+  "swing": {
+   "tell_f": 44,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "len_px": 430,
+   "arc_deg": 58.0,
+   "pass_f": 54,
+   "passes": 2,
+   "back_f": 30,
+   "hit_r": 46.0,
+   "weight": 3
+  },
+  "sweep": {
+   "tell_f": 44,
+   "colour_f": 8,
+   "lock_f": 8,
+   "punish_f": 40,
+   "damage": 1,
+   "speed": 8.0,
+   "w": 30.0,
+   "h": 22.0,
+   "waves": 1,
+   "waves_p2": 2,
+   "wave_gap_f": 24,
+   "weight": 3
+  }
+ },
+ "seedling": {
+  "hp": 1,
+  "speed": 0.55,
+  "lunge_range_px": 44,
+  "lunge_tell_f": 30,
+  "lunge_f": 10,
+  "lunge_px": 3.2,
+  "rest_f": 50,
+  "damage": 1
+ },
+ "phase2_at": 0.5,
+ "tear_f": 112,
+ "p1_moves": [
+  "volley",
+  "root_row",
+  "slam",
+  "lance",
+  "pod",
+  "seedlings",
+  "ring",
+  "rain"
+ ],
+ "p2_moves": [
+  "volley",
+  "root_row",
+  "slam",
+  "pod",
+  "seedlings",
+  "ring",
+  "rain",
+  "dash",
+  "triple_dash",
+  "spiral",
+  "cage"
+ ],
+ "p2_gap_f": [
+  60,
+  36
+ ],
+ "follow": {
+  "side_px": 170,
+  "above_px": 150,
+  "k": 0.035
+ },
+ "spores_clear_at": 4,
+ "spores_wait_max_f": 150,
+ "hurt_quiet_cap_f": 150,
+ "body_px": [
+  121,
+  180
+ ],
+ "r29_spec": {
+  "_about": "Run 29 lane F (F2 WORLD > R29 SAPHEART SPEC, ON; tools/r29/checks.py spec merges this block over the base): docs/goal28/BOSSES.md section 1's numbers. Volley 5 in one wave, 60 deg, 1.4 px/tick, no speed-up (accel_to = speed), turning <= 35 deg/s for 30 ticks; ring 12 at 1.1 in one ring; spiral 2 arms every 8 ticks for 90 (24 spores) at 1.1; rain 2 waves; phase 1 = volley + pod + slam + root row; HP 200. The base above is Run 28's numbers exactly (the switch OFF). Bot (tools/r28/b_balance.tscn, real damage): 4 of 8 (docs/goal29/ITER_F.md).",
+  "hp": 200,
+  "opening_moves": [
+   "volley",
+   "pod",
+   "volley",
+   "pod"
+  ],
+  "p1_moves": [
+   "volley",
+   "pod",
+   "slam",
+   "root_row"
+  ],
+  "p2_moves": [
+   "volley",
+   "slam",
+   "pod",
+   "ring",
+   "rain",
+   "dash",
+   "triple_dash",
+   "spiral",
+   "cage"
+  ],
+  "moves": {
+   "volley": {
+    "count": 5,
+    "spread_deg": 60.0,
+    "speed": 1.7,
+    "turn_deg_s": 35.0,
+    "home_f": 30,
+    "waves": 1,
+    "wave_gap_f": 0,
+    "accel_to": 1.7
+   },
+   "ring": {
+    "count": 12,
+    "speed": 1.1,
+    "rings": 1,
+    "ring_gap_f": 0,
+    "accel_to": 1.1
+   },
+   "spiral": {
+    "arms": 2,
+    "every_f": 8,
+    "speed": 1.1,
+    "accel_to": 1.1
+   },
+   "rain": {
+    "waves": 2
+   }
+  }
+ },
+ "r30_wide": {
+  "_about": "Run 30 F item 3 (F2 WORLD > R30 SAPHEART WIDE): the moves that use the wide arena join the pools. Phase 1 = volley, pod, slam, root row, swing, sweep: projectile volleys 3 of 17 weight (18 %). Phase 2 = volley, slam, pod, ring, rain, dash, triple dash, spiral, cage, sweep: volleys (volley, ring, rain, spiral) 9 of 27 weight (33 %): at most 40 % (BOSSES.md's rule).",
+  "p1_add": [
+   "swing",
+   "sweep"
+  ],
+  "p2_add": [
+   "sweep"
+  ]
+ },
+ "r31": {
+  "_about": "Run 31 lane B (F2 WORLD > R31 SAPHEART REBUILT, ON; docs/goal31/SAPHEART.md): laid over the spec numbers. Three stages: 1 hangs high (y 112) and sways 120 px (12 s), pool root_row/sweep/rain/pod; a sag at 66 % (head height 3 s, x1.5); 2 sways faster (9 s), adds swing/seeker/wither; the tear at 33 % -> 3 torn free: triple_dash, canopy_drop (every 3rd at least), root_row, seeker, sweep, rain. Volleys (rain) 20 / 12 / 8 % of weight. HP from time (a person 90-150 s): see ITER_B.md.",
+  "hp": 330,
+  "opening_moves": [
+   "sweep",
+   "root_row",
+   "pod",
+   "rain"
+  ],
+  "p1_moves": [
+   "root_row",
+   "sweep",
+   "rain",
+   "pod"
+  ],
+  "p2_moves": [
+   "root_row",
+   "sweep",
+   "rain",
+   "pod",
+   "swing",
+   "seeker",
+   "wither"
+  ],
+  "p3_moves": [
+   "triple_dash",
+   "canopy_drop",
+   "root_row",
+   "seeker",
+   "sweep",
+   "rain"
+  ],
+  "s1_gap_f": [
+   80,
+   70
+  ],
+  "s2_gap_f": [
+   64,
+   56
+  ],
+  "s3_gap_f": [
+   56,
+   48
+  ],
+  "sway": {
+   "px": 120.0,
+   "y": 112.0,
+   "period_f": [
+    720,
+    540
+   ]
+  },
+  "sag_at": 0.66,
+  "sag_f": 180,
+  "sag_y_px": 118.0,
+  "sag_mult": 1.5,
+  "tear_at": 0.33,
+  "moves": {
+   "root_row": {
+    "weight": 3
+   },
+   "sweep": {
+    "weight": 3
+   },
+   "rain": {
+    "weight": 2,
+    "lane_px": 112,
+    "per_cluster": 2
+   },
+   "pod": {
+    "weight": 2
+   },
+   "swing": {
+    "weight": 3
+   },
+   "triple_dash": {
+    "weight": 3,
+    "_r32": "Run 32 L (GG: the boss feels clunky): the 2nd/3rd charge wound up 26 ticks with its aim locked only 10 before it flew (a person reacts in ~24): 36 / locked 16; the first locked 16 (was 10)",
+    "link_f": 36,
+    "link_lock_f": 20,
+    "lock_f": 24
+   },
+   "seeker": {
+    "tell_f": 36,
+    "colour_f": 8,
+    "lock_f": 8,
+    "punish_f": 40,
+    "damage": 1,
+    "speed": 1.6,
+    "turn_deg_s": 90.0,
+    "life_f": 240,
+    "weight": 2
+   },
+   "wither": {
+    "tell_f": 90,
+    "colour_f": 8,
+    "lock_f": 8,
+    "punish_f": 40,
+    "gone_f": 240,
+    "weight": 2
+   },
+   "canopy_drop": {
+    "tell_f": 60,
+    "colour_f": 8,
+    "lock_f": 40,
+    "punish_f": 40,
+    "damage": 1,
+    "fall_f": 12,
+    "lie_f": 150,
+    "rise_f": 40,
+    "lie_y_px": 92.0,
+    "ring_speed": 5.0,
+    "ring_h": 20.0,
+    "ring_px": 420.0,
+    "weight": 3
+   }
+  }
+ }
+}

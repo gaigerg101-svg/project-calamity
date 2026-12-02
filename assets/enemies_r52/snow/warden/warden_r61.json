@@ -1,0 +1,36 @@
+{
+ "png": "warden_r61.png",
+ "cell": [
+  59,
+  75
+ ],
+ "anchor": [
+  27,
+  74
+ ],
+ "clips": {
+  "beam_tell": {
+   "row": 0,
+   "frames": 13,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    12
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61b.py (a part drawn in context by PixelLab on the kind's own drawings); replaces this clip by name only with WORLD > R61 SNOW ON"
+}

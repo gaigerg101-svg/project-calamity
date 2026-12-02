@@ -1,0 +1,82 @@
+{
+ "png": "gullet_miner_r55.png",
+ "cell": [
+  48,
+  48
+ ],
+ "anchor": [
+  23,
+  47
+ ],
+ "clips": {
+  "spit_tell_r55": {
+   "row": 0,
+   "frames": 5,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    4,
+    4,
+    7
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "spit_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    3,
+    3
+   ],
+   "raw": true
+  },
+  "spit_recover_r55": {
+   "row": 2,
+   "frames": 4,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    6,
+    6,
+    6
+   ],
+   "raw": true
+  },
+  "hurt_r55": {
+   "row": 3,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "death_r55": {
+   "row": 4,
+   "frames": 3,
+   "fps": 9,
+   "loop": false,
+   "holds": [
+    5,
+    4,
+    12
+   ],
+   "raw": true
+  }
+ },
+ "aliases": {},
+ "_about": "Run 55 lane A: tools/r55a/miner55.py (the spit: its own drawings re-cut by state, the second take) + trials55.py (hurt / death); loaded only while R55Scope.enemy_anim()"
+}

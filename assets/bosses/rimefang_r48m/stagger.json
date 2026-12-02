@@ -1,0 +1,787 @@
+{
+ "cell": [
+  256,
+  176
+ ],
+ "frames": 38,
+ "holds": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  5,
+  5,
+  5,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  3,
+  2,
+  2,
+  2
+ ],
+ "events": {
+  "tell_end": 10,
+  "strike_on": 10,
+  "strike_off": 28,
+  "recover_end": 37
+ },
+ "origin": "feet",
+ "ground_y": 146,
+ "anchor_x": 128,
+ "sockets": [
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    64
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    77
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    77
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    106,
+    66
+   ],
+   "mouth": [
+    215,
+    97
+   ],
+   "eye": [
+    201,
+    76
+   ],
+   "tail_root": [
+    52,
+    98
+   ]
+  },
+  {
+   "back_anchor": [
+    106,
+    68
+   ],
+   "mouth": [
+    217,
+    105
+   ],
+   "eye": [
+    203,
+    88
+   ],
+   "tail_root": [
+    50,
+    98
+   ]
+  },
+  {
+   "back_anchor": [
+    107,
+    71
+   ],
+   "mouth": [
+    219,
+    113
+   ],
+   "eye": [
+    205,
+    100
+   ],
+   "tail_root": [
+    49,
+    97
+   ]
+  },
+  {
+   "back_anchor": [
+    109,
+    73
+   ],
+   "mouth": [
+    214,
+    118
+   ],
+   "eye": [
+    200,
+    117
+   ],
+   "tail_root": [
+    53,
+    121
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    72
+   ],
+   "mouth": [
+    210,
+    119
+   ],
+   "eye": [
+    196,
+    102
+   ],
+   "tail_root": [
+    56,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    112,
+    72
+   ],
+   "mouth": [
+    211,
+    119
+   ],
+   "eye": [
+    197,
+    101
+   ],
+   "tail_root": [
+    58,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    69
+   ],
+   "mouth": [
+    210,
+    119
+   ],
+   "eye": [
+    196,
+    101
+   ],
+   "tail_root": [
+    56,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    110,
+    69
+   ],
+   "mouth": [
+    209,
+    119
+   ],
+   "eye": [
+    195,
+    101
+   ],
+   "tail_root": [
+    55,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    109,
+    69
+   ],
+   "mouth": [
+    208,
+    119
+   ],
+   "eye": [
+    194,
+    101
+   ],
+   "tail_root": [
+    54,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    110,
+    69
+   ],
+   "mouth": [
+    209,
+    119
+   ],
+   "eye": [
+    195,
+    101
+   ],
+   "tail_root": [
+    55,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    72
+   ],
+   "mouth": [
+    210,
+    119
+   ],
+   "eye": [
+    196,
+    101
+   ],
+   "tail_root": [
+    56,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    112,
+    72
+   ],
+   "mouth": [
+    212,
+    119
+   ],
+   "eye": [
+    198,
+    101
+   ],
+   "tail_root": [
+    58,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    72
+   ],
+   "mouth": [
+    210,
+    119
+   ],
+   "eye": [
+    196,
+    101
+   ],
+   "tail_root": [
+    56,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    110,
+    69
+   ],
+   "mouth": [
+    209,
+    119
+   ],
+   "eye": [
+    195,
+    101
+   ],
+   "tail_root": [
+    55,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    109,
+    69
+   ],
+   "mouth": [
+    208,
+    119
+   ],
+   "eye": [
+    194,
+    101
+   ],
+   "tail_root": [
+    54,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    109,
+    69
+   ],
+   "mouth": [
+    208,
+    119
+   ],
+   "eye": [
+    194,
+    101
+   ],
+   "tail_root": [
+    54,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    69
+   ],
+   "mouth": [
+    209,
+    119
+   ],
+   "eye": [
+    195,
+    102
+   ],
+   "tail_root": [
+    56,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    112,
+    70
+   ],
+   "mouth": [
+    211,
+    119
+   ],
+   "eye": [
+    197,
+    101
+   ],
+   "tail_root": [
+    58,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    112,
+    70
+   ],
+   "mouth": [
+    211,
+    119
+   ],
+   "eye": [
+    197,
+    101
+   ],
+   "tail_root": [
+    58,
+    124
+   ]
+  },
+  {
+   "back_anchor": [
+    111,
+    69
+   ],
+   "mouth": [
+    210,
+    119
+   ],
+   "eye": [
+    196,
+    101
+   ],
+   "tail_root": [
+    56,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    110,
+    69
+   ],
+   "mouth": [
+    209,
+    119
+   ],
+   "eye": [
+    195,
+    101
+   ],
+   "tail_root": [
+    55,
+    123
+   ]
+  },
+  {
+   "back_anchor": [
+    107,
+    71
+   ],
+   "mouth": [
+    219,
+    113
+   ],
+   "eye": [
+    205,
+    100
+   ],
+   "tail_root": [
+    49,
+    97
+   ]
+  },
+  {
+   "back_anchor": [
+    106,
+    68
+   ],
+   "mouth": [
+    217,
+    105
+   ],
+   "eye": [
+    203,
+    88
+   ],
+   "tail_root": [
+    50,
+    98
+   ]
+  },
+  {
+   "back_anchor": [
+    106,
+    66
+   ],
+   "mouth": [
+    215,
+    97
+   ],
+   "eye": [
+    201,
+    76
+   ],
+   "tail_root": [
+    52,
+    98
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    77
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    64
+   ],
+   "mouth": [
+    217,
+    98
+   ],
+   "eye": [
+    203,
+    77
+   ],
+   "tail_root": [
+    54,
+    96
+   ]
+  },
+  {
+   "back_anchor": [
+    108,
+    63
+   ],
+   "mouth": [
+    217,
+    97
+   ],
+   "eye": [
+    203,
+    76
+   ],
+   "tail_root": [
+    54,
+    95
+   ]
+  }
+ ],
+ "source": "pixminimax take stagger_t2 (tools/r46a/jobs.json), cleaned by tools/r46a/clean.py + Run 48 M: drawn in-betweens (tools/r48m/leopard.py)",
+ "kind": "motion",
+ "tempo": {
+  "first": [
+   20,
+   72,
+   16
+  ],
+  "learned": [
+   14,
+   72,
+   16
+  ]
+ },
+ "hold": [
+  9,
+  26
+ ],
+ "source_frames": 38,
+ "r48_inserts": [
+  {
+   "take": "l_stg",
+   "job": "decb6b22-45e0-4900-b8e4-5993b987b671",
+   "frame": 1,
+   "between_old": [
+    7,
+    8
+   ],
+   "tick_from_old": 2,
+   "tool": "animate_image_pixminimax",
+   "cleanup": "tools/r46a/clean.py (body palette, outline, ground row)"
+  },
+  {
+   "take": "l_stg",
+   "job": "decb6b22-45e0-4900-b8e4-5993b987b671",
+   "frame": 1,
+   "between_old": [
+    27,
+    28
+   ],
+   "tick_from_old": 31,
+   "tool": "animate_image_pixminimax",
+   "cleanup": "tools/r46a/clean.py (body palette, outline, ground row)"
+  }
+ ]
+}

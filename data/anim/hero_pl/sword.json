@@ -1,0 +1,28 @@
+{
+ "cell": [
+  96,
+  96
+ ],
+ "grip": [
+  48,
+  48
+ ],
+ "angles": 32,
+ "step": 11.25,
+ "columns": 16,
+ "tiers": {
+  "1": {
+   "sheet": "sword/sword_t1.png",
+   "len": 34.0
+  },
+  "4": {
+   "sheet": "sword/sword_t4.png",
+   "len": 41.0
+  },
+  "8": {
+   "sheet": "sword/sword_t8.png",
+   "len": 43.0
+  }
+ },
+ "about": "Run 07 A: tools/pixellab/sword_layer.py. angle 0 = forward, clockwise on screen (90 = down); cell k = angle k * step"
+}

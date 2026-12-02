@@ -1,0 +1,118 @@
+{
+ "clip": "sword_cleave_hit",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  3,
+  4,
+  4,
+  5
+ ],
+ "ticks": 22,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/cleave_b/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/cleave_b/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/cleave_b/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/cleave_b/f08.png",
+   "hold": 3
+  },
+  {
+   "name": "d4",
+   "src": "r7/takes/cleave_c/f01.png",
+   "hold": 4
+  },
+  {
+   "name": "d5",
+   "src": "r7/takes/cleave_c/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "d6",
+   "src": "r7/takes/cleave_c/f05.png",
+   "hold": 5
+  }
+ ],
+ "plant": false,
+ "note": "Charged Cleave, the release chop: blow on tick 3 (as soon as the button comes up), active 3, 22 ticks",
+ "release": 1,
+ "sword": [
+  {
+   "frame": 0,
+   "x": 33,
+   "y": 8,
+   "angle": 236.25,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 57,
+   "y": 42,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 58,
+   "y": 42,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 58,
+   "y": 42,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 52,
+   "y": 40,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 46,
+   "y": 40,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 42,
+   "y": 38,
+   "angle": 22.5,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

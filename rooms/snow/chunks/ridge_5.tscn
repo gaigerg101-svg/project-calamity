@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="RIDGE_5" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 280.0, 150.0, 280.0, 150.0, 130.0, 210.0, 130.0, 330.0, 130.0, 330.0, 420.0, 0.0, 420.0), PackedVector2Array(330.0, 320.0, 640.0, 320.0, 640.0, 420.0, 330.0, 420.0)])
+walls = Array[Rect2]([Rect2(0.0, 240.0, 20.0, 40.0)])
+platforms = Array[Rect2]([Rect2(0.0, 230.0, 50.0, 8.0), Rect2(58.0, 180.0, 70.0, 8.0), Rect2(334.0, 272.0, 64.0, 8.0), Rect2(418.0, 225.0, 64.0, 8.0), Rect2(334.0, 178.0, 64.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "lantern", "x": 250.0, "y": 130.0, "id": "s5_mid"}, {"k": "thin_ice", "x": 330.0, "y": 130.0, "w": 96}, {"k": "thin_ice", "x": 426.0, "y": 130.0, "w": 96}, {"k": "thin_ice", "x": 522.0, "y": 130.0, "w": 96}, {"k": "thin_ice", "x": 618.0, "y": 130.0, "w": 96}, {"k": "spawn", "x": 500.0, "y": 130.0, "kind": "cub", "id": "s5_b"}, {"k": "spawn", "x": 620.0, "y": 130.0, "kind": "cub", "id": "s5_c"}])
+greybox = true

@@ -1,0 +1,2965 @@
+{
+ "arcanum_bolt": {
+  "pixelfx_id": "calamity/arcane-bolt",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   28,
+   38
+  ],
+  "fps": 30,
+  "pivot": [
+   19,
+   19
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_bolt/arcanum_bolt.png",
+  "json": "res://assets/approved/fx/arcanum_bolt/arcanum_bolt.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_bolt/arcanum_bolt.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "arcanum_charge": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_charge/arcanum_charge.png",
+  "json": "res://assets/approved/fx/arcanum_charge/arcanum_charge.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_charge/arcanum_charge.tres"
+ },
+ "arcanum_fizzle": {
+  "pixelfx_id": "calamity/fizzle-puff",
+  "palette_ramp": "arcanum",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   16,
+   18
+  ],
+  "fps": 30,
+  "pivot": [
+   9,
+   15
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_fizzle/arcanum_fizzle.png",
+  "json": "res://assets/approved/fx/arcanum_fizzle/arcanum_fizzle.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_fizzle/arcanum_fizzle.tres"
+ },
+ "arcanum_laser": {
+  "pixelfx_id": "calamity/arcane-laser",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   52,
+   88
+  ],
+  "fps": 30,
+  "pivot": [
+   44,
+   44
+  ],
+  "frames": 15,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_laser/arcanum_laser.png",
+  "json": "res://assets/approved/fx/arcanum_laser/arcanum_laser.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_laser/arcanum_laser.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "arcanum_laser_t4": {
+  "pixelfx_id": "calamity/arcane-laser",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   60,
+   102
+  ],
+  "fps": 30,
+  "pivot": [
+   51,
+   51
+  ],
+  "frames": 15,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_laser_t4/arcanum_laser_t4.png",
+  "json": "res://assets/approved/fx/arcanum_laser_t4/arcanum_laser_t4.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_laser_t4/arcanum_laser_t4.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "arcanum_palm_rune": {
+  "pixelfx_id": "calamity/palm-rune",
+  "palette_ramp": "arcanum",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   20
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   10
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_palm_rune/arcanum_palm_rune.png",
+  "json": "res://assets/approved/fx/arcanum_palm_rune/arcanum_palm_rune.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_palm_rune/arcanum_palm_rune.tres"
+ },
+ "arcanum_ray": {
+  "pixelfx_id": "calamity/arcane-ray",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   54,
+   90
+  ],
+  "fps": 30,
+  "pivot": [
+   9,
+   44
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_ray/arcanum_ray.png",
+  "json": "res://assets/approved/fx/arcanum_ray/arcanum_ray.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ray/arcanum_ray.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "arcanum_ray_10": {
+  "pixelfx_id": "calamity/arcane-ray",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   26,
+   34
+  ],
+  "fps": 30,
+  "pivot": [
+   9,
+   16
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_ray_10/arcanum_ray_10.png",
+  "json": "res://assets/approved/fx/arcanum_ray_10/arcanum_ray_10.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ray_10/arcanum_ray_10.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "arcanum_ray_20": {
+  "pixelfx_id": "calamity/arcane-ray",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   36,
+   52
+  ],
+  "fps": 30,
+  "pivot": [
+   9,
+   25
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_ray_20/arcanum_ray_20.png",
+  "json": "res://assets/approved/fx/arcanum_ray_20/arcanum_ray_20.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ray_20/arcanum_ray_20.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "arcanum_ray_end": {
+  "pixelfx_id": "calamity/arcane-ray-flare",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   34,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   22
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_ray_end/arcanum_ray_end.png",
+  "json": "res://assets/approved/fx/arcanum_ray_end/arcanum_ray_end.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ray_end/arcanum_ray_end.tres"
+ },
+ "arcanum_ray_source": {
+  "pixelfx_id": "calamity/arcane-ray-flare",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   20,
+   20
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   10
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_ray_source/arcanum_ray_source.png",
+  "json": "res://assets/approved/fx/arcanum_ray_source/arcanum_ray_source.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ray_source/arcanum_ray_source.tres"
+ },
+ "arcanum_sigil_burst": {
+  "pixelfx_id": "calamity/sigil-burst",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   106,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   53,
+   46
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arcanum_sigil_burst/arcanum_sigil_burst.png",
+  "json": "res://assets/approved/fx/arcanum_sigil_burst/arcanum_sigil_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_sigil_burst/arcanum_sigil_burst.tres"
+ },
+ "arcanum_ward": {
+  "pixelfx_id": "calamity/palm-rune",
+  "palette_ramp": "arcanum",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   20
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   10
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/arcanum_ward/arcanum_ward.png",
+  "json": "res://assets/approved/fx/arcanum_ward/arcanum_ward.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/arcanum_ward/arcanum_ward.tres"
+ },
+ "awaken_halo": {
+  "pixelfx_id": "calamity/awaken-halo",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   54
+  ],
+  "fps": 20,
+  "pivot": [
+   12,
+   52
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/awaken_halo/awaken_halo.png",
+  "json": "res://assets/approved/fx/awaken_halo/awaken_halo.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/awaken_halo/awaken_halo.tres"
+ },
+ "brooch_glint": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   88,
+   64
+  ],
+  "fps": 30,
+  "pivot": [
+   44,
+   38
+  ],
+  "frames": 23,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/brooch_glint/brooch_glint.png",
+  "json": "res://assets/approved/fx/brooch_glint/brooch_glint.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/brooch_glint/brooch_glint.tres"
+ },
+ "brooch_ricochet": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   66,
+   90
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   45
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.png",
+  "json": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.tres"
+ },
+ "crit_hit": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   116,
+   104
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   71
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/crit_hit/crit_hit.png",
+  "json": "res://assets/approved/fx/crit_hit/crit_hit.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/crit_hit/crit_hit.tres"
+ },
+ "dash_burst": {
+  "pixelfx_id": "calamity/dash-burst",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   42,
+   40
+  ],
+  "fps": 30,
+  "pivot": [
+   21,
+   19
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_burst/dash_burst.png",
+  "json": "res://assets/approved/fx/dash_burst/dash_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_burst/dash_burst.tres"
+ },
+ "dash_kick": {
+  "pixelfx_id": "calamity/dash-kick",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   44,
+   16
+  ],
+  "fps": 30,
+  "pivot": [
+   35,
+   15
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_kick/dash_kick.png",
+  "json": "res://assets/approved/fx/dash_kick/dash_kick.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_kick/dash_kick.tres"
+ },
+ "dash_thin": {
+  "pixelfx_id": "calamity/dash-thin",
+  "palette_ramp": "steel",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   50,
+   2
+  ],
+  "fps": 30,
+  "pivot": [
+   48,
+   0
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_thin/dash_thin.png",
+  "json": "res://assets/approved/fx/dash_thin/dash_thin.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_thin/dash_thin.tres"
+ },
+ "dash_wind": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   64,
+   32
+  ],
+  "fps": 30,
+  "pivot": [
+   55,
+   15
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_wind/dash_wind.png",
+  "json": "res://assets/approved/fx/dash_wind/dash_wind.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_wind/dash_wind.tres"
+ },
+ "dust_jump": {
+  "pixelfx_id": "calamity/dust-puff",
+  "palette_ramp": "steel",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   16,
+   8
+  ],
+  "fps": 30,
+  "pivot": [
+   8,
+   6
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dust_jump/dust_jump.png",
+  "json": "res://assets/approved/fx/dust_jump/dust_jump.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dust_jump/dust_jump.tres"
+ },
+ "dust_land": {
+  "pixelfx_id": "calamity/dust-puff",
+  "palette_ramp": "steel",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   22,
+   10
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   8
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dust_land/dust_land.png",
+  "json": "res://assets/approved/fx/dust_land/dust_land.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dust_land/dust_land.tres"
+ },
+ "ferrum_arc_air": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   98,
+   102
+  ],
+  "fps": 30,
+  "pivot": [
+   39,
+   60
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_air/ferrum_arc_air.png",
+  "json": "res://assets/approved/fx/ferrum_arc_air/ferrum_arc_air.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_air/ferrum_arc_air.tres"
+ },
+ "ferrum_arc_air_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   110,
+   110
+  ],
+  "fps": 30,
+  "pivot": [
+   45,
+   67
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_air_rapier/ferrum_arc_air_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_air_rapier/ferrum_arc_air_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_air_rapier/ferrum_arc_air_rapier.tres"
+ },
+ "ferrum_arc_air_t4": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   104,
+   110
+  ],
+  "fps": 30,
+  "pivot": [
+   43,
+   67
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_air_t4/ferrum_arc_air_t4.png",
+  "json": "res://assets/approved/fx/ferrum_arc_air_t4/ferrum_arc_air_t4.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_air_t4/ferrum_arc_air_t4.tres"
+ },
+ "ferrum_arc_dash": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   116,
+   120
+  ],
+  "fps": 30,
+  "pivot": [
+   30,
+   57
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_dash/ferrum_arc_dash.png",
+  "json": "res://assets/approved/fx/ferrum_arc_dash/ferrum_arc_dash.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_dash/ferrum_arc_dash.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ],
+  "note": "Night 02 A5: the sword's dash strike arc with its pivot 28 px back, so the arc sits 28 px ahead of the spawn point (the dash carries him about 28 px in the 2 frames before the cut). Run 04B A5: its own sheet now (ferrum_arc_s1's crescent with the gold edge and sparks recoloured to red, coral and white-hot: nothing gold on a dash)"
+ },
+ "ferrum_arc_dash_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -54,
+   -30,
+   -6,
+   18,
+   42,
+   66,
+   90
+  ],
+  "size": [
+   130,
+   136
+  ],
+  "fps": 30,
+  "pivot": [
+   61,
+   67
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_dash_rapier/ferrum_arc_dash_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_dash_rapier/ferrum_arc_dash_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_dash_rapier/ferrum_arc_dash_rapier.tres",
+  "row_order": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_pogo": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   70,
+   76
+  ],
+  "fps": 30,
+  "pivot": [
+   21,
+   21
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_pogo/ferrum_arc_pogo.png",
+  "json": "res://assets/approved/fx/ferrum_arc_pogo/ferrum_arc_pogo.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_pogo/ferrum_arc_pogo.tres"
+ },
+ "ferrum_arc_s1": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   116,
+   120
+  ],
+  "fps": 30,
+  "pivot": [
+   55,
+   60
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s1/ferrum_arc_s1.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s1/ferrum_arc_s1.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s1/ferrum_arc_s1.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s1_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -54,
+   -30,
+   -6,
+   18,
+   42,
+   66,
+   90
+  ],
+  "size": [
+   130,
+   136
+  ],
+  "fps": 30,
+  "pivot": [
+   61,
+   67
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s1_rapier/ferrum_arc_s1_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s1_rapier/ferrum_arc_s1_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s1_rapier/ferrum_arc_s1_rapier.tres",
+  "row_order": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s1_t4": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   120,
+   122
+  ],
+  "fps": 30,
+  "pivot": [
+   58,
+   61
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s1_t4/ferrum_arc_s1_t4.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s1_t4/ferrum_arc_s1_t4.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s1_t4/ferrum_arc_s1_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s2": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   102,
+   126
+  ],
+  "fps": 30,
+  "pivot": [
+   38,
+   63
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s2/ferrum_arc_s2.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s2/ferrum_arc_s2.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s2/ferrum_arc_s2.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s2_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -54,
+   -30,
+   -6,
+   18,
+   42,
+   66,
+   90
+  ],
+  "size": [
+   112,
+   142
+  ],
+  "fps": 30,
+  "pivot": [
+   41,
+   71
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s2_rapier/ferrum_arc_s2_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s2_rapier/ferrum_arc_s2_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s2_rapier/ferrum_arc_s2_rapier.tres",
+  "row_order": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s2_t4": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   98,
+   120
+  ],
+  "fps": 30,
+  "pivot": [
+   37,
+   60
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s2_t4/ferrum_arc_s2_t4.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s2_t4/ferrum_arc_s2_t4.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s2_t4/ferrum_arc_s2_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s3": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   112,
+   122
+  ],
+  "fps": 30,
+  "pivot": [
+   51,
+   60
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s3/ferrum_arc_s3.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s3/ferrum_arc_s3.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s3/ferrum_arc_s3.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s3_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -54,
+   -30,
+   -6,
+   18,
+   42,
+   66,
+   90
+  ],
+  "size": [
+   126,
+   134
+  ],
+  "fps": 30,
+  "pivot": [
+   58,
+   67
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s3_rapier/ferrum_arc_s3_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s3_rapier/ferrum_arc_s3_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s3_rapier/ferrum_arc_s3_rapier.tres",
+  "row_order": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_s3_t4": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   122,
+   128
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   63
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_s3_t4/ferrum_arc_s3_t4.png",
+  "json": "res://assets/approved/fx/ferrum_arc_s3_t4/ferrum_arc_s3_t4.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_s3_t4/ferrum_arc_s3_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "ferrum_arc_up": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   74,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   33
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_up/ferrum_arc_up.png",
+  "json": "res://assets/approved/fx/ferrum_arc_up/ferrum_arc_up.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_up/ferrum_arc_up.tres"
+ },
+ "ferrum_arc_up_rapier": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   66,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   37
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_up_rapier/ferrum_arc_up_rapier.png",
+  "json": "res://assets/approved/fx/ferrum_arc_up_rapier/ferrum_arc_up_rapier.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_up_rapier/ferrum_arc_up_rapier.tres"
+ },
+ "ferrum_arc_up_t4": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   96,
+   104
+  ],
+  "fps": 30,
+  "pivot": [
+   35,
+   45
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_arc_up_t4/ferrum_arc_up_t4.png",
+  "json": "res://assets/approved/fx/ferrum_arc_up_t4/ferrum_arc_up_t4.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_arc_up_t4/ferrum_arc_up_t4.tres"
+ },
+ "ferrum_double_slash": {
+  "pixelfx_id": "melee/double-slash",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   88
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   83
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_double_slash/ferrum_double_slash.png",
+  "json": "res://assets/approved/fx/ferrum_double_slash/ferrum_double_slash.json",
+  "act": {
+   "windup": 0.42,
+   "hits": [
+    0.06,
+    0.16
+   ],
+   "freeze": 0.14,
+   "recovery": 0.12
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_double_slash/ferrum_double_slash.tres"
+ },
+ "ferrum_slash_arc": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   90,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   41,
+   47
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_slash_arc/ferrum_slash_arc.png",
+  "json": "res://assets/approved/fx/ferrum_slash_arc/ferrum_slash_arc.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_slash_arc/ferrum_slash_arc.tres"
+ },
+ "ferrum_thrust": {
+  "pixelfx_id": "melee/thrust",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   124,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   39
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/ferrum_thrust/ferrum_thrust.png",
+  "json": "res://assets/approved/fx/ferrum_thrust/ferrum_thrust.json",
+  "act": {
+   "windup": 0.46,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.12,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/ferrum_thrust/ferrum_thrust.tres"
+ },
+ "hit_impact": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "ferrum",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_impact/hit_impact.png",
+  "json": "res://assets/approved/fx/hit_impact/hit_impact.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_impact/hit_impact.tres"
+ },
+ "hit_impact_arcanum": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_impact_arcanum/hit_impact_arcanum.png",
+  "json": "res://assets/approved/fx/hit_impact_arcanum/hit_impact_arcanum.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_impact_arcanum/hit_impact_arcanum.tres"
+ },
+ "hit_impact_sagitta": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "sagitta",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_impact_sagitta/hit_impact_sagitta.png",
+  "json": "res://assets/approved/fx/hit_impact_sagitta/hit_impact_sagitta.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_impact_sagitta/hit_impact_sagitta.tres"
+ },
+ "hit_impact_steel": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_impact_steel/hit_impact_steel.png",
+  "json": "res://assets/approved/fx/hit_impact_steel/hit_impact_steel.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_impact_steel/hit_impact_steel.tres"
+ },
+ "hit_impact_umbra": {
+  "pixelfx_id": "calamity/hit-impact",
+  "palette_ramp": "umbra",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   40,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   14,
+   21
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_impact_umbra/hit_impact_umbra.png",
+  "json": "res://assets/approved/fx/hit_impact_umbra/hit_impact_umbra.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_impact_umbra/hit_impact_umbra.tres"
+ },
+ "hit_spark": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   70,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   58
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_spark/hit_spark.png",
+  "json": "res://assets/approved/fx/hit_spark/hit_spark.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_spark/hit_spark.tres"
+ },
+ "hit_spark_sagitta_p30": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   43
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_spark_sagitta_p30/hit_spark_sagitta_p30.png",
+  "json": "res://assets/approved/fx/hit_spark_sagitta_p30/hit_spark_sagitta_p30.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_spark_sagitta_p30/hit_spark_sagitta_p30.tres"
+ },
+ "parry_flash": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   43,
+   57
+  ],
+  "frames": 23,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/parry_flash/parry_flash.png",
+  "json": "res://assets/approved/fx/parry_flash/parry_flash.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/parry_flash/parry_flash.tres"
+ },
+ "parry_flash_r11": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "ichor",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   22,
+   24
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   21
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/parry_flash_r11/parry_flash_r11.png",
+  "json": "res://assets/approved/fx/parry_flash_r11/parry_flash_r11.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/parry_flash_r11/parry_flash_r11.tres"
+ },
+ "riposte_spark": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   66,
+   90
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   45
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.png",
+  "json": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/brooch_ricochet/brooch_ricochet.tres"
+ },
+ "sagitta_arrow": {
+  "pixelfx_id": "calamity/sagitta-arrow",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   40,
+   52
+  ],
+  "fps": 30,
+  "pivot": [
+   26,
+   25
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_arrow/sagitta_arrow.png",
+  "json": "res://assets/approved/fx/sagitta_arrow/sagitta_arrow.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_arrow/sagitta_arrow.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "sagitta_arrow_heavy": {
+  "pixelfx_id": "calamity/sagitta-arrow",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   48,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   30,
+   29
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_arrow_heavy/sagitta_arrow_heavy.png",
+  "json": "res://assets/approved/fx/sagitta_arrow_heavy/sagitta_arrow_heavy.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_arrow_heavy/sagitta_arrow_heavy.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "sagitta_arrow_heavy_t4": {
+  "pixelfx_id": "calamity/sagitta-arrow",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   60,
+   72
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   36
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_arrow_heavy_t4/sagitta_arrow_heavy_t4.png",
+  "json": "res://assets/approved/fx/sagitta_arrow_heavy_t4/sagitta_arrow_heavy_t4.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_arrow_heavy_t4/sagitta_arrow_heavy_t4.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "sagitta_arrow_p29": {
+  "pixelfx_id": "projectiles/arrow",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   -90,
+   -72,
+   -54,
+   -36,
+   -18,
+   0,
+   18,
+   36,
+   54,
+   72,
+   90
+  ],
+  "size": [
+   98,
+   176
+  ],
+  "fps": 15,
+  "pivot": [
+   89,
+   88
+  ],
+  "frames": 9,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_arrow_p29/sagitta_arrow_p29.png",
+  "json": "res://assets/approved/fx/sagitta_arrow_p29/sagitta_arrow_p29.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_arrow_p29/sagitta_arrow_p29.tres",
+  "row_order": [
+   90,
+   72,
+   54,
+   36,
+   18,
+   0,
+   -18,
+   -36,
+   -54,
+   -72,
+   -90
+  ]
+ },
+ "sagitta_arrow_t4": {
+  "pixelfx_id": "calamity/sagitta-arrow",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   52,
+   64
+  ],
+  "fps": 30,
+  "pivot": [
+   32,
+   31
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_arrow_t4/sagitta_arrow_t4.png",
+  "json": "res://assets/approved/fx/sagitta_arrow_t4/sagitta_arrow_t4.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_arrow_t4/sagitta_arrow_t4.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "sagitta_charge": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "sagitta",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_charge/sagitta_charge.png",
+  "json": "res://assets/approved/fx/sagitta_charge/sagitta_charge.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_charge/sagitta_charge.tres"
+ },
+ "sagitta_full_draw": {
+  "pixelfx_id": "calamity/draw-flash",
+  "palette_ramp": "sagitta",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   30,
+   30
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   15
+  ],
+  "frames": 6,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/sagitta_full_draw/sagitta_full_draw.png",
+  "json": "res://assets/approved/fx/sagitta_full_draw/sagitta_full_draw.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_full_draw/sagitta_full_draw.tres"
+ },
+ "sagitta_jet_p31": {
+  "pixelfx_id": "water/water-jet",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   -54,
+   -36,
+   -18,
+   0,
+   18,
+   36,
+   54
+  ],
+  "size": [
+   120,
+   194
+  ],
+  "fps": 15,
+  "pivot": [
+   7,
+   85
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/sagitta_jet_p31/sagitta_jet_p31.png",
+  "json": "res://assets/approved/fx/sagitta_jet_p31/sagitta_jet_p31.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_jet_p31/sagitta_jet_p31.tres",
+  "row_order": [
+   54,
+   36,
+   18,
+   0,
+   -18,
+   -36,
+   -54
+  ]
+ },
+ "sagitta_plasma": {
+  "pixelfx_id": "calamity/plasma-bolt",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -79,
+   -68,
+   -56,
+   -45,
+   -34,
+   -23,
+   -11,
+   0,
+   11,
+   23,
+   34,
+   45,
+   56,
+   68,
+   79,
+   90
+  ],
+  "size": [
+   70,
+   90
+  ],
+  "fps": 30,
+  "pivot": [
+   45,
+   45
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/sagitta_plasma/sagitta_plasma.png",
+  "json": "res://assets/approved/fx/sagitta_plasma/sagitta_plasma.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/sagitta_plasma/sagitta_plasma.tres",
+  "row_order": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ]
+ },
+ "umbra_blink_in": {
+  "pixelfx_id": "calamity/hero_blink",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   46,
+   56
+  ],
+  "fps": 30,
+  "pivot": [
+   22,
+   52
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_blink_in/umbra_blink_in.png",
+  "json": "res://assets/approved/fx/umbra_blink_in/umbra_blink_in.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/umbra_blink_in/umbra_blink_in.tres"
+ },
+ "umbra_blink_out": {
+  "pixelfx_id": "calamity/hero_blink",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   50,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   53
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_blink_out/umbra_blink_out.png",
+  "json": "res://assets/approved/fx/umbra_blink_out/umbra_blink_out.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/umbra_blink_out/umbra_blink_out.tres"
+ },
+ "umbra_cut_3": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   80,
+   88
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   44
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_3/umbra_cut_3.png",
+  "json": "res://assets/approved/fx/umbra_cut_3/umbra_cut_3.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_3/umbra_cut_3.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_3_t4": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   94,
+   110
+  ],
+  "fps": 30,
+  "pivot": [
+   38,
+   55
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_3_t4/umbra_cut_3_t4.png",
+  "json": "res://assets/approved/fx/umbra_cut_3_t4/umbra_cut_3_t4.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_3_t4/umbra_cut_3_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_down": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   60,
+   28
+  ],
+  "fps": 30,
+  "pivot": [
+   35,
+   7
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_down/umbra_cut_down.png",
+  "json": "res://assets/approved/fx/umbra_cut_down/umbra_cut_down.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_down/umbra_cut_down.tres"
+ },
+ "umbra_cut_down_t4": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   66,
+   50
+  ],
+  "fps": 30,
+  "pivot": [
+   40,
+   24
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_down_t4/umbra_cut_down_t4.png",
+  "json": "res://assets/approved/fx/umbra_cut_down_t4/umbra_cut_down_t4.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_down_t4/umbra_cut_down_t4.tres"
+ },
+ "umbra_cut_l": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   74,
+   72
+  ],
+  "fps": 30,
+  "pivot": [
+   35,
+   34
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_l/umbra_cut_l.png",
+  "json": "res://assets/approved/fx/umbra_cut_l/umbra_cut_l.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_l/umbra_cut_l.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_l_t4": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   78,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   41
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_l_t4/umbra_cut_l_t4.png",
+  "json": "res://assets/approved/fx/umbra_cut_l_t4/umbra_cut_l_t4.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_l_t4/umbra_cut_l_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_r": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   54,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   19,
+   35
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_r/umbra_cut_r.png",
+  "json": "res://assets/approved/fx/umbra_cut_r/umbra_cut_r.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_r/umbra_cut_r.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_r_t4": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   68,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   43
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_r_t4/umbra_cut_r_t4.png",
+  "json": "res://assets/approved/fx/umbra_cut_r_t4/umbra_cut_r_t4.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_r_t4/umbra_cut_r_t4.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "umbra_cut_up": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   54,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   29
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_up/umbra_cut_up.png",
+  "json": "res://assets/approved/fx/umbra_cut_up/umbra_cut_up.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_up/umbra_cut_up.tres"
+ },
+ "umbra_cut_up_t4": {
+  "pixelfx_id": "calamity/umbra-cut",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   60,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   34
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_cut_up_t4/umbra_cut_up_t4.png",
+  "json": "res://assets/approved/fx/umbra_cut_up_t4/umbra_cut_up_t4.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05
+   ],
+   "freeze": 0.015,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_cut_up_t4/umbra_cut_up_t4.tres"
+ },
+ "umbra_dash_strike": {
+  "pixelfx_id": "melee/thrust",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   124,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   39
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/umbra_dash_strike/umbra_dash_strike.png",
+  "json": "res://assets/approved/fx/umbra_dash_strike/umbra_dash_strike.json",
+  "act": {
+   "windup": 0.46,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.12,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/umbra_dash_strike/umbra_dash_strike.tres"
+ },
+ "vial_pour": {
+  "pixelfx_id": "calamity/parry-flash",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   88,
+   64
+  ],
+  "fps": 30,
+  "pivot": [
+   43,
+   45
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/vial_pour/vial_pour.png",
+  "json": "res://assets/approved/fx/vial_pour/vial_pour.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/vial_pour/vial_pour.tres"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "_about": "Run 64 R (P4, GG 2 Dec 07:56: \"just like new area the boss title should have something like that that shows first\"; FEEL > R64 POLISH, R64Scope.polish()): the BOSS TITLE. The key is the boss bar's own name (BossBar.title, as each arena sets it from its boss's data); id names the lettering art/ui/r64/boss_titles/<id>.png (tools/r64r/boss_titles.py: the big area titles' own lettering, alagard capitals by Scale3x, 33 px caps); area names the rule's colour (R63Beacons.colour: the area's own light, never gold). A bar whose name is not here shows no title: DESIRE (the last fight: Run 63's door shows no card, so neither does this) and the lab's bosses. UI words only.",
+ "bosses": {
+  "THE SAPHEART": {"id": "sapheart", "area": "forest"},
+  "THE ROT SERPENT": {"id": "rot_serpent", "area": "forest"},
+  "RIMEFANG": {"id": "rimefang", "area": "snow"},
+  "THE IRON PROCESSION": {"id": "iron_procession", "area": "wasteland"},
+  "THE WARDEN'S EYE": {"id": "wardens_eye", "area": "wasteland"},
+  "THE HEADMASTER": {"id": "headmaster", "area": "cairnspire"}
+ }
+}

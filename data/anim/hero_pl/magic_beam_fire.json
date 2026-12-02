@@ -1,0 +1,75 @@
+{
+ "clip": "magic_beam_fire",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  3,
+  4,
+  6,
+  10
+ ],
+ "ticks": 25,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/beam_fire/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/beam_fire/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "takes/beam_fire/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "d3",
+   "src": "takes/beam_fire/f05.png",
+   "hold": 6
+  },
+  {
+   "name": "d4",
+   "src": "takes/beam_fire/f08.png",
+   "hold": 10
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   55,
+   25
+  ],
+  [
+   52,
+   25
+  ],
+  [
+   54,
+   25
+  ],
+  [
+   53,
+   25
+  ],
+  [
+   53,
+   25
+  ]
+ ],
+ "release": 1,
+ "dir": "fwd",
+ "plant": false,
+ "note": "beam fire, braced, forward"
+}

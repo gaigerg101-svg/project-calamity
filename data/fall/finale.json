@@ -1,0 +1,69 @@
+{
+ "_about": "The finale's debris by depth band (FINALE.md section 8). ratio 1 = 3000 m, 0 = the ground. It starts at its worst and thins out (Chapter 9's rule: starts hardest, ends easiest). Whole px per tick only.",
+ "scroll_px_f": 2,
+ "first_px": 0,
+ "retire_top_px": 104,
+ "bands": [
+  {
+   "to": 0.66,
+   "gap_px": [
+    110,
+    170
+   ],
+   "table": {
+    "slab": 5,
+    "block": 1,
+    "arch": 5,
+    "glass": 1
+   },
+   "scroll_x10": 16,
+   "scroll_x60": 80
+  },
+  {
+   "to": 0.25,
+   "gap_px": [
+    150,
+    230
+   ],
+   "table": {
+    "slab": 4,
+    "block": 1,
+    "arch": 5,
+    "glass": 1
+   },
+   "scroll_x10": 16,
+   "scroll_x60": 80
+  },
+  {
+   "to": 0.1,
+   "gap_px": [
+    230,
+    330
+   ],
+   "table": {
+    "slab": 3,
+    "arch": 3
+   },
+   "scroll_x10": 16,
+   "scroll_x60": 80
+  },
+  {
+   "to": 0.0,
+   "gap_px": [
+    640,
+    960
+   ],
+   "table": {},
+   "scroll_x10": 8,
+   "scroll_x60": 40
+  }
+ ],
+ "scroll_x10": 16,
+ "scroll_x60": 80,
+ "_r16": "Run 16 C (GG: the third phase still falls a little too fast): scroll_x60 = sixtieths of a pixel per tick, and it wins over scroll_x10. 80 = 4/3 px a tick (80 px a second, 17% slower than 1.6), stepped 1,1,2 for ever: an even 3-tick pattern that never limps. The last band 40 = 2/3 px a tick (was 0.8).",
+ "_r14": "Run 14 (GG: too many platforms, a bit slower): every gap x1.6 = 37.5% fewer pieces; scroll_x10 = tenths of a pixel per tick (16 = 1.6 px, 20% slower than 2), stepped in whole pixels on the fixed pattern 1,2,1,2,2. F2 FALL: FALL SCROLL %, DEBRIS GAP %. Session 2: ringed arches are 40-45% of the pieces (were 25-27%), so the hook stays core after the density cut.",
+ "keep_in_reach": true,
+ "_r16e": "Run 16 E (rule E5): keep_in_reach = pieces enter within 280 px of him and just under the screen, and when no foothold or hook ring has been on screen and inside the rope's range for 18 ticks a hook arch enters beside him.",
+ "rescue_after_f": 54,
+ "_r17": "Run 17 C (GG, 12 Nov: 'way too many platforms'): the gaps between pieces about twice as wide in the three fighting bands (was 48-83 / 70-122 / 144-208), and a rescue hook arch comes after 54 ticks with nothing in reach (was 18): fewer platforms; he has wings and the air dash."
+}

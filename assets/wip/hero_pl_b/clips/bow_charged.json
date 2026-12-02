@@ -1,0 +1,43 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  5,
+  5,
+  5,
+  5
+ ],
+ "ticks": 20,
+ "loop": true,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "bow_charged_fwd.png",
+  "upfwd": "bow_charged_upfwd.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "bow_charged",
+ "names": {
+  "fwd": [
+   "bow_charged_fwd/f05",
+   "bow_charged_fwd/f06",
+   "bow_charged_fwd/f07",
+   "bow_charged_fwd/f08"
+  ],
+  "upfwd": [
+   "bow_charged_upfwd/f04",
+   "bow_charged_upfwd/f05",
+   "bow_charged_upfwd/f06",
+   "bow_charged_upfwd/f07"
+  ]
+ },
+ "note": "Sagitta bow, the strained full draw of the charged shot (loop: widened stance, shoulders shaking). Forward and up-forward (the others fall back to fwd). weapon_baked",
+ "weapon_baked": true
+}

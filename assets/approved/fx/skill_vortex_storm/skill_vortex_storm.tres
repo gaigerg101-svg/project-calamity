@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/skill_vortex_storm/skill_vortex_storm.png" id="1_jcjby"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cj5d8"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(0, 0, 86, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq0d2"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(86, 0, 86, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jm36h"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(172, 0, 86, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikh4g"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(258, 0, 86, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_olm2c"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(344, 0, 86, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tale8"]
+atlas = ExtResource("1_jcjby")
+region = Rect2(430, 0, 86, 82)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_cj5d8")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_xq0d2")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_jm36h")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_ikh4g")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_olm2c")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_tale8")
+}],
+"loop": 1,
+"name": &"a000",
+"speed": 60.0
+}]

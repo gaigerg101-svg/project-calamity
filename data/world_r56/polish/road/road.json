@@ -1,0 +1,8 @@
+{
+"_about": "Run 56 lane P (R56Polish; F2 WORLD > R56 ASSET POLISH): the road (rooms/story/road.gd calls R56Polish.apply(self, 'road', 'road') in its # R56P hunk). One piece per line; delete a line = that fix is cut; delete the file = Run 55 here.",
+"pieces": [
+{"op": "swap", "tex": "road/fg_r36.png", "all": true, "path": "res://art/arenas/road/r56p/fg_r56p.png", "why": "ROAD-THREADS: the 1 px threads hanging from the screen's top edge with nothing on them (two blind readers) cleared; the fronds stay"},
+{"op": "swap", "tex": "road/far.png", "all": true, "path": "res://art/arenas/road/r56p/far_r56p.png", "why": "ROAD-GORGE + ROAD-FOG: the far picture's last 80 rows were four flat bars (straight lines across the gorge under the bridge) and the gorge under the mist one flat tone: now ridges of pines stepping down into the mist (PixelLab inpaint P13b in the picture itself, its own colours, the top feathered)"},
+{"op": "swap", "tex": "road/play_r29.png", "late": true, "path": "res://art/arenas/road/r56p/play_r56p.png", "why": "ROAD-PROPS: the barrow beside the log stack (one woodpile; the board alone by the path), the second rot tree mirrored (the same drawing twice read as a stamp)"}
+]
+}

@@ -1,0 +1,163 @@
+{
+ "relic_hook_latch": {
+  "pixelfx_id": "impacts/bullet-impact",
+  "palette_ramp": "ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   44,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   34,
+   18
+  ],
+  "frames": 4,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_hook_latch/relic_hook_latch.png",
+  "json": "res://assets/approved/fx/relic_hook_latch/relic_hook_latch.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_hook_latch/relic_hook_latch.tres"
+ },
+ "relic_ram_flash": {
+  "pixelfx_id": "scifi/force-field",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   54,
+   28
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   23
+  ],
+  "frames": 6,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_ram_flash/relic_ram_flash.png",
+  "json": "res://assets/approved/fx/relic_ram_flash/relic_ram_flash.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_ram_flash/relic_ram_flash.tres"
+ },
+ "relic_ram_shock": {
+  "pixelfx_id": "pickups/collect-burst",
+  "palette_ramp": "ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   48
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   24
+  ],
+  "frames": 4,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_ram_shock/relic_ram_shock.png",
+  "json": "res://assets/approved/fx/relic_ram_shock/relic_ram_shock.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_ram_shock/relic_ram_shock.tres"
+ },
+ "relic_shield_block": {
+  "pixelfx_id": "impacts/bullet-impact",
+  "palette_ramp": "ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   44,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   34,
+   18
+  ],
+  "frames": 4,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_shield_block/relic_shield_block.png",
+  "json": "res://assets/approved/fx/relic_shield_block/relic_shield_block.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_shield_block/relic_shield_block.tres"
+ },
+ "relic_sigh_ring": {
+  "pixelfx_id": "custom/sigh-ring",
+  "palette_ramp": "ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   16
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   8
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_sigh_ring/relic_sigh_ring.png",
+  "json": "res://assets/approved/fx/relic_sigh_ring/relic_sigh_ring.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_sigh_ring/relic_sigh_ring.tres"
+ },
+ "relic_unlock_burst": {
+  "pixelfx_id": "holy/sunburst",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   90,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   50,
+   45
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_unlock_burst/relic_unlock_burst.png",
+  "json": "res://assets/approved/fx/relic_unlock_burst/relic_unlock_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_unlock_burst/relic_unlock_burst.tres"
+ },
+ "relic_wall_debris": {
+  "pixelfx_id": "explosions/small-explosion",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   114,
+   118
+  ],
+  "fps": 30,
+  "pivot": [
+   47,
+   95
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/relic_wall_debris/relic_wall_debris.png",
+  "json": "res://assets/approved/fx/relic_wall_debris/relic_wall_debris.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/relic_wall_debris/relic_wall_debris.tres"
+ }
+}

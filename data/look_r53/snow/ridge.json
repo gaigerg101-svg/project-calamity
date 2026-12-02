@@ -1,0 +1,115 @@
+{
+  "_about": "the ridge at night: a moonlit haze (lighter than the night sky) lifts the far and mid off the near-black near and play bands; lights (lead's worst screen: the black rock mass under the high ledges, the hero small on its top): fires on the ledge tops he walks (6700, 7400) and in the 3400 px with no light, two Ichor seeps; ember pools",
+  "haze": {
+    "colour": "3a4878",
+    "base_from": 0.6,
+    "far": [
+      0.12,
+      0.22
+    ],
+    "mid": [
+      0.1,
+      0.18
+    ]
+  },
+  "grade": {
+    "shadow_amt": 0.08,
+    "contrast": 1.0,
+    "sat": 1.0
+  },
+  "rim": {
+    "colour": "7ab4c4",
+    "top": 0.5,
+    "depth": 12,
+    "step_depth": 48,
+    "step": 0.16
+  },
+  "lights": [
+    {
+      "kind": "hearth",
+      "x": 1512,
+      "y": 280,
+      "e": 1.8
+    },
+    {
+      "kind": "hearth",
+      "x": 5738,
+      "y": 298,
+      "e": 1.8
+    },
+    {
+      "kind": "hearth",
+      "x": 6700,
+      "y": 130,
+      "e": 1.8
+    },
+    {
+      "kind": "hearth",
+      "x": 9800,
+      "y": 65,
+      "e": 1.8
+    },
+    {
+      "kind": "seep",
+      "x": 5174,
+      "y": 130,
+      "w": 60,
+      "e": 1.4
+    },
+    {
+      "kind": "seep",
+      "x": 6902,
+      "y": 313,
+      "w": 60,
+      "e": 1.4
+    },
+    {
+      "kind": "hearth",
+      "x": 7400,
+      "y": -40,
+      "e": 1.8
+    },
+    {
+      "kind": "vein",
+      "x": 5174,
+      "y": 190,
+      "w": 60,
+      "e": 1.4
+    },
+    {
+      "kind": "vein",
+      "x": 6700,
+      "y": 190,
+      "w": 64,
+      "e": 1.4
+    },
+    {
+      "kind": "vein",
+      "x": 7500,
+      "y": 196,
+      "w": 56,
+      "e": 1.4
+    },
+    {
+      "kind": "vein",
+      "x": 8500,
+      "y": 70,
+      "w": 70,
+      "e": 1.4
+    },
+    {
+      "kind": "vein",
+      "x": 9700,
+      "y": 196,
+      "w": 60,
+      "e": 1.4
+    },
+    {
+      "kind": "vein",
+      "x": 2688,
+      "y": 170,
+      "w": 56,
+      "e": 1.4
+    }
+  ]
+}

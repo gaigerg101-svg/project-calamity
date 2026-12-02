@@ -1,0 +1,114 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  48,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 3,
+   "fps": 3,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 4,
+   "fps": 6,
+   "loop": true
+  },
+  "tell": {
+   "row": 2,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 3,
+   "frames": 3,
+   "fps": 10,
+   "loop": false
+  },
+  "yank": {
+   "row": 4,
+   "frames": 2,
+   "fps": 4,
+   "loop": true
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 6,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 38 lane E: snow_ram (the Votive Ram), tools/r38/e_ram_art.py (one PixelLab drawing, the clips made from it)",
+ "extra": [
+  {
+   "png": "ram_r45.png",
+   "cell": [
+    128,
+    88
+   ],
+   "anchor": [
+    64,
+    80
+   ],
+   "clips": {
+    "charge_tell": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      5,
+      5
+     ],
+     "raw": false
+    },
+    "charge_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      6,
+      6
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "charge_recover": {
+     "row": 2,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      10
+     ],
+     "raw": true
+    }
+   }
+  }
+ ]
+}

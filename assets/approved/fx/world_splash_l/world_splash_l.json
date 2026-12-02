@@ -1,0 +1,268 @@
+{
+ "frames": [
+  {
+   "filename": "world_splash_l a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 1",
+   "frame": {
+    "x": 12,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 2",
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 3",
+   "frame": {
+    "x": 36,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 4",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 5",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 6",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 7",
+   "frame": {
+    "x": 84,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 8",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_splash_l a000 9",
+   "frame": {
+    "x": 108,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 8
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_splash_l.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 120,
+   "h": 8
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/world_drop_splash",
+   "name": "World drop splash",
+   "fps": 30,
+   "loop": false,
+   "frames": 10,
+   "frameSize": [
+    12,
+    8
+   ],
+   "pivot": [
+    5,
+    6
+   ],
+   "columns": 10,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "night,dusk,cloth_mid,lavender,steel,white",
+   "options": {
+    "size": 0.85
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "_about": "Run 28 W: the second join proof (tools/r28/w_join_snow.py): the Forest's last screens into a greybox Snow screen.",
+ "floor_y": 320,
+ "land_drop_px": 0,
+ "exit_pad_px": 24,
+ "top": -360,
+ "bottom": 360,
+ "art_y0": -360,
+ "arena_x0": 3840,
+ "layers": [
+  {
+   "id": "l0",
+   "path": "res://art/arenas/forest/l0.png",
+   "scroll": 0.08,
+   "emit": false
+  },
+  {
+   "id": "l1",
+   "path": "res://art/arenas/forest/l1.png",
+   "scroll": 0.18,
+   "emit": false
+  },
+  {
+   "id": "l2",
+   "path": "res://art/arenas/forest/l2.png",
+   "scroll": 0.32,
+   "emit": false
+  },
+  {
+   "id": "l3",
+   "path": "res://art/arenas/forest/l3.png",
+   "scroll": 0.5,
+   "emit": false
+  },
+  {
+   "id": "l4",
+   "path": "res://art/arenas/forest/l4.png",
+   "scroll": 0.7,
+   "emit": false
+  },
+  {
+   "id": "l4_emit",
+   "path": "res://art/arenas/forest/l4_emit.png",
+   "scroll": 0.7,
+   "emit": true
+  },
+  {
+   "id": "l5",
+   "path": "res://art/arenas/forest/l5.png",
+   "scroll": 0.85,
+   "emit": false
+  },
+  {
+   "id": "fg",
+   "path": "res://art/arenas/forest/fg.png",
+   "scroll": 1.5,
+   "emit": false
+  },
+  {
+   "id": "fgj",
+   "path": "res://art/arenas/forest/snow_fg.png",
+   "scroll": 1.5,
+   "emit": false,
+   "x": 5925
+  }
+ ],
+ "chunks": [
+  {
+   "id": "s5",
+   "path": "res://rooms/forest/chunks/s5.tscn",
+   "x0": 3200,
+   "x1": 3840
+  },
+  {
+   "id": "s6",
+   "path": "res://rooms/forest/chunks/s6.tscn",
+   "x0": 3840,
+   "x1": 4800
+  },
+  {
+   "id": "n0",
+   "path": "res://rooms/forest/chunks/n0.tscn",
+   "x0": 4800,
+   "x1": 5440
+  }
+ ],
+ "climb": [],
+ "climb_x": [
+  0,
+  0
+ ],
+ "start_x": 3300,
+ "grade": [
+  [
+   4200,
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   4900,
+   0.84,
+   0.9,
+   1.1
+  ]
+ ],
+ "snow": [
+  [
+   4000,
+   0
+  ],
+  [
+   4500,
+   12
+  ],
+  [
+   5000,
+   70
+  ]
+ ]
+}

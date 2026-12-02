@@ -1,0 +1,294 @@
+{
+ "room": "processional",
+ "made_by": "tools/r22/c_rooms.py processional (Run 25 lane C1)",
+ "room_w": 1040,
+ "floor_y": 320,
+ "plates": {
+  "far": 820,
+  "mid": 1000
+ },
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "rules": {
+  "door": "a door stands on the floor at the room's end (structure: not counted as a prop)",
+  "fountain": "a dry fountain stands on open ground, clear of every ledge",
+  "lamp": "a wall lamp painted on a door's frame (the Hall's portal): part of the door, a light source",
+  "lantern": "a lantern hangs on a chain from the ceiling, over open floor, above the fighters' lane (a light source)",
+  "platform": "a ledge is the room's geometry, drawn on its collision (structure: not counted, may repeat)",
+  "shrine": "the shrine's plinth stands on the floor before the door (structure: not counted as a prop)"
+ },
+ "checks": "tools/r25/c_props_check.py: grounded (<= 1 px gap), no undeclared overlap, one piece never twice within 320 px, <= 6 props on any screen, nothing in the fighters' lane (the floor to 96 px above it) brighter than the calm band allows",
+ "items": [
+  {
+   "id": "platform_1",
+   "piece": "ledge:column",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    220,
+    276,
+    112,
+    45
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "platform_2",
+   "piece": "ledge:column",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    520,
+    276,
+    112,
+    45
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "fountain_1",
+   "piece": "pl22_yfount_0",
+   "class": "prop",
+   "rule": "fountain",
+   "layer": "play",
+   "rect": [
+    381,
+    266,
+    58,
+    56
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "lantern_1",
+   "piece": "lantern",
+   "class": "light",
+   "rule": "lantern",
+   "layer": "play",
+   "rect": [
+    161,
+    150,
+    12,
+    21
+   ],
+   "surface": {
+    "kind": "beam",
+    "y": 150
+   },
+   "light": {
+    "kind": "lantern",
+    "x": 166,
+    "y": 165,
+    "colour": "#9b4f17",
+    "box": [
+     163,
+     162,
+     7,
+     7
+    ],
+    "px": 0,
+    "at": [
+     166,
+     165
+    ]
+   }
+  },
+  {
+   "id": "lantern_2",
+   "piece": "lantern",
+   "class": "light",
+   "rule": "lantern",
+   "layer": "play",
+   "rect": [
+    481,
+    150,
+    12,
+    21
+   ],
+   "surface": {
+    "kind": "beam",
+    "y": 150
+   },
+   "light": {
+    "kind": "lantern",
+    "x": 486,
+    "y": 165,
+    "colour": "#9b4f17",
+    "box": [
+     483,
+     162,
+     7,
+     7
+    ],
+    "px": 0,
+    "at": [
+     486,
+     165
+    ]
+   }
+  },
+  {
+   "id": "door_1",
+   "piece": "pl19_portal",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    780,
+    122,
+    256,
+    198
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "door",
+    "x": 908,
+    "y": 260,
+    "colour": "#e8b070",
+    "box": [
+     878,
+     200,
+     60,
+     120
+    ],
+    "px": 0,
+    "at": [
+     908,
+     260
+    ]
+   }
+  },
+  {
+   "id": "lamp_1",
+   "piece": "pl19_portal:lamp",
+   "class": "structure",
+   "rule": "lamp",
+   "layer": "play",
+   "rect": [
+    822,
+    234,
+    12,
+    10
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 320
+   },
+   "light": {
+    "kind": "lamp",
+    "x": 828,
+    "y": 238,
+    "colour": "#ca9166",
+    "box": [
+     822,
+     234,
+     12,
+     10
+    ],
+    "px": 0,
+    "at": [
+     828,
+     238
+    ]
+   }
+  },
+  {
+   "id": "lamp_2",
+   "piece": "pl19_portal:lamp",
+   "class": "structure",
+   "rule": "lamp",
+   "layer": "play",
+   "rect": [
+    981,
+    234,
+    13,
+    10
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 320
+   },
+   "light": {
+    "kind": "lamp",
+    "x": 987,
+    "y": 238,
+    "colour": "#ca9166",
+    "box": [
+     981,
+     234,
+     13,
+     10
+    ],
+    "px": 0,
+    "at": [
+     987,
+     238
+    ]
+   }
+  },
+  {
+   "id": "door_2",
+   "piece": "pl19_arch_bay_3",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    0,
+    250,
+    56,
+    70
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "shrine_1",
+   "piece": "plinth",
+   "class": "structure",
+   "rule": "shrine",
+   "layer": "play",
+   "rect": [
+    677,
+    291,
+    26,
+    29
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "shrine",
+    "x": 690,
+    "y": 284,
+    "colour": "#ff9a3c",
+    "box": [
+     686,
+     276,
+     8,
+     14
+    ],
+    "px": 0,
+    "at": [
+     690,
+     284
+    ]
+   }
+  }
+ ]
+}

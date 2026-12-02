@@ -1,0 +1,171 @@
+{
+ "cell": [
+  89,
+  40
+ ],
+ "anchor": [
+  28,
+  37
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "tell": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "strike": {
+   "row": 3,
+   "frames": 4,
+   "fps": 20,
+   "loop": false
+  },
+  "open": {
+   "row": 4,
+   "frames": 2,
+   "fps": 6,
+   "loop": true
+  }
+ },
+ "_about": "Run 52 lane E: tools/r52e/tortoise52.py: idle / walk / the snap clips / hurt / death are rig-baked on the ONE approved drawing; the shipped tell / strike / open stay for a row combination with R45 OFF.",
+ "extra": [
+  {
+   "png": "tortoise_r52.png",
+   "cell": [
+    76,
+    38
+   ],
+   "anchor": [
+    31,
+    36
+   ],
+   "clips": {
+    "snap_tell": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12
+     ],
+     "raw": true
+    },
+    "snap_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "snap_recover": {
+     "row": 2,
+     "frames": 10,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 6
+    },
+    "hurt": {
+     "row": 3,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 4,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 5,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ],
+ "r52_bar": "full"
+}

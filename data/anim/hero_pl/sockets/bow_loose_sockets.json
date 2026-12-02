@@ -1,0 +1,152 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "bow_loose",
+ "cell_size": [
+  96,
+  80
+ ],
+ "strips": {
+  "bow_loose": {
+   "dir": "",
+   "mask": "masks/bow_loose.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      59,
+      75
+     ],
+     "head": [
+      50,
+      28
+     ],
+     "back": [
+      39,
+      41
+     ],
+     "hand": [
+      69,
+      40
+     ],
+     "hand_back": [
+      50,
+      38
+     ],
+     "boots_px": 50,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      51,
+      33
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      63,
+      75
+     ],
+     "head": [
+      40,
+      37
+     ],
+     "back": [
+      41,
+      41
+     ],
+     "hand": [
+      66,
+      39
+     ],
+     "hand_back": [
+      62,
+      40
+     ],
+     "boots_px": 49,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      41,
+      41
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      63,
+      75
+     ],
+     "head": [
+      44,
+      29
+     ],
+     "back": [
+      36,
+      41
+     ],
+     "hand": [
+      68,
+      39
+     ],
+     "hand_back": [
+      64,
+      40
+     ],
+     "boots_px": 42,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      45,
+      33
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      40,
+      75
+     ],
+     "foot_r": [
+      59,
+      75
+     ],
+     "head": [
+      50,
+      28
+     ],
+     "back": [
+      44,
+      41
+     ],
+     "hand": [
+      69,
+      39
+     ],
+     "hand_back": [
+      61,
+      40
+     ],
+     "boots_px": 34,
+     "feet_show": true,
+     "ankle_y": 69,
+     "eye": [
+      51,
+      33
+     ]
+    }
+   ]
+  }
+ }
+}

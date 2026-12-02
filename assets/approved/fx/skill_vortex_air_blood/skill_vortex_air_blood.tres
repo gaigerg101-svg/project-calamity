@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/skill_vortex_air_blood/skill_vortex_air_blood.png" id="1_e18vq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vu81a"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(0, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jojp0"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(120, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6jy3m"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(240, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_duy0y"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(360, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vr6ll"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(480, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eau2u"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(600, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ciqkw"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(720, 0, 120, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wqp3"]
+atlas = ExtResource("1_e18vq")
+region = Rect2(840, 0, 120, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_vu81a")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_jojp0")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_6jy3m")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_duy0y")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_vr6ll")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_eau2u")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_ciqkw")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_0wqp3")
+}],
+"loop": 1,
+"name": &"a000",
+"speed": 60.0
+}]

@@ -1,0 +1,217 @@
+{
+ "cell": [
+  96,
+  72
+ ],
+ "anchor": [
+  32,
+  66
+ ],
+ "drawings": [
+  {
+   "name": "windup_a",
+   "src": "takes/r7_h3_a/raw/f00.png",
+   "hold": 4,
+   "shift": [
+    6,
+    -3
+   ]
+  },
+  {
+   "name": "windup_b",
+   "src": "takes/r7_h3_a/raw/f01.png",
+   "hold": 4,
+   "shift": [
+    6,
+    -3
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/r7_h3_a/raw/f02.png",
+   "hold": 1,
+   "shift": [
+    12,
+    -2
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/r7_h3_a/raw/f04.png",
+   "hold": 1,
+   "shift": [
+    13,
+    -2
+   ]
+  },
+  {
+   "name": "contact_b",
+   "src": "takes/r7_h3_a/raw/f05.png",
+   "hold": 1,
+   "shift": [
+    13,
+    -2
+   ]
+  },
+  {
+   "name": "contact_c",
+   "src": "takes/r7_h3_a/raw/f06.png",
+   "hold": 1,
+   "shift": [
+    13,
+    -2
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/r7_h3_a/raw/f07.png",
+   "hold": 4,
+   "shift": [
+    13,
+    -2
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/r7_h3_rec/raw/f02.png",
+   "hold": 4,
+   "shift": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/r7_h3_rec/raw/f03.png",
+   "hold": 4,
+   "shift": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/r7_h3_rec/raw/f04.png",
+   "hold": 6,
+   "shift": [
+    -2,
+    -1
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  4,
+  4,
+  1,
+  1,
+  1,
+  1,
+  4,
+  4,
+  4,
+  6
+ ],
+ "ticks": 30,
+ "clip": "sword_hit3",
+ "feet_x": [
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  32.0,
+  31.5,
+  32.0,
+  32.5
+ ],
+ "front_foot_x": [
+  58.5,
+  58.5,
+  64.0,
+  65.0,
+  65.0,
+  65.0,
+  65.0,
+  56.0,
+  43.5,
+  41.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 38,
+   "y": 18,
+   "angle": 236.25,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 36,
+   "y": 17,
+   "angle": 258.75,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 76,
+   "y": 44,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 77,
+   "y": 35,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 77,
+   "y": 35,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 77,
+   "y": 35,
+   "angle": 45.0,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 77,
+   "y": 35,
+   "angle": 45.0,
+   "front": true
+  },
+  {
+   "frame": 7,
+   "x": 64,
+   "y": 41,
+   "angle": 33.75,
+   "front": true
+  },
+  {
+   "frame": 8,
+   "x": 44,
+   "y": 42,
+   "angle": 33.75,
+   "front": true
+  },
+  {
+   "frame": 9,
+   "x": 46,
+   "y": 44,
+   "angle": 22.5,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 A: a new full-body take drawing with an empty hand; the sword layer draws the blade (tools/pixellab/sword_socket.py apply_manual)"
+ }
+}

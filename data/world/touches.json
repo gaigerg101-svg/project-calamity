@@ -1,0 +1,202 @@
+{
+ "_doc": "Run 18 lane C: the numbers of every light and weather touch (game/world/lighting/world_touches.gd). Each touch is also an F2 switch on tab WORLD. Colours are art/palette.json entries; light is ADDED, so a dark colour is a faint light.",
+ "hall_shafts": {
+  "desc": "ON (Run 18): moonlight through the clerestory, dithered bands leaning from the upper right, breathing as clouds pass. OFF: no shafts Run 19: solid banded light (solid_steps hard bands from solid_top to solid_bottom of the colour), F2 HALL SHAFTS SOLID",
+  "count": 2,
+  "first_x": 372,
+  "spacing": 448,
+  "top_y": -140,
+  "width": 64,
+  "lean": 0.55,
+  "dens_top": 7,
+  "dens_floor": 2,
+  "colour": "#2c3764",
+  "solid_steps": 4,
+  "solid_top": 0.42,
+  "solid_bottom": 0.14
+ },
+ "hall_pools": {
+  "desc": "ON (Run 18): stained-glass colour pools on the floor under the shafts (blue, violet, a dim wine), fading as clouds pass",
+  "half_w": 30,
+  "dens": 9,
+  "colours": [
+   "#222b54",
+   "#3b3368",
+   "#4e1030"
+  ]
+ },
+ "hall_dust": {
+  "desc": "ON (Run 18): dust motes drifting down, lit only inside the moon shafts",
+  "count": 90,
+  "colour": "#3b3368"
+ },
+ "hall_candles": {
+  "desc": "ON (Run 18): a PointLight2D with a stepped pixel texture on every candle (sconces on the piers, candelabra), flickering",
+  "energy": 0.5,
+  "colour": "#e08a14",
+  "radius": 32
+ },
+ "hall_lightning": {
+  "desc": "ON (Run 18): far lightning flares the shafts and glass pools for 2-3 ticks then fades; never the whole screen",
+  "min_gap_f": 480,
+  "max_gap_f": 900
+ },
+ "hall_fog": {
+  "desc": "ON (Run 18): two low fog bands drifting along the floor at two speeds",
+  "speed_0": 0.25,
+  "speed_1": 0.4,
+  "colour": "#1d1b29"
+ },
+ "glow": {
+  "desc": "ON (Run 18): WorldEnvironment glow on HDR values only (over 1.0: candle cores, the eye). The backdrops never reach it",
+  "threshold": 1.0,
+  "intensity": 0.6
+ },
+ "hall_candle_pools": {
+  "desc": "ON (Run 18): warm pools of candle light on the floor under the sconces and the candelabra (dithered, dim, never gold)",
+  "half_w": 22,
+  "dens": 8,
+  "colour": "#3b221f"
+ },
+ "hall_storm": {
+  "desc": "(numbers only) the Hall after the rose window bursts (hook fin_storm_in): a cold flood of light from the window across the floor, a cold pool, a steady grey-steel wash on the back layers (brighter than moonlight), shafts brighter and cold, lightning every 2-5 s lighting the back layers for 2-3 ticks (the fighters stay silhouettes), candles gutter",
+  "shaft_colour": "#394572",
+  "min_gap_f": 120,
+  "max_gap_f": 300,
+  "flood_colour": "#5e6a90",
+  "flood_lean": 2.2,
+  "flood_width": 120,
+  "pool_width": 620,
+  "wash_colour": "#222b54",
+  "wash_dens": 8
+ },
+ "clo_lanterns": {
+  "desc": "ON (Run 18): a PointLight2D on every lantern of the Cloister's balustrade (stepped pixel light, flicker) and a warm pool on the deck under it",
+  "radius": 36,
+  "energy": 0.6,
+  "colour": "#e08a14"
+ },
+ "clo_splashes": {
+  "desc": "ON (Run 18): rain splashes on the deck and the balustrade rail (a dot, then two flying pixels); more at each stage",
+  "per_tick": 2,
+  "colour": "#8f8aa0"
+ },
+ "clo_drips": {
+  "desc": "ON (Run 18): water dripping from the crowns of the arches under the walkway",
+  "every_f": 7,
+  "colour": "#5e6a90"
+ },
+ "clo_puddles": {
+  "desc": "ON (Run 18): wet puddles on the deck's top line, their rims catching the light, rippling as rain hits",
+  "x0": 1420,
+  "count": 7,
+  "spacing": 220,
+  "colour": "#131833",
+  "rim": "#5e6a90"
+ },
+ "clo_mist": {
+  "desc": "ON (Run 18): two bands of sea mist drifting under the walkway at two speeds",
+  "speed_0": 0.3,
+  "speed_1": 0.55,
+  "colour": "#221a3d"
+ },
+ "clo_storm_steps": {
+  "desc": "ON (Run 18): the storm gets heavier at each of the Cloister's stages (more splashes, drips and ripples)"
+ },
+ "fall_lightning": {
+  "desc": "ON (Run 18): far lightning in the Fall lights the cloud layers for 2-3 ticks behind the fighters (they stay ink shapes); not in the dawn",
+  "colour": "#2c3764",
+  "min_gap_f": 240,
+  "max_gap_f": 480
+ },
+ "fall_ash": {
+  "desc": "ON (Run 18): ash and a few embers stream up past him as he falls (1-2 px, three speeds)",
+  "count": 40,
+  "colours": [
+   "#4b4357",
+   "#8a4410"
+  ]
+ },
+ "fall_mist": {
+  "desc": "ON (Run 18): from the dawn stage a mist band drifts under him",
+  "colour": "#3b3368"
+ },
+ "fall_underlight": {
+  "desc": "ON (Run 18, FINALE_WORLD 5): from the Fall's dawn stage a warm light under Desire, on its own light layer, so its dark wine reads against the dawn",
+  "radius": 72,
+  "energy": 0.9,
+  "below": 24,
+  "colour": "#e0b8a0"
+ },
+ "desire_rim": {
+  "desc": "Run 19: [colour, key_dir x, key_dir y (towards the light, screen), strength] per space: a 1 px rim of the main light on Desire's drawing (game/world/lighting/fighter_rim.gd). Never gold, never crimson.",
+  "hall": [
+   "#b5b4d0",
+   0.0,
+   -1.0,
+   0.9
+  ],
+  "cloister": [
+   "#b5b4d0",
+   -0.7,
+   -0.7,
+   0.7
+  ],
+  "fall": [
+   "#cdb2c0",
+   -0.8,
+   0.2,
+   0.7
+  ]
+ },
+ "fall_dawn_rise": {
+  "desc": "Run 19: the dawn rising through the Fall: a warm banded light from the screen's bottom, its height grows from start_m (3000 m) to full at full_at_m (1500 m; the B2 critic: the fight was night to 1000 m), x max_h; added light behind the fighters",
+  "colour": "#94587a",
+  "steps": 5,
+  "bottom_level": 0.34,
+  "top_level": 0.05,
+  "max_h": 190,
+  "start_m": 3000,
+  "full_at_m": 1500
+ },
+ "shot_pools": {
+  "desc": "Run 19: a shot within `reach` px over the floor lays a pool of its light on the floor (two hard bands: [outer, inner] per kind)",
+  "reach": 72,
+  "crimson": [
+   "#4e1030",
+   "#7a2e3a"
+  ],
+  "gold": [
+   "#5a3a14",
+   "#8a5a1e"
+  ],
+  "violet": [
+   "#2e2742",
+   "#5c4a8a"
+  ]
+ },
+ "impact_dust": {
+  "desc": "Run 19: a landed hit: `dust` motes and `sparks` that fly and fall for life_f ticks (1 px)",
+  "dust": 5,
+  "sparks": 3,
+  "life_f": 20,
+  "dust_colour": "#5f5465",
+  "spark_colour": "#f8f2e0"
+ },
+ "arcade_lanterns": {
+  "desc": "Run 19: the Cloister lanterns' light on the arcade under the deck: added light in 3 hard bands (colours outer..inner), radius px, `below` px under the deck's top",
+  "radius": 34,
+  "below": 6,
+  "colours": [
+   "#2a1408",
+   "#3b221f",
+   "#5a2e14"
+  ]
+ },
+ "clo_lightning": {
+  "desc": "Run 19 C: far lightning in the Cloister's storm (before 66%): each stroke lights the far sky and shows the dead god's silhouette for god_f ticks (F2 r19c_god_lightning)",
+  "god_f": 6,
+  "min_gap_f": 300,
+  "max_gap_f": 600
+ }
+}

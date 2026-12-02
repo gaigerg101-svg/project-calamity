@@ -1,0 +1,34 @@
+{
+ "clip": "jump_fall",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "jump_fall_0",
+   "src": "takes/s2_fallloop_a/raw/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "jump_fall_1",
+   "src": "takes/s2_fallloop_a/raw/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "jump_fall_2",
+   "src": "takes/s2_fallloop_a/raw/f05.png",
+   "hold": 3
+  },
+  {
+   "name": "jump_fall_3",
+   "src": "takes/s2_fallloop_a/raw/f07.png",
+   "hold": 3
+  }
+ ]
+}

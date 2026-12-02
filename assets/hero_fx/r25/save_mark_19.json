@@ -1,0 +1,144 @@
+{
+ "frames": [
+  {
+   "filename": "save_mark 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 50
+  },
+  {
+   "filename": "save_mark 1",
+   "frame": {
+    "x": 19,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 50
+  },
+  {
+   "filename": "save_mark 2",
+   "frame": {
+    "x": 38,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 50
+  },
+  {
+   "filename": "save_mark 3",
+   "frame": {
+    "x": 57,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 1000
+  },
+  {
+   "filename": "save_mark 4",
+   "frame": {
+    "x": 76,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 83
+  },
+  {
+   "filename": "save_mark 5",
+   "frame": {
+    "x": 95,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 19,
+    "h": 19
+   },
+   "sourceSize": {
+    "w": 19,
+    "h": 19
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "image": "save_mark_19.png",
+  "size": {
+   "w": 114,
+   "h": 19
+  },
+  "note": "Run 24 A: the checkpoint mark (his eye's opal glint); hold frame 3; tools/r24/a_save_mark.py"
+ }
+}

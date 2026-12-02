@@ -1,0 +1,36 @@
+[
+ {
+  "tag": "off",
+  "live_off": true
+ },
+ {
+  "tag": "lamp_a",
+  "live": {
+   "kinds": {
+    "lamp_flame": {
+     "strip": "wl_lamp_a"
+    }
+   }
+  }
+ },
+ {
+  "tag": "lamp_b",
+  "live": {
+   "kinds": {
+    "lamp_flame": {
+     "strip": "wl_lamp_b"
+    }
+   }
+  }
+ },
+ {
+  "tag": "lamp_c",
+  "live": {
+   "kinds": {
+    "lamp_flame": {
+     "strip": "wl_lamp_c"
+    }
+   }
+  }
+ }
+]

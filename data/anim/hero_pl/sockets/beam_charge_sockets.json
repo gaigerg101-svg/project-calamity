@@ -1,0 +1,166 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "beam_charge",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "beam_charge_fwd": {
+   "dir": "fwd",
+   "mask": "masks/beam_charge_fwd.png",
+   "drawings": [
+    {
+     "i": 0,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      43,
+      27
+     ],
+     "hand_back": [
+      31,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    },
+    {
+     "i": 1,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      42,
+      26
+     ],
+     "hand_back": [
+      31,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    },
+    {
+     "i": 2,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      41,
+      26
+     ],
+     "hand_back": [
+      30,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    },
+    {
+     "i": 3,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      43,
+      27
+     ],
+     "hand_back": [
+      31,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    },
+    {
+     "i": 4,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      42,
+      26
+     ],
+     "hand_back": [
+      31,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    },
+    {
+     "i": 5,
+     "head": [
+      33,
+      13
+     ],
+     "back": [
+      35,
+      11
+     ],
+     "hand": [
+      41,
+      26
+     ],
+     "hand_back": [
+      30,
+      29
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      34,
+      18
+     ]
+    }
+   ]
+  }
+ }
+}

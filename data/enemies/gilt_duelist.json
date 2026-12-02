@@ -1,0 +1,163 @@
+{
+ "id": "gilt_duelist",
+ "name": "Gilt Duelist",
+ "family": "human",
+ "_note": "Run 11 lane B, ENEMIES.md row 4. Damage is the doc's halved (hero 5 HP). The riposte tell is 15 ticks, not the doc's 8: contract section 2 says every tell shows >= 15. Redrawn after the b1 critic (it looked like the hero): bone-white jacket, wine cape, porcelain mask, plume; the cape's crimson is darkened to wine (crimson = Ferrum, red = dodge) and the violet highlight to steel (violet = magic).",
+ "hp": 20,
+ "poise": 4,
+ "stagger_f": 72,
+ "speed_px_s": 44,
+ "contact_dmg": 0,
+ "ichor_drop": 4,
+ "weight": "medium",
+ "aura": "family",
+ "verb": "a fast 3-thrust string; guards frontal hits (takes 25%) and ripostes after 3 guarded hits",
+ "answer": "parry (F) a gold thrust: a perfect parry staggers it 90 ticks and it takes x2",
+ "body": [
+  16,
+  44
+ ],
+ "hurtbox": [
+  -9,
+  -46,
+  18,
+  46
+ ],
+ "engage_px": 54,
+ "guard_mult": 0.25,
+ "riposte_after": 3,
+ "parry_stagger_f": 90,
+ "parried_dmg_mult": 2.0,
+ "lunge_px_f": 2.5,
+ "cooldown_f": 60,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "thrust1": {
+   "tell_f": 18,
+   "active_f": 6,
+   "recover_f": 6,
+   "damage": 1,
+   "tell": "gold",
+   "rect": [
+    8,
+    -34,
+    40,
+    10
+   ],
+   "knock": [
+    200,
+    -100
+   ],
+   "tell_at": [
+    12,
+    -31
+   ],
+   "clip_tell": "thrust",
+   "clip_attack": "thrust",
+   "clip_recover": "thrust",
+   "next": "thrust2"
+  },
+  "thrust2": {
+   "tell_f": 15,
+   "active_f": 6,
+   "recover_f": 6,
+   "damage": 1,
+   "tell": "gold",
+   "rect": [
+    8,
+    -34,
+    40,
+    10
+   ],
+   "knock": [
+    200,
+    -100
+   ],
+   "tell_at": [
+    12,
+    -31
+   ],
+   "clip_tell": "thrust",
+   "clip_attack": "thrust",
+   "clip_recover": "thrust",
+   "next": "thrust3"
+  },
+  "thrust3": {
+   "tell_f": 15,
+   "active_f": 7,
+   "recover_f": 30,
+   "damage": 1,
+   "tell": "gold",
+   "rect": [
+    8,
+    -34,
+    44,
+    10
+   ],
+   "knock": [
+    240,
+    -120
+   ],
+   "tell_at": [
+    12,
+    -31
+   ],
+   "clip_tell": "thrust",
+   "clip_attack": "thrust",
+   "clip_recover": "thrust"
+  },
+  "riposte": {
+   "tell_f": 15,
+   "active_f": 7,
+   "recover_f": 36,
+   "damage": 2,
+   "tell": "red",
+   "rect": [
+    6,
+    -36,
+    48,
+    14
+   ],
+   "knock": [
+    300,
+    -160
+   ],
+   "tell_at": [
+    12,
+    -31
+   ],
+   "clip_tell": "thrust",
+   "clip_attack": "thrust",
+   "clip_recover": "thrust"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_duelist_tell",
+  "attack": "enemy_duelist_thrust",
+  "hurt": "enemy_duelist_hurt",
+  "die": "enemy_die",
+  "block": "enemy_duelist_guard",
+  "riposte": "enemy_duelist_riposte",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "rect": [
+   7,
+   -42,
+   40,
+   -14
+  ],
+  "colors": [
+   "#f8f2e0",
+   "#b5b4d0",
+   "#f4eee0"
+  ]
+ },
+ "nature_fx": [{"on": "attack", "fx": "en22_duelist", "at": [30, 0]}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en25_duelist", "at": [0, 0], "flip": true}]
+}

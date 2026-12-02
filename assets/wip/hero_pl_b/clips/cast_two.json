@@ -1,0 +1,37 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  4,
+  2,
+  6,
+  6,
+  5
+ ],
+ "ticks": 23,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "cast_two_fwd.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "cast_two",
+ "names": {
+  "fwd": [
+   "cast_two/f01",
+   "cast_two/f02",
+   "cast_two/f04",
+   "cast_two/f06",
+   "cast_two/f08"
+  ]
+ },
+ "note": "two-hand finisher cast: hands to the chest, then both palms thrust forward. Forward only for now"
+}

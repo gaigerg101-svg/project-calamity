@@ -1,0 +1,89 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  30
+ ],
+ "ticks": 34,
+ "clip": "bow_draw_up",
+ "drawings": [
+  {
+   "name": "aim",
+   "src": "assets/wip/ranger_r10/keys/up_crouch_full_east.png",
+   "hold": 2,
+   "kind": "draw"
+  },
+  {
+   "name": "half",
+   "src": "assets/wip/ranger_r10/keys/up_crouch_full_east.png",
+   "hold": 2,
+   "kind": "half"
+  },
+  {
+   "name": "full",
+   "src": "assets/wip/ranger_r10/keys/up_crouch_full_east.png",
+   "hold": 30,
+   "kind": "draw"
+  }
+ ],
+ "bow": [
+  {
+   "lock": true,
+   "frame": 0,
+   "name": "aim",
+   "x": 59,
+   "y": 25,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "back": [
+    50,
+    35
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 1,
+   "name": "half",
+   "x": 59,
+   "y": 25,
+   "state": "d10",
+   "draw": 10,
+   "angle_k": 28,
+   "arrow": true,
+   "nock_gap": 2.73,
+   "back": [
+    50,
+    35
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 2,
+   "name": "full",
+   "x": 59,
+   "y": 25,
+   "state": "d14",
+   "draw": 14,
+   "angle_k": 27,
+   "arrow": true,
+   "nock_gap": 0.68,
+   "back": [
+    50,
+    35
+   ]
+  }
+ ],
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. bow[i]: the bow hand (x, y, cell px), draw state, angle step, nocked arrow, the nock's gap to the back hand"
+}

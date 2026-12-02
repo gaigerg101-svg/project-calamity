@@ -1,0 +1,27 @@
+[
+ {
+  "scene": "res://rooms/light/bright_room.tscn",
+  "tape": "tests/tapes/final/b_bright.json",
+  "label": "Bright room: warm key light + rim, god rays"
+ },
+ {
+  "scene": "res://rooms/light/rain_room.tscn",
+  "tape": "tests/tapes/final/b_rain.json",
+  "label": "Rain room: wind, splashes, wet floor, lightning"
+ },
+ {
+  "scene": "res://rooms/light/pitch_room.tscn",
+  "tape": "tests/tapes/final/b_dark.json",
+  "label": "Pitch black: hero light, lanterns, effects light him"
+ },
+ {
+  "scene": "res://rooms/boss/golem_arena.tscn",
+  "tape": "tests/tapes/final/b_golem.json",
+  "label": "The Castoff: slam, fist, then the plea (hold = kill)"
+ },
+ {
+  "scene": "res://rooms/boss/desire_arena.tscn",
+  "tape": "tests/tapes/final/b_desire.json",
+  "label": "Desire: feather fan parried, then the time stop"
+ }
+]

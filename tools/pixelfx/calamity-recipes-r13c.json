@@ -1,0 +1,6 @@
+{
+ "_about": "Run 13 lane C: the beats' effects, picks 72-74 in data/fx_picks.json.",
+ "beat_aura_burst": {"effect": "arcane/mana-burst", "opts": {"palette": ["#2e2742", "#4a4166", "#4666e0", "#b5b4d0", "#f8f2e0"]}, "angles": [0], "snap": "soul_ink,white", "ramp": "soul_ink", "kind": "boss", "max": 200, "pad": 1, "fps": 30},
+ "beat_implosion": {"effect": "explosions/implosion", "opts": {"palette": ["#766c98", "#b8a58a", "#f8f2e0"]}, "angles": [0], "snap": "bone", "ramp": "bone", "kind": "boss", "max": 200, "pad": 1, "fps": 30},
+ "beat_rings": {"effect": "calamity/sp-spin-ring", "opts": {"palette": ["#e08a14", "#ffc934", "#fff08a", "#f8f2e0"]}, "angles": [0], "snap": "tell_parry", "ramp": "tell_parry", "kind": "boss", "max": 200, "pad": 1, "fps": 30}
+}

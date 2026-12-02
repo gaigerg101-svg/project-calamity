@@ -1,0 +1,19 @@
+{
+ "_about": "Run 45 W (game/world/forest/perch.gd): the drawn dead trees the Forest's crows sit on and the Deep's hive hangs from. images: PixelLab snags (tools/r45w/snag_prep.py, 4 shapes: a broken trunk with a splintered top, a Y fork, a trunk with a long arm), 22-28 px wide trunks with flared roots and a lit rim: stand = the sprite pixel under a bird's feet [col, row], flat = the trunk's columns there (the one-way slab), stub = an arm's box (the hive's cord ends in it), slices = the rows the trunk is rebuilt from (top once, mid repeated, bot once). perches: room = forest | deep, x / y = world px of the bird's feet (a crow's spawn x / y; the hive's perch puts the arm's rows over its cord top), to = the world y of the surface the trunk stands on, flip = mirrored, image = which snag. Art: PixelLab create_image_pro 48x128 / 64x128, style = the Deep's own walkway branch, snapped to the hollow ramp.",
+ "images": {
+  "pA": {"file": "res://art/arenas/forest/perch/perchA.png", "size": [48, 125], "stand": [20, 12], "flat": [10, 30], "slices": {"top": [0, 61], "mid": [61, 82], "bot": [89, 125]}},
+  "pB": {"file": "res://art/arenas/forest/perch/perchB.png", "size": [48, 128], "stand": [23, 19], "flat": [12, 34], "slices": {"top": [0, 84], "mid": [84, 95], "bot": [96, 128]}},
+  "pC": {"file": "res://art/arenas/forest/perch/perchC.png", "size": [48, 117], "stand": [24, 22], "flat": [10, 38], "slices": {"top": [0, 45], "mid": [45, 55], "bot": [83, 117]}},
+  "pD": {"file": "res://art/arenas/forest/perch/perchD.png", "size": [48, 115], "stand": [24, 16], "flat": [10, 39], "slices": {"top": [0, 74], "mid": [74, 85], "bot": [86, 115]}},
+  "pE": {"file": "res://art/arenas/forest/perch/perchE.png", "size": [63, 113], "stand": [20, 3], "flat": [11, 29], "stub": {"c0": 30, "c1": 62, "r0": 23, "r1": 33}, "slices": {"top": [0, 47], "mid": [47, 57], "bot": [79, 113]}}
+ },
+ "perches": [
+  {"id": "f_crow1", "room": "forest", "x": 2820, "y": 220, "to": 320, "image": "pA", "flip": false},
+  {"id": "f_crow2", "room": "forest", "x": 3580, "y": 222, "to": 320, "image": "pD", "flip": true},
+  {"id": "d_crow1", "room": "deep", "x": 1520, "y": 190, "to": 320, "image": "pC", "flip": false},
+  {"id": "d_crow2", "room": "deep", "x": 3100, "y": -10, "to": 29, "image": "pB", "flip": false},
+  {"id": "d_crow3", "room": "deep", "x": 3400, "y": -14, "to": 29, "image": "pD", "flip": true},
+  {"id": "d_crow4", "room": "deep", "x": 3640, "y": -8, "to": 29, "image": "pA", "flip": true},
+  {"id": "d_hive", "room": "deep", "x": 494, "y": 148, "to": 320, "image": "pE", "flip": false}
+ ]
+}

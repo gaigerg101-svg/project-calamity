@@ -1,0 +1,153 @@
+{
+ "_about": "Run 54 lane E part 3 (docs/goal54/ENEMY_ATTACKS.md 'Part 3 design'): the Rime Fencer, a frost-bound duellist; the role gap 1 (a gold STRING finisher on the Snow / Wasteland side). Enemy Hall only this run, behind F2 WORLD > R54 ENEMY ATTACKS. Kept in data/enemies/r54/ so data/enemies/*.json stays Run 53 (tests/r52_e_off_test.gd).",
+ "id": "fencer_r54",
+ "name": "Rime Fencer",
+ "family": "human",
+ "aura": "#8ab4d8",
+ "hp": 14,
+ "weight": "medium",
+ "engage_px": 62,
+ "cooldown_f": 70,
+ "contact_dmg": 0,
+ "body": [
+  16,
+  46
+ ],
+ "hurtbox": [
+  -9,
+  -46,
+  18,
+  46
+ ],
+ "parry_stagger_f": 100,
+ "attacks": {
+  "thrust1": {
+   "tell_f": 36,
+   "active_f": 6,
+   "recover_f": 14,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    8,
+    -30,
+    38,
+    8
+   ],
+   "knock": [
+    180,
+    -110
+   ],
+   "tell_at": [
+    30,
+    -26
+   ],
+   "next": "thrust2",
+   "clip_tell": "thrust_tell",
+   "clip_attack": "thrust_strike",
+   "clip_recover": "thrust_recover",
+   "_why": "Run 55 balance (lane N): the first-met tell 30 -> 36: the first-timer bot (22-34 tick first read) took thrust 1 in 5 of 5 meetings at 30"
+  },
+  "thrust2": {
+   "tell_f": 24,
+   "active_f": 6,
+   "recover_f": 14,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    8,
+    -30,
+    38,
+    8
+   ],
+   "knock": [
+    180,
+    -110
+   ],
+   "tell_at": [
+    30,
+    -26
+   ],
+   "next": "finisher",
+   "clip_tell": "thrust2_tell",
+   "clip_attack": "thrust_strike",
+   "clip_recover": "thrust_recover",
+   "_why": "Run 55 balance (the lead, 00:40): 14 -> 24, a link a person can read; the gold finisher still lands 50 ticks after this blow (RULES_E E3 >= 14)"
+  },
+  "finisher": {
+   "tell_f": 30,
+   "active_f": 8,
+   "recover_f": 40,
+   "damage": 1,
+   "tell": "gold",
+   "r54_gold": true,
+   "rect": [
+    8,
+    -34,
+    46,
+    10
+   ],
+   "knock": [
+    220,
+    -130
+   ],
+   "tell_at": [
+    -12,
+    -36
+   ],
+   "clip_tell": "finisher_tell",
+   "clip_attack": "finisher_strike",
+   "clip_recover": "finisher_recover",
+   "_why": "the string's gold finisher: 50 ticks after thrust 2's blow (RULES_E E3 >= 14); a perfect parry = RULES_E E1 (stagger 100, open x3)"
+  },
+  "sweep": {
+   "tell_f": 36,
+   "active_f": 10,
+   "recover_f": 36,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -4,
+    -8,
+    50,
+    8
+   ],
+   "knock": [
+    160,
+    -150
+   ],
+   "tell_at": [
+    24,
+    -6
+   ],
+   "clip_tell": "sweep_tell",
+   "clip_attack": "sweep_strike",
+   "clip_recover": "sweep_recover",
+   "_why": "role gap 3: a LOW sweep at ankle height: jump it"
+  }
+ },
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "poise": 6,
+ "stagger_f": 60,
+ "speed_px_s": 60,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "a fencer frozen mid-lesson: two red thrusts, then a GOLD finisher (parry it); between strings a low red sweep at your ankles (jump it)",
+ "answer": "dodge the two red thrusts, parry the gold finisher with F (stagger 100, open x3), jump the sweep",
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_ward_block",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 54 E: the held-clip path (IchorEnemy._r45_index): every attack clip is stretched by its own raw holds over the data ticks; no numbers overlaid"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "source": "assets/bosses/rimefang_r46/roll.png",
+ "frame": 8,
+ "cell": [256, 176],
+ "out": "tools/r49r/rig_ball",
+ "parts": [
+  {"name": "head",   "polys": [[[84,54],[122,54],[122,96],[84,96]]], "z": 4, "pivot": [133.6, 93.0], "parent": "core", "pad": 2},
+  {"name": "tail",   "polys": [[[146,36],[196,36],[196,114],[146,114]]], "z": 3, "pivot": [133.6, 93.0], "parent": "core", "pad": 2},
+  {"name": "spikes", "polys": [[[60,30],[200,30],[200,150],[60,150]]], "outer": [133.6, 93.0, 36, 450], "z": -1, "pivot": [133.6, 93.0], "parent": "core", "pad": 2},
+  {"name": "core",   "polys": [[[0,0],[256,0],[256,176],[0,176]]], "z": 1, "pivot": [133.6, 93.0], "parent": "hub", "pad": 0},
+  {"name": "hub",    "polys": [], "z": 0, "pivot": [133.6, 93.0], "parent": null, "pad": 0}
+ ]
+}

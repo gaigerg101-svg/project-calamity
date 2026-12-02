@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1_chunk"]
+[ext_resource type="Script" path="res://game/world/forest/floating_log.gd" id="2_log"]
+[ext_resource type="Script" path="res://game/world/forest/water_band.gd" id="3_water"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/d1_play.png" id="4_play"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/deep/log.png" id="5_logart"]
+
+[ext_resource type="PackedScene" path="res://rooms/forest/look/d1_look.tscn" id="99_alook"]
+
+[node name="D1" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 960.0
+greybox = false
+top = -360.0
+gaps = Array[Vector2]([Vector2(200, 748)])
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("4_play")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+[node name="Water" type="Node2D" parent="."]
+script = ExtResource("3_water")
+x_from = 198.0
+x_to = 762.0
+surface_y = 323.0
+
+[node name="Log" type="AnimatableBody2D" parent="."]
+script = ExtResource("2_log")
+x_from = 204.0
+x_to = 680.0
+water_y = 320.0
+art = ExtResource("5_logart")
+
+[node name="ALook" parent="." instance=ExtResource("99_alook")]

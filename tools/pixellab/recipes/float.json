@@ -1,0 +1,57 @@
+{
+ "clip": "float",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "takes/r12_float_d/warm/f00.png",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "float_0",
+   "src": "takes/r12_float_d/warm/f00.png",
+   "hold": 7
+  },
+  {
+   "name": "float_1",
+   "src": "takes/r12_float_d/warm/f01.png",
+   "hold": 7
+  },
+  {
+   "name": "float_2",
+   "src": "takes/r12_float_d/warm/f02.png",
+   "hold": 7
+  },
+  {
+   "name": "float_3",
+   "src": "takes/r12_float_d/warm/f03.png",
+   "hold": 7
+  },
+  {
+   "name": "float_4",
+   "src": "takes/r12_float_d/warm/f04.png",
+   "hold": 7
+  },
+  {
+   "name": "float_5",
+   "src": "takes/r12_float_d/warm/f05.png",
+   "hold": 7
+  },
+  {
+   "name": "float_6",
+   "src": "takes/r12_float_d/warm/f06.png",
+   "hold": 7
+  },
+  {
+   "name": "float_7",
+   "src": "takes/r12_float_d/warm/f07.png",
+   "hold": 7
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

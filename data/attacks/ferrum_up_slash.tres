@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_up_slash"
+source = "Night 01: up + attack anti-air arc, 6/4/14, ground or air. Day 01: the rects follow the blade (63 -> -53 deg)"
+type = &"ferrum"
+input_kind = &"up_attack"
+situation = &"any"
+startup_f = 6
+active_f = 4
+recovery_f = 14
+dash_cancel_from_f = 10
+damage = 3
+hitstop_tier = 2
+impact_tier = &"medium"
+knockback_px_s = Vector2(30, -260)
+hit_rects = Array[Rect2]([Rect2(-4, -46, 32, 48), Rect2(-4, -46, 32, 48), Rect2(-4, -65, 60, 67), Rect2(-4, -65, 60, 67)])
+move_mode = &"free"
+sprite_anim = &"up_slash"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = -1
+grip_mode = &"one_hand"
+fx_id = &"ferrum_arc_up"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_spawn_f = 4
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+sfx = &"sfx_swing_light_01"
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"ferrum_hit_2"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 5,
+"sound": &"whoosh_ferrum_up_slash"
+}, {
+"db": 0.0,
+"frame": 6,
+"sound": &"hit_ferrum_up_slash"
+}])
+arc_fx = &"arc_sword_uppercut"
+arc_f = 2
+legacy_hit_rects = Array[Rect2]([Rect2(-32, -18, 50, 20), Rect2(-4, -26, 40, 28), Rect2(2, -50, 34, 39), Rect2(2, -50, 34, 39)])
+layer = &"upper"
+dirs = 5
+plant = false

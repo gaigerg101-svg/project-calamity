@@ -1,0 +1,101 @@
+{
+ "_about": "Run 55 lane N (docs/goal54/ENEMY_ATTACKS.md 'Run 55'): the Wire Sapper, role gap 3: a ground-hugging LOW sweep you jump while another enemy is up. Fodder that pairs: it crawls in on its belly; at mid range it rears up and sweeps its hooked trench pole flat along the floor (red: jump it), close in it darts at the shins (red: step back). Its recoveries lie flat and open. Enemy Hall (key M) behind F2 WORLD > R55 NEW ENEMIES; in a room only through data/enemies/r55/placements.json.",
+ "id": "sapper_r55",
+ "name": "Wire Sapper",
+ "family": "human",
+ "aura": "#c8a070",
+ "hp": 6,
+ "weight": "light",
+ "sweep_px": 56,
+ "lunge_px": 40,
+ "cooldown_f": 60,
+ "contact_dmg": 0,
+ "body": [
+  36,
+  16
+ ],
+ "hurtbox": [
+  -20,
+  -24,
+  44,
+  24
+ ],
+ "parry_stagger_f": 60,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "poise": 3,
+ "stagger_f": 40,
+ "speed_px_s": 36,
+ "ichor_drop": 2,
+ "ichor_burst": true,
+ "verb": "it crawls in on its belly; it rears up and sweeps its hooked pole flat along the floor at your ankles (red), or darts at your shins close in (red)",
+ "answer": "jump the low sweep (it is the only blow along the floor), then land on its back: its recovery lies flat and open",
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_ward_block",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "the held-clip path: every clip plays its own raw holds over the data ticks"
+ },
+ "attacks": {
+  "sweep": {
+   "tell_f": 34,
+   "active_f": 6,
+   "recover_f": 30,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    2,
+    -8,
+    52,
+    8
+   ],
+   "knock": [
+    170,
+    -140
+   ],
+   "tell_at": [
+    20,
+    -26
+   ],
+   "clip_tell": "sweep_tell",
+   "clip_attack": "sweep_strike",
+   "clip_recover": "sweep_recover",
+   "_why": "role gap 3: the only blow along the floor in the route (0-8 px high): jump it; its recovery lies flat for 30 ticks"
+  },
+  "lunge": {
+   "tell_f": 30,
+   "active_f": 4,
+   "recover_f": 24,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    6,
+    -16,
+    30,
+    14
+   ],
+   "knock": [
+    190,
+    -110
+   ],
+   "tell_at": [
+    16,
+    -26
+   ],
+   "clip_tell": "lunge_tell",
+   "clip_attack": "lunge_strike",
+   "clip_recover": "lunge_recover",
+   "_why": "close in (< lunge_px): a short low dart at the shins (24 px), then it lies open"
+  }
+ }
+}

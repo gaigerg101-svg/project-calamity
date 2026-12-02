@@ -1,0 +1,60 @@
+{
+ "floor_y": 320,
+ "top": 0,
+ "bottom": 360,
+ "exit_pad_px": 24,
+ "start_x": 400,
+ "rooms": [
+  [
+   "view",
+   0,
+   1280
+  ]
+ ],
+ "enemy_scenes": [],
+ "layers": [
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/trail/sky_cool.png",
+   "scroll": 0.0117,
+   "x": -58,
+   "y": 0
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/trail/far.png",
+   "scroll": 0.125,
+   "x": -625,
+   "y": 0
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/trail/mid.png",
+   "scroll": 0.3,
+   "x": -1500,
+   "y": 0
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/trail/near.png",
+   "scroll": 0.55,
+   "x": -2750,
+   "y": 0
+  }
+ ],
+ "chunks": [
+  {
+   "id": "j0",
+   "path": "res://rooms/wasteland/chunks/j0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "c0",
+   "path": "res://rooms/wasteland/chunks/c0.tscn",
+   "x0": 640,
+   "x1": 1280
+  }
+ ],
+ "props": []
+}

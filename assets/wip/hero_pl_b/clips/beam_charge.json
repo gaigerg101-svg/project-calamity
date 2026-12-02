@@ -1,0 +1,43 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "ticks": 32,
+ "loop": true,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "beam_charge_fwd.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "beam_charge",
+ "names": {
+  "fwd": [
+   "beam_charge_v6/f01",
+   "beam_charge_v6/f02",
+   "beam_charge_v6/f03",
+   "beam_charge_v6/f04",
+   "beam_charge_v6/f05",
+   "beam_charge_v6/f06",
+   "beam_charge_v6/f07",
+   "beam_charge_v6/f08"
+  ]
+ },
+ "note": "beam charge loop: both arms spread wide, then drawn in to the chest with the shoulders hunched, then spread again (upright, no crouch, so the belt seam holds). Forward only (missing = fwd)"
+}

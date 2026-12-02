@@ -1,0 +1,38 @@
+{
+ "move": "catch",
+ "source": "own, for the opening fall cutscene (contact sheet only): both arms out and a little down, palms up, as if to catch someone falling; the head tilts",
+ "loop": false,
+ "poses": {
+  "c0": {
+   "turn": 0.75,
+   "hipTurn": 0.85,
+   "headTurn": 0.85,
+   "fx": 18,
+   "fy": -21,
+   "fz": 5,
+   "bx": 19,
+   "by": -19,
+   "bz": 4,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -4,
+   "lean": 3,
+   "hy": 0.25,
+   "halo": 0.35,
+   "sl": 1.2,
+   "cl": 3.0,
+   "cu": 0.9,
+   "hr": 3.9,
+   "hu": 0.96,
+   "pn": 1.5
+  }
+ },
+ "timeline": [
+  [
+   "c0",
+   30
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  3,
+  2,
+  5,
+  5,
+  4
+ ],
+ "ticks": 19,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "cast_l_fwd.png",
+  "upfwd": "cast_l_upfwd.png",
+  "up": "cast_l_up.png",
+  "downfwd": "cast_l_downfwd.png",
+  "down": "cast_l_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "cast_l",
+ "names": {
+  "fwd": [
+   "cast_fwd_left/f01",
+   "cast_fwd_left/f02",
+   "cast_fwd_left/f06",
+   "cast_fwd_left/f07",
+   "cast_fwd_left/f08"
+  ],
+  "upfwd": [
+   "cast_upfwd_left/f02",
+   "cast_upfwd_left/f04",
+   "cast_upfwd_left/f05",
+   "cast_upfwd_left/f07",
+   "cast_upfwd_left/f08"
+  ],
+  "up": [
+   "cast_up_left/f01",
+   "cast_up_left/f05",
+   "cast_up_left/f06",
+   "cast_up_left/f07",
+   "cast_up_left/f08"
+  ],
+  "downfwd": [
+   "cast_downfwd_left/f00",
+   "cast_downfwd_left/f04",
+   "cast_downfwd_left/f05",
+   "cast_downfwd_left/f07",
+   "cast_downfwd_left/f08"
+  ],
+  "down": [
+   "cast_down_v4/f01",
+   "cast_down_v4/f02",
+   "cast_down_v4/f06",
+   "cast_down_v4/f07",
+   "cast_down_v4/f08"
+  ]
+ },
+ "note": "one-hand cast, the other hand (alternate with cast_r): fwd, upfwd, up, downfwd, down"
+}

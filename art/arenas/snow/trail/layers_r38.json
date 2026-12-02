@@ -1,0 +1,40 @@
+{
+ "_about": "Run 38 W: Run 37's bands with the grounded near band and the extended front branches (tools/r38w/trail_r38.py). Run 40 A: the trail is 14720 wide and 920 tall (the crown road, the gorge, the high road): every band's scroll is (its width - 640) / (14720 - 640) so its picture spans the place, and its y keeps the old screen rows at the middle of the climb (cam top -131); the sky starts 6 px up so the top of the view (cam top -560) never shows the air behind it.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/trail/sky_warm.png",
+   "scroll": 0.008696,
+   "x": 0,
+   "y": -6
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/trail/sky_cool.png",
+   "scroll": 0.008696,
+   "x": 0,
+   "y": -6
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/trail/far_r38.png",
+   "scroll": 0.092391,
+   "x": 0,
+   "y": -111
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/trail/mid_r38.png",
+   "scroll": 0.221739,
+   "x": 0,
+   "y": -100
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/trail/near_r38.png",
+   "scroll": 0.40659,
+   "x": 0,
+   "y": -131
+  }
+ ]
+}

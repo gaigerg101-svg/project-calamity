@@ -1,0 +1,305 @@
+{
+ "about": "Run 09 A4: tools/pixellab/weapon_tier_looks.py. Tier n = the tier-1 drawing with `from` colours swapped for tier n's `to`, plus a 1 px rim in `glow` outside the silhouette (tier 4+), plus the particle pick (tier 6+). game/combat/weapon_look.gd",
+ "ferrum": {
+  "from": [
+   "#b8a58a",
+   "#d9cbb0",
+   "#f4eee0",
+   "#b08d57"
+  ],
+  "tiers": {
+   "1": {
+    "to": [
+     "#b8a58a",
+     "#d9cbb0",
+     "#f4eee0",
+     "#b08d57"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "2": {
+    "to": [
+     "#766c98",
+     "#b5b4d0",
+     "#f8f2e0",
+     "#b08d57"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "3": {
+    "to": [
+     "#766c98",
+     "#b5b4d0",
+     "#ff7a66",
+     "#e0314a"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "4": {
+    "to": [
+     "#9a1d3c",
+     "#e0314a",
+     "#ff7a66",
+     "#b5b4d0"
+    ],
+    "glow": "",
+    "particle": false,
+    "spark2": "#e0314a"
+   },
+   "5": {
+    "to": [
+     "#4e1030",
+     "#9a1d3c",
+     "#e0314a",
+     "#b5b4d0"
+    ],
+    "glow": "",
+    "particle": false,
+    "spark2": "#ff7a66"
+   },
+   "6": {
+    "to": [
+     "#4e1030",
+     "#9a1d3c",
+     "#ffc934",
+     "#ffc934"
+    ],
+    "glow": "",
+    "particle": true,
+    "spark2": "#ff7a66"
+   },
+   "7": {
+    "to": [
+     "#9a1d3c",
+     "#e08a14",
+     "#fff08a",
+     "#ffc934"
+    ],
+    "glow": "",
+    "particle": true,
+    "spark2": "#ffc934"
+   },
+   "8": {
+    "to": [
+     "#e08a14",
+     "#ffc934",
+     "#fff08a",
+     "#f8f2e0"
+    ],
+    "glow": "",
+    "particle": true,
+    "spark2": "#fff08a"
+   }
+  }
+ },
+ "sagitta": {
+  "from": [
+   "#3b221f",
+   "#6b4230",
+   "#9c6a42",
+   "#14808a",
+   "#2ed0be",
+   "#767f9e",
+   "#f4eee0"
+  ],
+  "tiers": {
+   "1": {
+    "to": [
+     "#3b221f",
+     "#6b4230",
+     "#9c6a42",
+     "#14808a",
+     "#2ed0be",
+     "#767f9e",
+     "#f4eee0"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "2": {
+    "to": [
+     "#3b221f",
+     "#6b4230",
+     "#b08d57",
+     "#14808a",
+     "#2ed0be",
+     "#767f9e",
+     "#f4eee0"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "3": {
+    "to": [
+     "#0c3f4c",
+     "#14808a",
+     "#2ed0be",
+     "#0c3f4c",
+     "#9af5dc",
+     "#767f9e",
+     "#f4eee0"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "4": {
+    "to": [
+     "#3b221f",
+     "#6b4230",
+     "#9c6a42",
+     "#e08a14",
+     "#ffc934",
+     "#767f9e",
+     "#f4eee0"
+    ],
+    "glow": "#2ed0be",
+    "particle": false
+   },
+   "5": {
+    "to": [
+     "#0c3f4c",
+     "#14808a",
+     "#2ed0be",
+     "#e08a14",
+     "#ffc934",
+     "#767f9e",
+     "#f4eee0"
+    ],
+    "glow": "#9af5dc",
+    "particle": false
+   },
+   "6": {
+    "to": [
+     "#0c3f4c",
+     "#14808a",
+     "#2ed0be",
+     "#e08a14",
+     "#ffc934",
+     "#ffc934",
+     "#fff08a"
+    ],
+    "glow": "#9af5dc",
+    "particle": true
+   },
+   "7": {
+    "to": [
+     "#0c3f4c",
+     "#14808a",
+     "#9af5dc",
+     "#ffc934",
+     "#fff08a",
+     "#fff08a",
+     "#f8f2e0"
+    ],
+    "glow": "#ffc934",
+    "particle": true
+   },
+   "8": {
+    "to": [
+     "#8a4410",
+     "#e08a14",
+     "#ffc934",
+     "#fff08a",
+     "#f8f2e0",
+     "#fff08a",
+     "#f8f2e0"
+    ],
+    "glow": "#fff08a",
+    "particle": true
+   }
+  }
+ },
+ "arcanum": {
+  "from": [
+   "#2e2273",
+   "#5b47c9",
+   "#8f80f0",
+   "#d0c8ff"
+  ],
+  "tiers": {
+   "1": {
+    "to": [
+     "#2e2273",
+     "#5b47c9",
+     "#8f80f0",
+     "#d0c8ff"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "2": {
+    "to": [
+     "#2e2273",
+     "#5b47c9",
+     "#d0c8ff",
+     "#f8f2e0"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "3": {
+    "to": [
+     "#5b47c9",
+     "#8f80f0",
+     "#d0c8ff",
+     "#f8f2e0"
+    ],
+    "glow": "",
+    "particle": false
+   },
+   "4": {
+    "to": [
+     "#2e2273",
+     "#5b47c9",
+     "#8f80f0",
+     "#f8f2e0"
+    ],
+    "glow": "#8f80f0",
+    "particle": false
+   },
+   "5": {
+    "to": [
+     "#2e2273",
+     "#2e2273",
+     "#5b47c9",
+     "#d0c8ff"
+    ],
+    "glow": "#d0c8ff",
+    "particle": false
+   },
+   "6": {
+    "to": [
+     "#2e2273",
+     "#5b47c9",
+     "#ffc934",
+     "#fff08a"
+    ],
+    "glow": "#d0c8ff",
+    "particle": true
+   },
+   "7": {
+    "to": [
+     "#5b47c9",
+     "#e08a14",
+     "#ffc934",
+     "#fff08a"
+    ],
+    "glow": "#ffc934",
+    "particle": true
+   },
+   "8": {
+    "to": [
+     "#8a4410",
+     "#e08a14",
+     "#ffc934",
+     "#fff08a"
+    ],
+    "glow": "#fff08a",
+    "particle": true
+   }
+  }
+ }
+}

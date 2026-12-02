@@ -1,0 +1,32 @@
+{
+ "clip": "fall_dive",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "pitch",
+   "src": "takes/r13_dive_a/warm/f06.png",
+   "hold": 1
+  },
+  {
+   "name": "turn",
+   "src": "takes/r13_dive_a/warm/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "line",
+   "src": "takes/r13_dive_a/warm/f08.png",
+   "hold": 3
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

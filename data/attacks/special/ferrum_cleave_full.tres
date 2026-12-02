@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_cleave_full"
+alt_of = &""
+source = "Run 07 lane B (B2, tools/r7b_special_attacks.py): Charged Cleave at full charge: the heavy chop with the shock sheet, blow on tick 3, active 3, 22 ticks"
+type = &"ferrum"
+input_kind = &"dash_attack"
+situation = &"any"
+startup_f = 2
+active_f = 3
+recovery_f = 17
+dash_cancel_from_f = 5
+damage = 9
+hitstop_tier = 3
+impact_tier = &"heavy"
+knockback_px_s = Vector2(380, -140)
+hit_rects = Array[Rect2]([Rect2(8, -62, 100, 66), Rect2(10, -64, 108, 68), Rect2(8, -58, 96, 62)])
+move_mode = &"free"
+sprite_anim = &"dash_slash"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = 1
+grip_mode = &"one_hand"
+fx_id = &"alt_heavy_cleave"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_offset = Vector2(14, 0)
+fx_offset_note = "the sheet's pivot sits on the chest; the offset puts it where the move was drawn"
+fx_spawn_f = 0
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+spark_fx_id = &"hit_spark"
+sfx = &"sfx_swing_heavy_02"
+sfx_hit = &"sfx_hit_medium_02"
+hit_recipe = &"ferrum_hit_2"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 1,
+"sound": &"alt_cleave_whoosh"
+}, {
+"db": 0.0,
+"frame": 2,
+"on_hit": true,
+"sound": &"alt_cleave_slam"
+}])
+"db": 0.0,
+"frame": 3,
+"sound": &"whoosh_ferrum_dash_slash"
+}, {
+"db": 0.0,
+"frame": 4,
+"sound": &"hit_ferrum_dash_slash"
+}])
+cancel_from_f = -1

@@ -1,0 +1,104 @@
+{
+  "_doc": "Run 05 lane C (C2): how the hero's shots fly, per attack id (read by game/combat/projectile_motion.gd; the F2 PROJ rows switch each rule off, OFF = today's straight flight). Speeds are px per 60 Hz tick. motion 'curve' (the magic bolt): a swoop to one side through the clicked point, then straight on; side +1 = above the line, -1 = below; curve = the swoop as a share of the range (reach_*: px from the palm to the clicked point). motion 'missile': a volley of count, fanned fan_deg, launch_f ticks of slow straight flight, then homing with a turn rate that grows (deg per tick) onto the nearest body inside cone_deg round the mouse within range px. chain_jumps: after the first hit the shot jumps to that many more bodies (jump_px reach, one hop every hop_f ticks, damage x falloff each hop). gravity: px per tick per tick (a bow shot's drop). kind: the sound kind (proj_flight_<kind> loop, proj_impact_<kind>). arrow_homing: the Spirit path's bow arrows (tier 4 and up): turn_deg per tick onto the nearest body inside cone_deg round the mouse within range px.",
+  "attacks": {
+    "arcanum_bolt_l": {
+      "kind": "bolt",
+      "motion": "curve",
+      "side": -1,
+      "curve": 0.16,
+      "reach_min": 56,
+      "reach_max": 240,
+      "reach_default": 150
+    },
+    "arcanum_bolt_r": {
+      "kind": "bolt",
+      "motion": "curve",
+      "side": 1,
+      "curve": 0.16,
+      "reach_min": 56,
+      "reach_max": 240,
+      "reach_default": 150
+    },
+    "arcanum_air_l": {
+      "kind": "bolt",
+      "motion": "curve",
+      "side": -1,
+      "curve": 0.16,
+      "reach_min": 56,
+      "reach_max": 240,
+      "reach_default": 150
+    },
+    "arcanum_air_r": {
+      "kind": "bolt",
+      "motion": "curve",
+      "side": 1,
+      "curve": 0.16,
+      "reach_min": 56,
+      "reach_max": 240,
+      "reach_default": 150
+    },
+    "sagitta_quick": {
+      "kind": "arrow",
+      "gravity": 0.03
+    },
+    "sagitta_quick_air": {
+      "kind": "arrow",
+      "gravity": 0.03
+    },
+    "sagitta_heavy": {
+      "kind": "arrow",
+      "gravity": 0.015
+    },
+    "sagitta_heavy_air": {
+      "kind": "arrow",
+      "gravity": 0.015
+    },
+    "sagitta_plasma": {
+      "kind": "plasma"
+    },
+    "sagitta_plasma_air": {
+      "kind": "plasma"
+    },
+    "sagitta_plasma_small": {
+      "kind": "plasma"
+    },
+    "sagitta_plasma_small_air": {
+      "kind": "plasma"
+    },
+    "proj_missile": {
+      "kind": "missile",
+      "motion": "missile",
+      "count": 3,
+      "fan_deg": 34,
+      "launch_f": 10,
+      "launch_speed": 3.0,
+      "speed_max": 7.0,
+      "accel": 0.25,
+      "turn_start_deg": 2.5,
+      "turn_ramp_deg": 0.5,
+      "turn_max_deg": 10,
+      "cone_deg": 38,
+      "retarget_cone_deg": 70,
+      "range": 280,
+      "life_f": 80,
+      "half": 3,
+      "damage_mult": 0.6
+    },
+    "proj_chain": {
+      "kind": "chain",
+      "chain_jumps": 2,
+      "jump_px": 96,
+      "hop_f": 5,
+      "falloff": 0.75,
+      "speed": 9.0,
+      "life_f": 40
+    },
+    "arrow_homing": {
+      "kind": "arrow",
+      "turn_deg": 3.0,
+      "cone_deg": 24,
+      "retarget_cone_deg": 50,
+      "range": 320
+    }
+  }
+}

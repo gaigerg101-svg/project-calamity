@@ -1,0 +1,315 @@
+{
+ "_about": "Run 27 lane S: the spar with Seren (STORY_SLICE.md beat 3-4), read by rooms/story/street.gd and game/npc/seren_spar.gd. Seren fights on the Gilt Duelist's brain (data/enemies/gilt_duelist.json) with the overrides below, tuned gentle: one gold thrust at a time (a parry tell), long tells, a long cooldown, no red riposte, 1 damage. She never kills: a blow that would take him under 1 HP is held back, and at 1 HP she stops (spar_stop) and the awakening comes anyway. Three lessons as the opening's drawn key caps, each done on its first success: MOVE (walk move_px), ATTACK (land one blow on her, guarded or not), PARRY THE GOLD (parry one gold thrust). The awakening (the opening's beat opening_awaken: hush, ignite, release) starts on the third lesson's success, then the class pick.",
+ "floor_y": 320,
+ "room_w": 800,
+ "ring": [
+  170,
+  600
+ ],
+ "hero_x": 260,
+ "seren_x": 470,
+ "start_wait_f": 40,
+ "line_wait_f": 70,
+ "move_px": 40,
+ "lesson_gap_f": 24,
+ "lesson_max_f": 900,
+ "parry_max_f": 1500,
+ "stop_hold_f": 80,
+ "seren": {
+  "hp": 999,
+  "poise": 999,
+  "engage_px": 58,
+  "cooldown_f": 110,
+  "speed_px_s": 40,
+  "riposte_after": 999,
+  "parry_stagger_f": 120,
+  "attacks": {
+   "thrust1": {
+    "tell_f": 34,
+    "active_f": 6,
+    "recover_f": 30,
+    "damage": 1,
+    "tell": "gold",
+    "rect": [
+     8,
+     -34,
+     40,
+     10
+    ],
+    "knock": [
+     140,
+     -80
+    ],
+    "tell_at": [
+     12,
+     -31
+    ],
+    "clip_tell": "thrust",
+    "clip_attack": "thrust",
+    "clip_recover": "thrust"
+   }
+  },
+  "tell_paint": {
+   "rect": [
+    -34,
+    -60,
+    64,
+    -6
+   ],
+   "colors": [
+    "#766c98",
+    "#b5b4d0"
+   ]
+  },
+  "_tell_paint": "Her own drawings (assets/npc/seren): the blade is lavender #766c98 with a steel glint; the gold tell paints the blade only (no body rim: she is human)."
+ },
+ "pick": {
+  "open_f": 30,
+  "slow_scale": 0.35,
+  "min_f": 60,
+  "max_f": 1800,
+  "after_f": 46,
+  "leave_at_f": 24,
+  "_after": "after the pick: the chosen self holds leave_at_f ticks, then the three dither out (ClassPickView.LEAVE_F 18), spar_done at after_f"
+ },
+ "r28": {
+  "_about": "Run 28 lane F: the spar as the tutorial on the R28 route (O's rooms/story/town.gd sets seren.r28 = true before add_child; street.gd = ROUTE OFF never reads this block). Empty-handed (EmptyHands), no mana, no weapon, no parry lesson, no gold: her thrust's tell is the red (dodge) kind, not parryable, and she does not guard (every blow of the lesson lands). Lessons in order, each done on its first success (SerenSpar.lesson_done): move = walked move_px from where the lesson began; jump = left the floor; combo = the kit's third hit (the kick) landed on her; air_attack = a blow landed on her while he is in the air.",
+  "lessons": [
+   "move",
+   "jump",
+   "combo",
+   "air_attack"
+  ],
+  "move_px": 40,
+  "seren": {
+   "cooldown_f": 150,
+   "attacks": {
+    "thrust1": {
+     "tell_f": 40,
+     "active_f": 6,
+     "recover_f": 34,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      8,
+      -34,
+      40,
+      10
+     ],
+     "knock": [
+      120,
+      -60
+     ],
+     "tell_at": [
+      12,
+      -31
+     ],
+     "clip_tell": "thrust",
+     "clip_attack": "thrust",
+     "clip_recover": "thrust"
+    }
+   }
+  }
+ },
+ "r59": {
+  "_about": "Run 59 T (N14, GG 30 Nov: \"fight with sister needs to be like a min long not just one hit\"; the lead's rulings 20:20 and 20:37): read ONLY while WORLD > R59 TUTORIAL PASS is ON (SerenSpar.r59); OFF = Run 58's spar exactly (3 blows). Her health (health units, shown as her own bar) falls by open_blow for a blow in an OPENING (her recovery after an attack, open_after_back_f ticks after she steps back) and by guard_chip for a blow on her guard (she gives ground give_f ticks; after guard_answer_after guard blows in a row she answers with her next attack, full tell, once her cooldown is over). After open_max opening blows she steps back. Three thirds (the ring gate's lamps): a third's line holds until she has STARTED min_attacks_third attacks in it (at most one breath; never while he is at 1 HP); between thirds she steps back, breathes, and he is healed to full. thirds_attacks = the order of her attacks per third. Her tells are RED (dodge), 1 damage, never below 1 HP: at 1 HP her blows pass through him. First-met tells >= 30 ticks (thrust 34, cut 36); later 28 / 24. clip_parts = wind-up / strike / recovery drawings of lane Y's r59_ clips (the drawing is picked by the phase's share); a missing r59_ clip plays her `thrust`.",
+  "health": 81,
+  "open_blow": 3,
+  "guard_chip": 1,
+  "open_max": 3,
+  "back_f": 24,
+  "back_px_s": 90,
+  "open_after_back_f": 30,
+  "give_f": 8,
+  "give_px_s": 60,
+  "guard_answer_after": 2,
+  "breath_f": 50,
+  "min_attacks_third": 3,
+  "cap_after_f": 480,
+  "clip_parts": {
+   "r59_thrust": [
+    5,
+    2,
+    4
+   ],
+   "r59_cut": [
+    4,
+    3,
+    4
+   ]
+  },
+  "thirds_attacks": [
+   [
+    "thrust59"
+   ],
+   [
+    "cut59",
+    "thrust59b",
+    "cut59b"
+   ],
+   [
+    "cut59s",
+    "thrust59b"
+   ]
+  ],
+  "seren": {
+   "cooldown_f": 110,
+   "engage_px": 58,
+   "speed_px_s": 60,
+   "riposte_after": 999,
+   "attacks": {
+    "thrust59": {
+     "tell_f": 34,
+     "active_f": 6,
+     "recover_f": 44,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      8,
+      -34,
+      40,
+      10
+     ],
+     "knock": [
+      140,
+      -80
+     ],
+     "tell_at": [
+      12,
+      -31
+     ],
+     "clip_tell": "r59_thrust",
+     "clip_attack": "r59_thrust",
+     "clip_recover": "r59_thrust"
+    },
+    "thrust59b": {
+     "tell_f": 28,
+     "active_f": 6,
+     "recover_f": 44,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      8,
+      -34,
+      40,
+      10
+     ],
+     "knock": [
+      140,
+      -80
+     ],
+     "tell_at": [
+      12,
+      -31
+     ],
+     "clip_tell": "r59_thrust",
+     "clip_attack": "r59_thrust",
+     "clip_recover": "r59_thrust"
+    },
+    "cut59": {
+     "tell_f": 36,
+     "active_f": 8,
+     "recover_f": 44,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      4,
+      -52,
+      44,
+      44
+     ],
+     "knock": [
+      120,
+      -100
+     ],
+     "tell_at": [
+      10,
+      -48
+     ],
+     "clip_tell": "r59_cut",
+     "clip_attack": "r59_cut",
+     "clip_recover": "r59_cut"
+    },
+    "cut59b": {
+     "tell_f": 28,
+     "active_f": 8,
+     "recover_f": 44,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      4,
+      -52,
+      44,
+      44
+     ],
+     "knock": [
+      120,
+      -100
+     ],
+     "tell_at": [
+      10,
+      -48
+     ],
+     "clip_tell": "r59_cut",
+     "clip_attack": "r59_cut",
+     "clip_recover": "r59_cut"
+    },
+    "cut59s": {
+     "tell_f": 28,
+     "active_f": 8,
+     "recover_f": 14,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      4,
+      -52,
+      44,
+      44
+     ],
+     "knock": [
+      120,
+      -100
+     ],
+     "tell_at": [
+      10,
+      -48
+     ],
+     "clip_tell": "r59_cut",
+     "clip_attack": "r59_cut",
+     "clip_recover": "r59_cut",
+     "next": "thrust59s"
+    },
+    "thrust59s": {
+     "tell_f": 24,
+     "active_f": 6,
+     "recover_f": 48,
+     "damage": 1,
+     "tell": "red",
+     "rect": [
+      8,
+      -34,
+      40,
+      10
+     ],
+     "knock": [
+      140,
+      -80
+     ],
+     "tell_at": [
+      12,
+      -31
+     ],
+     "clip_tell": "r59_thrust",
+     "clip_attack": "r59_thrust",
+     "clip_recover": "r59_thrust"
+    }
+   }
+  }
+ },
+ "r61": {
+  "_about": "Run 61 O (N1, GG 1 Dec: \"sister has a little too much down cut it down by half\"): read ONLY with STORY > R61 YARD ON and WORLD > R59 TUTORIAL PASS ON (SerenSpar._setup lays these keys over \"r59\"); OFF = \"r59\" exactly. Her health halved (81 -> 41); a third's line holds for 2 started attacks (was 3) and her breath between thirds is 30 ticks (was 50): health alone would not halve the fight, because each third waits for its attacks. The other reading of his words (her knock-down / stagger time halved) is NOT built. Read by tools/r61o/repro.py spar --yard=1 (the person-paced spar, band 20-35 s).",
+  "health": 41,
+  "min_attacks_third": 2,
+  "breath_f": 30
+ }
+}

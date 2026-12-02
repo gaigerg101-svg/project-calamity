@@ -1,0 +1,62 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/d3_play.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/deep/root_shaft.png" id="3"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/deep/branch.png" id="4"]
+[ext_resource type="Script" path="res://game/world/forest/trickle.gd" id="5"]
+[ext_resource type="PackedScene" path="res://rooms/forest/look/d3_look.tscn" id="99_alook"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[node name="D3" type="Node2D"]
+script = ExtResource("1")
+width = 640.0
+greybox = false
+top = -40.0
+platforms = Array[Rect2]([Rect2(240, 261, 64, 8), Rect2(200, 208, 28, 8), Rect2(340, 184, 44, 8), Rect2(236, 150, 64, 8), Rect2(340, 124, 44, 8), Rect2(200, 113, 34, 8), Rect2(252, 82, 95, 8), Rect2(220, 29, 220, 8), Rect2(440, 29, 200, 8)])
+walls = Array[Rect2]([Rect2(384, 37, 56, 283)])
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+[node name="Shaft" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("3")
+centered = false
+position = Vector2(200, -7)
+texture_filter = 1
+
+[node name="Branch0" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("4")
+centered = false
+position = Vector2(436, 27.0)
+texture_filter = 1
+
+[node name="Branch1" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("4")
+centered = false
+flip_h = true
+position = Vector2(530, 27.0)
+texture_filter = 1
+
+[node name="Branch2" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("4")
+centered = false
+position = Vector2(624, 27.0)
+texture_filter = 1
+
+[node name="Trickle" type="Node2D" parent="."]
+script = ExtResource("5")
+position = Vector2(318, 0)
+y_top = 30.0
+y_bottom = 320.0
+
+[node name="ALook" parent="." instance=ExtResource("99_alook")]

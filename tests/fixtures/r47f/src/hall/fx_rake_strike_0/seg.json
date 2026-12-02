@@ -1,0 +1,120 @@
+{
+ "id": "fx_rake_strike_0",
+ "clip": "rake_strike",
+ "form": "winged",
+ "cell": [
+  160,
+  128
+ ],
+ "anchor": [
+  79,
+  122
+ ],
+ "n": 2,
+ "pin_first": 635,
+ "pin_last": 183,
+ "sequence": [
+  {
+   "ref": 635
+  },
+  {
+   "new": 0
+  },
+  {
+   "new": 1
+  },
+  {
+   "ref": 183
+  }
+ ],
+ "holds": [
+  2,
+  2,
+  2,
+  2
+ ],
+ "hold_range": null,
+ "sockets": [
+  {
+   "feet": [
+    78,
+    122
+   ],
+   "hand_r": [
+    158,
+    112
+   ],
+   "palm": [
+    158,
+    112
+   ],
+   "wrist_r": [
+    152,
+    112
+   ],
+   "hand_l": [
+    148,
+    116
+   ],
+   "head": [
+    122,
+    102
+   ],
+   "halo": [
+    122,
+    95
+   ],
+   "chest": [
+    108,
+    105
+   ],
+   "pelvis": [
+    88,
+    109
+   ]
+  },
+  {
+   "feet": [
+    77,
+    122
+   ],
+   "hand_r": [
+    157,
+    112
+   ],
+   "palm": [
+    157,
+    112
+   ],
+   "wrist_r": [
+    151,
+    112
+   ],
+   "hand_l": [
+    147,
+    116
+   ],
+   "head": [
+    121,
+    102
+   ],
+   "halo": [
+    121,
+    95
+   ],
+   "chest": [
+    105,
+    105
+   ],
+   "pelvis": [
+    85,
+    109
+   ]
+  }
+ ],
+ "kind": "motion",
+ "source": {
+  "tool": "tools/r47f/make_fixture.py",
+  "take": "synthetic"
+ }
+}

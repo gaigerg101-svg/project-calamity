@@ -1,0 +1,254 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "parry_ferrum_r11",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "parry_ferrum_r11": {
+   "dir": "",
+   "mask": "masks/parry_ferrum_r11.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      25,
+      59
+     ],
+     "foot_r": [
+      39,
+      59
+     ],
+     "head": [
+      34,
+      11
+     ],
+     "back": [
+      27,
+      25
+     ],
+     "hand": [
+      42,
+      37
+     ],
+     "hand_back": [
+      32,
+      35
+     ],
+     "boots_px": 78,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      35,
+      17
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      20,
+      59
+     ],
+     "foot_r": [
+      42,
+      59
+     ],
+     "head": [
+      36,
+      12
+     ],
+     "back": [
+      30,
+      26
+     ],
+     "hand": [
+      42,
+      28
+     ],
+     "hand_back": [
+      20,
+      58
+     ],
+     "boots_px": 45,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      37,
+      18
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      20,
+      59
+     ],
+     "foot_r": [
+      42,
+      59
+     ],
+     "head": [
+      35,
+      12
+     ],
+     "back": [
+      29,
+      26
+     ],
+     "hand": [
+      41,
+      28
+     ],
+     "hand_back": [
+      20,
+      52
+     ],
+     "boots_px": 20,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      36,
+      18
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      19,
+      59
+     ],
+     "foot_r": [
+      41,
+      59
+     ],
+     "head": [
+      34,
+      12
+     ],
+     "back": [
+      28,
+      26
+     ],
+     "hand": [
+      40,
+      28
+     ],
+     "hand_back": [
+      19,
+      58
+     ],
+     "boots_px": 20,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      35,
+      18
+     ]
+    },
+    {
+     "i": 4,
+     "foot_l": [
+      20,
+      59
+     ],
+     "foot_r": [
+      42,
+      59
+     ],
+     "head": [
+      35,
+      12
+     ],
+     "back": [
+      29,
+      26
+     ],
+     "hand": [
+      41,
+      28
+     ],
+     "hand_back": [
+      20,
+      52
+     ],
+     "boots_px": 20,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      36,
+      18
+     ]
+    },
+    {
+     "i": 5,
+     "foot_l": [
+      20,
+      59
+     ],
+     "foot_r": [
+      42,
+      59
+     ],
+     "head": [
+      36,
+      12
+     ],
+     "back": [
+      30,
+      26
+     ],
+     "hand": [
+      42,
+      28
+     ],
+     "hand_back": [
+      20,
+      58
+     ],
+     "boots_px": 45,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      37,
+      18
+     ]
+    },
+    {
+     "i": 6,
+     "foot_l": [
+      25,
+      59
+     ],
+     "foot_r": [
+      39,
+      59
+     ],
+     "head": [
+      34,
+      11
+     ],
+     "back": [
+      27,
+      25
+     ],
+     "hand": [
+      42,
+      37
+     ],
+     "hand_back": [
+      32,
+      35
+     ],
+     "boots_px": 78,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      35,
+      17
+     ]
+    }
+   ]
+  }
+ }
+}

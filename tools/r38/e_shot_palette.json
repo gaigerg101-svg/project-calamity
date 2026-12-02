@@ -1,0 +1,85 @@
+{
+ "_about": "Run 38 lane E: the shot looks' colours (Snow dusk ice, danger crimson, Forest leaf, bronze). Used by tools/r38/e_looks.py as the exporter's --palette (snap sets by ramp name).",
+ "master": [],
+ "ramps": {
+  "ice_hot": [
+   "#12081a",
+   "#1e2844",
+   "#3a5a88",
+   "#7aa0c8",
+   "#b8d8ee",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0"
+  ],
+  "ice_pure": [
+   "#12081a",
+   "#1e2844",
+   "#3a5a88",
+   "#7aa0c8",
+   "#b8d8ee",
+   "#d8ecf8",
+   "#eef8fc"
+  ],
+  "frost_beam": [
+   "#12081a",
+   "#1e2844",
+   "#4a6a98",
+   "#7aa0c8",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0",
+   "#fff4ea"
+  ],
+  "crimson": [
+   "#12081a",
+   "#5a1e2e",
+   "#8a2236",
+   "#e0314a",
+   "#ff5a5a",
+   "#ff9a90",
+   "#ffd8c0",
+   "#fff4ea"
+  ],
+  "leaf_hot": [
+   "#12081a",
+   "#1f3a2a",
+   "#3f6a3a",
+   "#86b04a",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffc890",
+   "#fff4ea"
+  ],
+  "root_hot": [
+   "#12081a",
+   "#2a1a14",
+   "#6b4230",
+   "#3f6a3a",
+   "#86b04a",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0"
+  ],
+  "ore_hot": [
+   "#12081a",
+   "#2a2230",
+   "#5a4a58",
+   "#8a7a80",
+   "#b88a3a",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0"
+  ],
+  "bomb_hot": [
+   "#12081a",
+   "#3b221f",
+   "#6b4230",
+   "#8a4410",
+   "#bf5700",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0"
+  ]
+ }
+}

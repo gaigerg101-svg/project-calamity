@@ -1,0 +1,222 @@
+{
+ "frames": [
+  {
+   "filename": "dash_burst a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 1",
+   "frame": {
+    "x": 42,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 2",
+   "frame": {
+    "x": 84,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 3",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 4",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 5",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 6",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_burst a000 7",
+   "frame": {
+    "x": 294,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 40
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "dash_burst.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 336,
+   "h": 40
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dash-burst",
+   "name": "Dash burst",
+   "fps": 30,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    42,
+    40
+   ],
+   "pivot": [
+    21,
+    19
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white",
+   "options": {}
+  }
+ }
+}

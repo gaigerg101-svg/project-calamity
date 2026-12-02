@@ -1,0 +1,232 @@
+{
+ "frames": [
+  {
+   "filename": "world_god_rays a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 1",
+   "frame": {
+    "x": 310,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 2",
+   "frame": {
+    "x": 620,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 3",
+   "frame": {
+    "x": 930,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 4",
+   "frame": {
+    "x": 1240,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 5",
+   "frame": {
+    "x": 1550,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 6",
+   "frame": {
+    "x": 1860,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  },
+  {
+   "filename": "world_god_rays a000 7",
+   "frame": {
+    "x": 2170,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 180
+   },
+   "duration": 500
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_god_rays.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2480,
+   "h": 180
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/world_god_rays",
+   "name": "World god rays",
+   "fps": 2,
+   "loop": true,
+   "frames": 8,
+   "frameSize": [
+    310,
+    180
+   ],
+   "pivot": [
+    160,
+    170
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "umbra,white",
+   "options": {
+    "palette": [
+     "#3b221f",
+     "#8a4410",
+     "#bf5700",
+     "#e8823a",
+     "#ffc890",
+     "#f8f2e0",
+     "#ffffff"
+    ]
+   }
+  }
+ }
+}

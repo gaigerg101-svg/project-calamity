@@ -1,0 +1,96 @@
+{
+ "room": "home",
+ "made_by": "tools/r27/w_spaces.py home (Run 27 lane W)",
+ "room_w": 640,
+ "floor_y": 320,
+ "plates": {},
+ "sky": false,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "cot_1",
+   "piece": "gen:home_cot",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    40,
+    260,
+    132,
+    60
+   ]
+  },
+  {
+   "id": "window_1",
+   "piece": "gen:home_window",
+   "class": "prop",
+   "rule": "window",
+   "layer": "play",
+   "rect": [
+    250,
+    120,
+    72,
+    77
+   ]
+  },
+  {
+   "id": "shelf_1",
+   "piece": "gen:home_shelf",
+   "class": "prop",
+   "rule": "window",
+   "layer": "play",
+   "rect": [
+    66,
+    150,
+    94,
+    35
+   ]
+  },
+  {
+   "id": "table_1",
+   "piece": "gen:home_table",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    404,
+    266,
+    105,
+    54
+   ]
+  },
+  {
+   "id": "door_1",
+   "piece": "gen:home_door",
+   "class": "prop",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    570,
+    210,
+    64,
+    110
+   ]
+  },
+  {
+   "id": "lamp_1",
+   "piece": "code:lamp",
+   "class": "prop",
+   "rule": "lamp",
+   "layer": "play",
+   "rect": [
+    450,
+    261,
+    11,
+    16
+   ]
+  }
+ ],
+ "lamp": {
+  "at": [
+   454,
+   268
+  ],
+  "note": "the one source: its light is baked on the faces that see it (tools/r27/w_kit.lamp_light)"
+ }
+}

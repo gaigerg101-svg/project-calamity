@@ -1,0 +1,7 @@
+{
+ "n_tail (within)": "R (Run 51, 23:30): the whip's strike drawings are 1-tick smears at strike speed (d32 pre-whip -> d33 whip -> d34: the tail tip travels ~56 px a tick); the sweep's hitbox is timed to those strike ticks (r50_moves.gd sweep_box by strike tick u), so an in-between needs a tick the 14-tick strike does not have (RESEARCH s.2: one smear per cut, few and fast). If lane T lengthens the strike, R adds the in-betweens.",
+ "flight_ang (within)": "R (Run 51 R6, flight_ang): <= 52 px at two cuts only: a floor launch's standing crouch -> the leap rig's compact leap (a cross between rigs, 50-52; x_idle_flight's same cross is 41 when the body stays put) and chain_dive's turn away from the wall (the upright body mirrored, 50-52). Run 45's leap strips here: 126-140.",
+ "flight_ang>flight": "R (Run 51 R6): the angled flight's last paddle -> the flight clip's own landing reach (forelegs down) for the last ~30 px over the floor: <= 53 px (Run 45's landing: 87).",
+ "flight_ang>coil_wall": "R (Run 51 R6): the climb arriving upright at the hang -> the wall coil: <= 50 px (upright and 51 px out where the cling draws the body; Run 45: 140).",
+ "coil_wall>flight_ang": "R (Run 51 R6): the wall coil -> the dive's first drawing, still facing the wall upright: <= 54 px (Run 45: 126)."
+}

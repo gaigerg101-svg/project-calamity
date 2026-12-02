@@ -1,0 +1,119 @@
+{
+ "cell": [
+  256,
+  176
+ ],
+ "source": "assets/bosses/rimefang_r46/pounce.png",
+ "parts": [
+  {
+   "name": "jaw",
+   "z": 9,
+   "pivot": [
+    206,
+    98
+   ],
+   "parent": "head",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "head",
+   "z": 8,
+   "pivot": [
+    192,
+    84
+   ],
+   "parent": "chest",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "crest",
+   "z": 7,
+   "pivot": [
+    160,
+    68
+   ],
+   "parent": "chest",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "nf_up",
+   "z": 3,
+   "pivot": [
+    180,
+    100
+   ],
+   "parent": "chest",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "fh_lo",
+   "z": -4,
+   "pivot": [
+    92,
+    96
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "nh_lo",
+   "z": 11,
+   "pivot": [
+    92,
+    86
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t1",
+   "z": -2,
+   "pivot": [
+    98,
+    64
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t5",
+   "z": -2,
+   "pivot": [
+    54,
+    66
+   ],
+   "parent": "t1",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "chest",
+   "z": 1,
+   "pivot": [
+    150,
+    84
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hips",
+   "z": 0,
+   "pivot": [
+    118,
+    84
+   ],
+   "parent": null,
+   "joint": null,
+   "bone": null
+  }
+ ]
+}

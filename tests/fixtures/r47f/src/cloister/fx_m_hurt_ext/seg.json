@@ -1,0 +1,162 @@
+{
+ "id": "fx_m_hurt_ext",
+ "clip": "m_hurt",
+ "form": "monster",
+ "cell": [
+  160,
+  128
+ ],
+ "anchor": [
+  79,
+  122
+ ],
+ "n": 3,
+ "pin_first": null,
+ "pin_last": null,
+ "sequence": [
+  {
+   "last": true
+  },
+  {
+   "new": 0
+  },
+  {
+   "new": 1
+  },
+  {
+   "new": 2
+  },
+  {
+   "last": true
+  }
+ ],
+ "holds": [
+  2,
+  7,
+  7,
+  7,
+  2
+ ],
+ "hold_range": null,
+ "sockets": [
+  {
+   "feet": [
+    78,
+    122
+   ],
+   "hand_r": [
+    135,
+    104
+   ],
+   "palm": [
+    135,
+    104
+   ],
+   "wrist_r": [
+    129,
+    104
+   ],
+   "hand_l": [
+    125,
+    108
+   ],
+   "head": [
+    123,
+    51
+   ],
+   "halo": [
+    123,
+    44
+   ],
+   "chest": [
+    82,
+    63
+   ],
+   "pelvis": [
+    62,
+    67
+   ]
+  },
+  {
+   "feet": [
+    77,
+    122
+   ],
+   "hand_r": [
+    134,
+    104
+   ],
+   "palm": [
+    134,
+    104
+   ],
+   "wrist_r": [
+    128,
+    104
+   ],
+   "hand_l": [
+    124,
+    108
+   ],
+   "head": [
+    122,
+    51
+   ],
+   "halo": [
+    122,
+    44
+   ],
+   "chest": [
+    81,
+    63
+   ],
+   "pelvis": [
+    61,
+    67
+   ]
+  },
+  {
+   "feet": [
+    78,
+    122
+   ],
+   "hand_r": [
+    135,
+    104
+   ],
+   "palm": [
+    135,
+    104
+   ],
+   "wrist_r": [
+    129,
+    104
+   ],
+   "hand_l": [
+    125,
+    108
+   ],
+   "head": [
+    123,
+    51
+   ],
+   "halo": [
+    123,
+    44
+   ],
+   "chest": [
+    82,
+    63
+   ],
+   "pelvis": [
+    62,
+    67
+   ]
+  }
+ ],
+ "kind": "idle",
+ "source": {
+  "tool": "tools/r47f/make_fixture.py",
+  "take": "synthetic"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_about": "Run 37 A: S6 the Hollow Mountain's painted bands. y = -1080 * scroll; row r = the screen row at the top of the climb.",
+ "layers": [
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/mountain/far.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": -130
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/mountain/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -324
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "clip": "sword_air_downfwd",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "windup",
+   "src": "takes/r7_airdownfwd_a/raw/f00.png",
+   "hold": 3,
+   "float": 4
+  },
+  {
+   "name": "pre_strike",
+   "src": "takes/r7_airdownfwd_a/raw/f02.png",
+   "hold": 1,
+   "float": 4
+  },
+  {
+   "name": "smear",
+   "src": "takes/r7_airdownfwd_a/raw/f04.png",
+   "hold": 1,
+   "float": 4
+  },
+  {
+   "name": "contact",
+   "src": "takes/r7_airdownfwd_a/raw/f05.png",
+   "hold": 3,
+   "float": 4
+  },
+  {
+   "name": "follow",
+   "src": "takes/r7_airdownfwd_a/raw/f06.png",
+   "hold": 2,
+   "float": 4
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/r7_airdownfwd_a/raw/f08.png",
+   "hold": 3,
+   "float": 4
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/r7_air_rec_a/raw/f04.png",
+   "hold": 4,
+   "float": 4
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/r7_air_rec_a/raw/f05.png",
+   "hold": 4,
+   "float": 4
+  }
+ ]
+}

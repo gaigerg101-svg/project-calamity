@@ -1,0 +1,37 @@
+{
+ "id": "bloat_hound",
+ "cell": [
+  46,
+  32
+ ],
+ "anchor": [
+  23,
+  32
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 4,
+   "fps": 8,
+   "loop": true
+  },
+  "run": {
+   "row": 2,
+   "frames": 6,
+   "fps": 14,
+   "loop": true
+  },
+  "tell": {
+   "row": 3,
+   "frames": 6,
+   "fps": 10,
+   "loop": true
+  }
+ }
+}

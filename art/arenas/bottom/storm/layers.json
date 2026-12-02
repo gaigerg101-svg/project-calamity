@@ -1,0 +1,33 @@
+{
+ "_about": "Run 19 lane C (tools/r19/ending_world.py): the Bottom for lane B's CinemaBackdrop; the shore at stage y 562",
+ "layers": [
+  {
+   "file": "00_sky.png",
+   "parallax": 0.05,
+   "x": -16,
+   "y": -43,
+   "tile_x": false
+  },
+  {
+   "file": "05_academy.png",
+   "parallax": 0.1,
+   "x": 40,
+   "y": 18,
+   "tile_x": false
+  },
+  {
+   "file": "10_far.png",
+   "parallax": 0.6,
+   "x": -104,
+   "y": -120,
+   "tile_x": false
+  },
+  {
+   "file": "30_ground.png",
+   "parallax": 1.0,
+   "x": 0,
+   "y": 0,
+   "tile_x": false
+  }
+ ]
+}

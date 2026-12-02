@@ -1,0 +1,14 @@
+{
+ "_doc": "Run 14 lane B: the camera kit's numbers (docs/design/BEATS.md). shake: trauma added (0..1), px = the shake at trauma 1, decay = trauma lost per tick, kick_px = the push along the blow at trauma 1, axis = [x, y] share (a vertical shake is [0, 1]).",
+ "shake": {
+  "light": {"trauma": 0.35, "px": 4, "decay": 0.05, "kick_px": 2, "axis": [1, 1]},
+  "heavy": {"trauma": 0.6, "px": 6, "decay": 0.04, "kick_px": 5, "axis": [1, 1]},
+  "burst": {"trauma": 0.9, "px": 7, "decay": 0.03, "kick_px": 8, "axis": [1, 0.6]},
+  "quake": {"trauma": 1.0, "px": 7, "decay": 0.022, "kick_px": 0, "axis": [0.25, 1]},
+  "land": {"trauma": 0.5, "px": 5, "decay": 0.05, "kick_px": 6, "axis": [0.3, 1]},
+  "door": {"trauma": 0.3, "px": 3, "decay": 0.06, "kick_px": 4, "axis": [0, 1]}
+ },
+ "ring": {"f": 22, "max_radius": 150, "width": 14, "push_px": 5},
+ "vignette": {"f": 36, "steps": 4, "reach": 0.16},
+ "cloud": {"cover_f": 8}
+}

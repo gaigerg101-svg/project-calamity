@@ -1,0 +1,80 @@
+{
+ "id": "worm_intro",
+ "kind": "scene",
+ "label": "WORM INTRO",
+ "desc": "the camera travels to it, it roars, the name card, then back and the fight starts",
+ "cooldown": 900,
+ "later": "none",
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 10
+  },
+  {
+   "op": "wait",
+   "f": 20
+  },
+  {
+   "op": "pan",
+   "target": "boss",
+   "f": 90
+  },
+  {
+   "op": "wait",
+   "f": 102
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "alone_ok": true
+  },
+  {
+   "op": "sound",
+   "id": "boss_stagger_sting"
+  },
+  {
+   "op": "shake",
+   "px": 4,
+   "f": 30
+  },
+  {
+   "op": "mark",
+   "name": "roar"
+  },
+  {
+   "op": "wait",
+   "f": 44
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "wait",
+   "f": 30
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 0
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 8
+  },
+  {
+   "op": "wait",
+   "f": 8
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

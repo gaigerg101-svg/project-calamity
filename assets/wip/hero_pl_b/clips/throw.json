@@ -1,0 +1,69 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  3,
+  2,
+  3,
+  4,
+  4
+ ],
+ "ticks": 16,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "throw_fwd.png",
+  "upfwd": "throw_upfwd.png",
+  "up": "throw_up.png",
+  "downfwd": "throw_downfwd.png",
+  "down": "throw_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "throw",
+ "names": {
+  "fwd": [
+   "throw_fwd/f02",
+   "throw_fwd/f04",
+   "throw_fwd/f05",
+   "throw_fwd/f06",
+   "throw_fwd/f08"
+  ],
+  "upfwd": [
+   "throw_upfwd/f02",
+   "throw_upfwd/f04",
+   "throw_upfwd/f06",
+   "throw_upfwd/f07",
+   "throw_upfwd/f08"
+  ],
+  "up": [
+   "throw_up_v2/f01",
+   "throw_up_v2/f04",
+   "throw_up_v2/f06",
+   "throw_up_v2/f07",
+   "throw_up_v2/f08"
+  ],
+  "downfwd": [
+   "throw_downfwd_v2/f02",
+   "throw_downfwd_v2/f03",
+   "throw_downfwd_v2/f04",
+   "throw_downfwd_v2/f05",
+   "throw_downfwd_v2/f07"
+  ],
+  "down": [
+   "throw_down_v2/f01",
+   "throw_down_v2/f02",
+   "throw_down_v2/f03",
+   "throw_down_v2/f04",
+   "throw_down_v2/f06"
+  ]
+ },
+ "note": "dagger throw: 0 wind-up (knife behind the head or low at the hip), 1 cocked, 2 release (arm out, knife gone), 3 follow-through, 4 recover. For the daggers' ranged throw"
+}

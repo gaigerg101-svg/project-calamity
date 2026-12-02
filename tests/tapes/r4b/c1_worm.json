@@ -1,0 +1,104 @@
+{
+ "preset": "crisp",
+ "name": "r4b_c1_worm",
+ "scene": "res://rooms/boss/worm_arena.tscn",
+ "length": 1000,
+ "spawn": [
+  400,
+  416
+ ],
+ "facing": 1,
+ "worm_intro": 10,
+ "worm_queue": [
+  "arch",
+  "vine_whip",
+  "root_wave",
+  "arch",
+  "thorns"
+ ],
+ "relics": [
+  "sigh",
+  "line"
+ ],
+ "holds": {
+  "attack_a": [
+   [
+    120,
+    136
+   ],
+   [
+    150,
+    166
+   ],
+   [
+    300,
+    316
+   ],
+   [
+    330,
+    346
+   ],
+   [
+    360,
+    376
+   ]
+  ],
+  "jump": [
+   [
+    420,
+    440
+   ],
+   [
+    610,
+    628
+   ],
+   [
+    760,
+    780
+   ],
+   [
+    870,
+    890
+   ]
+  ],
+  "move_left": [
+   [
+    60,
+    100
+   ],
+   [
+    500,
+    540
+   ],
+   [
+    700,
+    740
+   ]
+  ],
+  "move_right": [
+   [
+    200,
+    260
+   ],
+   [
+    560,
+    620
+   ],
+   [
+    800,
+    850
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   0,
+   1000,
+   60.0,
+   -60.0
+  ]
+ ],
+ "playtest": {
+  "god": true
+ }
+}

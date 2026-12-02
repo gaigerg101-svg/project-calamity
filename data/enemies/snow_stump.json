@@ -1,0 +1,144 @@
+{
+ "id": "snow_stump",
+ "name": "Rime Stump",
+ "family": "forest",
+ "_note": "Run 38 lane E (GG 20 Nov: 'YOU CAN RECOLOR LIKE TREESTUMP ONE FOR SNOW'). The Mawroot recoloured for the Snow (tools/r38/e_stump_art.py): a frost-rimed stump, the Snow's parry lesson (gold throat = F). Same numbers as the Forest's. One new tell detail: it sheds its snow from the crown as it rears.",
+ "hp": 10,
+ "poise": 3,
+ "stagger_f": 60,
+ "speed_px_s": 0,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "ichor_burst": true,
+ "weight": "medium",
+ "crunch_push_mult": 0.0,
+ "aura": "#9cc4de",
+ "verb": "rears and sheds its snow, opens its maw, its throat glints gold, then it bites the ground in front of it",
+ "answer": "parry (F) when the throat glints gold: the maw is stuck open and takes x3; or step back out of reach and punish the buried crown",
+ "body": [
+  36,
+  44
+ ],
+ "hurtbox": [
+  -16,
+  -44,
+  32,
+  44
+ ],
+ "engage_px": 70,
+ "r35_engage_px": 110,
+ "parry_stagger_f": 100,
+ "parried_dmg_mult": 3.0,
+ "cooldown_f": 90,
+ "gold_from_f": 24,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "bite": {
+   "tell_f": 36,
+   "active_f": 10,
+   "recover_f": 74,
+   "damage": 1,
+   "tell": "gold",
+   "rect": [
+    8,
+    -30,
+    30,
+    26
+   ],
+   "knock": [
+    180,
+    -100
+   ],
+   "tell_at": [
+    14,
+    -26
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "stuck"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "",
+  "block": "",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "data": {
+   "body": [
+    40,
+    56
+   ],
+   "hurtbox": [
+    -24,
+    -62,
+    48,
+    62
+   ],
+   "engage_px": 74,
+   "r35_engage_px": 74,
+   "roots_after_bites": 2,
+   "roots_min_px": 76,
+   "roots_max_px": 190,
+   "roots": {
+    "xs": [
+     62,
+     92,
+     122,
+     152
+    ],
+    "gap_f": 8,
+    "active_f": 14,
+    "damage": 1,
+    "spike_fx": "ice_spike",
+    "smoke_fx": "snow_smoke"
+   },
+   "smoke_fx": "snow_smoke"
+  },
+  "_note": "Run 45 M: the Rime Stump (the Forest stump's skeleton, frost recolour of the PixelLab bite take, tools/r45m/rigs/snow_stump.py): the bigger drawing, the bite with its gold tell kept (the Snow's parry lesson: by now the parry is known) and the floor root-spike row from its 2nd bite on (red: dodge it). F2 R45 REAL ATTACKS.",
+  "attacks": {
+   "bite": {
+    "tell": "gold",
+    "tell_f": 36,
+    "active_f": 10,
+    "recover_f": 74,
+    "clip_tell": "bite_tell",
+    "clip_attack": "bite_strike",
+    "clip_recover": "bite_recover",
+    "rect": [
+     10,
+     -46,
+     48,
+     44
+    ],
+    "tell_at": [
+     18,
+     -54
+    ]
+   },
+   "roots": {
+    "tell": "red",
+    "tell_f": 36,
+    "active_f": 8,
+    "recover_f": 60,
+    "damage": 1,
+    "clip_tell": "bite_tell",
+    "clip_attack": "bite_strike",
+    "clip_recover": "bite_recover",
+    "tell_at": [
+     18,
+     -54
+    ]
+   }
+  }
+ }
+}

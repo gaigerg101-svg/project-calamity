@@ -1,0 +1,11 @@
+{
+ "clip": "m_idle",
+ "form": "monster",
+ "ticks": 80,
+ "loop": true,
+ "kind": "motion",
+ "segments": [
+  "fx_m_idle_0",
+  "fx_m_idle_1"
+ ]
+}

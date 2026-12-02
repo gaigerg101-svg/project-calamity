@@ -1,0 +1,152 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "fall_dive_hold",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "fall_dive_hold": {
+   "dir": "",
+   "mask": "masks/fall_dive_hold.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      35,
+      58
+     ],
+     "foot_r": [
+      35,
+      58
+     ],
+     "head": [
+      33,
+      12
+     ],
+     "back": [
+      26,
+      25
+     ],
+     "hand": [
+      36,
+      51
+     ],
+     "hand_back": [
+      36,
+      51
+     ],
+     "boots_px": 48,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      35,
+      53
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      35,
+      58
+     ],
+     "foot_r": [
+      35,
+      58
+     ],
+     "head": [
+      33,
+      12
+     ],
+     "back": [
+      25,
+      25
+     ],
+     "hand": [
+      36,
+      51
+     ],
+     "hand_back": [
+      36,
+      51
+     ],
+     "boots_px": 41,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      35,
+      53
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      35,
+      58
+     ],
+     "foot_r": [
+      35,
+      58
+     ],
+     "head": [
+      33,
+      12
+     ],
+     "back": [
+      22,
+      25
+     ],
+     "hand": [
+      36,
+      51
+     ],
+     "hand_back": [
+      36,
+      51
+     ],
+     "boots_px": 41,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      35,
+      53
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      35,
+      58
+     ],
+     "foot_r": [
+      35,
+      58
+     ],
+     "head": [
+      33,
+      12
+     ],
+     "back": [
+      25,
+      25
+     ],
+     "hand": [
+      36,
+      51
+     ],
+     "hand_back": [
+      36,
+      51
+     ],
+     "boots_px": 41,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      35,
+      53
+     ]
+    }
+   ]
+  }
+ }
+}

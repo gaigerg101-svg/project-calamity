@@ -1,0 +1,152 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "hard_land",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "hard_land": {
+   "dir": "",
+   "mask": "masks/hard_land.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      12,
+      59
+     ],
+     "foot_r": [
+      30,
+      59
+     ],
+     "head": [
+      44,
+      16
+     ],
+     "back": [
+      30,
+      29
+     ],
+     "hand": [
+      46,
+      26
+     ],
+     "hand_back": [
+      41,
+      54
+     ],
+     "boots_px": 128,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      43,
+      22
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      15,
+      59
+     ],
+     "foot_r": [
+      46,
+      58
+     ],
+     "head": [
+      48,
+      15
+     ],
+     "back": [
+      30,
+      28
+     ],
+     "hand": [
+      47,
+      27
+     ],
+     "hand_back": [
+      41,
+      51
+     ],
+     "boots_px": 76,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      47,
+      21
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      17,
+      59
+     ],
+     "foot_r": [
+      46,
+      58
+     ],
+     "head": [
+      47,
+      12
+     ],
+     "back": [
+      30,
+      26
+     ],
+     "hand": [
+      46,
+      24
+     ],
+     "hand_back": [
+      40,
+      48
+     ],
+     "boots_px": 76,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      46,
+      18
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      18,
+      58
+     ],
+     "foot_r": [
+      46,
+      58
+     ],
+     "head": [
+      46,
+      4
+     ],
+     "back": [
+      30,
+      20
+     ],
+     "hand": [
+      46,
+      16
+     ],
+     "hand_back": [
+      37,
+      38
+     ],
+     "boots_px": 58,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      45,
+      10
+     ]
+    }
+   ]
+  }
+ }
+}

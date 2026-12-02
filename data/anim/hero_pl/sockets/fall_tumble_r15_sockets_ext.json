@@ -1,0 +1,184 @@
+{
+ "about": "Run 16 B Step 0 (tools/r16b/tumble_sockets.py): the Run 15 fall tumble's sockets per drawing, cell px, facing right; taken on the upright key and carried through the same 45-degree turns as the drawing. '_sockets_ext' files name their strip and mask by full res path.",
+ "clip": "fall_tumble",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "hero_fall_r15/fall_tumble": {
+   "dir": "",
+   "strip": "res://assets/hero_fall_r15/fall_tumble.png",
+   "drawings": [
+    {
+     "i": 0,
+     "back": [
+      29,
+      24
+     ],
+     "head": [
+      36,
+      12
+     ],
+     "foot_l": [
+      26,
+      58
+     ],
+     "foot_r": [
+      26,
+      58
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 1,
+     "back": [
+      36,
+      21
+     ],
+     "head": [
+      49,
+      17
+     ],
+     "foot_l": [
+      9,
+      42
+     ],
+     "foot_r": [
+      9,
+      42
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 2,
+     "back": [
+      41,
+      31
+     ],
+     "head": [
+      53,
+      38
+     ],
+     "foot_l": [
+      7,
+      28
+     ],
+     "foot_r": [
+      7,
+      28
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 3,
+     "back": [
+      44,
+      38
+     ],
+     "head": [
+      48,
+      51
+     ],
+     "foot_l": [
+      23,
+      11
+     ],
+     "foot_r": [
+      23,
+      11
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 4,
+     "back": [
+      35,
+      43
+     ],
+     "head": [
+      28,
+      55
+     ],
+     "foot_l": [
+      38,
+      9
+     ],
+     "foot_r": [
+      38,
+      9
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 5,
+     "back": [
+      27,
+      46
+     ],
+     "head": [
+      14,
+      50
+     ],
+     "foot_l": [
+      54,
+      25
+     ],
+     "foot_r": [
+      54,
+      25
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 6,
+     "back": [
+      22,
+      37
+     ],
+     "head": [
+      10,
+      30
+     ],
+     "foot_l": [
+      56,
+      40
+     ],
+     "foot_r": [
+      56,
+      40
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    },
+    {
+     "i": 7,
+     "back": [
+      19,
+      29
+     ],
+     "head": [
+      15,
+      16
+     ],
+     "foot_l": [
+      40,
+      56
+     ],
+     "foot_r": [
+      40,
+      56
+     ],
+     "boots_px": 0,
+     "feet_show": false
+    }
+   ]
+  }
+ }
+}

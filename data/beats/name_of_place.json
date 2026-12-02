@@ -1,0 +1,14 @@
+{
+ "id": "name_of_place",
+ "kind": "stinger",
+ "label": "NAME OF THE PLACE",
+ "desc": "a small card as the iris opens",
+ "cooldown": 600,
+ "steps": [
+  {
+   "op": "card",
+   "text": "$text",
+   "f": 120
+  }
+ ]
+}

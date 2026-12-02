@@ -1,0 +1,119 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "slide_0",
+   "src": "takes/r12_slide_b/warm/f00.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_1",
+   "src": "takes/r12_slide_b/warm/f01.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_2",
+   "src": "takes/r12_slide_b/warm/f02.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_3",
+   "src": "takes/r12_slide_b/warm/f03.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_4",
+   "src": "takes/r12_slide_b/warm/f04.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_5",
+   "src": "takes/r12_slide_b/warm/f05.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_6",
+   "src": "takes/r12_slide_b/warm/f06.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "slide_7",
+   "src": "takes/r12_slide_b/warm/f07.png",
+   "hold": 4,
+   "shift": [
+    11,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "ticks": 32,
+ "clip": "wall_slide",
+ "feet_x": [
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0
+ ],
+ "front_foot_x": [
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0,
+  47.0
+ ],
+ "wall": "back",
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

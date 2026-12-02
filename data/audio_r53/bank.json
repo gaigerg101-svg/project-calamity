@@ -1,0 +1,555 @@
+{
+ "_about": "Run 53 lane A: every NEW sound of R53 AUDIO (F2 MUSIC > R53 AUDIO; Snow + Wasteland only, R53Scope.audio()). Files are synthesized by tools/r53a/synth.py (CC0 by construction; ElevenLabs answered 401). db = the player gain (dB) before the SFX bus; pitch_st / heavy_pitch_st = +/- semitones; vol_db = +/- dB; gap_ms / max_voices = the gate (R53Sound.gate; never more than 2 voices, never more than 4 live one-shots). No locked id (data/gg_locks.json) may appear here (tests/r53_a_sound_test.gd).",
+ "sounds": {
+  "foot_snow": {
+   "files": [
+    "res://audio/r53/foley/foot_snow_01.wav",
+    "res://audio/r53/foley/foot_snow_02.wav",
+    "res://audio/r53/foley/foot_snow_03.wav",
+    "res://audio/r53/foley/foot_snow_04.wav",
+    "res://audio/r53/foley/foot_snow_05.wav"
+   ],
+   "db": -10.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 120,
+   "max_voices": 2,
+   "why": "boot on packed snow; ~3 dB softer than the locked stone step at the same layer level (rms50 -19 vs -16 dBFS files)"
+  },
+  "foot_ice": {
+   "files": [
+    "res://audio/r53/foley/foot_ice_01.wav",
+    "res://audio/r53/foley/foot_ice_02.wav",
+    "res://audio/r53/foley/foot_ice_03.wav",
+    "res://audio/r53/foley/foot_ice_04.wav",
+    "res://audio/r53/foley/foot_ice_05.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 120,
+   "max_voices": 2,
+   "why": "click + ring: ice walls, thin ice (03:25 tamed below 6.5 kHz; its loudest-50 ms RMS is now the stone step's, so -12 like stone)"
+  },
+  "foot_wood": {
+   "files": [
+    "res://audio/r53/foley/foot_wood_01.wav",
+    "res://audio/r53/foley/foot_wood_02.wav",
+    "res://audio/r53/foley/foot_wood_03.wav",
+    "res://audio/r53/foley/foot_wood_04.wav",
+    "res://audio/r53/foley/foot_wood_05.wav"
+   ],
+   "db": -13.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 120,
+   "max_voices": 2,
+   "why": "hollow knock: the one-way planks"
+  },
+  "hit_ice": {
+   "files": [
+    "res://audio/r53/hit/hit_ice_01.wav",
+    "res://audio/r53/hit/hit_ice_02.wav",
+    "res://audio/r53/hit/hit_ice_03.wav"
+   ],
+   "db": -8.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "hit_wood": {
+   "files": [
+    "res://audio/r53/hit/hit_wood_01.wav",
+    "res://audio/r53/hit/hit_wood_02.wav",
+    "res://audio/r53/hit/hit_wood_03.wav"
+   ],
+   "db": -10.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "hit_stone": {
+   "files": [
+    "res://audio/r53/hit/hit_stone_01.wav",
+    "res://audio/r53/hit/hit_stone_02.wav",
+    "res://audio/r53/hit/hit_stone_03.wav"
+   ],
+   "db": -10.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "hit_hide": {
+   "files": [
+    "res://audio/r53/hit/hit_hide_01.wav",
+    "res://audio/r53/hit/hit_hide_02.wav",
+    "res://audio/r53/hit/hit_hide_03.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "hit_tin": {
+   "files": [
+    "res://audio/r53/hit/hit_tin_01.wav",
+    "res://audio/r53/hit/hit_tin_02.wav",
+    "res://audio/r53/hit/hit_tin_03.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "hit_spirit": {
+   "files": [
+    "res://audio/r53/hit/hit_spirit_01.wav",
+    "res://audio/r53/hit/hit_spirit_02.wav",
+    "res://audio/r53/hit/hit_spirit_03.wav"
+   ],
+   "db": -11.0,
+   "pitch_st": 2.0,
+   "heavy_pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "the material layer under the locked hit sound"
+  },
+  "spot_creak": {
+   "files": [
+    "res://audio/r53/spot/spot_creak_01.wav",
+    "res://audio/r53/spot/spot_creak_02.wav"
+   ],
+   "db": -22.0,
+   "pitch_st": 1.0,
+   "vol_db": 3.0,
+   "gap_ms": 4000,
+   "max_voices": 1,
+   "why": "an ambience one-shot (8-20 s apart, never overlapping)"
+  },
+  "spot_whistle": {
+   "files": [
+    "res://audio/r53/spot/spot_whistle_01.wav",
+    "res://audio/r53/spot/spot_whistle_02.wav"
+   ],
+   "db": -26.0,
+   "pitch_st": 1.0,
+   "vol_db": 3.0,
+   "gap_ms": 4000,
+   "max_voices": 1,
+   "why": "an ambience one-shot (8-20 s apart, never overlapping)"
+  },
+  "spot_slide": {
+   "files": [
+    "res://audio/r53/spot/spot_slide_01.wav",
+    "res://audio/r53/spot/spot_slide_02.wav"
+   ],
+   "db": -24.0,
+   "pitch_st": 1.0,
+   "vol_db": 3.0,
+   "gap_ms": 4000,
+   "max_voices": 1,
+   "why": "an ambience one-shot (8-20 s apart, never overlapping)"
+  },
+  "spot_rumble": {
+   "files": [
+    "res://audio/r53/spot/spot_rumble_01.wav"
+   ],
+   "db": -26.0,
+   "pitch_st": 1.0,
+   "vol_db": 3.0,
+   "gap_ms": 4000,
+   "max_voices": 1,
+   "why": "an ambience one-shot (8-20 s apart, never overlapping)"
+  },
+  "spot_drip": {
+   "files": [
+    "res://audio/r53/spot/spot_drip_01.wav",
+    "res://audio/r53/spot/spot_drip_02.wav",
+    "res://audio/r53/spot/spot_drip_03.wav"
+   ],
+   "db": -22.0,
+   "pitch_st": 1.0,
+   "vol_db": 3.0,
+   "gap_ms": 4000,
+   "max_voices": 1,
+   "why": "an ambience one-shot (8-20 s apart, never overlapping)"
+  },
+  "lantern_rattle": {
+   "files": [
+    "res://audio/r53/world/lantern_rattle_01.wav",
+    "res://audio/r53/world/lantern_rattle_02.wav"
+   ],
+   "db": -14.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 400,
+   "max_voices": 1,
+   "why": "a rest lantern struck (R53 WORLD ANIM swings it)"
+  },
+  "tell_ice": {
+   "files": [
+    "res://audio/r53/tell/tell_ice_01.wav",
+    "res://audio/r53/tell/tell_ice_02.wav"
+   ],
+   "db": -14.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "tell_stone": {
+   "files": [
+    "res://audio/r53/tell/tell_stone_01.wav",
+    "res://audio/r53/tell/tell_stone_02.wav"
+   ],
+   "db": -14.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "tell_hide": {
+   "files": [
+    "res://audio/r53/tell/tell_hide_01.wav",
+    "res://audio/r53/tell/tell_hide_02.wav"
+   ],
+   "db": -13.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "tell_spirit": {
+   "files": [
+    "res://audio/r53/tell/tell_spirit_01.wav",
+    "res://audio/r53/tell/tell_spirit_02.wav"
+   ],
+   "db": -15.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "tell_wood": {
+   "files": [
+    "res://audio/r53/tell/tell_wood_01.wav",
+    "res://audio/r53/tell/tell_wood_02.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "tell_bell": {
+   "files": [
+    "res://audio/r53/tell/tell_bell_01.wav",
+    "res://audio/r53/tell/tell_bell_02.wav"
+   ],
+   "db": -15.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 300,
+   "max_voices": 2,
+   "why": "a Snow kind's tell (its data names no sound): a rising swell under the drawn tell"
+  },
+  "toll_bell": {
+   "files": [
+    "res://audio/r53/tell/toll_bell_01.wav",
+    "res://audio/r53/tell/toll_bell_02.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 1.0,
+   "vol_db": 1.5,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "the Prayer Bell's toll (its attack)"
+  },
+  "haz_shatter": {
+   "files": [
+    "res://audio/r53/world/haz_shatter_01.wav",
+    "res://audio/r53/world/haz_shatter_02.wav"
+   ],
+   "db": -10.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 300,
+   "max_voices": 1,
+   "why": "an icicle shatters on the ground / thin ice breaks"
+  },
+  "haz_strain": {
+   "files": [
+    "res://audio/r53/world/haz_strain_01.wav",
+    "res://audio/r53/world/haz_strain_02.wav"
+   ],
+   "db": -14.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "thin ice starts to crack under him (its warn passes 0.3)"
+  },
+  "haz_rubble": {
+   "files": [
+    "res://audio/r53/world/haz_rubble_01.wav",
+    "res://audio/r53/world/haz_rubble_02.wav"
+   ],
+   "db": -15.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "a crumbling ledge starts to shake (its 20-tick tell)"
+  },
+  "haz_drop": {
+   "files": [
+    "res://audio/r53/world/haz_drop_01.wav",
+    "res://audio/r53/world/haz_drop_02.wav"
+   ],
+   "db": -12.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "the crumbling ledge drops away"
+  },
+  "brazier_ignite": {
+   "files": [
+    "res://audio/r53/world/brazier_ignite_01.wav",
+    "res://audio/r53/world/brazier_ignite_02.wav"
+   ],
+   "db": -11.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "a struck brazier catches"
+  },
+  "haz_crack": {
+   "files": [
+    "res://audio/r53/hit/hit_ice_01.wav",
+    "res://audio/r53/hit/hit_ice_02.wav",
+    "res://audio/r53/hit/hit_ice_03.wav"
+   ],
+   "db": -13.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 600,
+   "max_voices": 1,
+   "why": "an icicle cracks (its tell; the ice hit files, its own id and level)"
+  },
+  "vent_tell": {
+   "files": [
+    "res://audio/r53/world/vent_tell_01.wav",
+    "res://audio/r53/world/vent_tell_02.wav"
+   ],
+   "db": -16.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 700,
+   "max_voices": 1,
+   "why": "a Wasteland vent's TELL starts (the grate glows): a rising hiss"
+  },
+  "vent_blow": {
+   "files": [
+    "res://audio/r53/world/vent_blow_01.wav",
+    "res://audio/r53/world/vent_blow_02.wav"
+   ],
+   "db": -14.0,
+   "pitch_st": 1.0,
+   "vol_db": 2.0,
+   "gap_ms": 900,
+   "max_voices": 1,
+   "why": "the vent BLOWS (the only time it lifts): steam and a low roar"
+  }
+ },
+ "beds": {
+  "snow_wind": {
+   "file": "res://audio/r53/bed/bed_snow_wind.ogg",
+   "db": -18.0
+  },
+  "snow_gust": {
+   "file": "res://audio/r53/bed/bed_snow_gust.ogg",
+   "db": -9.0,
+   "why": "the whiteout layer: its level follows SnowRoom.gust (0..1)"
+  },
+  "falls": {
+   "file": "res://audio/r53/bed/bed_falls.ogg",
+   "db": -18.0
+  },
+  "cavern": {
+   "file": "res://audio/r53/bed/bed_cavern.ogg",
+   "db": -15.0
+  },
+  "ribs": {
+   "file": "res://audio/r53/bed/bed_ribs.ogg",
+   "db": -18.0
+  },
+  "waste": {
+   "file": "res://audio/r53/bed/bed_waste.ogg",
+   "db": -18.0
+  }
+ },
+ "materials": {
+  "frozen_pilgrim": "ice",
+  "cairn_warden": "stone",
+  "prayer_bell": "tin",
+  "rime_wisp": "spirit",
+  "ichor_cub": "hide",
+  "votive_ram": "wood",
+  "rime_stump": "wood",
+  "glacier_tortoise": "stone",
+  "trooper": "tin",
+  "grenadier": "tin",
+  "mule": "hide",
+  "flare_kite": "wood"
+ },
+ "default_material": "hide",
+ "music": {
+  "snow": {
+   "file": "res://audio/mus/mus_celesta_in_the_snow.mp3",
+   "db": -12.0,
+   "fade_in_s": 4.0,
+   "fade_out_s": 2.0,
+   "leave_s": 0.4,
+   "duck_db": -4.0,
+   "duck_attack_s": 0.017,
+   "duck_release_s": 0.6,
+   "gust_duck": 0.75
+  }
+ },
+ "timing": {
+  "bed_xfade_s": 2.0,
+  "spot_first_s": [
+   5.0,
+   10.0
+  ],
+  "spot_every_s": [
+   8.0,
+   20.0
+  ],
+  "leave_s": 0.4,
+  "scene_grace_f": 90
+ },
+ "areas": {
+  "snow": {
+   "bed": "snow_wind",
+   "gust": "snow_gust",
+   "spots": [
+    "spot_whistle",
+    "spot_creak",
+    "spot_slide",
+    "spot_rumble"
+   ],
+   "music": "snow",
+   "music_subs": [],
+   "surfaces": {
+    "ground": "snow",
+    "oneway": "wood",
+    "ice": "ice",
+    "thin_ice": "ice",
+    "crumble": "snow"
+   }
+  },
+  "wasteland": {
+   "bed": "waste",
+   "spots": [
+    "spot_rumble",
+    "spot_whistle"
+   ],
+   "music": "",
+   "surfaces": {
+    "ground": "ash"
+   },
+   "kick_surface": "ash",
+   "kick_colors": [
+    "8d7578",
+    "a58983",
+    "75646f"
+   ],
+   "kick_bright": "bd9d8a",
+   "_why": "R53 WORLD ANIM: ash kicked on the ash ground in AshDrift's own dust tones, HotVent's lit shimmer for the first ticks; the steps stay the locked stone (foot_ash has no sound: SoundCues falls back to stone)"
+  },
+  "forest": {
+   "surfaces": {
+    "ground": "moss",
+    "oneway": "wood"
+   },
+   "kick_surface": "moss",
+   "kick_colors": [
+    "3b221f",
+    "6b4230",
+    "507a76"
+   ],
+   "kick_bright": "9c6a42",
+   "_why": "the BEGIN route (R53 WORLD ANIM + R53 LOOK BEGIN; no audio row): leaf litter kicked on the moss in ForestAmbience's own leaf / drip tones, the palette's leather_tan for the first ticks"
+  },
+  "deep": {
+   "surfaces": {
+    "ground": "moss",
+    "oneway": "wood"
+   },
+   "kick_surface": "moss",
+   "kick_colors": [
+    "3b221f",
+    "6b4230",
+    "507a76"
+   ],
+   "kick_bright": "9c6a42",
+   "_why": "the BEGIN route (R53 WORLD ANIM + R53 LOOK BEGIN; no audio row): leaf litter kicked on the moss in ForestAmbience's own leaf / drip tones, the palette's leather_tan for the first ticks"
+  }
+ },
+ "enemy_sounds": {
+  "_about": "enemy_id -> {what: bank id} for the enemies whose data names NO sound for that event (IchorEnemy.play_sound asks only then, inside R53Scope.audio()); an id the data names always plays as before",
+  "snow_pilgrim": {
+   "tell": "tell_ice"
+  },
+  "snow_warden": {
+   "tell": "tell_stone"
+  },
+  "snow_bell": {
+   "tell": "tell_bell",
+   "attack": "toll_bell"
+  },
+  "snow_wisp": {
+   "tell": "tell_spirit"
+  },
+  "snow_cub": {
+   "tell": "tell_hide"
+  },
+  "snow_ram": {
+   "tell": "tell_hide"
+  },
+  "snow_stump": {
+   "tell": "tell_wood"
+  },
+  "snow_tortoise": {
+   "tell": "tell_stone"
+  },
+  "wl_kite": {
+   "tell": "tell_spirit"
+  }
+ },
+ "_beds_note": "lead 00:27: the beds roll off above ~3 kHz, breathe (0.1-0.3 Hz level + filter swell) and sit 2 dB lower (10-14 dB under the music)"
+}

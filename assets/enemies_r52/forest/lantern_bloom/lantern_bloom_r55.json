@@ -1,0 +1,69 @@
+{
+ "png": "lantern_bloom_r55.png",
+ "cell": [
+  47,
+  59
+ ],
+ "anchor": [
+  22,
+  58
+ ],
+ "clips": {
+  "seed_tell_r55": {
+   "row": 0,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    5,
+    5,
+    11,
+    3
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "seed_attack_r55": {
+   "row": 1,
+   "frames": 2,
+   "fps": 30,
+   "loop": false,
+   "holds": [
+    2,
+    2
+   ],
+   "raw": true
+  },
+  "seed_recover_r55": {
+   "row": 2,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7
+   ],
+   "raw": true
+  },
+  "death_r55": {
+   "row": 3,
+   "frames": 3,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    5,
+    6,
+    12
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/forest55.py (method ii; OFF on the showcase route until R55 BEGIN PARTS); loaded only while R55Scope.enemy_anim()"
+}

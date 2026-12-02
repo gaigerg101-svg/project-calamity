@@ -1,0 +1,63 @@
+{
+ "clip": "parry_ferrum_r11_run",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto",
+ "note": "Run 24 A (leftover): the sword guard while running; rig-driven skeleton (estimate_skeleton on the guard + a 4-pose stride, the guard's upper body leaned 3 %), animate_with_skeleton_v3 candidate C (docs/pixellab_log_r24.md); dx 8: the fists on the standing guard's (no pop from the guard into the run version)",
+ "drawings": [
+  {
+   "name": "contact_a",
+   "src": "r24/parry_run/c_f0.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "pass_a",
+   "src": "r24/parry_run/c_f1.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "contact_b",
+   "src": "r24/parry_run/c_f2.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "pass_b",
+   "src": "r24/parry_run/c_f3.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "contact_a_2",
+   "src": "r24/parry_run/c_f0.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "pass_a_2",
+   "src": "r24/parry_run/c_f1.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "contact_b_2",
+   "src": "r24/parry_run/c_f2.png",
+   "hold": 5,
+   "dx": 8
+  },
+  {
+   "name": "pass_b_2",
+   "src": "r24/parry_run/c_f3.png",
+   "hold": 5,
+   "dx": 8
+  }
+ ]
+}

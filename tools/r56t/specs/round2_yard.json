@@ -1,0 +1,58 @@
+{
+ "_about": "Run 56 T round 2, part 2: the Mill Yard (+ a rest control), from the novice walk t_r2yardA on main b02055d5b + T de9e65d1 (row ON, every piece drawn; --reader=1 --novice=1 --still_ticks=30). Y2 has no cap (the obstacle speaks first and the novice crossed before 90 ticks): its grid starts 330 ticks after Seren's line. Y8 starts 240 ticks after spar_start.",
+ "stills": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/walk_t_r2yardB_de9e65d1/stills",
+ "lessons": [
+  {
+   "id": "Y1",
+   "place": "yard",
+   "input": "jump: SPACE onto / over the crates"
+  },
+  {
+   "id": "Y2",
+   "place": "yard",
+   "input": "jump: SPACE over the channel",
+   "line": "train_gap",
+   "plus": 330
+  },
+  {
+   "id": "Y3",
+   "place": "yard",
+   "input": "jump held: hold SPACE (up the hay)"
+  },
+  {
+   "id": "Y4",
+   "place": "yard",
+   "input": "wait, then jump when the bag swings away"
+  },
+  {
+   "id": "Y5",
+   "place": "yard",
+   "input": "attack: LMB at the barrier"
+  },
+  {
+   "id": "Y6",
+   "place": "yard",
+   "input": "attack x3 (LMB LMB LMB) at the planks"
+  },
+  {
+   "id": "Y7",
+   "place": "yard",
+   "input": "jump, then LMB in the air at the sack"
+  },
+  {
+   "id": "Y8_spar",
+   "place": "yard",
+   "input": "attack her: LMB (move, jump)",
+   "line": "spar_start",
+   "plus": 240
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1_rest",
+   "enter": "story:training",
+   "plus": 900,
+   "what": "the yard before its first cap"
+  }
+ ]
+}

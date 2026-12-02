@@ -1,0 +1,117 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "contact_a",
+   "src": "r25/guard_run/mc_f0.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -14
+   ]
+  },
+  {
+   "name": "pass_a",
+   "src": "r25/guard_run/mc_f1.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -17
+   ]
+  },
+  {
+   "name": "contact_b",
+   "src": "r25/guard_run/mc_f2.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -14
+   ]
+  },
+  {
+   "name": "pass_b",
+   "src": "r25/guard_run/mc_f3.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -17
+   ]
+  },
+  {
+   "name": "contact_a_2",
+   "src": "r25/guard_run/mc_f0.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -14
+   ]
+  },
+  {
+   "name": "pass_a_2",
+   "src": "r25/guard_run/mc_f1.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -17
+   ]
+  },
+  {
+   "name": "contact_b_2",
+   "src": "r25/guard_run/mc_f2.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -14
+   ]
+  },
+  {
+   "name": "pass_b_2",
+   "src": "r25/guard_run/mc_f3.png",
+   "hold": 5,
+   "shift": [
+    -16,
+    -17
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "ticks": 40,
+ "clip": "parry_arcanum_run",
+ "feet_x": [
+  11.5,
+  27.0,
+  18.0,
+  33.0,
+  11.5,
+  27.0,
+  18.0,
+  33.0
+ ],
+ "front_foot_x": [
+  45.5,
+  27.0,
+  38.5,
+  33.0,
+  45.5,
+  27.0,
+  38.5,
+  33.0
+ ]
+}

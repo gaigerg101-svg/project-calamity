@@ -1,0 +1,53 @@
+{
+ "png": "hollow_acolyte_r55.png",
+ "cell": [
+  43,
+  49
+ ],
+ "anchor": [
+  19,
+  48
+ ],
+ "clips": {
+  "censer_tell_r55": {
+   "row": 0,
+   "frames": 5,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    2,
+    3,
+    7
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "censer_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    2,
+    3
+   ],
+   "raw": true
+  },
+  "censer_recover_r55": {
+   "row": 2,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    9,
+    10,
+    11
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/retime55.py (its own shipped drawings re-cut into a tell, a strike and a recovery of their own); loaded only while R55Scope.enemy_anim()"
+}

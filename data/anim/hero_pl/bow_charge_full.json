@@ -1,0 +1,43 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "loop": false,
+ "holds": [
+  30
+ ],
+ "ticks": 30,
+ "clip": "bow_charge_full",
+ "drawings": [
+  {
+   "name": "full",
+   "src": "assets/wip/ranger_r10/keys/charge_full_east.png",
+   "hold": 30,
+   "kind": "draw"
+  }
+ ],
+ "bow": [
+  {
+   "lock": false,
+   "frame": 0,
+   "name": "full",
+   "x": 72,
+   "y": 39,
+   "state": "d16",
+   "draw": 16,
+   "angle_k": 0,
+   "arrow": true,
+   "nock_gap": 0.0,
+   "back": [
+    55,
+    40
+   ]
+  }
+ ],
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. bow[i]: the bow hand (x, y, cell px), draw state, angle step, nocked arrow, the nock's gap to the back hand"
+}

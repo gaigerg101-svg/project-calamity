@@ -1,0 +1,81 @@
+{
+ "pass": true,
+ "fails": [],
+ "summary": {
+  "frames": 5,
+  "kind": "idle",
+  "baseline_spread_px": 0,
+  "hist_intersection": 0.819,
+  "max_count_jump": 0.013,
+  "max_centre_jump_px": 0.32,
+  "heights": [
+   49,
+   49,
+   49,
+   49,
+   50
+  ]
+ },
+ "per_frame": [
+  {
+   "frame": 0,
+   "alpha_ok": true,
+   "height": 49,
+   "bottom": 59,
+   "count": 628,
+   "centre": [
+    30.93,
+    35.93
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 1,
+   "alpha_ok": true,
+   "height": 49,
+   "bottom": 59,
+   "count": 633,
+   "centre": [
+    30.85,
+    35.93
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 2,
+   "alpha_ok": true,
+   "height": 49,
+   "bottom": 59,
+   "count": 638,
+   "centre": [
+    30.79,
+    35.82
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 3,
+   "alpha_ok": true,
+   "height": 49,
+   "bottom": 59,
+   "count": 630,
+   "centre": [
+    30.92,
+    35.69
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 4,
+   "alpha_ok": true,
+   "height": 50,
+   "bottom": 59,
+   "count": 631,
+   "centre": [
+    30.92,
+    35.61
+   ],
+   "palette": 1.0
+  }
+ ]
+}

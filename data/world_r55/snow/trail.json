@@ -1,0 +1,12 @@
+{
+ "_about": "Run 55 lane D (Run 53's look: the trail's flat dark void block under the fir tower, world x 3259-3492, y 18-188, two straight vertical lines and a flat fill; Run 54 BUGS S6): the block INPAINTED inside an in-game still of its own surroundings (PixelLab inpaint_image, window 288x232 at world 3231,0, mask 233x170; job 0d9c9eed, 10 generations), so the trail's own strata continue through it with the fir's roots at the top; 6 baked snowflake pixels removed; the top 2 rows (the lip's lit dither, green after the un-light) cropped and 163 greenish pixels neutralized (the lead: a patch must not show its own border). Placed in the world (scroll 1, z -38: above the play picture's -40, behind the actors) exactly over the block. Behind F2 WORLD > R55 WORLD ART (OFF: painted scenery waits for GG's word). The first try (a standalone 240x344 painting, job dc9c20b0) read as a rectangle: replaced.",
+ "props": [
+  {
+   "id": "ground_under_fir",
+   "path": "res://art/arenas/snow/trail/ground_r55.png",
+   "x": 3259,
+   "y": 20,
+   "z": -38
+  }
+ ]
+}

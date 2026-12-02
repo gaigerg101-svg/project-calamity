@@ -1,0 +1,69 @@
+{
+ "_about": "Run 31 W: the Wasteland's lines (docs/goal31/WASTELAND.md §5). DRAFT: GG and his partner rewrite them. Merged into the line set by S's StoryLines (ids wl_*).",
+ "lines": {
+  "wl_arrive": {
+   "who": "mono",
+   "text": "The river comes out warm here.",
+   "tag": "DRAFT",
+   "want": "him: to notice the blood is stronger",
+   "s": 3.7,
+   "route": "r31"
+  },
+  "wl_flask": {
+   "who": "mono",
+   "text": "It smells like the river. They drink it.",
+   "tag": "DRAFT",
+   "want": "him: to understand the soldiers",
+   "s": 4.5,
+   "route": "r31"
+  },
+  "wl_flask_d": {
+   "who": "desire",
+   "text": "They take it in sips. You took it all at once.",
+   "tag": "DRAFT",
+   "want": "Desire: to make him feel chosen",
+   "s": 5.5,
+   "route": "r31"
+  },
+  "wl_prints": {
+   "who": "mono",
+   "text": "Her tracks. She knew where the wire wasn't.",
+   "tag": "DRAFT",
+   "want": "him (Rimefang spared): the leopard repaid him",
+   "s": 4.6,
+   "route": "r31"
+  },
+  "wl_cloak": {
+   "who": "mono",
+   "text": "Father's cloak. It still knows how to catch the wind.",
+   "tag": "DRAFT",
+   "want": "him: the glide is Corvin's, not Desire's",
+   "s": 5.5,
+   "route": "r31"
+  },
+  "wl_pipe_d": {
+   "who": "desire",
+   "text": "All of it running north. Someone up there is very thirsty.",
+   "tag": "DRAFT",
+   "want": "Desire: to plant who buys the blood",
+   "s": 5.9,
+   "route": "r31"
+  },
+  "wl_salute": {
+   "who": "soldier",
+   "text": "Sir.",
+   "tag": "DRAFT",
+   "want": "a dying soldier (W4): mistakes his eye for an officer's",
+   "s": 1.6,
+   "route": "r31"
+  },
+  "wl_rail": {
+   "who": "mono",
+   "text": "Rails, past the rise. The train north.",
+   "tag": "DRAFT",
+   "want": "him: the railhead in sight (the want of the area; rooms 5-6 not built yet)",
+   "s": 3.6,
+   "route": "r31"
+  }
+ }
+}

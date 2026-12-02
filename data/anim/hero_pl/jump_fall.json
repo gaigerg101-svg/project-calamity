@@ -1,0 +1,69 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "jump_fall_0",
+   "src": "takes/s2_fallloop_a/raw/f01.png",
+   "hold": 3,
+   "shift": [
+    1,
+    -12
+   ]
+  },
+  {
+   "name": "jump_fall_1",
+   "src": "takes/s2_fallloop_a/raw/f03.png",
+   "hold": 3,
+   "shift": [
+    1,
+    -13
+   ]
+  },
+  {
+   "name": "jump_fall_2",
+   "src": "takes/s2_fallloop_a/raw/f05.png",
+   "hold": 3,
+   "shift": [
+    1,
+    -15
+   ]
+  },
+  {
+   "name": "jump_fall_3",
+   "src": "takes/s2_fallloop_a/raw/f07.png",
+   "hold": 3,
+   "shift": [
+    1,
+    -14
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  3,
+  3,
+  3,
+  3
+ ],
+ "ticks": 12,
+ "clip": "jump_fall",
+ "feet_x": [
+  27.0,
+  32.0,
+  34.0,
+  31.3
+ ],
+ "front_foot_x": [
+  35.5,
+  32.0,
+  34.0,
+  31.3
+ ]
+}

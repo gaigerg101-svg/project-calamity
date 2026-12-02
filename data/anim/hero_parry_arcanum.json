@@ -1,0 +1,100 @@
+{
+  "about": "Night 02 A3 pose table: Morcant's parry with Arcanum magic (palm ward). Empty hands; a small gold rune ward turns in front of the palm (fx event on the 'ward' socket of the guard). Upper body only. Seven drawings laid over the frames exactly like parry_ferrum.",
+  "anim": "parry_arcanum",
+  "source": "tools/pixelfx/src/fx/calamity/palm-rune.js (the ward), moves/fireball-throw.js (hand out, palm forward; the pulled-back casting hand for riposte-ready), impacts/shield-block.js (the braced catch)",
+  "units": "same as hero_parry_ferrum.json",
+  "weapon": null,
+  "hold": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "poses": [
+    {
+      "label": "raise: the near hand comes up from the side",
+      "role": "guard_up",
+      "lean": 0.4,
+      "fx": 5.0,
+      "fy": -23.0,
+      "bx": 3.0,
+      "by": -18.0,
+      "hy": -0.2,
+      "coat": 0.1,
+      "ward": true
+    },
+    {
+      "label": "palm up: arm half out, palm turning forward",
+      "role": "guard_up",
+      "lean": 0.2,
+      "fx": 10.0,
+      "fy": -26.0,
+      "bx": 2.0,
+      "by": -19.5,
+      "hy": -0.2,
+      "coat": 0.2,
+      "ward": true
+    },
+    {
+      "label": "ward: arm out at chest height, palm flat to the front, far hand back for balance",
+      "role": "hold",
+      "lean": 0.0,
+      "fx": 14.0,
+      "fy": -27.0,
+      "bx": 1.5,
+      "by": -19.0,
+      "hy": -0.3,
+      "ward": true
+    },
+    {
+      "label": "catch: palm pushed into the blow, body braced back, hair and coat kick",
+      "role": "catch",
+      "lean": -3.0,
+      "fx": 14.0,
+      "fy": -27.5,
+      "bx": -1.0,
+      "by": -20.0,
+      "hy": 0.5,
+      "hair": 1.0,
+      "coat": 0.8,
+      "ward": true
+    },
+    {
+      "label": "riposte-ready: casting hand drawn in to the chest, the far hand points",
+      "role": "follow",
+      "lean": 1.5,
+      "fx": 6.0,
+      "fy": -25.0,
+      "bx": 12.0,
+      "by": -27.0,
+      "hy": -0.4,
+      "hair": 0.2,
+      "coat": -0.1
+    },
+    {
+      "label": "lowering A: the hands start to come down",
+      "role": "lower",
+      "lean": 1.0,
+      "fx": 6.0,
+      "fy": -22.0,
+      "bx": 8.0,
+      "by": -21.0,
+      "hy": -0.2,
+      "coat": 0.05
+    },
+    {
+      "label": "lowering: both hands come down",
+      "role": "lower",
+      "lean": 0.6,
+      "fx": 5.0,
+      "fy": -19.0,
+      "bx": 4.5,
+      "by": -16.0,
+      "hy": 0.0,
+      "coat": 0.0
+    }
+  ]
+}

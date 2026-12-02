@@ -1,0 +1,25 @@
+{
+ "kind": "vent_burst",
+ "frames": 7,
+ "w": 41,
+ "h": 52,
+ "fps": 12,
+ "anchor": [
+  20,
+  52
+ ],
+ "loop": false,
+ "sets": {
+  "low": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "high": [
+   4,
+   5,
+   6
+  ]
+ }
+}

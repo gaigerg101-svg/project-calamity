@@ -1,0 +1,241 @@
+{
+ "forest_burrow_maw": {
+  "clips": {
+   "death": "df9319bbc9d982f761f5b0cf3d059c5a:7",
+   "hurt": "c960ac86f06491caa233b1fd1258cf3b:6",
+   "idle": "3ddc15e84c2a4a57a307d811017b1e86:5",
+   "spit": "dc131d8565dcd404b38f9be95fd10039:9",
+   "walk": "e20b55b4653d67dcc08c157ad7abfaf2:7"
+  },
+  "data": "5e15dd8a1c8228a99041dfed071bd2d1"
+ },
+ "forest_gold_bloom": {
+  "clips": {
+   "death": "b0b53e8609ac95046eaef09b780cfddb:4",
+   "hurt": "f8703c23274704412c76699b9ed4dcad:2",
+   "idle": "8de57119e4a3d67e7ea99d5a0510044b:4",
+   "seed_recover": "9074c0f26b8f6b434be66bf2991a6345:7",
+   "seed_spit": "153793296e5ce1d533a13911cfee3c89:3",
+   "seed_tell": "93c5bdc6d1d3ef8acd634d2393e2166b:5"
+  },
+  "data": "71a8d3ac6c1e68cb79ed77121b00aa42"
+ },
+ "forest_hanging_husk": {
+  "clips": {
+   "burst": "e6e0a653291f116f2215f3fa240b8e92:2",
+   "crawl": "0ff3b703231c77299799f122eb765bb9:2",
+   "death": "6f650b96a6c6f119e560a07f3b367d7e:4",
+   "fall": "88bf9536709cba512b36977a0f5d937f:2",
+   "hurt": "f439c6686f567a2f4b37a3f0dfb2b586:2",
+   "idle": "ab7156beef9a1d572c256664f331790d:4",
+   "tell": "3070fd34d5adac914fb84302cb9e1bc1:6"
+  },
+  "data": "7595982b45269347396b57bc87200bc6"
+ },
+ "forest_lantern_bloom": {
+  "clips": {
+   "attack": "8f7a85bbe85f159983c5e31d5e1ebdd7:2",
+   "death": "4fd456cee2ebecd514d2164f553ea1ab:4",
+   "hurt": "5a80af22adb45e6e10226fe155e9c9d5:2",
+   "idle": "65f1550e8e0033c34b6d0fb6b515a609:4",
+   "tell": "2b18eaaf3ea14caa76e7e73b6e171408:6"
+  },
+  "data": "ce6bc9392141f57b0ac552aa3a210972"
+ },
+ "forest_logroller": {
+  "clips": {
+   "death": "a8893201b2eb46d3a3f93f8d81296f15:5",
+   "heave": "520813156d4d16bbad3ee67c88bb330a:6",
+   "hurt": "2bb0501effa3897b268a074c15183d14:2",
+   "idle": "1648b0f0767c0784145aee6c702f0069:4",
+   "idle_log": "49f23049dae65488ee4b22da915c05c5:4",
+   "swat": "46587e5a2ec35ebf2e86cea097287292:6",
+   "throw": "8ac81ee3779e7467129f9211a5a06bc4:2",
+   "walk": "c0b657231483312c4d7087eebae1d41a:6",
+   "walk_log": "3b2cb67852f1ca4919835c7953c8935c:6"
+  },
+  "data": "63f89378d185a6791284a11d3506aad7"
+ },
+ "forest_mawroot": {
+  "clips": {
+   "attack": "d2775a9fc9b59596d71b63ed913ff95e:5",
+   "bite_recover": "876f6e3fcde6b48eccf290292549d765:7",
+   "bite_strike": "01489647f2f231b7339085f6236d938b:3",
+   "bite_tell": "295d399b0452e7cbc1c822523b323308:5",
+   "death": "c9f685eed86ffe3856cab451bf7bcb5b:6",
+   "death_r45": "f996d0b6ce1bf5526a6db7aee1b81975:3",
+   "hurt": "34591367696f76cfc12934966a09b312:2",
+   "hurt_r45": "ae95062670c4b165c95923ad29ab97cf:2",
+   "idle": "8d94bf3b805a0a49c509f1408586fe73:4",
+   "idle_r45": "2c7862f8a0611e32c0063dea597e46c6:4",
+   "reroot": "63262fd9893c74469d759b6d264b1c28:4",
+   "stuck": "ee1c7e4b3af338f6506fb661a05604a9:2",
+   "tell": "e7408fea58a37694305c4657e86ef39c:6"
+  },
+  "data": "e37f9792df0c56698d73a8b0cca1a27a"
+ },
+ "forest_root_thrall": {
+  "clips": {
+   "coil": "722679c44af15855f1463cd363939c9e:5",
+   "death": "0ab32de23c3e3843c627c58de379a2bc:9",
+   "hurt": "05f63c7fee09237b95fbe0acd686f738:7",
+   "idle": "561156b90692851faf76fba0acce9442:6",
+   "lunge": "1b3fcf2315a27a8f6bdd2eb5fee829d5:9",
+   "walk": "0435932119addcda281f8460cec099fb:6"
+  },
+  "data": "b481c468be33f0b907ea4c009aef1c3b"
+ },
+ "forest_rot_crow": {
+  "clips": {
+   "death": "5a6b5b1921eadeb5fdde2902dee9d7a1:5",
+   "death_r45": "2f79a612711cc6a6b2d9bed2e0d53549:3",
+   "dive": "659e7308386230ca7c2a3d2da5efab6a:2",
+   "dive_recover": "d1f3c49f494dce6dd7b433b1becbd7e1:5",
+   "dive_steep": "c4ebb03a646dbcbc3ef59fbdfba51e94:3",
+   "dive_strike": "4f010666d39ddffadc3cd3a49af02b4e:3",
+   "dive_tell": "aea9e098b8f09f2941067aa80d156951:6",
+   "fly": "ae36c06da79c6313c1aacb8991d001f7:3",
+   "fly_r45": "54de728148d292c3cd6945cf296a50b4:4",
+   "hurt": "89bb0fc4c2cca5e18e2a7d12e0b1f530:2",
+   "hurt_r45": "3e86ffec99e5f2c29f072d809d48205c:2",
+   "idle": "c65904ad53cab9a845a0f903ea5d794e:4",
+   "idle_r45": "c175952b510562e0d34ee488f9a3e85a:2",
+   "stuck": "bd94c7b03ce02bc7444a2de6c2305d75:2",
+   "tell": "d8aaa18ef37b19fa073dd651b9cd3515:6"
+  },
+  "data": "df3c9065048582dced91634e34be0f53"
+ },
+ "forest_sap_lurker": {
+  "clips": {
+   "death": "7dc448c80913400fda3626404660e3e7:5",
+   "hurt": "12bfb29d4921313bf970504d045194b2:3",
+   "idle": "f4a05d447ad91370855dcf4fd007dc97:6",
+   "open": "28e84b4fc6b501ae868dbb9b56b3a164:2",
+   "strike": "e87057b42c56f89ed01493d9af7de982:4",
+   "tell": "0d79c85846851e628dce972025d24fac:6"
+  },
+  "data": "5a0d38f9bcc94c9b4ff44efc3c4ad59f"
+ },
+ "forest_sporemoth": {
+  "clips": {
+   "idle": "4309b69b695e355ae1f4f74599ac347c:4"
+  },
+  "data": "8879e0ce93b76b6cd61eda22847efc93"
+ },
+ "snow_bell": {
+  "clips": {
+   "attack": "c7a5a277555a6d07d8b6742ff3611c03:3",
+   "death": "318321877861ad057fb8c3876140ad47:5",
+   "hurt": "9f2d0f4ee0e3353b991b00d431dfc65e:2",
+   "idle": "d0958712527ad61bc52f5beb1104fc80:2",
+   "tell": "3b1a1e627ea8043be13c54d5618a0fd2:6",
+   "toll_settle": "94931bd038aa7ea76fb2423e9fe560a0:5",
+   "toll_strike": "28e036c6f50e9ebfa689c87532c698e8:3",
+   "toll_tell": "3334cc18a35ba681089daa965d475870:5"
+  },
+  "data": "312b7135c0792bd4adb1742aa823f6d3"
+ },
+ "snow_cub": {
+  "clips": {
+   "attack": "66fc26df2a660c3dd64ef487907a5fba:2",
+   "death": "3d17da2fd0a2c0af764edf2c8902da06:6",
+   "hurt": "8e67087a094871a026b53059739f7764:2",
+   "idle": "55a5a797b83c54403cf6d4b4bc124d34:2",
+   "pounce_recover": "53536095fc06d82055b822f5600dee19:5",
+   "pounce_strike": "9a5e138a8023e68cfc50f4ed546fc4b1:3",
+   "pounce_tell": "be143025c435e072df2e6f5f0d64b490:7",
+   "tell": "f806acc002d106ecc4dae021dec94a26:5",
+   "walk": "54246f3949efc811b6e16736364cab5b:4"
+  },
+  "data": "7b088db05888e20dcb607d6d44ac559c"
+ },
+ "snow_pilgrim": {
+  "clips": {
+   "attack": "11946fa1dda18965b824bc2e18293ed1:3",
+   "death": "6d3f31c47f0d945f386435c353c7a226:6",
+   "hurt": "d9e15c503190a17bdedd1eb99bfdade2:2",
+   "idle": "886cff288a50de6a993502e7a99324a1:2",
+   "shove_recover": "b89332237387afc6f3caadab270c7e52:5",
+   "shove_strike": "e02d00e1707c9523030c6a29aedabfbe:3",
+   "shove_tell": "30f82d250609420cbd96e7c8caadaa45:6",
+   "tell": "cae4744bbcaf57f332ff5a0ecfc0f3dc:5",
+   "walk": "ee8d54bf1a9af3a8556a61ed9f14b89f:4"
+  },
+  "data": "42b2242c15d84902380798a5455173ec"
+ },
+ "snow_ram": {
+  "clips": {
+   "attack": "541abbde0a05fcc412485c10c5781e2e:3",
+   "charge_recover": "d90d919f7336ffdbf3d66ae34f1ab075:6",
+   "charge_strike": "d2c673c0a4037c9898d0a8aff73847aa:3",
+   "charge_tell": "68e0f9019c2ddec6d6af4e2425cac4a8:7",
+   "death": "8e05712bae8b74f73320ce2c3e7940d9:6",
+   "hurt": "069a78a31c3bfdeb8f4d557694f9f54d:2",
+   "idle": "502372c1d2fb421ae7b8b753022e4431:3",
+   "tell": "f78f86261cc3c688ec10de394202aebd:6",
+   "walk": "c517f0240186efd5b8be06083521b030:4",
+   "yank": "141a232a662f803f13a63ce4d7afa24e:2"
+  },
+  "data": "9d5d5610a573178a8e21f9c3ed7e50d8"
+ },
+ "snow_stump": {
+  "clips": {
+   "attack": "acefaa406ea4a50f104ef9deb1214147:5",
+   "bite_recover": "62616a6963cadae1542b51a18726ee4f:7",
+   "bite_strike": "22d6407f9bafb8c59af0e11a01c006c1:3",
+   "bite_tell": "f3b067158f65481c9510045e2d355b4a:5",
+   "death": "76cdcdcc306fb2a94ccd9e4d6597d709:6",
+   "death_r45": "e8fe3d8ae3befe82a706710c5165968b:3",
+   "hurt": "fae98d482f958fccf49363fa57dd2c35:2",
+   "hurt_r45": "c814fd77e97d58ce2285baac91fa8b98:2",
+   "idle": "e05acd69d13ac0dde65be8068e5fdbde:4",
+   "idle_r45": "23887bc0687bc5c1793fd6dfe8a4de0f:4",
+   "reroot": "d1efe9f17b888ae1125d45ba451e477e:4",
+   "stuck": "cd2246bbbd9adf453e6a28bb7635b35d:2",
+   "tell": "50f7bca0a854cf71042fd0fd7c9340ff:6"
+  },
+  "data": "c030938a25bb8f7a27c880b0183ecf3f"
+ },
+ "snow_tortoise": {
+  "clips": {
+   "death": "1f154978ac41ce044e84c1fdb78a22bb:6",
+   "hurt": "cfa78fd5518cf22691be80380ab7345e:4",
+   "idle": "16d918076d1bcea2cf6f0fceeef79392:6",
+   "open": "e33cb116deb0b261c15947d570d4aa6a:2",
+   "snap_recover": "b539fe0f3304fd10e7c6a9777e05cfef:7",
+   "snap_strike": "0d6c6af311471bdc8eb72e05394e7c04:3",
+   "snap_tell": "4ad1fc087c60225abf00e804c4bc96e0:5",
+   "strike": "213f140dedd47c50c1e7a1d804274ff4:4",
+   "tell": "cdb53336a1cfc577d87f2ff41ffee041:6",
+   "walk": "486178228084c42b1efd3dc5e8342802:8"
+  },
+  "data": "4a89eb9f55f98cf7523206e16a720370"
+ },
+ "snow_warden": {
+  "clips": {
+   "attack": "2cc9fc725d42d4611352712d9e0a1ebe:2",
+   "beam_fire": "c4d98efd6a4ab966d89062347c758492:3",
+   "beam_open": "0e76bcb96487f657390740181ea5310a:6",
+   "beam_tell": "8e4ac4d61ecf8b0f9c1fd9488f657560:6",
+   "death": "adb47bcad263a3e7a18fd86539a92c3d:6",
+   "hurt": "d43e9958ad5d74538a333371d32bfd7e:2",
+   "idle": "b4e2f8d73e2f69c90cd833c9acc61426:2",
+   "open": "39b12829d2274a463b77566cb0e19c0b:2",
+   "tell": "4cb262542d89f8314b72834648f64f11:6"
+  },
+  "data": "456a7614c8de9ab95f36261a14201e55"
+ },
+ "snow_wisp": {
+  "clips": {
+   "attack": "f4fe3cebf4724ef1d84097a968591afa:2",
+   "death": "2e4484d4d0c6f55484d283890b0623b8:6",
+   "hurt": "527662f629b86bc209557992ba87cbd2:2",
+   "idle": "4f50a299eb0f352d354456bcd76a95a4:4",
+   "needle_recover": "a6d1c6ff5a10a397d81b92314b29af43:7",
+   "needle_strike": "3bb58a608ab4611c94f3e14cb7a82642:3",
+   "needle_tell": "e02aa99d1a03b5dab6cf39ad2a24a331:5",
+   "tell": "582ea1acbac451fa5dd5528732b6c3f6:5"
+  },
+  "data": "b8fc7c24114dbfc5665f6d16abd3bb1c"
+ }
+}

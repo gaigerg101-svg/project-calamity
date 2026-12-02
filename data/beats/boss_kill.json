@@ -1,0 +1,38 @@
+{
+ "id": "boss_kill",
+ "kind": "scene",
+ "label": "BOSS KILL SLOW-MO",
+ "desc": "Run 45 B: after the kill's freeze, time runs at 0.4x for 30 ticks, 0.65x for 8, 0.85x for 8 (BossDeath plays it; the dying boss keeps animating, the hero is locked by BossDeath not by this beat)",
+ "cooldown": 60,
+ "story": true,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "slow",
+   "scale": 0.4,
+   "f": 30
+  },
+  {
+   "op": "wait",
+   "f": 30
+  },
+  {
+   "op": "slow",
+   "scale": 0.65,
+   "f": 8
+  },
+  {
+   "op": "wait",
+   "f": 8
+  },
+  {
+   "op": "slow",
+   "scale": 0.85,
+   "f": 8
+  },
+  {
+   "op": "wait",
+   "f": 8
+  }
+ ]
+}

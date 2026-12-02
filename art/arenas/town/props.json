@@ -1,0 +1,181 @@
+{
+ "room": "town",
+ "made_by": "tools/r28/w_town.py (Run 28 lane W)",
+ "room_w": 1280,
+ "floor_y": 320,
+ "back_y": 296,
+ "plates": {
+  "sky": 678,
+  "far": 800,
+  "mid": 960,
+  "near": 1152,
+  "fg": 1536
+ },
+ "scroll": {
+  "sky": 0.06,
+  "far": 0.25,
+  "mid": 0.5,
+  "near": 0.8,
+  "play": 1.0,
+  "fg": 1.4
+ },
+ "sky": true,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "houses_0",
+   "piece": "gen:town_houses2",
+   "class": "structure",
+   "rule": "building",
+   "layer": "play",
+   "rect": [
+    -20,
+    78,
+    254,
+    218
+   ],
+   "stands": "back"
+  },
+  {
+   "id": "houses_1",
+   "piece": "gen:town_houses2",
+   "class": "structure",
+   "rule": "building",
+   "layer": "play",
+   "rect": [
+    330,
+    78,
+    254,
+    218
+   ],
+   "stands": "back"
+  },
+  {
+   "id": "laundry",
+   "piece": "gen:town_props_3",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    250,
+    276,
+    57,
+    44
+   ],
+   "tag": "human_trace"
+  },
+  {
+   "id": "barrels",
+   "piece": "gen:town_props_4",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    590,
+    268,
+    48,
+    52
+   ],
+   "tag": "work"
+  },
+  {
+   "id": "firewood",
+   "piece": "gen:town_props_14",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    660,
+    274,
+    51,
+    46
+   ],
+   "tag": "work"
+  },
+  {
+   "id": "notice",
+   "piece": "gen:town_props_0",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    760,
+    270,
+    46,
+    50
+   ],
+   "tag": "human_trace"
+  },
+  {
+   "id": "lantern_post",
+   "piece": "gen:town_props_10",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    880,
+    261,
+    31,
+    59
+   ],
+   "tag": "human_trace"
+  },
+  {
+   "id": "sick_tree",
+   "piece": "gen:town_tree_0",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    990,
+    194,
+    111,
+    102
+   ],
+   "tag": "unsettling",
+   "stands": "back"
+  },
+  {
+   "id": "bench",
+   "piece": "gen:town_props_8",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    1080,
+    274,
+    51,
+    46
+   ],
+   "tag": "human_trace"
+  },
+  {
+   "id": "trough",
+   "piece": "gen:town_props_12",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    1150,
+    285,
+    52,
+    35
+   ],
+   "tag": "work"
+  },
+  {
+   "id": "cart",
+   "piece": "gen:town_props_6",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    1190,
+    275,
+    52,
+    45
+   ],
+   "tag": "cluster"
+  }
+ ]
+}

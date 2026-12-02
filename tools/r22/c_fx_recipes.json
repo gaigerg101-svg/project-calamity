@@ -1,0 +1,1082 @@
+{
+ "_about": "Run 22 lane C (D4: more nature on the enemies' attacks): pixelfx nature / element touches in each family's own colours (human = enemy green, animal = bone, amalgam = the amalgam magenta), candidates to pick by eye (proofs/r22/c/fx_pick_*.png); the picked ones go to assets/enemies/fx/<id>/ and data/fx_picks.json. python tools/r22/c_fx_build.py",
+ "c22_thrall_0": {
+  "effect": "nature/thorns",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_thrall_1": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_thrall_2": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_lancer_0": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_lancer_1": {
+  "effect": "nature/root-snare",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_lancer_2": {
+  "effect": "nature/tornado",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_hound_0": {
+  "effect": "nature/spore-burst",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_hound_1": {
+  "effect": "nature/tornado",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_hound_2": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_acolyte_0": {
+  "effect": "nature/healing-bloom",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_acolyte_1": {
+  "effect": "nature/spore-burst",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_acolyte_2": {
+  "effect": "weather/fireflies",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_duelist_0": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_duelist_1": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_duelist_2": {
+  "effect": "nature/thorns",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_pilgrim_0": {
+  "effect": "nature/root-snare",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_pilgrim_1": {
+  "effect": "nature/thorns",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_pilgrim_2": {
+  "effect": "nature/quake",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_miner_0": {
+  "effect": "nature/poison-cloud",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_miner_1": {
+  "effect": "nature/toxic-puddle",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_miner_2": {
+  "effect": "nature/acid-splash",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_warden_0": {
+  "effect": "weather/fireflies",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_warden_1": {
+  "effect": "nature/spore-burst",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_warden_2": {
+  "effect": "lightning/electrified",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_moth_0": {
+  "effect": "nature/spore-burst",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_moth_1": {
+  "effect": "weather/fireflies",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_moth_2": {
+  "effect": "weather/falling-leaves",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_ox_0": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_ox_1": {
+  "effect": "nature/quake",
+  "opts": {
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "c22_ox_2": {
+  "effect": "nature/boulder",
+  "opts": {
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ]
+ },
+ "en22_thrall": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "crop": [
+   30,
+   56,
+   30,
+   6
+  ]
+ },
+ "en22_lancer": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "crop": [
+   40,
+   56,
+   40,
+   6
+  ]
+ },
+ "en22_hound": {
+  "effect": "nature/leaf-storm",
+  "opts": {
+   "seed": 9
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "crop": [
+   30,
+   56,
+   30,
+   6
+  ]
+ },
+ "en22_acolyte": {
+  "effect": "nature/healing-bloom",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "crop": [
+   26,
+   44,
+   26,
+   4
+  ]
+ },
+ "en22_duelist": {
+  "effect": "nature/thorns",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.2,
+  "tail_min": 6,
+  "crop": [
+   44,
+   26,
+   44,
+   6
+  ]
+ },
+ "en22_pilgrim": {
+  "effect": "nature/quake",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.2,
+  "tail_min": 6,
+  "crop": [
+   56,
+   36,
+   56,
+   4
+  ]
+ },
+ "en22_miner": {
+  "effect": "nature/toxic-puddle",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.0,
+  "tail_min": 6,
+  "crop": [
+   40,
+   20,
+   40,
+   4
+  ]
+ },
+ "en22_warden": {
+  "effect": "nature/root-snare",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "enemy,white",
+  "ramp": "enemy",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.2,
+  "tail_min": 6,
+  "crop": [
+   28,
+   26,
+   28,
+   4
+  ]
+ },
+ "en22_moth": {
+  "effect": "nature/tornado",
+  "opts": {
+   "seed": 9
+  },
+  "angles": [
+   0
+  ],
+  "snap": "bone,white",
+  "ramp": "bone",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "crop": [
+   20,
+   40,
+   20,
+   6
+  ]
+ },
+ "en22_ox": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "amalgam,white",
+  "ramp": "amalgam",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.2,
+  "tail_min": 6,
+  "crop": [
+   44,
+   64,
+   44,
+   6
+  ]
+ },
+ "c23_lancer_0": {
+  "opts": {
+   "seed": 11
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "ice/frost-breath",
+  "snap": "frost,white",
+  "ramp": "frost"
+ },
+ "c23_lancer_1": {
+  "opts": {
+   "seed": 12
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "ice/ice-spikes",
+  "snap": "frost,white",
+  "ramp": "frost"
+ },
+ "c23_lancer_2": {
+  "opts": {
+   "seed": 13
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "ice/ice-shatter",
+  "snap": "frost,white",
+  "ramp": "frost"
+ },
+ "c23_duelist_0": {
+  "opts": {
+   "seed": 21
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "fire/flamethrower",
+  "snap": "ember",
+  "ramp": "ember"
+ },
+ "c23_duelist_1": {
+  "opts": {
+   "seed": 22
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "fire/fire-breath",
+  "snap": "ember,white",
+  "ramp": "ember"
+ },
+ "c23_duelist_2": {
+  "opts": {
+   "seed": 23
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "effect": "fire/spirit-flame",
+  "snap": "ember,white",
+  "ramp": "ember"
+ },
+ "_about_r23": "Run 23 lane C (leftover 4): two non-green families for the human type's green touches: FROST (the soul-ink blue + steel + white ramp the slow status already uses at the feet) for the Thrall Lancer, EMBER (dark wood, wine, copper, peach: no gold step, no dodge red, no Ferrum step) for the Gilt Duelist; picked by eye from 3 each (proofs/r23/c/fx_pick_c23_0.png).",
+ "c23_acolyte_0": {
+  "opts": {
+   "seed": 31
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "snap": "ember,white",
+  "ramp": "ember",
+  "effect": "fire/candle"
+ },
+ "c23_acolyte_1": {
+  "opts": {
+   "seed": 32
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "snap": "ember,white",
+  "ramp": "ember",
+  "effect": "fire/torch"
+ },
+ "c23_acolyte_2": {
+  "opts": {
+   "seed": 33
+  },
+  "angles": [
+   0
+  ],
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.0,
+  "tail_min": 4,
+  "crop": [
+   44,
+   56,
+   44,
+   8
+  ],
+  "snap": "ember,white",
+  "ramp": "ember",
+  "effect": "fire/brazier"
+ }
+}

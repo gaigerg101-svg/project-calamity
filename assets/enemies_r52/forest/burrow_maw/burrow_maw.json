@@ -1,0 +1,46 @@
+{
+ "id": "gullet_miner",
+ "cell": [
+  47,
+  47
+ ],
+ "anchor": [
+  22,
+  47
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 5,
+   "fps": 15,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 7,
+   "fps": 15,
+   "loop": true
+  },
+  "spit": {
+   "row": 2,
+   "frames": 9,
+   "fps": 12,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 6,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 7,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "air": true,
+ "r52_bar": "cheap",
+ "_about": "Run 52 lane E: the cheaper pass (tools/r52e/cheap_pass.py): the shipped drawings, retimed (4+ drawing loops), raw holds with a freeze and an end pose, feet lifted to the anchor row."
+}

@@ -1,0 +1,20 @@
+{
+ "_about": "Run 45 lane B (F2 R45 SERPENT NEW BODY): what the redesigned Rot Serpent adds to data/bosses/rot_serpent.json (which stays exactly as Run 36 / 44 had it: its table test holds 5-6 moves). Two new moves that REACH a hero on a ledge (the old five reach the floor and the lowest root ledge only), and the anti-camping rule. Ticks at 60 Hz. Every number meets the same bar (tell_f >= 36 for a big move, punish_f >= 30). game/bosses/forest/rot_serpent.gd reads this file.",
+ "moves": {
+  "root_lance": {
+   "tell_f": 54, "colour_f": 8, "lock_f": 22, "punish_f": 44, "big": true,
+   "damage": 1, "travel_speed": 7.0, "rise_f": 22, "half": 70, "rear_h": 104,
+   "count": [3, 5], "fan_deg": 12, "speed": 6.6, "warn_f": 24, "look": "lance_root", "weight": 3
+  },
+  "seed_spray": {
+   "tell_f": 48, "colour_f": 8, "lock_f": 8, "punish_f": 40, "big": true,
+   "damage": 1, "travel_speed": 7.0, "rise_f": 22, "half": 80, "rear_h": 96,
+   "count": 7, "arc_lo": 30, "arc_hi": 80, "speed": 4.2, "grav": 0.05, "warn_f": 18, "stagger_f": 5, "look": "seed_mote", "weight": 3
+  }
+ },
+ "camp": {
+  "high_dy": 80, "high_f": 150, "far_dx": 520, "far_f": 180,
+  "reach_moves": ["root_lance", "seed_spray", "burst"],
+  "out_of_reach_dy": 130, "ramp_after_f": 180, "ramp_swim": 1.5, "ramp_gap": 0.6
+ }
+}

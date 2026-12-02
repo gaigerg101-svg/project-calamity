@@ -1,0 +1,171 @@
+"""Run 53 lead (from tools/r52/merge.py; adds HUNKED_R52 = HUNKED_R51 + the camera, hit feedback, snow room, forest room, music conductor vs v3-r52-final, BEGIN/END += # R53). Run 52 lead (from tools/r51/merge.py; adds HUNKED_R51 = the Rimefang files + the enemy base files vs v3-r51-final, BEGIN/END += # R52. Run 51: from tools/r50/merge.py; adds HUNKED_R50 = the same file list vs v3-r50-final, BEGIN/END += # R51; a git call that fails is a FAIL, never an empty diff): merge one builder head into main and check it (tools/r47/merge.py + the five Run 48 guard edits, REDTEAM 10).
+
+  python tools/r50/merge.py <sha> "<message>" [--no-import] [--atlas-too]
+  python tools/r50/merge.py --guard
+  python tools/r50/merge.py --atlas        (rebuild the R47 atlas from src/ and commit the outputs)
+
+1. git merge --no-ff <sha>; if untracked files main's own import made (.uid / .import) block it, move them to _to_delete/r47/ and retry once;
+2. the Run 47 Desire guard: CLOSED paths unchanged vs v3-r37-final; in the other game/bosses/desire*.gd and rooms/finale/finale.gd every
+   changed hunk lies inside '# R47 begin' / '# R47 end'; desire_visual.gd and desire_air_visual.gd are open (lane F);
+3. import (own Godot slot), grep SCRIPT ERROR / Parse Error;
+4. the save guard.
+"""
+from __future__ import annotations
+
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CLOSED = ["assets/bosses/desire_r15", "assets/bosses/desire_true", "game/story/cinema_shot.gd"]
+# Run 48: closed vs v3-r47-final (they were not guarded in Run 37)
+CLOSED_R47 = ["assets/approved", "rooms/story/awakening29.gd"]
+OPEN = {"game/bosses/desire_visual.gd", "game/bosses/desire_air_visual.gd"}
+HUNKED = ["game/bosses/desire*", "rooms/finale/finale.gd"]
+# Run 48: hunked vs v3-r47-final (ending_shot.gd opened for R48 hunks from GG's APPROVE q5 pre-pick, decided before the run)
+HUNKED_R47 = ["game/story/ending_shot.gd", "game/world/pixel_camera.gd"]
+# Run 50: Rimefang files hunks-only vs v3-r49-final (lanes add `# R50 begin/end` blocks; game/bosses/snow/r50/** and r49/r49_moves.gd stay open to lane T/N)
+HUNKED_R49 = ["game/bosses/snow/rimefang_clips.gd", "game/bosses/snow/rimefang_r46.gd", "game/bosses/snow/r46/r46_geo.gd", "game/bosses/snow/r46/r46_selector.gd",
+              "game/bosses/snow/r46/r46_moves.gd", "game/bosses/snow/r46/r46_states.gd", "rooms/snow/boss46/arena46.gd", "rooms/snow/boss49/arena49.gd",
+              "game/world/snow/snow_pass.gd", "game/world/snow/snow_jump.gd", "game/bosses/snow/r49/r49_selector.gd", "game/bosses/snow/r49/r49_utility.gd"]
+# Run 49: Rimefang + the den seams, hunks only vs v3-r48-final
+HUNKED_R48 = ["game/bosses/snow/rimefang_clips.gd", "rooms/snow/boss46/arena46.gd", "game/bosses/snow/rimefang_r46.gd",
+              "game/bosses/snow/r46/r46_geo.gd", "game/bosses/snow/r46/r46_selector.gd", "game/world/snow/snow_pass.gd",
+              "game/world/snow/snow_jump.gd"]
+# Run 51: the same Rimefang files hunks-only vs v3-r50-final (lanes add `# R51 begin/end` blocks)
+HUNKED_R50 = list(HUNKED_R49)
+# Run 52: the same Rimefang files + the enemy base (every enemy, Hall, Wasteland, Trials, the Seren spar) and Sapheart, hunks only vs v3-r51-final
+HUNKED_R51 = list(HUNKED_R49) + ["game/enemies/enemy_art.gd", "game/enemies/ichor_enemy.gd", "game/enemies/r45m_attacks.gd", "game/npc/seren_spar.gd", "game/bosses/forest/sapheart.gd"]
+# Run 53: the same + the shared files the R53 lanes add hunks to (REDTEAM 1-2), hunks only vs v3-r52-final
+HUNKED_R52 = list(HUNKED_R51) + ["game/world/pixel_camera.gd", "game/feedback/hit_feedback.gd", "game/world/snow/snow_room.gd", "rooms/forest/forest.gd", "game/autoload/music.gd", "game/combat/crunch.gd"]
+BEGIN = ("# R47 begin", "# R48 begin", "# R49 begin", "# R50 begin", "# R51 begin", "# R52 begin", "# R53 begin")
+END = ("# R47 end", "# R48 end", "# R49 end", "# R50 end", "# R51 end", "# R52 end", "# R53 end")
+
+
+class GitFail(RuntimeError):
+    pass
+
+
+def git(*a: str, check: bool = True) -> subprocess.CompletedProcess:
+    r = subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
+    if check and r.returncode != 0:
+        raise GitFail("git %s -> exit %d: %s" % (" ".join(a), r.returncode, (r.stderr or r.stdout).strip()[:300]))
+    return r
+
+
+def guard_problems() -> list[str]:
+    bad: list[str] = []
+    for base, closed in (("v3-r37-final", CLOSED), ("v3-r47-final", CLOSED_R47)):
+        g = git("diff", "--stat", base, "--", *closed).stdout.strip()
+        if g:
+            bad.append("closed paths changed (vs %s):\n%s" % (base, g))
+    pairs = [("v3-r37-final", n) for n in git("diff", "--name-only", "v3-r37-final", "--", *HUNKED).stdout.split()]
+    pairs += [("v3-r47-final", n) for n in git("diff", "--name-only", "v3-r47-final", "--", *HUNKED_R47).stdout.split()]
+    pairs += [("v3-r48-final", n) for n in git("diff", "--name-only", "v3-r48-final", "--", *HUNKED_R48).stdout.split() if n not in HUNKED_R49]
+    pairs += [("v3-r49-final", n) for n in git("diff", "--name-only", "v3-r49-final", "--", *HUNKED_R49).stdout.split()]
+    pairs += [("v3-r50-final", n) for n in git("diff", "--name-only", "v3-r50-final", "--", *HUNKED_R50).stdout.split()]
+    pairs += [("v3-r51-final", n) for n in git("diff", "--name-only", "v3-r51-final", "--", *HUNKED_R51).stdout.split()]
+    pairs += [("v3-r52-final", n) for n in git("diff", "--name-only", "v3-r52-final", "--", *HUNKED_R52).stdout.split()]
+    for base, n in pairs:
+        if n in OPEN or n.endswith(".uid"):
+            continue
+        p = ROOT / n
+        cur = p.read_text(encoding="utf-8").splitlines() if p.exists() else []
+        inside = [False] * (len(cur) + 2)
+        depth = 0  # Run 51: nesting-aware (an `# R51` hunk may sit inside an `# R50` one)
+        for i, ln in enumerate(cur, 1):
+            if any(b in ln for b in BEGIN):
+                depth += 1
+            inside[i] = depth > 0
+            if any(e in ln for e in END):
+                depth = max(0, depth - 1)
+        for ln in git("diff", "-U0", base, "--", n).stdout.splitlines():
+            m = re.match(r"@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@", ln)
+            if not m:
+                continue
+            start, cnt = int(m.group(1)), int(m.group(2) or "1")
+            rows = range(start, start + cnt) if cnt else range(start, start + 2)  # a pure removal sits between start and start + 1
+            if not any(inside[min(max(k, 0), len(cur) + 1)] for k in rows) or (cnt and not all(inside[min(k, len(cur) + 1)] for k in rows)):
+                bad.append("%s: a change outside '# R47-R53 begin/end' (vs %s) at new line %d" % (n, base, start))
+    return bad
+
+
+def rebuild_atlas(true_changed: bool, src_changed: bool, force: bool = False) -> None:
+    """Step 0 item 6: the lead is the atlas's one builder. Builders commit src/** only."""
+    if not (src_changed or force):
+        print("ATLAS: no src change, not rebuilt")
+        return
+    steps = [[sys.executable, str(ROOT / "tools" / "r47f" / "extend_atlas.py"), "build"]]
+    if true_changed or force:
+        steps.append([sys.executable, str(ROOT / "tools" / "r47" / "build_true.py")])
+    for s in steps:
+        r = subprocess.run(s, capture_output=True, text=True, cwd=str(ROOT))
+        print("ATLAS %s exit %d: %s" % (Path(s[1]).name, r.returncode, ((r.stdout + r.stderr).strip().splitlines() or ["-"])[-1]))
+    git("add", "-A", "--", "assets/bosses/desire_r47")
+    if git("diff", "--cached", "--quiet", check=False).returncode != 0:
+        git("commit", "-m", "Run 51 lead: atlas rebuilt from src (tools/r48/merge.py)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+        print("ATLAS committed " + git("log", "--oneline", "-1").stdout.strip())
+    else:
+        print("ATLAS: outputs unchanged")
+
+
+def main() -> int:
+    sha, msg = sys.argv[1], sys.argv[2]
+    do_import = "--no-import" not in sys.argv
+    full = msg + "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    r = git("merge", "--no-ff", sha, "-m", full, check=False)
+    if r.returncode != 0:
+        blocked = re.findall(r"^\s+(\S+\.(?:uid|import))$", r.stderr + r.stdout, re.M)
+        if blocked:
+            dest = ROOT / "_to_delete" / "r53" / "merge_blockers"
+            for b in blocked:
+                p = ROOT / b
+                if p.exists():
+                    (dest / b).parent.mkdir(parents=True, exist_ok=True)
+                    shutil.move(str(p), str(dest / b))
+            print("moved %d blocking files to %s" % (len(blocked), dest))
+            r = git("merge", "--no-ff", sha, "-m", full, check=False)
+        if r.returncode != 0:
+            print("MERGE FAILED\n" + r.stdout + r.stderr)
+            return 2
+    print(git("log", "--oneline", "-1").stdout.strip())
+    try:
+        bad = guard_problems()
+    except GitFail as e:
+        bad = ["GIT FAILED: %s" % e]
+    print("DESIRE GUARD (R53): " + ("OK" if not bad else "FAIL\n" + "\n".join(bad)))
+    if bad:
+        return 3
+    if "--atlas-too" in sys.argv:  # Run 49: no Desire work, atlas off by default
+        changed = git("diff", "--name-only", "HEAD^1", "HEAD").stdout.split()
+        rebuild_atlas(any(c.startswith("assets/bosses/desire_r47/src/true/") for c in changed),
+                      any(c.startswith("assets/bosses/desire_r47/src/") for c in changed))
+    if do_import:
+        env = dict(os.environ, CALAMITY_USER_TAG=os.environ.get("CALAMITY_USER_TAG", "calamity-demo-3-lead"), CALAMITY_RUN_DIR="r53", CALAMITY_GODOT_SLOT="Local\\CalamityGodotR53Import")
+        imp = subprocess.run([sys.executable, str(ROOT / "tools" / "godot_slot.py"), "--timeout", "600", "--", "--headless", "--path",
+                              str(ROOT), "--import"], capture_output=True, text=True, env=env, cwd=str(ROOT))
+        errs = [ln for ln in (imp.stdout + imp.stderr).splitlines() if "SCRIPT ERROR" in ln or "Parse Error" in ln]
+        print("IMPORT exit %d, %d script errors" % (imp.returncode, len(errs)))
+        for e in errs[:10]:
+            print("  " + e)
+    sg = subprocess.run([sys.executable, str(ROOT / "tools" / "gg_save_guard.py")], capture_output=True, text=True, cwd=str(ROOT))
+    out = (sg.stdout + sg.stderr).strip()
+    print("SAVE GUARD: " + (out.splitlines()[-1] if out else "(no output)"))
+    return 0
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 2 and sys.argv[1] == "--guard":
+        try:
+            b = guard_problems()
+        except GitFail as e:
+            b = ["GIT FAILED: %s" % e]
+        print("DESIRE GUARD (R53): " + ("OK" if not b else "FAIL\n" + "\n".join(b)))
+        sys.exit(1 if b else 0)
+    if len(sys.argv) >= 2 and sys.argv[1] == "--atlas":
+        rebuild_atlas(True, True, force=True)
+        sys.exit(0)
+    sys.exit(main())

@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/fall_dive/fall_dive.png" id="1_403pn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6ieu"]
+atlas = ExtResource("1_403pn")
+region = Rect2(0, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbcwu"]
+atlas = ExtResource("1_403pn")
+region = Rect2(34, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3i0k8"]
+atlas = ExtResource("1_403pn")
+region = Rect2(68, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aemp0"]
+atlas = ExtResource("1_403pn")
+region = Rect2(102, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dmup6"]
+atlas = ExtResource("1_403pn")
+region = Rect2(136, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkmv1"]
+atlas = ExtResource("1_403pn")
+region = Rect2(170, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtr12"]
+atlas = ExtResource("1_403pn")
+region = Rect2(204, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i0y18"]
+atlas = ExtResource("1_403pn")
+region = Rect2(238, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vab1x"]
+atlas = ExtResource("1_403pn")
+region = Rect2(272, 0, 34, 66)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_n6ieu")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_hbcwu")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_3i0k8")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_aemp0")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_dmup6")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_nkmv1")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_jtr12")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_i0y18")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_vab1x")
+}],
+"loop": 0,
+"name": &"a270",
+"speed": 60.0
+}]

@@ -1,0 +1,124 @@
+{
+ "cell": [
+  96,
+  96
+ ],
+ "grip": [
+  48,
+  48
+ ],
+ "angles": 32,
+ "step": 11.25,
+ "columns": 16,
+ "states": {
+  "rest": {
+   "sheet": "bow/bow_rest.png",
+   "draw": 0
+  },
+  "d08": {
+   "sheet": "bow/bow_d08.png",
+   "draw": 8
+  },
+  "d09": {
+   "sheet": "bow/bow_d09.png",
+   "draw": 9
+  },
+  "d10": {
+   "sheet": "bow/bow_d10.png",
+   "draw": 10
+  },
+  "d11": {
+   "sheet": "bow/bow_d11.png",
+   "draw": 11
+  },
+  "d12": {
+   "sheet": "bow/bow_d12.png",
+   "draw": 12
+  },
+  "d13": {
+   "sheet": "bow/bow_d13.png",
+   "draw": 13
+  },
+  "d14": {
+   "sheet": "bow/bow_d14.png",
+   "draw": 14
+  },
+  "d15": {
+   "sheet": "bow/bow_d15.png",
+   "draw": 15
+  },
+  "d16": {
+   "sheet": "bow/bow_d16.png",
+   "draw": 16
+  },
+  "d17": {
+   "sheet": "bow/bow_d17.png",
+   "draw": 17
+  },
+  "d18": {
+   "sheet": "bow/bow_d18.png",
+   "draw": 18
+  },
+  "d19": {
+   "sheet": "bow/bow_d19.png",
+   "draw": 19
+  },
+  "d20": {
+   "sheet": "bow/bow_d20.png",
+   "draw": 20
+  },
+  "d21": {
+   "sheet": "bow/bow_d21.png",
+   "draw": 21
+  },
+  "d22": {
+   "sheet": "bow/bow_d22.png",
+   "draw": 22
+  },
+  "d23": {
+   "sheet": "bow/bow_d23.png",
+   "draw": 23
+  },
+  "d24": {
+   "sheet": "bow/bow_d24.png",
+   "draw": 24
+  },
+  "d25": {
+   "sheet": "bow/bow_d25.png",
+   "draw": 25
+  },
+  "d26": {
+   "sheet": "bow/bow_d26.png",
+   "draw": 26
+  },
+  "d27": {
+   "sheet": "bow/bow_d27.png",
+   "draw": 27
+  },
+  "d28": {
+   "sheet": "bow/bow_d28.png",
+   "draw": 28
+  },
+  "d29": {
+   "sheet": "bow/bow_d29.png",
+   "draw": 29
+  },
+  "d30": {
+   "sheet": "bow/bow_d30.png",
+   "draw": 30
+  },
+  "d31": {
+   "sheet": "bow/bow_d31.png",
+   "draw": 31
+  },
+  "d32": {
+   "sheet": "bow/bow_d32.png",
+   "draw": 32
+  }
+ },
+ "arrow": {
+  "sheet": "bow/arrow.png",
+  "len": 24
+ },
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. The ONE bow (bow_layer.py master), RotSprite offline. angle 0 = aim forward, clockwise on screen; cell k = angle k * step. nock = the string's pull point relative to the grip at angle 0"
+}

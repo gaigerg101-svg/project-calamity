@@ -1,0 +1,49 @@
+{
+ "_about": "RIMEFANG IN THE DEN, Run 49 lane F (GG 25 Nov: 'fast' = how HE moves, not shorter tells; the 19 Nov set pieces back: ICE and FLAME, the ball that turns YELLOW). Laid over data/bosses/rimefang_r46.json by RimefangR46.r49_data() while a boss fights in lane A's den (Arena49 answers is_den()): dictionaries merge by key, arrays and numbers replace, keys starting with '_' are notes. Tells and gaps keep Run 46's numbers (tell_first 30, tell_learned 14, finisher_recover 24, link_gap 12); this file changes who is picked, where he is placed and what the den's two new moves are, never a tell. 60 Hz ticks, world px.",
+ "den": {
+  "_about": "The ported brain (game/bosses/snow/r49/): position_max_f = the most ticks of running to reach a move's band (the 'approach' answer is 1 at 0 ticks and 0 at this many); grace_f = the Waiter after the anti-hug back leap; think_budget_f = the TimeLimiter on the whole tree (a closer, never a stall); floors = the moveset check (a move whose tell is under these is never picked). camera = the view (640 x 360) and near_px: everything he does starts inside the view or within near_px of its edge, with a crimson mark on the view's edge for a tell from outside it (REDTEAM 6); bound_land_px = where a bound to the hero lands (a half screen away, not on top of him). wall_run_px / dive_face_px / dive_from_px / launch_max_px = how far a wall move may reach. break_* = the lateral phase break (collapse id per phase, the leap's pace, the calm, how near the hero must come).",
+  "position_max_f": 60,
+  "grace_f": 20,
+  "think_budget_f": 90,
+  "floors": {"tell_first": 30, "tell_learned": 14},
+  "camera": {"half_w": 320, "half_h": 180, "near_px": 300, "plan_near_px": 100},
+  "bound_land_px": 380,
+  "wall_run_px": 420,
+  "dive_face_px": 520,
+  "dive_from_px": 760,
+  "launch_max_px": 1000,
+  "break_collapse": ["", "gate", "crown"],
+  "break_leap_f": 30,
+  "break_leap_px_f": 26.0,
+  "break_leap_max_f": 70,
+  "break_calm_f": 45,
+  "arrive_px": 420
+ },
+ "brain_camp": {"kite_f": 90, "melee_dx": 300, "camp_f": 150, "camp_px": 40, "ring_f": 120, "hug_f": 30, "hug_dx": 54, "high_dy": 90},
+ "moves": {
+  "claw_string": {"links": ["line_pounce", "flame_pounce", "ground_slam", "wall_launch", "ice_lances", "bounce_ball"]},
+  "line_pounce": {"links": ["claw_string", "ice_lances", "flame_pounce", "chain_dive"]},
+  "ice_lances": {"links": ["line_pounce", "wall_launch", "flame_pounce"]},
+  "tumble_roll": {"weight": [0, 0, 0]},
+  "flame_pounce": {
+   "_about": "FLAME (GG 19 Nov): a pounce row (every pounce rule holds) that is faster, throws embers and leaves a burning strip over the ground it crossed (trail_f ticks): jump it, dash through it or hook away. Ice keeps its own verbs.",
+   "kind": "pounce", "flame": true, "clip": "pounce", "attack": true,
+   "tell": [34, 20], "lock_f": 10, "strike_f": 12, "apex": 40, "box_w": 52, "box_h": 46, "lead_f": 8, "recover_f": 30,
+   "trail_f": 100, "trail_min_px": 110, "trail_max_px": 230,
+   "reach": [200, 560], "spot_dx": 300, "height": "any", "footing": ["floor", "ledge"],
+   "tags": ["closer", "flame"], "weight": [1, 3, 3], "cooldown_f": 150,
+   "opener": true, "finisher": true, "links": ["claw_string", "ice_lances", "bounce_ball"],
+   "counter": ["jump_trail", "dash_through", "grapple_out"], "damage": 1, "knock": [200, -150]
+  },
+  "bounce_ball": {
+   "_about": "THE BALL (GG 19 Nov: 'rolls into a ball and flies across the screen (dodge or parry)', 'turns YELLOW'): hops wall to wall along a lane through the hero; crimson = dodge; the LAST hop is aimed at him and its last gold_f ticks (12, minus 2 per spammed parry, never under gold_min_f) are GOLD with a ring and parryable; a parry sends it back, the stagger opens the ride. The first ball of a session is the teaching one (teach_speed, 2 hops, its first hop is the gold one).",
+   "kind": "ball", "clip": "roll", "attack": true, "centre": 42, "centre_rig": 53,
+   "tell": [40, 26], "speed": [6.5, 7.5, 8.0], "hop_f": [46, 40, 36], "apex": 92, "r": 27, "hops": [3, 4, 4], "overshoot_px": 380,
+   "gold_f": 12, "gold_min_f": 8, "teach": true, "teach_speed": 0.75, "teach_hop_mult": 1.25, "recover_f": 30,
+   "reach": [260, 700], "spot_dx": 420, "height": "ground", "footing": ["floor"], "min_span": 600,
+   "tags": ["area", "ball"], "weight": [2, 3, 3], "cooldown_f": 240,
+   "opener": true, "finisher": true, "links": ["line_pounce"],
+   "counter": ["jump", "walk_under", "parry_gold"], "damage": 1, "knock": [260, -140]
+  }
+ }
+}

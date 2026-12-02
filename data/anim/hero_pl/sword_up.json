@@ -1,0 +1,182 @@
+{
+ "cell": [
+  128,
+  96
+ ],
+ "anchor": [
+  48,
+  91
+ ],
+ "drawings": [
+  {
+   "name": "anticipate_b",
+   "src": "takes/H2e/raw/f02.png",
+   "hold": 3,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/H2e/raw/f03.png",
+   "hold": 1,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/H2e/raw/f05.png",
+   "hold": 3,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/H2e/raw/f06.png",
+   "hold": 3,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/R2i/raw/f02.png",
+   "hold": 4,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/R2i/raw/f03.png",
+   "hold": 4,
+   "shift": [
+    0,
+    -14
+   ]
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/R2i/raw/f04.png",
+   "hold": 4,
+   "shift": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  1,
+  3,
+  3,
+  4,
+  4,
+  4
+ ],
+ "ticks": 22,
+ "clip": "sword_up",
+ "feet_x": [
+  48.0,
+  48.0,
+  48.0,
+  48.0,
+  48.0,
+  48.0,
+  48.0
+ ],
+ "front_foot_x": [
+  81.0,
+  58.5,
+  60.5,
+  60.5,
+  60.5,
+  60.5,
+  60.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 60,
+   "y": 72,
+   "angle": 33.75,
+   "front": true,
+   "fit": 33.7,
+   "painted_len": 23.3
+  },
+  {
+   "frame": 1,
+   "x": 65,
+   "y": 50,
+   "angle": 0.0,
+   "front": true,
+   "fit": 2.2,
+   "painted_len": 24.1
+  },
+  {
+   "frame": 2,
+   "x": 59,
+   "y": 36,
+   "angle": 270.0,
+   "front": true,
+   "fit": 269.9,
+   "painted_len": 30.0
+  },
+  {
+   "frame": 3,
+   "x": 64,
+   "y": 36,
+   "angle": 270.0,
+   "front": true,
+   "fit": 274.2,
+   "painted_len": 26.2
+  },
+  {
+   "frame": 4,
+   "x": 64,
+   "y": 57,
+   "angle": 281.25,
+   "front": true,
+   "fit": 285.8,
+   "painted_len": 26.0
+  },
+  {
+   "frame": 5,
+   "x": 62,
+   "y": 66,
+   "angle": 326.25,
+   "front": true,
+   "fit": 325.5,
+   "painted_len": 24.7
+  },
+  {
+   "frame": 6,
+   "x": 59,
+   "y": 72,
+   "angle": 11.25,
+   "front": true,
+   "fit": 5.9,
+   "painted_len": 23.3
+  }
+ ],
+ "r7": {
+  "kept_from": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "about": "Run 07 A: blade erased, sword drawn by the sword layer (tools/pixellab/sword_socket.py)"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "cell": [
+  112,
+  96
+ ],
+ "anchor": [
+  58,
+  84
+ ],
+ "clips": {
+  "idle_log": {
+   "row": 0,
+   "frames": 4,
+   "fps": 6,
+   "loop": true
+  },
+  "walk_log": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  "heave": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "throw": {
+   "row": 3,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "idle": {
+   "row": 4,
+   "frames": 4,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 5,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  "swat": {
+   "row": 6,
+   "frames": 6,
+   "fps": 12,
+   "loop": false
+  },
+  "hurt": {
+   "row": 7,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 8,
+   "frames": 5,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "_about": "Run 28 lane F: the Logroller, tools/r28/f_logroller_pack.py"
+}

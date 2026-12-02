@@ -1,0 +1,37 @@
+{
+ "clip": "fall_dive_hold",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "hold_0",
+   "src": "takes/r13_divehold_a/warm/f00.png",
+   "hold": 3
+  },
+  {
+   "name": "hold_1",
+   "src": "takes/r13_divehold_a/warm/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "hold_2",
+   "src": "takes/r13_divehold_a/warm/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "hold_3",
+   "src": "takes/r13_divehold_a/warm/f01.png",
+   "hold": 3
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

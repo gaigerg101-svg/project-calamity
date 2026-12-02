@@ -1,0 +1,92 @@
+{
+ "clip": "cast_two",
+ "layer": "upper",
+ "plant": false,
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "belt_row": 38,
+ "overlap": 2,
+ "holds": [
+  4,
+  4,
+  8,
+  12,
+  8
+ ],
+ "loop": false,
+ "ticks": 36,
+ "dirs": {
+  "fwd": "cast_two_fwd.png"
+ },
+ "rows": {
+  "fwd": [
+   {
+    "belt_y": 38,
+    "hip_x": 34.0,
+    "raw_hip_x": 32.9
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 34.0,
+    "raw_hip_x": 30.7
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 34.0,
+    "raw_hip_x": 34.6
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 34.0,
+    "raw_hip_x": 34.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 34.0,
+    "raw_hip_x": 34.6
+   }
+  ]
+ },
+ "tips": {
+  "fwd": [
+   [
+    45,
+    32
+   ],
+   [
+    40,
+    24
+   ],
+   [
+    59,
+    24
+   ],
+   [
+    58,
+    24
+   ],
+   [
+    46,
+    33
+   ]
+  ]
+ },
+ "release": 2,
+ "for": {
+  "sigil_burst": [
+   4,
+   4,
+   8,
+   12,
+   8
+  ]
+ },
+ "note": "two-hand finisher cast: hands to the chest, then both palms thrust forward. Forward only for now",
+ "source": "assets/wip/hero_pl_b/clips (lane B takes, belt row 38); adopted by tools/pixellab/adopt_upper.py"
+}

@@ -1,0 +1,121 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "skid_0",
+   "src": "takes/s2_skid_a/raw/f01.png",
+   "hold": 1,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "skid_1",
+   "src": "takes/s2_skid_a/raw/f02.png",
+   "hold": 2,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "skid_2",
+   "src": "takes/s2_skid_a/raw/f03.png",
+   "hold": 2,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "skid_3",
+   "src": "takes/s2_skid_a/raw/f04.png",
+   "hold": 2,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "skid_4",
+   "src": "takes/s2_skid_a/raw/f05.png",
+   "hold": 2,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "skid_5",
+   "src": "takes/s2_skid_a/raw/f06.png",
+   "hold": 1,
+   "shift": [
+    10,
+    -8
+   ]
+  },
+  {
+   "name": "r10_inbetween_0",
+   "src": "r10/inbetween/skid_t2.png",
+   "hold": 2
+  },
+  {
+   "name": "r10_inbetween_1",
+   "src": "r10/inbetween/skid_t3.png",
+   "hold": 1
+  },
+  {
+   "name": "skid_6",
+   "src": "takes/s2_skid_a/raw/f07.png",
+   "hold": 1,
+   "shift": [
+    10,
+    -8
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  2,
+  2,
+  2,
+  2,
+  1,
+  2,
+  1,
+  1
+ ],
+ "ticks": 14,
+ "clip": "skid",
+ "feet_x": [
+  31.5,
+  30.0,
+  30.0,
+  30.0,
+  32.0,
+  36.0,
+  36.0,
+  36.0,
+  40.0
+ ],
+ "front_foot_x": [
+  31.5,
+  60.0,
+  59.5,
+  60.0,
+  59.0,
+  55.5,
+  55.5,
+  55.5,
+  52.5
+ ]
+}

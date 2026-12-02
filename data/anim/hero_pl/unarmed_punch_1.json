@@ -1,0 +1,94 @@
+{
+ "cell": [
+  80,
+  64
+ ],
+ "anchor": [
+  40,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "guard",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f0.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wind",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f1.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "strike",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f2.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hold",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f3.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "back",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f4.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "end",
+   "src": "assets/wip/r28f/unarmed/takes/punch1_a/f5.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  3,
+  3,
+  3
+ ],
+ "ticks": 15,
+ "clip": "unarmed_punch_1",
+ "feet_x": [
+  33.0,
+  33.0,
+  33.0,
+  33.0,
+  33.0,
+  33.0
+ ],
+ "front_foot_x": [
+  48.0,
+  48.0,
+  52.0,
+  52.0,
+  48.0,
+  48.0
+ ],
+ "note": "Run 28 lane F: the empty-handed kit, rig-driven skeleton (tools/r28/f_unarmed_poses.py curves -> PixelLab animate_with_skeleton_v3 on the idle drawing), packed by tools/r28/f_unarmed_pack.py; strip in assets/hero/unarmed/ (HeroPLVisual.UNARMED_DIR)"
+}

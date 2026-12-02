@@ -1,0 +1,6 @@
+Lane A tapes for the final GIF (Night 02 A4). Each tape's "scene" key says the room:
+  a_moves.json    movement lab   res://rooms/test/movement_lab.tscn   9.5 s (570 frames): hard land, run, skid, run off the ledge, jump + float + fall, E grapple on a platform, swing, release, land
+  a_weapons.json  combat lab     res://rooms/combat/combat_lab.tscn   28 s (1680 frames): keys 1-4: tap, hold (the mana bar drains), then dash slash / beam / plasma shot / blink strike
+  a_parry.json    combat lab     res://rooms/combat/combat_lab.tscn   5.5 s (330 frames): a PERFECT parry of the turret's gold shot (frame 238), the riposte hit at frame 262
+Check one headless (state changes, attacks, mana, parries):  python tools/hero_art/a4_tape_check.py tests/tapes/final/a_parry.json
+Capture:  python tools/capture.py --scene res://rooms/combat/combat_lab.tscn --tape tests/tapes/final/a_parry.json --out proofs/...

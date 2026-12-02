@@ -1,0 +1,102 @@
+{
+ "_about": "Run 55 lane N (docs/goal54/ENEMY_ATTACKS.md 'Run 55'): the Rime Cantor, role gap 2: a slow GOLD shot outside the Forest. A grunt whose ONE answer is the parry: F as its gold mote reaches you sends it home (it hits the Cantor, which is staggered 100 and open x3, RULES_E E1). Close in it hooks low with its crook (red) to push you back out. Enemy Hall (key N) behind F2 WORLD > R55 NEW ENEMIES; in a room only through data/enemies/r55/placements.json.",
+ "id": "cantor_r55",
+ "name": "Rime Cantor",
+ "family": "human",
+ "aura": "#8ab4d8",
+ "hp": 10,
+ "weight": "medium",
+ "range_px": 250,
+ "min_px": 70,
+ "hook_px": 48,
+ "gold_from_f": 12,
+ "seed_flight_f": 120,
+ "parried_dmg": 4,
+ "shot_at": [
+  29,
+  -48
+ ],
+ "cooldown_f": 90,
+ "contact_dmg": 0,
+ "body": [
+  16,
+  50
+ ],
+ "hurtbox": [
+  -9,
+  -52,
+  18,
+  52
+ ],
+ "parry_stagger_f": 100,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "poise": 4,
+ "stagger_f": 50,
+ "speed_px_s": 34,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "it lifts its crook overhead, the lantern kindles GOLD and a slow gold mote drifts at you; close in, it hooks low with the crook (red)",
+ "answer": "parry the gold mote with F as it reaches you: it flies home, stuns the Cantor and opens it x3; or step around the slow mote and cut it",
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_ward_block",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "the held-clip path (IchorEnemy._r45_index): every clip plays its own raw holds over the data ticks"
+ },
+ "attacks": {
+  "mote": {
+   "tell_f": 42,
+   "active_f": 4,
+   "recover_f": 34,
+   "damage": 1,
+   "tell": "gold",
+   "r54_gold": true,
+   "rect": [],
+   "tell_at": [
+    24,
+    -64
+   ],
+   "clip_tell": "mote_tell",
+   "clip_attack": "mote_strike",
+   "clip_recover": "mote_recover",
+   "_why": "the parry lesson outside the Forest (GG V47): gold the whole tell from tick 12; the mote is GoldSeed (fx_picks r45m_gold_seed), >= 100 ticks on its way, one in flight"
+  },
+  "hook": {
+   "tell_f": 36,
+   "active_f": 4,
+   "recover_f": 26,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    6,
+    -26,
+    40,
+    14
+   ],
+   "knock": [
+    260,
+    -120
+   ],
+   "tell_at": [
+    10,
+    -58
+   ],
+   "clip_tell": "hook_tell",
+   "clip_attack": "hook_strike",
+   "clip_recover": "hook_recover",
+   "_why": "close range (< hook_px): a low sickle sweep that throws him back out to the mote's range; never gold"
+  }
+ },
+ "mote_dy": 200
+}

@@ -1,0 +1,244 @@
+{
+ "frames": [
+  {
+   "filename": "acc_glide_wind_seraph a090 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 1",
+   "frame": {
+    "x": 34,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 2",
+   "frame": {
+    "x": 68,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 3",
+   "frame": {
+    "x": 102,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 4",
+   "frame": {
+    "x": 136,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 5",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 6",
+   "frame": {
+    "x": 204,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 7",
+   "frame": {
+    "x": 238,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_glide_wind_seraph a090 8",
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "acc_glide_wind_seraph.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 306,
+   "h": 66
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a090",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dash-wind",
+   "name": "Dash wind",
+   "fps": 30,
+   "loop": false,
+   "frames": 9,
+   "frameSize": [
+    34,
+    66
+   ],
+   "pivot": [
+    17,
+    56
+   ],
+   "columns": 9,
+   "angles": [
+    90
+   ],
+   "angleOption": "angle",
+   "ramp": "ichor",
+   "snap": "white,ichor,steel",
+   "options": {}
+  }
+ }
+}

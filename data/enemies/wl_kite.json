@@ -1,0 +1,40 @@
+{
+ "id": "wl_kite",
+ "name": "Flare Kite",
+ "family": "human",
+ "aura": "#6b5a44",
+ "_note": "Run 42 lane E, enemy 3 (docs/goal42/ITER_E.md; also the Warden's Eye's drone). A signal lantern under a patched canvas kite. It flies on the Wasteland's vents: over a BLOWING column it rises to the column's top, over a dormant (or no) vent it sinks to head height (the moment he can cut it). Question: LOOK UP / WAIT FOR THE BREATH. When he stands under it (within 36 px) it shows the lantern's wick going crimson and a solid 1 px line down to the floor (36 ticks), then drops a flare straight down that burns the floor 90 ticks. Crimson, no parry.",
+ "hp": 8,
+ "poise": 2,
+ "stagger_f": 50,
+ "speed_px_s": 46,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "weight": "light",
+ "verb": "hangs over him on the vents; the lantern goes crimson and a line shows down to the floor (36 ticks), then a flare drops and burns the floor 90 ticks",
+ "answer": "leave the line (a few steps sideways), cut it when the vent sleeps and it sinks to head height; or ride the column up beside it",
+ "body": [30, 22],
+ "hurtbox": [-18, -12, 36, 36],
+ "hover_px": 100,
+ "low_px": 56,
+ "leash_px": 150,
+ "under_px": 56,
+ "cooldown_f": 110,
+ "flare_fall_px_tick": 3.4,
+ "statuses": {"burn": 1.0, "bleed": 1.0, "slow": 1.0, "stun": 1.0},
+ "attacks": {
+  "flare": {
+   "tell_f": 36,
+   "active_f": 8,
+   "recover_f": 40,
+   "damage": 1,
+   "tell": "red",
+   "knock": [120, -120],
+   "tell_at": [10, 8],
+   "clip_tell": "tell",
+   "clip_attack": "strike",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {"tell": "", "attack": "", "hurt": "", "die": "", "block": "", "stagger": ""}
+}

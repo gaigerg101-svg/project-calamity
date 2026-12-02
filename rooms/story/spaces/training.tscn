@@ -1,0 +1,71 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+[ext_resource type="Script" path="res://game/fx/ground_fog.gd" id="2_fog"]
+[ext_resource type="Script" path="res://game/fx/cloud_shadows.gd" id="9_cloud"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_stile"]
+size = Vector2(28, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_step"]
+size = Vector2(70, 30)
+
+[node name="Training" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "training"
+room_w = 960
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(480, 320)
+
+[node name="Door" type="Marker2D" parent="."]
+position = Vector2(60, 320)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(84, 320)
+
+[node name="SerenSpot" type="Marker2D" parent="."]
+position = Vector2(300, 320)
+
+[node name="StileSpot" type="Marker2D" parent="."]
+position = Vector2(389, 292)
+
+[node name="StepSpot" type="Marker2D" parent="."]
+position = Vector2(513, 290)
+
+[node name="PostSpot" type="Marker2D" parent="."]
+position = Vector2(640, 320)
+
+[node name="SackSpot" type="Marker2D" parent="."]
+position = Vector2(762, 238)
+
+[node name="RiverSpot" type="Marker2D" parent="."]
+position = Vector2(920, 320)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(640, 180)
+
+[node name="Solids" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Stile" type="CollisionShape2D" parent="Solids"]
+position = Vector2(389, 306)
+shape = SubResource("RectangleShape2D_stile")
+
+[node name="HayStep" type="CollisionShape2D" parent="Solids"]
+position = Vector2(513, 305)
+shape = SubResource("RectangleShape2D_step")
+
+[node name="GroundFog" type="Node2D" parent="."]
+script = ExtResource("2_fog")
+x_from = -40.0
+x_to = 1000.0
+
+[node name="CloudShadows" type="Node2D" parent="."]
+script = ExtResource("9_cloud")
+x_to = 1000.0
+y_from = 304.0

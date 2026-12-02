@@ -1,0 +1,211 @@
+{
+ "_about": "Run 13 lane A: the finale's effects, the lead's picks in data/fx_picks.json rows 60-71, recoloured to their rows' palettes. tools/fx_import.py --recipe <id> --catalog data/fx_catalog_r13a.json --godot",
+ "finale_gift_palm": {
+  "effect": "calamity/world_palm_light",
+  "opts": {
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_parry,white",
+  "ramp": "tell_parry",
+  "fps": 30
+ },
+ "finale_last_gift": {
+  "effect": "calamity/world_sunburst",
+  "opts": {
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_parry,white",
+  "ramp": "tell_parry",
+  "fps": 30
+ },
+ "finale_dive_impact": {
+  "effect": "impacts/ground-slam",
+  "opts": {
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "reach": 40
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_dodge,white",
+  "ramp": "tell_dodge",
+  "fps": 20,
+  "speed": 5,
+  "tail_min": 20
+ },
+ "finale_wing_sweep": {
+  "effect": "melee/scythe-reap",
+  "opts": {
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_dodge,white",
+  "ramp": "tell_dodge",
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 2.5
+ },
+ "finale_shard_ring": {
+  "effect": "calamity/sp-spin-ring",
+  "opts": {
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_parry,white",
+  "ramp": "tell_parry",
+  "fps": 30
+ },
+ "finale_debris_throw": {
+  "effect": "explosions/dirt-explosion",
+  "opts": {
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 15,
+  "speed": 5,
+  "tail_min": 20
+ },
+ "finale_sky_lance": {
+  "effect": "calamity/sp-pillar-column",
+  "opts": {
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_dodge,white",
+  "ramp": "tell_dodge",
+  "fps": 30
+ },
+ "finale_clash": {
+  "effect": "calamity/parry-flash",
+  "opts": {
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "tell_parry,white",
+  "ramp": "tell_parry",
+  "fps": 30
+ },
+ "finale_form_crack": {
+  "effect": "shadow/eclipse",
+  "opts": {
+   "palette": [
+    "#6b4c8a",
+    "#766c98",
+    "#b8a58a",
+    "#f4eee0",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "fps": 15,
+  "speed": 4,
+  "tail_min": 20,
+  "snap": "steel,bone,white",
+  "ramp": "steel"
+ },
+ "fall_flare": {
+  "effect": "calamity/dash-wind",
+  "angles": [
+   -90
+  ],
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30
+ },
+ "fall_dive": {
+  "effect": "calamity/dash-wind",
+  "angles": [
+   -90
+  ],
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30
+ },
+ "finale_final_blow": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "kind": "boss",
+  "max": 320,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 12
+ }
+}

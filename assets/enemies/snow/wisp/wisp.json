@@ -1,0 +1,100 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 5,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 5,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 37 lane E: snow_wisp, tools/r37/e_enemy_art.py (one PixelLab drawing, the clips made from it)",
+ "extra": [
+  {
+   "png": "wisp_r45.png",
+   "cell": [
+    96,
+    80
+   ],
+   "anchor": [
+    48,
+    78
+   ],
+   "clips": {
+    "needle_tell": {
+     "row": 0,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "raw": false
+    },
+    "needle_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      2,
+      2
+     ],
+     "raw": false
+    },
+    "needle_recover": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "raw": false
+    }
+   }
+  }
+ ]
+}

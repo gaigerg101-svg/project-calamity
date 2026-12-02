@@ -1,0 +1,1367 @@
+{
+ "world_bolt_a": {
+  "pixelfx_id": "calamity/world_lightning_bolt",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   202
+  ],
+  "fps": 30,
+  "pivot": [
+   24,
+   0
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_bolt_a/world_bolt_a.png",
+  "json": "res://assets/approved/fx/world_bolt_a/world_bolt_a.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_bolt_a/world_bolt_a.tres"
+ },
+ "world_bolt_b": {
+  "pixelfx_id": "calamity/world_lightning_bolt",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   42,
+   202
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   0
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_bolt_b/world_bolt_b.png",
+  "json": "res://assets/approved/fx/world_bolt_b/world_bolt_b.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_bolt_b/world_bolt_b.tres"
+ },
+ "world_bolt_c": {
+  "pixelfx_id": "calamity/world_lightning_bolt",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   42,
+   202
+  ],
+  "fps": 30,
+  "pivot": [
+   18,
+   0
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_bolt_c/world_bolt_c.png",
+  "json": "res://assets/approved/fx/world_bolt_c/world_bolt_c.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_bolt_c/world_bolt_c.tres"
+ },
+ "world_candle": {
+  "pixelfx_id": "fire/candle",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   52
+  ],
+  "fps": 10,
+  "pivot": [
+   20,
+   48
+  ],
+  "frames": 40,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_candle/world_candle.png",
+  "json": "res://assets/approved/fx/world_candle/world_candle.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_candle/world_candle.tres"
+ },
+ "world_desire_blink_in": {
+  "pixelfx_id": "calamity/world_blink",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   64,
+   76
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   72
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_blink_in/world_desire_blink_in.png",
+  "json": "res://assets/approved/fx/world_desire_blink_in/world_desire_blink_in.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_blink_in/world_desire_blink_in.tres"
+ },
+ "world_desire_blink_out": {
+  "pixelfx_id": "calamity/world_blink",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   72,
+   80
+  ],
+  "fps": 30,
+  "pivot": [
+   34,
+   76
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_blink_out/world_desire_blink_out.png",
+  "json": "res://assets/approved/fx/world_desire_blink_out/world_desire_blink_out.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_blink_out/world_desire_blink_out.tres"
+ },
+ "world_desire_clock_in": {
+  "pixelfx_id": "calamity/world_time_stop_in",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   106,
+   108
+  ],
+  "fps": 20,
+  "pivot": [
+   53,
+   95
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_clock_in/world_desire_clock_in.png",
+  "json": "res://assets/approved/fx/world_desire_clock_in/world_desire_clock_in.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_clock_in/world_desire_clock_in.tres"
+ },
+ "world_desire_clock_out": {
+  "pixelfx_id": "calamity/world_time_stop_out",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   154,
+   112
+  ],
+  "fps": 20,
+  "pivot": [
+   76,
+   98
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_clock_out/world_desire_clock_out.png",
+  "json": "res://assets/approved/fx/world_desire_clock_out/world_desire_clock_out.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_clock_out/world_desire_clock_out.tres"
+ },
+ "world_desire_column_low": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   89
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_column_low/world_desire_column_low.png",
+  "json": "res://assets/approved/fx/world_desire_column_low/world_desire_column_low.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_column_low/world_desire_column_low.tres"
+ },
+ "world_desire_feather": {
+  "pixelfx_id": "calamity/world_feather",
+  "palette_ramp": "ichor",
+  "kind": "impact",
+  "angles": [
+   -45,
+   -30,
+   -15,
+   0,
+   15,
+   30,
+   45
+  ],
+  "size": [
+   30,
+   38
+  ],
+  "fps": 15,
+  "pivot": [
+   4,
+   19
+  ],
+  "frames": 4,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_feather/world_desire_feather.png",
+  "json": "res://assets/approved/fx/world_desire_feather/world_desire_feather.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_feather/world_desire_feather.tres"
+ },
+ "world_desire_halo": {
+  "pixelfx_id": "holy/halo",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   30,
+   60
+  ],
+  "fps": 15,
+  "pivot": [
+   13,
+   57
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_halo/world_desire_halo.png",
+  "json": "res://assets/approved/fx/world_desire_halo/world_desire_halo.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/world_desire_halo/world_desire_halo.tres"
+ },
+ "world_desire_pillar": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   238
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   233
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_pillar/world_desire_pillar.png",
+  "json": "res://assets/approved/fx/world_desire_pillar/world_desire_pillar.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_pillar/world_desire_pillar.tres"
+ },
+ "world_desire_shield": {
+  "pixelfx_id": "holy/divine-shield",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   80
+  ],
+  "fps": 10,
+  "pivot": [
+   39,
+   62
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_shield/world_desire_shield.png",
+  "json": "res://assets/approved/fx/world_desire_shield/world_desire_shield.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/world_desire_shield/world_desire_shield.tres"
+ },
+ "world_desire_sigil": {
+  "pixelfx_id": "calamity/world_sigil",
+  "palette_ramp": "ichor",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   58,
+   18
+  ],
+  "fps": 12,
+  "pivot": [
+   28,
+   9
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_sigil/world_desire_sigil.png",
+  "json": "res://assets/approved/fx/world_desire_sigil/world_desire_sigil.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sigil/world_desire_sigil.tres"
+ },
+ "world_desire_sigil_burst": {
+  "pixelfx_id": "calamity/world_holy_column",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   238
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   233
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_sigil_burst/world_desire_sigil_burst.png",
+  "json": "res://assets/approved/fx/world_desire_sigil_burst/world_desire_sigil_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sigil_burst/world_desire_sigil_burst.tres"
+ },
+ "world_desire_smite": {
+  "pixelfx_id": "calamity/world_palm_light",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   6,
+   33
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_smite/world_desire_smite.png",
+  "json": "res://assets/approved/fx/world_desire_smite/world_desire_smite.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_smite/world_desire_smite.tres"
+ },
+ "world_desire_smite_hit": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   100,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_smite_hit/world_desire_smite_hit.png",
+  "json": "res://assets/approved/fx/world_desire_smite_hit/world_desire_smite_hit.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_smite_hit/world_desire_smite_hit.tres"
+ },
+ "world_desire_sunburst": {
+  "pixelfx_id": "calamity/world_sunburst",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   48,
+   48
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_sunburst/world_desire_sunburst.png",
+  "json": "res://assets/approved/fx/world_desire_sunburst/world_desire_sunburst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_sunburst/world_desire_sunburst.tres"
+ },
+ "world_desire_wings_flap": {
+  "pixelfx_id": "calamity/world_wings_flap",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   64,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   32,
+   42
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_desire_wings_flap/world_desire_wings_flap.png",
+  "json": "res://assets/approved/fx/world_desire_wings_flap/world_desire_wings_flap.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_wings_flap/world_desire_wings_flap.tres"
+ },
+ "world_desire_wings_open": {
+  "pixelfx_id": "calamity/world_wings",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   60,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   30,
+   42
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_desire_wings_open/world_desire_wings_open.png",
+  "json": "res://assets/approved/fx/world_desire_wings_open/world_desire_wings_open.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_desire_wings_open/world_desire_wings_open.tres"
+ },
+ "world_god_rays": {
+  "pixelfx_id": "calamity/world_god_rays",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   310,
+   180
+  ],
+  "fps": 2,
+  "pivot": [
+   160,
+   170
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_god_rays/world_god_rays.png",
+  "json": "res://assets/approved/fx/world_god_rays/world_god_rays.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_god_rays/world_god_rays.tres"
+ },
+ "world_golem_absorb": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "golem_ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_absorb/world_golem_absorb.png",
+  "json": "res://assets/approved/fx/world_golem_absorb/world_golem_absorb.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_absorb/world_golem_absorb.tres"
+ },
+ "world_golem_absorb_v3": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "golem_ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_absorb_v3/world_golem_absorb_v3.png",
+  "json": "res://assets/approved/fx/world_golem_absorb_v3/world_golem_absorb_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_absorb_v3/world_golem_absorb_v3.tres"
+ },
+ "world_golem_blunt": {
+  "pixelfx_id": "impacts/blunt-hit",
+  "palette_ramp": "golem",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   90,
+   60
+  ],
+  "fps": 20,
+  "pivot": [
+   48,
+   51
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_blunt/world_golem_blunt.png",
+  "json": "res://assets/approved/fx/world_golem_blunt/world_golem_blunt.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_blunt/world_golem_blunt.tres"
+ },
+ "world_golem_blunt_v3": {
+  "pixelfx_id": "impacts/blunt-hit",
+  "palette_ramp": "golem",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   90,
+   60
+  ],
+  "fps": 20,
+  "pivot": [
+   48,
+   51
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_blunt_v3/world_golem_blunt_v3.png",
+  "json": "res://assets/approved/fx/world_golem_blunt_v3/world_golem_blunt_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_blunt_v3/world_golem_blunt_v3.tres"
+ },
+ "world_golem_claw": {
+  "pixelfx_id": "melee/claw-swipe",
+  "palette_ramp": "golem_ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   42
+  ],
+  "fps": 15,
+  "pivot": [
+   5,
+   39
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_claw/world_golem_claw.png",
+  "json": "res://assets/approved/fx/world_golem_claw/world_golem_claw.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_claw/world_golem_claw.tres"
+ },
+ "world_golem_claw_v3": {
+  "pixelfx_id": "melee/claw-swipe",
+  "palette_ramp": "golem_ichor",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   42
+  ],
+  "fps": 15,
+  "pivot": [
+   5,
+   39
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_claw_v3/world_golem_claw_v3.png",
+  "json": "res://assets/approved/fx/world_golem_claw_v3/world_golem_claw_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_claw_v3/world_golem_claw_v3.tres"
+ },
+ "world_golem_clink": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "golem",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   58
+  ],
+  "fps": 20,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_clink/world_golem_clink.png",
+  "json": "res://assets/approved/fx/world_golem_clink/world_golem_clink.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_clink/world_golem_clink.tres"
+ },
+ "world_golem_clink_v3": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "golem",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   58
+  ],
+  "fps": 20,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_clink_v3/world_golem_clink_v3.png",
+  "json": "res://assets/approved/fx/world_golem_clink_v3/world_golem_clink_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_clink_v3/world_golem_clink_v3.tres"
+ },
+ "world_golem_motes": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "golem_ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_motes/world_golem_motes.png",
+  "json": "res://assets/approved/fx/world_golem_motes/world_golem_motes.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_motes/world_golem_motes.tres"
+ },
+ "world_golem_motes_v3": {
+  "pixelfx_id": "calamity/charge-motes",
+  "palette_ramp": "golem_ichor",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   40,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   20,
+   18
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_motes_v3/world_golem_motes_v3.png",
+  "json": "res://assets/approved/fx/world_golem_motes_v3/world_golem_motes_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_motes_v3/world_golem_motes_v3.tres"
+ },
+ "world_golem_pillar": {
+  "pixelfx_id": "fire/flame-pillar",
+  "palette_ramp": "golem_ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   170,
+   108
+  ],
+  "fps": 12,
+  "pivot": [
+   85,
+   91
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_pillar/world_golem_pillar.png",
+  "json": "res://assets/approved/fx/world_golem_pillar/world_golem_pillar.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_pillar/world_golem_pillar.tres"
+ },
+ "world_golem_pillar_v3": {
+  "pixelfx_id": "fire/flame-pillar",
+  "palette_ramp": "golem_ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   170,
+   108
+  ],
+  "fps": 12,
+  "pivot": [
+   85,
+   91
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_pillar_v3/world_golem_pillar_v3.png",
+  "json": "res://assets/approved/fx/world_golem_pillar_v3/world_golem_pillar_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_pillar_v3/world_golem_pillar_v3.tres"
+ },
+ "world_golem_slam": {
+  "pixelfx_id": "impacts/ground-slam",
+  "palette_ramp": "golem",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   204,
+   128
+  ],
+  "fps": 15,
+  "pivot": [
+   104,
+   102
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_slam/world_golem_slam.png",
+  "json": "res://assets/approved/fx/world_golem_slam/world_golem_slam.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_slam/world_golem_slam.tres"
+ },
+ "world_golem_slam_v3": {
+  "pixelfx_id": "impacts/ground-slam",
+  "palette_ramp": "golem",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   204,
+   128
+  ],
+  "fps": 15,
+  "pivot": [
+   104,
+   102
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_golem_slam_v3/world_golem_slam_v3.png",
+  "json": "res://assets/approved/fx/world_golem_slam_v3/world_golem_slam_v3.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_golem_slam_v3/world_golem_slam_v3.tres"
+ },
+ "world_leaf_rust": {
+  "pixelfx_id": "calamity/world_leaf",
+  "palette_ramp": "umbra",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   10,
+   10
+  ],
+  "fps": 12,
+  "pivot": [
+   4,
+   4
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_leaf_rust/world_leaf_rust.png",
+  "json": "res://assets/approved/fx/world_leaf_rust/world_leaf_rust.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_leaf_rust/world_leaf_rust.tres"
+ },
+ "world_leaf_straw": {
+  "pixelfx_id": "calamity/world_leaf",
+  "palette_ramp": "bone",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   10,
+   10
+  ],
+  "fps": 12,
+  "pivot": [
+   4,
+   4
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_leaf_straw/world_leaf_straw.png",
+  "json": "res://assets/approved/fx/world_leaf_straw/world_leaf_straw.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_leaf_straw/world_leaf_straw.tres"
+ },
+ "world_leaf_wine": {
+  "pixelfx_id": "calamity/world_leaf",
+  "palette_ramp": "ferrum",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   10,
+   10
+  ],
+  "fps": 12,
+  "pivot": [
+   4,
+   4
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_leaf_wine/world_leaf_wine.png",
+  "json": "res://assets/approved/fx/world_leaf_wine/world_leaf_wine.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_leaf_wine/world_leaf_wine.tres"
+ },
+ "world_rain_far_0": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_far_0/world_rain_far_0.png",
+  "json": "res://assets/approved/fx/world_rain_far_0/world_rain_far_0.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_far_0/world_rain_far_0.tres"
+ },
+ "world_rain_far_1": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_far_1/world_rain_far_1.png",
+  "json": "res://assets/approved/fx/world_rain_far_1/world_rain_far_1.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_far_1/world_rain_far_1.tres"
+ },
+ "world_rain_far_2": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_far_2/world_rain_far_2.png",
+  "json": "res://assets/approved/fx/world_rain_far_2/world_rain_far_2.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_far_2/world_rain_far_2.tres"
+ },
+ "world_rain_near_0": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_near_0/world_rain_near_0.png",
+  "json": "res://assets/approved/fx/world_rain_near_0/world_rain_near_0.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_near_0/world_rain_near_0.tres"
+ },
+ "world_rain_near_1": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_near_1/world_rain_near_1.png",
+  "json": "res://assets/approved/fx/world_rain_near_1/world_rain_near_1.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_near_1/world_rain_near_1.tres"
+ },
+ "world_rain_near_2": {
+  "pixelfx_id": "calamity/world_rain",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   320
+  ],
+  "fps": 30,
+  "pivot": [
+   0,
+   0
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_rain_near_2/world_rain_near_2.png",
+  "json": "res://assets/approved/fx/world_rain_near_2/world_rain_near_2.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_rain_near_2/world_rain_near_2.tres"
+ },
+ "world_splash_l": {
+  "pixelfx_id": "calamity/world_drop_splash",
+  "palette_ramp": "steel",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   12,
+   8
+  ],
+  "fps": 30,
+  "pivot": [
+   5,
+   6
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_splash_l/world_splash_l.png",
+  "json": "res://assets/approved/fx/world_splash_l/world_splash_l.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_splash_l/world_splash_l.tres"
+ },
+ "world_splash_s": {
+  "pixelfx_id": "calamity/world_drop_splash",
+  "palette_ramp": "steel",
+  "kind": "spark",
+  "angles": [
+   0
+  ],
+  "size": [
+   8,
+   6
+  ],
+  "fps": 30,
+  "pivot": [
+   3,
+   4
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_splash_s/world_splash_s.png",
+  "json": "res://assets/approved/fx/world_splash_s/world_splash_s.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_splash_s/world_splash_s.tres"
+ },
+ "world_worm_boulder": {
+  "pixelfx_id": "nature/boulder",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   194,
+   76
+  ],
+  "fps": 12,
+  "pivot": [
+   20,
+   65
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_boulder/world_worm_boulder.png",
+  "json": "res://assets/approved/fx/world_worm_boulder/world_worm_boulder.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_boulder/world_worm_boulder.tres"
+ },
+ "world_worm_cloud": {
+  "pixelfx_id": "nature/poison-cloud",
+  "palette_ramp": "enemy",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   172,
+   42
+  ],
+  "fps": 10,
+  "pivot": [
+   85,
+   39
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_cloud/world_worm_cloud.png",
+  "json": "res://assets/approved/fx/world_worm_cloud/world_worm_cloud.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_cloud/world_worm_cloud.tres"
+ },
+ "world_worm_pool": {
+  "pixelfx_id": "nature/toxic-puddle",
+  "palette_ramp": "enemy",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   72,
+   44
+  ],
+  "fps": 10,
+  "pivot": [
+   35,
+   39
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_pool/world_worm_pool.png",
+  "json": "res://assets/approved/fx/world_worm_pool/world_worm_pool.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_pool/world_worm_pool.tres"
+ },
+ "world_worm_quake": {
+  "pixelfx_id": "nature/quake",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   136,
+   56
+  ],
+  "fps": 12,
+  "pivot": [
+   70,
+   49
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_quake/world_worm_quake.png",
+  "json": "res://assets/approved/fx/world_worm_quake/world_worm_quake.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_quake/world_worm_quake.tres"
+ },
+ "world_worm_root": {
+  "pixelfx_id": "nature/root-snare",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   72,
+   40
+  ],
+  "fps": 10,
+  "pivot": [
+   35,
+   31
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_root/world_worm_root.png",
+  "json": "res://assets/approved/fx/world_worm_root/world_worm_root.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_root/world_worm_root.tres"
+ },
+ "world_worm_shard": {
+  "pixelfx_id": "ice/ice-lance",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   0,
+   22,
+   45,
+   67,
+   90,
+   112,
+   135,
+   157,
+   180,
+   202,
+   225,
+   247,
+   270,
+   292,
+   315,
+   337
+  ],
+  "size": [
+   80,
+   80
+  ],
+  "fps": 10,
+  "pivot": [
+   40,
+   40
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/world_worm_shard/world_worm_shard.png",
+  "json": "res://assets/approved/fx/world_worm_shard/world_worm_shard.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_shard/world_worm_shard.tres"
+ },
+ "world_worm_spike": {
+  "pixelfx_id": "nature/earth-spike",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   208,
+   132
+  ],
+  "fps": 12,
+  "pivot": [
+   97,
+   125
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_spike/world_worm_spike.png",
+  "json": "res://assets/approved/fx/world_worm_spike/world_worm_spike.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_spike/world_worm_spike.tres"
+ },
+ "world_worm_spit": {
+  "pixelfx_id": "nature/acid-splash",
+  "palette_ramp": "enemy",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   90
+  ],
+  "fps": 15,
+  "pivot": [
+   55,
+   81
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_spit/world_worm_spit.png",
+  "json": "res://assets/approved/fx/world_worm_spit/world_worm_spit.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_spit/world_worm_spit.tres"
+ },
+ "world_worm_spore": {
+  "pixelfx_id": "nature/spore-burst",
+  "palette_ramp": "enemy",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   86
+  ],
+  "fps": 10,
+  "pivot": [
+   47,
+   83
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_spore/world_worm_spore.png",
+  "json": "res://assets/approved/fx/world_worm_spore/world_worm_spore.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_spore/world_worm_spore.tres"
+ },
+ "world_worm_thorns": {
+  "pixelfx_id": "nature/thorns",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   194,
+   60
+  ],
+  "fps": 10,
+  "pivot": [
+   9,
+   55
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_thorns/world_worm_thorns.png",
+  "json": "res://assets/approved/fx/world_worm_thorns/world_worm_thorns.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_thorns/world_worm_thorns.tres"
+ },
+ "world_worm_tornado": {
+  "pixelfx_id": "nature/tornado",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   146,
+   120
+  ],
+  "fps": 10,
+  "pivot": [
+   77,
+   113
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_tornado/world_worm_tornado.png",
+  "json": "res://assets/approved/fx/world_worm_tornado/world_worm_tornado.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_tornado/world_worm_tornado.tres"
+ },
+ "world_worm_vine": {
+  "pixelfx_id": "nature/vine-whip",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   142,
+   86
+  ],
+  "fps": 12,
+  "pivot": [
+   59,
+   81
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/world_worm_vine/world_worm_vine.png",
+  "json": "res://assets/approved/fx/world_worm_vine/world_worm_vine.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/world_worm_vine/world_worm_vine.tres"
+ }
+}

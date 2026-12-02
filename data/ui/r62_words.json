@@ -1,0 +1,30 @@
+{
+  "_about": "Run 62 F (D5, STORY > R62 CONCISE): the words a player reads, before -> after. Every UI string drawn through UiStyle (text, width, buttons, prompts, headers, key lines) and every Esc ask / answer is looked up here while the row is ON; a string not here is drawn as it is. UI words only (a key, a verb, a place name, a number). The same thing has the same word everywhere. A line that goes is cut at its source, never mapped to an empty string. docs/goal62/WORDS.md lists every string on the route. GG edits the right-hand side.",
+  "replace": {
+    "SAVE GAME": "SAVE",
+    "SKIP AGAIN TO OPEN THE NEXT ROOM": "PRESS AGAIN",
+    "MAIN MENU AGAIN TO LEAVE": "PRESS AGAIN",
+    "MAIN MENU AGAIN: CONTINUE IS BEFORE THE FIGHT": "PRESS AGAIN",
+    "QUIT AGAIN TO CLOSE": "PRESS AGAIN",
+    "SAVED: CONTINUE IS BEFORE THE FIGHT": "SAVED",
+    "NOTHING TO SAVE YET": "NOTHING TO SAVE",
+    "SOUND IS OFF: SETTINGS > MASTER VOLUME": "MUTED",
+    "MUSIC IS OFF: SETTINGS > MUSIC VOLUME": "MUSIC 0",
+    "SAVE FROM AN OLDER BUILD": "OUTDATED",
+    "ANOTHER CLASS: PICKED IN THE YARD ON A NEW GAME": "ANOTHER CLASS",
+    "WEAPON TIERS ARE NOT IN CHAPTER 1": "NOT IN CHAPTER 1",
+    "THE OTHER PATH IS TAKEN": "PATH TAKEN",
+    "ENTER OR CLICK TO WEAR OR TAKE OFF": "ENTER: WEAR OR TAKE OFF",
+    "CHOOSE ONE PATH AT THE FORK": "ONE PATH AT THE FORK",
+    "POWERS ABOVE, UPGRADES BELOW": "FOUND ABOVE, BOUGHT BELOW"
+  },
+  "same_word": {
+    "HOOK": "GRAPPLE",
+    "2 JUMP": "DOUBLE JUMP",
+    "JUMP TWICE": "DOUBLE JUMP",
+    "DASH 2": "SECOND DASH",
+    "FLOAT": "GLIDE",
+    "GRIMOIRE": "SKILLS"
+  },
+  "_about_same_word": "One name for one thing (the grapple, the double jump, the second dash, the glide, the skills book): the Tab labels, the floor caps and the Cairnspire card say the same word. May be one word longer than before."
+}

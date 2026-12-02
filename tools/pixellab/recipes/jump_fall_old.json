@@ -1,0 +1,24 @@
+{
+ "clip": "jump_fall_old",
+ "drawings": [
+  {
+   "name": "fall_a",
+   "src": "takes/J_fall/raw/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "fall_b",
+   "src": "takes/J_fall/raw/f02.png",
+   "hold": 4
+  }
+ ],
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto"
+}

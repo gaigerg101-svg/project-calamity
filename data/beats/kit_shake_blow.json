@@ -1,0 +1,25 @@
+{
+ "id": "kit_shake_blow",
+ "kind": "scene",
+ "label": "KIT: SHAKE, A BLOW FROM THE LEFT",
+ "desc": "trauma shake: a blow from the left kicks the view right, then it rattles and dies",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 3
+  },
+  {
+   "op": "trauma",
+   "profile": "heavy",
+   "dir": [
+    1,
+    0
+   ]
+  },
+  {
+   "op": "wait",
+   "f": 40
+  }
+ ]
+}

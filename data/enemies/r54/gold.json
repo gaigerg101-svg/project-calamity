@@ -1,0 +1,30 @@
+{
+ "_about": "Run 54 lane E (GG live 28 Nov 17:48 'more parriable at times'; docs/goal54/RULES_E.md E1-E5): per enemy kind, the attack whose every Nth use (per enemy, from its spawn) is a GOLD beat; read by game/enemies/r54_enemy_gold.gd behind F2 WORLD > R54 ENEMY ATTACKS. Kept out of data/enemies/<kind>.json so the kinds' own data stays Run 53 byte for byte (tests/r52_e_off_test.gd).",
+ "kinds": {
+  "snow_pilgrim": {
+   "attack": "shove",
+   "every": 2,
+   "_why": "Run 54 E: every 2nd shove is gold (red, GOLD, red, GOLD): the slab he drives at you can be met; a perfect parry drops the slab: open x3 for 100 ticks (RULES_E E1)"
+  },
+  "snow_tortoise": {
+   "attack": "snap",
+   "every": 2,
+   "_why": "Run 54 E: every 2nd snap is gold: parry the head as it snaps out and the shell is no guard for 100 ticks (x3, RULES_E E1)"
+  },
+  "snow_ram": {
+   "attack": "charge",
+   "every": 2,
+   "_why": "Run 54 E: every 2nd charge is gold: stand and parry the horns as they reach you (the chain line is the same); open x3 for 100 ticks (RULES_E E1)"
+  },
+  "wl_trooper": {
+   "attack": "lunge",
+   "every": 2,
+   "_why": "Run 54 E: every 2nd bayonet lunge is gold (the rise from a vent stays red: it comes from below); open x3 for 100 ticks (RULES_E E1)"
+  },
+  "wl_mule": {
+   "attack": "slam",
+   "every": 2,
+   "_why": "Run 54 E: every 2nd slam is gold: parry the hooves as the shockwave lands (or jump it as before); the armour is down x3 for 100 ticks (RULES_E E1)"
+  }
+ }
+}

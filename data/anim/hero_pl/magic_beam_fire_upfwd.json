@@ -1,0 +1,75 @@
+{
+ "clip": "magic_beam_fire_upfwd",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  3,
+  4,
+  6,
+  10
+ ],
+ "ticks": 25,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/beam_fire_upfwd/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/beam_fire_upfwd/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "takes/beam_fire_upfwd/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "d3",
+   "src": "takes/beam_fire_upfwd/f05.png",
+   "hold": 6
+  },
+  {
+   "name": "d4",
+   "src": "takes/beam_fire_upfwd/f08.png",
+   "hold": 10
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   60,
+   12
+  ],
+  [
+   54,
+   11
+  ],
+  [
+   53,
+   11
+  ],
+  [
+   54,
+   11
+  ],
+  [
+   54,
+   13
+  ]
+ ],
+ "release": 1,
+ "dir": "upfwd",
+ "plant": false,
+ "note": "beam fire up-forward"
+}

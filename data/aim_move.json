@@ -1,0 +1,18 @@
+{
+  "_doc": "Run 05 lane C (C1): how aiming and moving mix, per attack id (read by game/combat/aim_move.gd). The ground moves of every weapon are move_mode 'free' (he runs at full speed while he casts or shoots: the Terraria rule, kept). These rows only ADD a commitment to the long moves. speed_mult: share of his run speed while that move runs on the ground (the bow draw: 0.6). root: true = he stands still on the ground while it runs (the Arcanum beam). recoil_px: the upper body kicks back this many px (one number per tick, starting on the release frame; a whole-pixel shift of the drawing, never a push of the hero). F2 PLAYER > AIM turns each rule off (OFF = the old behaviour exactly).",
+  "ease_px_s_per_tick": 240,
+  "root_stop_px_s_per_tick": 80,
+  "attacks": {
+    "sagitta_draw": {"speed_mult": 0.6},
+    "sagitta_charge": {"speed_mult": 0.6},
+    "sagitta_quick": {"recoil_px": [2, 1, 1]},
+    "sagitta_heavy": {"recoil_px": [3, 2, 1]},
+    "sagitta_plasma": {"recoil_px": [3, 2, 1]},
+    "sagitta_plasma_small": {"recoil_px": [2, 1, 1]},
+    "arcanum_beam": {"root": true, "recoil_px": [2, 2, 1]},
+    "arcanum_beam_small": {"root": true, "recoil_px": [2, 1, 1]},
+    "arcanum_beam_charge": {"root": true},
+    "arcanum_bolt_l": {"recoil_px": [1, 1, 1]},
+    "arcanum_bolt_r": {"recoil_px": [1, 1, 1]}
+  }
+}

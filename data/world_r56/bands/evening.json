@@ -1,0 +1,21 @@
+{
+ "_about": "Run 56 lane B: the evening (the town at night): the dead god's face at night behind the roofs, the town's sky toned to night (tools/r56b/tone.py band). Needs R56Places.apply(room, 'evening') (a lead hook) to act.",
+ "_rule": "the same picture as the town's sky, its values 0.03..0.24 on the indigo ramp, cool; 46 one-pixel stars on the flat night sky (seeded)",
+ "spaces": {
+  "evening": {
+   "hide": [
+    "sky"
+   ],
+   "bands": [
+    {
+     "name": "sky",
+     "png": "res://art/arenas/evening56/sky_r56.png",
+     "rate": 0.0625,
+     "x": -60,
+     "y": -20,
+     "z": -24
+    }
+   ]
+  }
+ }
+}

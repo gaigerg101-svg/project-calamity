@@ -1,0 +1,122 @@
+{
+ "id": "fin_ledge_reveal",
+ "kind": "scene",
+ "label": "FINALE: THE LEDGE REVEALED",
+ "desc": "the view lifts to her hovering over the deck (in shot all through), lightning in the clouds, she comes down while the frame holds both, she lands",
+ "cooldown": 600,
+ "later": "none",
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 10
+  },
+  {
+   "op": "mark",
+   "name": "reveal"
+  },
+  {
+   "op": "pan",
+   "target": "hero",
+   "dx": 110,
+   "dy": -120,
+   "f": 50,
+   "free": true
+  },
+  {
+   "op": "wait",
+   "f": 50
+  },
+  {
+   "op": "mark",
+   "name": "lightning"
+  },
+  {
+   "op": "wait",
+   "f": 6
+  },
+  {
+   "op": "hook",
+   "id": "fin_thunder_far"
+  },
+  {
+   "op": "mark",
+   "name": "descend"
+  },
+  {
+   "op": "frame2",
+   "target": "boss",
+   "f": 64,
+   "in_f": 30
+  },
+  {
+   "op": "wait",
+   "f": 34
+  },
+  {
+   "op": "trauma",
+   "profile": "land",
+   "dir": [
+    0,
+    1
+   ]
+  },
+  {
+   "op": "ring",
+   "target": "boss",
+   "dy": 0
+  },
+  {
+   "op": "hook",
+   "id": "fin_land_heavy"
+  },
+  {
+   "op": "mark",
+   "name": "landed"
+  },
+  {
+   "op": "wait",
+   "f": 14
+  },
+  {
+   "op": "cue",
+   "id": "swell_1_open"
+  },
+  {
+   "op": "mark",
+   "name": "clouds_part"
+  },
+  {
+   "op": "wait",
+   "f": 16
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 12
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 12
+  },
+  {
+   "op": "card",
+   "text": "THE LEDGE",
+   "f": 120
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

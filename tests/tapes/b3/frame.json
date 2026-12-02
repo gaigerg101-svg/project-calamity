@@ -1,0 +1,62 @@
+{
+ "preset": "crisp",
+ "name": "b3_frame",
+ "length": 420,
+ "spawn": [
+  500,
+  336
+ ],
+ "facing": 1,
+ "desire_x": 760,
+ "desire_intro": 10,
+ "desire_queue": [
+  "fan",
+  "tele",
+  "pillars"
+ ],
+ "desire_stop": false,
+ "holds": {
+  "move_left": [
+   [
+    40,
+    110
+   ],
+   [
+    250,
+    300
+   ]
+  ],
+  "move_right": [
+   [
+    130,
+    200
+   ]
+  ],
+  "jump": [
+   [
+    60,
+    76
+   ],
+   [
+    210,
+    226
+   ],
+   [
+    330,
+    346
+   ]
+  ],
+  "attack_a": [
+   [
+    150,
+    175
+   ]
+  ],
+  "dash": [
+   [
+    290,
+    292
+   ]
+  ]
+ }
+}

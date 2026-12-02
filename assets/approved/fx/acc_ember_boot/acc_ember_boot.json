@@ -1,0 +1,266 @@
+{
+ "frames": [
+  {
+   "filename": "acc_ember_boot a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 1",
+   "frame": {
+    "x": 22,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 2",
+   "frame": {
+    "x": 44,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 3",
+   "frame": {
+    "x": 66,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 4",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 5",
+   "frame": {
+    "x": 110,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 6",
+   "frame": {
+    "x": 132,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 7",
+   "frame": {
+    "x": 154,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 8",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  },
+  {
+   "filename": "acc_ember_boot a000 9",
+   "frame": {
+    "x": 198,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 42
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "acc_ember_boot.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 220,
+   "h": 42
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "fire/candle",
+   "name": "Candle",
+   "fps": 30,
+   "loop": false,
+   "frames": 10,
+   "frameSize": [
+    22,
+    42
+   ],
+   "pivot": [
+    11,
+    36
+   ],
+   "columns": 10,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "umbra,ferrum,white",
+   "options": {}
+  }
+ }
+}

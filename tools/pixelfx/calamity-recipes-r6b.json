@@ -1,0 +1,940 @@
+{
+ "_about": "Run 06 lane B recipes (tools/fx_r6b_build.py): dash looks and later effects, pixelfx first, native pixels, alpha 0/255, snapped to art/palette.json.",
+ "dash_blink_out": {
+  "effect": "arcane/blink-out",
+  "opts": {
+   "seed": 11
+  },
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,white,steel",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "skip": 0,
+  "tail_min": 6,
+  "pivot": [
+   0,
+   0
+  ],
+  "_note": "the caster squeezes to a line of light and pops (Blink dash, out). Sped up 2.6x, first 0.22 s (the crackle) dropped. No actor drawn: the hero is the actor.",
+  "drop": "0-2"
+ },
+ "dash_blink_in": {
+  "effect": "arcane/blink-in",
+  "opts": {
+   "seed": 11
+  },
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,white,steel",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "speed": 2.6,
+  "tail_min": 6,
+  "_note": "sparks spiral into a line of light that opens (Blink dash, in).",
+  "drop": "5-6"
+ },
+ "dash_ember_ring": {
+  "effect": "fire/fire-ring",
+  "opts": {
+   "reach": 14,
+   "seed": 6
+  },
+  "angles": [
+   0
+  ],
+  "snap": "umbra,ferrum,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 4.2,
+  "skip": 0.2,
+  "tail_min": 16,
+  "_note": "Ember Greaves: a small ring of flame at the boots, left behind the dash (spawned every few ticks)."
+ },
+ "dash_ram_crack": {
+  "effect": "impacts/ground-slam",
+  "opts": {
+   "reach": 22,
+   "seed": 5
+  },
+  "angles": [
+   -90
+  ],
+  "snap": "steel,umbra,white,ferrum",
+  "ramp": "steel",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "speed": 3.0,
+  "skip": 0.0,
+  "tail_min": 20,
+  "_note": "Ram dash hits a wall: the slam turned 90 degrees so the flash, cracks and shock waves run along the wall (single row a270, mirrored by facing). The slam's grey dust cloud (steel colours) is stripped after the export: it hid the wall; the flash, cracks and shock waves stay.",
+  "crop": [
+   44,
+   40,
+   12,
+   40
+  ],
+  "last": 11,
+  "strip_colors": [
+   "#4a4166",
+   "#766c98",
+   "#b5b4d0"
+  ]
+ },
+ "dash_hook_latch": {
+  "effect": "impacts/bullet-impact",
+  "opts": {
+   "seed": 3
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,ferrum",
+  "ramp": "steel",
+  "kind": "impact",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "speed": 1.6,
+  "tail_min": 4,
+  "_note": "Hook dash: the hook bites its latch point. Steel and white sparks (the relic_hook_latch sheet is gold: Ichor is the awakening's colour, the dash has no gold).",
+  "crop": [
+   22,
+   16,
+   16,
+   16
+  ]
+ },
+ "alt_spin_slash": {
+  "effect": "melee/spin-slash",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 256,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "_note": "Sword RMB alternate Spin Slash: the blade whirls once round the waist (melee/spin-slash), Ferrum red. Pivot on the chest.",
+  "center": [
+   0,
+   -26
+  ]
+ },
+ "alt_heavy_cleave": {
+  "effect": "melee/heavy-cleave",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 256,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "_note": "Sword RMB alternate Charged Cleave: a thick ember arc over the top into the floor (melee/heavy-cleave), Ferrum red.",
+  "center": [
+   0,
+   -26
+  ],
+  "speed": 2.0,
+  "last": 16,
+  "strip_colors": [
+   "#4a4166",
+   "#766c98"
+  ]
+ },
+ "alt_scythe_reap": {
+  "effect": "melee/scythe-reap",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 256,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "_note": "Sword RMB alternate Reaper: a slow huge dark crescent with a pale edge (melee/scythe-reap).",
+  "center": [
+   0,
+   -26
+  ],
+  "speed": 1.8,
+  "last": 18
+ },
+ "alt_rune_pillar": {
+  "effect": "arcane/magic-circle-cast",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 256,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Magic RMB alternate Rune Pillar: a circle draws itself on the floor, runes ignite, a column of light fires up (arcane/magic-circle-cast). Pivot on the floor centre.",
+  "speed": 6.0
+ },
+ "alt_starfall": {
+  "effect": "arcane/star-fall",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 256,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Magic RMB alternate Starfall: stars streak down across an area (arcane/star-fall).",
+  "speed": 2.6
+ },
+ "alt_void_orb": {
+  "effect": "shadow/void-orb",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,outline,steel,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 192,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Magic RMB alternate Void Orb: a black orb with a pale rim and a vortex (shadow/void-orb), loops while it flies. Played once (about 0.8 s) where the move casts it.",
+  "speed": 2.5,
+  "last": 24,
+  "once": true
+ },
+ "alt_grasping_hands": {
+  "effect": "shadow/grasping-hands",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "umbra,outline,white",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 224,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Daggers RMB alternate Grasping Hands: shadow arms burst up and clench (shadow/grasping-hands), Umbra.",
+  "speed": 3.0,
+  "last": 22
+ },
+ "alt_life_steal": {
+  "effect": "shadow/life-steal",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "umbra,ferrum,white",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 224,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Daggers RMB alternate Life Steal: red orbs bleed out and whip home (shadow/life-steal). The caster's crimson flood is the hero, not drawn.",
+  "speed": 2.0,
+  "last": 26
+ },
+ "alt_ice_lance": {
+  "effect": "ice/ice-lance",
+  "opts": {},
+  "angles": [
+   -90,
+   -60,
+   -30,
+   0,
+   30,
+   60,
+   90
+  ],
+  "snap": "sagitta,white,steel",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 15,
+  "tail_min": 1,
+  "_note": "Bow RMB alternate Ice Lance: a faceted ice spear flying (ice/ice-lance), loops, 9 aim rows.",
+  "crop": [
+   60,
+   24,
+   28,
+   24
+  ]
+ },
+ "alt_ice_shatter": {
+  "effect": "ice/ice-shatter",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "sagitta,white,steel",
+  "ramp": "sagitta",
+  "kind": "boss",
+  "max": 224,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 10,
+  "_note": "Bow RMB alternate Ice Lance, on a hit: the ice bursts into chunks (ice/ice-shatter).",
+  "speed": 2.2,
+  "last": 20
+ },
+ "alt_spirit_arrow": {
+  "effect": "fire/spirit-flame",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "sagitta,white,outline",
+  "ramp": "sagitta",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Bow RMB alternate Spirit Arrows: a cold teal ghost fire that follows its mark (fire/spirit-flame), loops.",
+  "speed": 3.0
+ },
+ "acc_ember_boot": {
+  "effect": "fire/candle",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "umbra,ferrum,white",
+  "ramp": "umbra",
+  "kind": "impact",
+  "max": 64,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Ember Greaves: a small flame at each boot on the run (the flame of fire/candle; the candle is erased). Pivot sits 12 px below the flame base: the game offsets it onto the heel.",
+  "speed": 4.0,
+  "crop": [
+   16,
+   40,
+   16,
+   10
+  ],
+  "erase_rel": [
+   [
+    -30,
+    -12,
+    30,
+    12
+   ]
+  ],
+  "despeckle": true,
+  "once": true,
+  "last": 9
+ },
+ "acc_wings": {
+  "effect": "holy/resurrection",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "white,ichor,steel",
+  "ramp": "ichor",
+  "kind": "boss",
+  "max": 170,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 10,
+  "_note": "Seraph Wings: the wings of holy/resurrection only (the light shaft, halo, floor line and caster are erased): they unfold, beat once and scatter. Played behind the body on a double jump; the last spread drawing is held while gliding.",
+  "speed": 2.5,
+  "skip": 1.1,
+  "last": 21,
+  "despeckle": true,
+  "erase_rel": [
+   [
+    -14,
+    -140,
+    14,
+    -28
+   ],
+   [
+    -6,
+    -140,
+    6,
+    0
+   ],
+   [
+    -90,
+    -6,
+    90,
+    10
+   ]
+  ]
+ },
+ "acc_cloak": {
+  "effect": "shadow/shadow-flames",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,outline,steel",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Veil of the Hollow: small dark wisps lift off the shoulders (shadow/shadow-flames, the top 30 px, played once).",
+  "once": true,
+  "speed": 4.0,
+  "last": 10,
+  "crop": [
+   16,
+   30,
+   16,
+   4
+  ]
+ },
+ "land_hard": {
+  "effect": "impacts/heavy-landing",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "kind": "boss",
+  "max": 192,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "_note": "Hard landing dust: two dust rings roll out along the floor, pebbles hop (impacts/heavy-landing).",
+  "speed": 1.6
+ },
+ "land_soft": {
+  "effect": "impacts/heavy-landing",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "kind": "charged",
+  "max": 192,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 3,
+  "_note": "Soft landing dust: a small puff each side (impacts/heavy-landing, small, cropped).",
+  "speed": 2.4,
+  "crop": [
+   40,
+   24,
+   40,
+   4
+  ]
+ },
+ "lightning_thunderclap": {
+  "effect": "lightning/thunderclap",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 10,
+  "_note": "Storm Choker, perfect parry: a violet thunderclap round the hero (lightning/thunderclap).",
+  "speed": 1.3
+ },
+ "impacts_ground_slam": {
+  "effect": "impacts/ground-slam",
+  "opts": {
+   "reach": 60,
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,umbra,white,ichor",
+  "ramp": "steel",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 10,
+  "_note": "Grave Lantern, hard landing: the ground slam shock (impacts/ground-slam), smaller reach.",
+  "speed": 1.6
+ },
+ "holy_feather_burst": {
+  "effect": "holy/feather-burst",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "white,ichor,steel",
+  "ramp": "ichor",
+  "kind": "boss",
+  "max": 192,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 6,
+  "speed": 1.6,
+  "_note": "Seraph Wings: a puff of feathers on the double jump (holy/feather-burst), ivory and gold. Lane C's AccessoryEffects spawns it by this id."
+ },
+ "loco_skid_dust": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "impacts/heavy-landing",
+  "kind": "charged",
+  "max": 192,
+  "tail_min": 3,
+  "speed": 2.2,
+  "crop": [
+   2,
+   16,
+   64,
+   3
+  ],
+  "_note": "Skid: dust the front boot pushes ahead of him as he brakes (the right ring of impacts/heavy-landing). Pivot on the floor at the boot; faces right, mirrored by his travel direction.",
+  "drop": "0-0",
+  "despeckle": true
+ },
+ "loco_start_dust": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "impacts/heavy-landing",
+  "kind": "charged",
+  "max": 192,
+  "tail_min": 3,
+  "speed": 2.6,
+  "crop": [
+   56,
+   12,
+   2,
+   3
+  ],
+  "_note": "Run start: a small kick of dust thrown back from the rear boot (the left ring of impacts/heavy-landing). Pivot on the floor at the heel.",
+  "drop": "0-0",
+  "despeckle": true
+ },
+ "loco_dj_puff": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "impacts/heavy-landing",
+  "kind": "charged",
+  "max": 192,
+  "tail_min": 3,
+  "speed": 2.8,
+  "crop": [
+   30,
+   10,
+   30,
+   3
+  ],
+  "_note": "Double jump: a small ring of air dust each side of his boots (impacts/heavy-landing, tiny, first flash frame dropped).",
+  "drop": "0-0",
+  "despeckle": true
+ },
+ "acc_thorn_sigil": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,outline,white",
+  "ramp": "ferrum",
+  "pad": 1,
+  "fps": 30,
+  "effect": "arcane/rune-circle",
+  "kind": "charged",
+  "max": 192,
+  "tail_min": 3,
+  "speed": 3.5,
+  "once": true,
+  "_note": "Thorn Sigil: a thorn sigil glows on the floor under him when a finisher fires (arcane/rune-circle, played once, owner colour ferrum).",
+  "crop": [
+   54,
+   6,
+   54,
+   20
+  ],
+  "despeckle": true
+ },
+ "path_shadow": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "shadow/shadow-flames",
+  "snap": "umbra,outline,white",
+  "ramp": "umbra",
+  "max": 128,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Daggers path Shadow, tiers 4 to 7 (skill-screen preview and finisher): cold inside-out flames on the floor (shadow/shadow-flames), Umbra orange. Named path_shadow because data/upgrade_paths.json asks for it."
+ },
+ "path_shadow_t8": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "shadow/shadow-flames",
+  "snap": "ichor,outline,white",
+  "ramp": "ichor",
+  "max": 128,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Daggers path Shadow, tier 8: the same flames in Ichor gold."
+ },
+ "path_venom": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "nature/poison-cloud",
+  "snap": "enemy,outline,white",
+  "ramp": "enemy",
+  "max": 192,
+  "speed": 2.4,
+  "crop": [
+   84,
+   60,
+   84,
+   8
+  ],
+  "hits": [
+   0.2,
+   0.6
+  ],
+  "freeze": 0.05,
+  "_note": "Daggers path Venom, tiers 4 to 7: a poison miasma along the floor (nature/poison-cloud, played once, cropped), enemy-green ramp."
+ },
+ "path_venom_t8": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "nature/poison-cloud",
+  "snap": "ichor,outline,white",
+  "ramp": "ichor",
+  "max": 192,
+  "speed": 2.4,
+  "crop": [
+   84,
+   60,
+   84,
+   8
+  ],
+  "hits": [
+   0.2,
+   0.6
+  ],
+  "freeze": 0.05,
+  "_note": "Daggers path Venom, tier 8: the same cloud in Ichor gold."
+ },
+ "path_frost": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "ice/ice-spikes",
+  "snap": "sagitta,outline,white",
+  "ramp": "sagitta",
+  "max": 288,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Bow path Frost, tiers 4 to 7: a frost line races along the floor and ice blades burst up (ice/ice-spikes), Sagitta teal."
+ },
+ "path_frost_t8": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "ice/ice-spikes",
+  "snap": "ichor,outline,white",
+  "ramp": "ichor",
+  "max": 288,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Bow path Frost, tier 8: the same blades in Ichor gold."
+ },
+ "path_spirit": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "fire/spirit-flame",
+  "snap": "sagitta,outline,white",
+  "ramp": "sagitta",
+  "max": 128,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Bow path Spirit, tiers 4 to 7: a cold ghost fire rises (fire/spirit-flame, played once), Sagitta teal."
+ },
+ "path_spirit_t8": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "pad": 1,
+  "fps": 30,
+  "kind": "boss",
+  "tail_min": 4,
+  "once": true,
+  "despeckle": true,
+  "effect": "fire/spirit-flame",
+  "snap": "ichor,outline,white",
+  "ramp": "ichor",
+  "max": 128,
+  "speed": 2.2,
+  "hits": [
+   0.2,
+   0.5
+  ],
+  "freeze": 0.05,
+  "_note": "Bow path Spirit, tier 8: the same fire in Ichor gold."
+ },
+ "acc_glide_wind": {
+  "angles": [
+   90
+  ],
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "effect": "calamity/dash-wind",
+  "opts": {},
+  "angle_opt": "angle",
+  "snap": "steel,white",
+  "ramp": "steel",
+  "max": 96,
+  "_note": "Run 07 B (GG, 9 Nov: the float needs a look chosen on purpose): the glide look = air streaks above him, the dash wind (pixelfx calamity/dash-wind) rotated 90 degrees offline, neutral wind white (steel + white). Replayed while he glides, a child of him, behind his body. Chosen over holy/feather-burst (a white puff over his body, and the double jump's own look) and nature/leaf-storm (a tornado round him): proofs/r7/b/glide_options.png"
+ },
+ "acc_glide_wind_seraph": {
+  "angles": [
+   90
+  ],
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "effect": "calamity/dash-wind",
+  "opts": {},
+  "angle_opt": "angle",
+  "snap": "white,ichor,steel",
+  "ramp": "ichor",
+  "max": 96,
+  "_note": "Run 07 B: the same glide streaks in the Seraph Wings' colours (ivory and gold) while the wings are worn"
+ },
+ "loco_dj_streaks": {
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "opts": {},
+  "snap": "steel,white",
+  "ramp": "steel",
+  "effect": "calamity/dash-wind",
+  "angles": [
+   270
+  ],
+  "angle_opt": "angle",
+  "max": 96,
+  "_note": "Run 18 B: double jump air burst, part 1 = the dash wind's 1 px streaks torn DOWN from his boots (rotated 270 offline), steel/white"
+ },
+ "loco_dj_puffs": {
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "opts": {},
+  "snap": "steel,white",
+  "ramp": "steel",
+  "effect": "calamity/air-push",
+  "angles": [
+   0
+  ],
+  "max": 96,
+  "_note": "Run 18 B: double jump air burst, part 2 = calamity/air-push (new, original): round puffs shoved down and out from his boots + two short streaks, steel/white (no ring, no gold). Lead after STEP0: the dust-puff version barely read at 1x"
+ },
+ "loco_jump_dust": {
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "angles": [
+   0
+  ],
+  "effect": "calamity/dust-puff",
+  "opts": {
+   "kind": "land"
+  },
+  "max": 48,
+  "_note": "Run 18 B (stretch, movement feel): a ground jump's take-off: two fat puffs and a scuff out from the boots (dust-puff 'land' look; silent, no new sound; a soft LANDING still makes none: locked)"
+ },
+ "loco_run_dust": {
+  "kind": "charged",
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "angles": [
+   0
+  ],
+  "effect": "calamity/dash-kick",
+  "opts": {},
+  "max": 48,
+  "speed": 1.4,
+  "_note": "Run 18 B (stretch, movement feel): run dust: a small kick of puffs shoved back from the rear boot every other stride at full run (silent)"
+ }
+}

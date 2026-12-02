@@ -1,0 +1,10 @@
+{
+ "_about": "Run 63 lane K (FEEL > R63 COMBAT; GG 1 Dec: 'everything dies way too quickly ... slow down attack speed a tin tiny bit and make enemy heath a little more and give them hetah bars'). Read by game/hero/r63_combat.gd ONLY while the row is ON; OFF = Run 62 exactly. attack_pace: the share of a frame the hero's moves advance per tick (0.94 = about 8 % slower measured; parry and its catch keep 1.0); the F2 FEEL number R63 ATTACK PACE overrides it. enemy_hp: every route enemy's JSON hp x this (F2 FEEL number R63 ENEMY HP (X)) x its area's step below, rounded, never below the JSON hp; an area is read from the room scene the enemy stands in (rooms/forest/deep* = deep, rooms/forest = forest, rooms/snow = snow, rooms/wasteland = wasteland; anything else, the Enemy Hall, TRIALS, tests: x1.0). Bosses are not enemies here (their HP is the boss lanes'). bar: the enemy health bar (C2): 2 px, shown once hurt, gone hide_after_f ticks after the last hit. hurt_slow: run speed x mult for ticks after a hit (C5), never during a dash.",
+ "attack_pace": 0.94,
+ "attack_pace_measured": "tools/r63k/pace_probe (ATTACK held 150 ticks): a frame share of 0.94 stretches the held cycles by whole ticks: the sword's three-blow string 70 -> 76 ticks (+8.6 %), magic's bolt 15 -> 16 (+6.7 %), the bow's quick shot 20 -> 22 (+10 %): about 8 % on average; 0.92 measured +10 / +13 / +15 %",
+ "enemy_hp": 1.3,
+ "area_steps": {"forest": 1.0, "deep": 1.05, "snow": 1.1, "wasteland": 1.15},
+ "kind_keep": {"_about": "kinds whose HP stays the JSON's: their fight is an open window, not a pool (the Cairn Warden takes at most 1 a blow while closed and full damage for 64 ticks after its beam: 29 HP made a person wait for a second beam and the walk bot stood on it at the ridge jump: the lead's walk 1, snow:ridge:s5 (4076, 264))", "snow_warden": true},
+ "bar": {"height": 2, "min_w": 12, "max_w": 24, "gap_px": 4, "hide_after_f": 120},
+ "hurt_slow": {"mult": 0.85, "ticks": 30}
+}

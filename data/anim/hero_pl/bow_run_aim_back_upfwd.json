@@ -1,0 +1,428 @@
+{
+ "cell": [
+  80,
+  80
+ ],
+ "anchor": [
+  36,
+  75
+ ],
+ "drawings": [
+  {
+   "name": "aim_0",
+   "src": "takes/r12_aimback_mag_d/warm/f15.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_1",
+   "src": "takes/r12_aimback_mag_d/warm/f14.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_2",
+   "src": "takes/r12_aimback_mag_d/warm/f13.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_3",
+   "src": "takes/r12_aimback_mag_d/warm/f12.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_4",
+   "src": "takes/r12_aimback_mag_d/warm/f11.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_5",
+   "src": "takes/r12_aimback_mag_d/warm/f10.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_6",
+   "src": "takes/r12_aimback_mag_d/warm/f09.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_7",
+   "src": "takes/r12_aimback_mag_d/warm/f08.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_8",
+   "src": "takes/r12_aimback_mag_d/warm/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_9",
+   "src": "takes/r12_aimback_mag_d/warm/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_10",
+   "src": "takes/r12_aimback_mag_d/warm/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_11",
+   "src": "takes/r12_aimback_mag_d/warm/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_12",
+   "src": "takes/r12_aimback_mag_d/warm/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_13",
+   "src": "takes/r12_aimback_mag_d/warm/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_14",
+   "src": "takes/r12_aimback_mag_d/warm/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_15",
+   "src": "takes/r12_aimback_mag_d/warm/f00.png",
+   "hold": 2
+  }
+ ],
+ "loop": true,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "ticks": 32,
+ "clip": "bow_run_aim_back_upfwd",
+ "feet_x": [
+  27.0,
+  30.5,
+  33.5,
+  38.5,
+  42.0,
+  20.5,
+  20.0,
+  22.0,
+  25.0,
+  28.5,
+  32.5,
+  37.5,
+  43.0,
+  20.0,
+  22.0,
+  24.0
+ ],
+ "front_foot_x": [
+  54.0,
+  30.5,
+  33.5,
+  38.5,
+  42.0,
+  47.0,
+  52.0,
+  56.0,
+  55.5,
+  51.0,
+  32.5,
+  37.5,
+  43.0,
+  49.0,
+  54.0,
+  55.5
+ ],
+ "stride": [
+  3.21,
+  3.0,
+  5.0,
+  3.54,
+  5.0,
+  5.0,
+  2.0,
+  3.0,
+  3.0,
+  4.0,
+  5.0,
+  5.5,
+  6.25,
+  2.0,
+  0.5,
+  3.0
+ ],
+ "run_phase0": 0.0,
+ "bow": [
+  {
+   "lock": false,
+   "frame": 0,
+   "name": "aim_0",
+   "x": 55,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    40,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 1,
+   "name": "aim_1",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 2,
+   "name": "aim_2",
+   "x": 55,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    40,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 3,
+   "name": "aim_3",
+   "x": 54,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    39,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 4,
+   "name": "aim_4",
+   "x": 55,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    40,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 5,
+   "name": "aim_5",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 6,
+   "name": "aim_6",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 7,
+   "name": "aim_7",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 8,
+   "name": "aim_8",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 9,
+   "name": "aim_9",
+   "x": 56,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    41,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 10,
+   "name": "aim_10",
+   "x": 55,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    40,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 11,
+   "name": "aim_11",
+   "x": 54,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    39,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 12,
+   "name": "aim_12",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 13,
+   "name": "aim_13",
+   "x": 54,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    39,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 14,
+   "name": "aim_14",
+   "x": 54,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    39,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 15,
+   "name": "aim_15",
+   "x": 55,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    40,
+    34
+   ]
+  }
+ ],
+ "about": "Run 21 A: tools/r21/a_backpedal.py (bow_draw_upfwd's full-draw chest and bow arms above the belt row 52, bow_run_aim_back's legs and coat below)",
+ "r13_reversed": true
+}

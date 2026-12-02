@@ -1,0 +1,149 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  60
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 6,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 5,
+   "fps": 14,
+   "loop": false
+  },
+  "stuck": {
+   "row": 3,
+   "frames": 2,
+   "fps": 4,
+   "loop": true
+  },
+  "reroot": {
+   "row": 4,
+   "frames": 4,
+   "fps": 8,
+   "loop": false
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "_about": "Run 38 lane E: snow_stump = the Mawroot's sheet recoloured for the Snow by tools/r38/e_stump_art.py (bark -> dusk slate, frost on the lit faces; gold throat and mauve band untouched)",
+ "extra": [
+  {
+   "png": "stump_r45.png",
+   "cell": [
+    120,
+    112
+   ],
+   "anchor": [
+    48,
+    110
+   ],
+   "clips": {
+    "bite_tell": {
+     "row": 0,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      7,
+      7,
+      7,
+      7
+     ],
+     "raw": false
+    },
+    "bite_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      4,
+      3
+     ],
+     "raw": false
+    },
+    "bite_recover": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      11,
+      11,
+      11,
+      11,
+      10,
+      10,
+      10
+     ],
+     "raw": false
+    },
+    "idle_r45": {
+     "row": 3,
+     "frames": 4,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      14,
+      14,
+      14,
+      14
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "hurt_r45": {
+     "row": 4,
+     "frames": 2,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      8
+     ],
+     "raw": true
+    },
+    "death_r45": {
+     "row": 5,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      8,
+      40
+     ],
+     "raw": true
+    }
+   }
+  }
+ ]
+}

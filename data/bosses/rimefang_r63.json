@@ -1,0 +1,16 @@
+{
+ "_about": "Run 63 lane B, B2 (GG 1 Dec: 'rimfang is too easy needs other porjectile'): laid over the R50-R52 table by RimefangR46.r50_data() while BOSSES > R63 FOREST + SNOW BOSS (r63_boss_fs) is ON (bit 64, last). Dictionaries merge by key, arrays and numbers replace, '_' keys are notes. Papers: docs/goal63/MOMENTS_rimefang.md. Code: game/bosses/snow/r63b_rime.gd.",
+ "r50_hp_mult": 2.3,
+ "_r50_hp_mult": "x his health (R51 1.25 = 325): 2.3 (the den base 230 -> 529): reading 2 at 2.0 (460) won 9 of 24 in 89.9-117.1 s (3 wins under 100 s); reading 1 at 1.5 won 2 of 3 in 75-81 s",
+ "moves": {
+  "ice_shards": {
+   "_about": "kind 'lances' + shards: the roar, a crimson streak per shard from the mouth, the aim locked lock_f before the throw, 3 / 4 / 5 shards fanned fan_px apart at his distance, 5 px a tick, never at a hero on the hook or over the pit",
+   "kind": "lances", "shards": true, "rain": false, "clip": "roar", "attack": true,
+   "tell": [36, 30], "lock_f": 12, "count": [3, 4, 5], "fan_px": 28, "streak_px": 22, "speed": 6.0, "lead_k": 0.8, "warn_f": 6, "stagger_f": 4, "recover_f": 24,
+   "reach": [150, 9999], "spot_dx": 0, "height": "any", "footing": ["floor", "ledge", "wall"],
+   "tags": ["ranged"], "weight": [2, 3, 3], "cooldown_f": 150,
+   "opener": true, "finisher": true, "links": ["line_pounce"],
+   "counter": ["jump", "dash_through"], "damage": 1, "knock": [160, -120], "look": "res://assets/fx/r63b/shard"
+  }
+ }
+}

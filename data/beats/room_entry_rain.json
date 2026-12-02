@@ -1,0 +1,37 @@
+{
+ "id": "room_entry_rain",
+ "kind": "scene",
+ "label": "RAIN ROOM ENTRY",
+ "desc": "the camera starts high and tilts down as the rain falls (first time only; a room needs headroom above the view)",
+ "cooldown": 600,
+ "later": "none",
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "pan",
+   "target": "hero",
+   "f": 0,
+   "dy": -480
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 150
+  },
+  {
+   "op": "wait",
+   "f": 150
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

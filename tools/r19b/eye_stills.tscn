@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/r19b/eye_stills.gd" id="1"]
+
+[node name="EyeStills" type="Node"]
+script = ExtResource("1")

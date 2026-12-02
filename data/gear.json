@@ -1,0 +1,645 @@
+{
+ "_about": "Run 09 contract (lead, Step 0). ONE gear file: the paper doll (lane B), the Grimoire and Inventory (lane C) and combat (lanes A, B) read it, through Inventory, never directly from game code other than Inventory. Builders add rows; nobody renames a field. slot: weapon_main | weapon_alt | armor | boots | acc (acc1, acc2, acc3; acc3 locked until bought). look: {layer: {sprite, socket, z, anim}} for things that stick out (socket: hand | hand_back | back | head | foot_l | foot_r; z: behind | front | by_key = per drawing from the clip's key) and/or {dye: {region: ramp}, glow: {region: rim|sole}} for things that are worn (region: boots | coat | trousers | gloves; ramp: a key of art/palette.json ramps). fx: optional effect rows, only effects from data/fx_picks.json. stats: summed by Inventory.stat(name) (names below). Weapons: tiers[1..8] {ramp, glow (1 px rim from tier 4), particle (an effect picked by eye, tier 6+), damage_mult, cost}. Prices are first guesses (GG to confirm). hidden: true (Run 11, GG's answer 1) = the row is kept as data but never offered, worn or counted.",
+ "stats_known": {
+  "run_speed_mult": "x top run speed (product)",
+  "accel_mult": "x ground acceleration (product)",
+  "air_jumps": "+ air jumps (sum; at most 3 in total with wings)",
+  "flight_time": "s of wing rise (max)",
+  "max_hp": "+ max HP (sum)",
+  "damage_taken_mult": "x damage taken (product)",
+  "damage_mult": "x damage dealt (product)",
+  "draw_speed_mult": "x bow draw speed (product; 1.25 = 25% faster)",
+  "pierce": "+ enemies an arrow passes through (sum)"
+ },
+ "slots": ["form_ferrum", "form_sagitta", "form_arcanum", 
+  "weapon_main",
+  "weapon_alt",
+  "armor",
+  "boots",
+  "acc1",
+  "acc2",
+  "acc3"
+ ],
+ "locked_slots": {
+  "acc3": {
+   "ichor_cost": 6
+  }
+ },
+ "start": {
+  "owned": [
+   "ferrum",
+   "arcanum",
+   "sagitta",
+   "academy_robes"
+  ],
+  "equipped": {
+   "weapon_main": "ferrum",
+   "weapon_alt": "arcanum",
+   "armor": "academy_robes"
+  }
+ },
+ "items": [
+  {
+   "id": "ferrum",
+   "slot": "weapon_main",
+   "fits": [
+    "weapon_main",
+    "weapon_alt"
+   ],
+   "name": "Ferrum",
+   "effect": "A sword: three cuts, the arc is the hitbox",
+   "icon": "res://assets/ui/icons/ferrum.png",
+   "ichor_cost": 0,
+   "stats": {},
+   "look": {
+    "layer": {
+     "sprite": "sword",
+     "socket": "hand",
+     "z": "by_key",
+     "anim": "sword_keys"
+    }
+   },
+   "tiers": [
+    {
+     "tier": 1,
+     "name": "Steel",
+     "ramp": "ferrum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.0,
+     "cost": 0
+    },
+    {
+     "tier": 2,
+     "name": "Tempered",
+     "ramp": "ferrum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.08,
+     "cost": 1
+    },
+    {
+     "tier": 3,
+     "name": "Crimson Edge",
+     "ramp": "ferrum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.16,
+     "cost": 1
+    },
+    {
+     "tier": 4,
+     "name": "Bloodsteel",
+     "ramp": "ferrum",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.35,
+     "cost": 2
+    },
+    {
+     "tier": 5,
+     "name": "Dark Crimson",
+     "ramp": "ferrum",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.45,
+     "cost": 2
+    },
+    {
+     "tier": 6,
+     "name": "Gold-Edged",
+     "ramp": "ferrum",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.58,
+     "cost": 3
+    },
+    {
+     "tier": 7,
+     "name": "Ichor Edge",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.72,
+     "cost": 3
+    },
+    {
+     "tier": 8,
+     "name": "Ichor Blade",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 2.0,
+     "cost": 5
+    }
+   ]
+  },
+  {
+   "id": "arcanum",
+   "slot": "weapon_alt",
+   "fits": [
+    "weapon_main",
+    "weapon_alt"
+   ],
+   "name": "Arcanum",
+   "effect": "Magic: bolts on left click, one beam to the screen edge on right click",
+   "icon": "res://assets/ui/icons/arcanum.png",
+   "ichor_cost": 0,
+   "stats": {},
+   "look": {
+    "layer": {
+     "sprite": "hand_glow",
+     "socket": "hand",
+     "z": "front",
+     "anim": "tier_glow"
+    }
+   },
+   "tiers": [
+    {
+     "tier": 1,
+     "name": "Violet",
+     "ramp": "arcanum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.0,
+     "cost": 0
+    },
+    {
+     "tier": 2,
+     "name": "Bright Violet",
+     "ramp": "arcanum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.08,
+     "cost": 1
+    },
+    {
+     "tier": 3,
+     "name": "Pale Violet",
+     "ramp": "arcanum",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.16,
+     "cost": 1
+    },
+    {
+     "tier": 4,
+     "name": "Missiles",
+     "ramp": "arcanum",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.35,
+     "cost": 2
+    },
+    {
+     "tier": 5,
+     "name": "Deep Violet",
+     "ramp": "arcanum",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.45,
+     "cost": 2
+    },
+    {
+     "tier": 6,
+     "name": "Gold Sparks",
+     "ramp": "arcanum",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.58,
+     "cost": 3
+    },
+    {
+     "tier": 7,
+     "name": "Ichor Core",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.72,
+     "cost": 3
+    },
+    {
+     "tier": 8,
+     "name": "Ichor Star",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 2.0,
+     "cost": 5
+    }
+   ]
+  },
+  {
+   "id": "sagitta",
+   "slot": "weapon_main",
+   "fits": [
+    "weapon_main",
+    "weapon_alt"
+   ],
+   "name": "Sagitta",
+   "effect": "A bow: aim with the mouse, hold to keep shooting, hold longer for a charged shot",
+   "icon": "res://assets/ui/icons/sagitta.png",
+   "ichor_cost": 0,
+   "stats": {},
+   "look": {
+    "layer": {
+     "sprite": "bow",
+     "socket": "hand",
+     "z": "by_key",
+     "anim": "bow_keys"
+    }
+   },
+   "tiers": [
+    {
+     "tier": 1,
+     "name": "Ash Bow",
+     "ramp": "sagitta",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.0,
+     "cost": 0
+    },
+    {
+     "tier": 2,
+     "name": "Waxed Limbs",
+     "ramp": "sagitta",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.08,
+     "cost": 1
+    },
+    {
+     "tier": 3,
+     "name": "Teal Limbs",
+     "ramp": "sagitta",
+     "glow": false,
+     "particle": "",
+     "damage_mult": 1.16,
+     "cost": 1
+    },
+    {
+     "tier": 4,
+     "name": "Gilt Recurve",
+     "ramp": "sagitta",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.35,
+     "cost": 2
+    },
+    {
+     "tier": 5,
+     "name": "Deep Teal",
+     "ramp": "sagitta",
+     "glow": true,
+     "particle": "",
+     "damage_mult": 1.45,
+     "cost": 2
+    },
+    {
+     "tier": 6,
+     "name": "Gold-Strung",
+     "ramp": "sagitta",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.58,
+     "cost": 3
+    },
+    {
+     "tier": 7,
+     "name": "Ichor String",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 1.72,
+     "cost": 3
+    },
+    {
+     "tier": 8,
+     "name": "Ichor Recurve",
+     "ramp": "ichor",
+     "glow": true,
+     "particle": "LEAD_PICK_BY_EYE",
+     "damage_mult": 2.0,
+     "cost": 5
+    }
+   ]
+  },
+  {
+   "id": "academy_robes",
+   "slot": "armor",
+   "name": "Academy Coat",
+   "effect": "What he wore to the academy",
+   "icon": "res://assets/ui/icons/academy_robes.png",
+   "ichor_cost": 0,
+   "stats": {},
+   "look": {
+    "dye": {},
+    "glow": {}
+   }
+  },
+  {
+   "id": "ember_greaves",
+   "slot": "boots",
+   "aura": "fire",
+   "name": "Ember Greaves",
+   "effect": "Keep running: after a short run you reach 1.5x speed",
+   "icon": "res://assets/ui/icons/ember_greaves.png",
+   "ichor_cost": 4,
+   "stats": {
+    "run_speed_mult": 1.5
+   },
+   "look": {
+    "dye": {
+     "boots": "ember_copper"
+    },
+    "dye_r22": {
+     "boots": "soul_ink"
+    },
+    "glow": {
+     "boots": "sole"
+    },
+    "fx": {
+     "top_speed": "acc_gale_puff",
+     "heel": "loco_r22a_heel_spark",
+     "anchor": "back_foot",
+     "every_f": 6,
+     "max_alive": 3
+    }
+   }
+  },
+  {
+   "id": "gale_boots",
+   "slot": "boots",
+   "aura": "wind",
+   "name": "Gale Boots",
+   "effect": "One more air dash. Any hit you land gives your air dashes back",
+   "icon": "res://assets/ui/icons/gale_boots.png",
+   "ichor_cost": 5,
+   "stats": {},
+   "look": {
+    "dye": {
+     "boots": "sagitta@1-3"
+    },
+    "glow": {
+     "boots": "sole"
+    }
+   }
+  },
+  {
+   "id": "anchor_greaves",
+   "slot": "boots",
+   "aura": "storm",
+   "name": "Anchor Greaves",
+   "effect": "In the air, hold Down and press Dash: slam down, a shockwave, bounce back up",
+   "icon": "res://assets/ui/icons/anchor_greaves.png",
+   "ichor_cost": 6,
+   "stats": {},
+   "look": {
+    "dye": {
+     "boots": "golem@1-3"
+    },
+    "glow": {
+     "boots": "sole"
+    }
+   }
+  },
+  {
+   "id": "veilwalkers",
+   "slot": "boots",
+   "aura": "void",
+   "name": "Veilwalkers",
+   "effect": "Run off a ledge and keep running on air for half a second. Dash through anything",
+   "icon": "res://assets/ui/icons/veilwalkers.png",
+   "ichor_cost": 6,
+   "stats": {},
+   "look": {
+    "dye": {
+     "boots": "arcanum@1-3"
+    },
+    "glow": {
+     "boots": "sole"
+    }
+   }
+  },
+  {
+   "id": "seraph_wings",
+   "slot": "acc",
+   "aura": "holy",
+   "name": "Seraph Wings",
+   "effect": "Hold Jump in the air to fly up for 1 s, then glide; refills on landing",
+   "icon": "res://assets/ui/icons/seraph_wings.png",
+   "ichor_cost": 6,
+   "stats": {
+    "flight_time": 1.0
+   },
+   "look": {
+    "layer": {
+     "sprite": "seraph_wings_pale",
+     "socket": "back",
+     "z": "behind",
+     "anim": "wings"
+    }
+   }
+  },
+  {
+   "id": "veil_hollow",
+   "slot": "acc",
+   "aura": "void",
+   "name": "Veil of the Hollow",
+   "effect": "Your dash becomes a warp: vanish, cross 7 tiles unseen",
+   "icon": "res://assets/ui/icons/veil_hollow.png",
+   "ichor_cost": 4,
+   "stats": {},
+   "look": {}
+  },
+  {
+   "id": "storm_choker",
+   "slot": "acc",
+   "aura": "storm",
+   "name": "Storm Choker",
+   "effect": "A perfect parry lets out a thunderclap",
+   "icon": "res://assets/ui/icons/storm_choker.png",
+   "ichor_cost": 4,
+   "stats": {},
+   "look": {}
+  },
+  {
+   "id": "grave_lantern",
+   "slot": "acc",
+   "aura": "fire",
+   "name": "Grave Lantern",
+   "effect": "A hard landing shakes the ground",
+   "icon": "res://assets/ui/icons/grave_lantern.png",
+   "hidden": true,
+   "ichor_cost": 3,
+   "stats": {},
+   "look": {}
+  },
+  {
+   "id": "quick_draw_cord",
+   "slot": "acc",
+   "name": "Quick-Draw Cord",
+   "effect": "The bow draws 25% faster",
+   "icon": "res://assets/ui/icons/next_quick_draw_cord.png",
+   "hidden": true,
+   "ichor_cost": 4,
+   "stats": {
+    "draw_speed_mult": 1.25
+   },
+   "look": {}
+  },
+  {
+   "id": "ropemakers_fletching",
+   "slot": "acc",
+   "name": "Rope-Maker's Fletching",
+   "effect": "Arrows pass through one enemy",
+   "icon": "res://assets/ui/icons/next_rope_makers_fletching.png",
+   "hidden": true,
+   "ichor_cost": 4,
+   "stats": {
+    "pierce": 1
+   },
+   "look": {}
+  },
+  {
+   "id": "ferrum_plate",
+   "slot": "armor",
+   "name": "Ferrum Plate",
+   "effect": "Steel coat, crimson legs: take 20% less damage",
+   "icon": "res://assets/ui/icons/next_ferrum_plate.png",
+   "ichor_cost": 7,
+   "stats": {
+    "damage_taken_mult": 0.8
+   },
+   "look": {
+    "dye": {
+     "coat": "steel@2-3",
+     "trousers": "ferrum@0-1"
+    },
+    "glow": {}
+   }
+  },
+  {
+   "id": "ranger_leathers",
+   "slot": "armor",
+   "name": "Ranger Leathers",
+   "effect": "Teal hunting leathers: +1 max HP",
+   "icon": "res://assets/ui/icons/next_ranger_leathers.png",
+   "ichor_cost": 4,
+   "stats": {
+    "max_hp": 1
+   },
+   "look": {
+    "dye": {
+     "coat": "sagitta@0-1",
+     "trousers": "hero_leather@1-2"
+    },
+    "glow": {}
+   }
+  },
+  {
+   "id": "arcanum_vestments",
+   "slot": "armor",
+   "name": "Arcanum Vestments",
+   "effect": "Violet academy vestments: take 10% less damage",
+   "icon": "res://assets/ui/icons/next_arcanum_vestments.png",
+   "ichor_cost": 5,
+   "stats": {
+    "damage_taken_mult": 0.9
+   },
+   "look": {
+    "dye": {
+     "coat": "arcanum@1-2",
+     "trousers": "arcanum@1-2"
+    },
+    "glow": {}
+   }
+  },
+  {
+   "id": "ichor_touched",
+   "slot": "armor",
+   "name": "Ichor-Touched",
+   "effect": "Gold that glows: +2 max HP and take 20% less damage",
+   "icon": "res://assets/ui/icons/next_ichor_touched.png",
+   "ichor_cost": 14,
+   "stats": {
+    "max_hp": 2,
+    "damage_taken_mult": 0.8
+   },
+   "look": {
+    "dye": {
+     "coat": "ichor@0-1",
+     "trousers": "ichor@0"
+    },
+    "glow": {
+     "coat": "rim"
+    }
+   }
+  },
+  {
+   "id": "grip_gauntlets",
+   "slot": "acc",
+   "aura": "wind",
+   "name": "Grip Gauntlets",
+   "effect": "Press into a wall to stick and hold, slipping slowly",
+   "icon": "res://assets/ui/icons/r10/grip_gauntlets.png",
+   "ichor_cost": 6,
+   "stats": {}
+  },
+  {
+   "id": "gale_quill",
+   "slot": "acc",
+   "aura": "wind",
+   "name": "Gale Quill",
+   "effect": "+1 air jump: a quick low hop that keeps your speed",
+   "icon": "res://assets/ui/icons/spare_ring_a.png",
+   "ichor_cost": 5,
+   "stats": {
+    "air_jumps": 1
+   },
+   "look": {
+    "fx": {
+     "jump": "acc_gale_puff"
+    }
+   },
+   "air_jump": {
+    "height": 0.65,
+    "keep_run": true
+   }
+  },
+  {
+   "id": "skystep_anklet",
+   "slot": "acc",
+   "aura": "frost",
+   "name": "Skystep Anklet",
+   "effect": "+1 air jump: a tall one, as high as your first",
+   "icon": "res://assets/ui/icons/spare_ring_b.png",
+   "ichor_cost": 7,
+   "stats": {
+    "air_jumps": 1
+   },
+   "look": {
+    "fx": {
+     "jump": "acc_skystep_ring"
+    }
+   },
+   "air_jump": {
+    "height": 1.0,
+    "keep_run": false
+   }
+  },
+  {"id": "whisper_rapier", "slot": "form_ferrum", "weapon": "ferrum", "name": "Whisper Rapier", "effect": "A long thin blade: fast and far, light cuts", "icon": "res://assets/ui/icons/r10/whisper_rapier.png", "ichor_cost": 8, "stats": {"speed": 1.15, "reach": 1.12, "damage": 0.85}, "tier_pop": 1, "sprite": "res://assets/approved/hero_pl/forms/whisper_rapier/sword.png"},
+  {"id": "grave_cleaver", "slot": "form_ferrum", "weapon": "ferrum", "name": "Grave Cleaver", "effect": "A broken slab of iron: slow, and it lands hard", "icon": "res://assets/ui/icons/r10/grave_cleaver.png", "ichor_cost": 12, "stats": {"speed": 0.85, "reach": 1.0, "damage": 1.35}, "tier_pop": 2, "sprite": "res://assets/approved/hero_pl/forms/grave_cleaver/sword.png"},
+  {"id": "recurve_bow", "slot": "form_sagitta", "weapon": "sagitta", "name": "Recurve Bow", "effect": "Short and quick to draw, lighter arrows", "icon": "res://assets/ui/icons/r10/recurve_bow.png", "ichor_cost": 8, "stats": {"speed": 1.2, "reach": 0.95, "damage": 0.85}, "tier_pop": 1, "sprite": "res://assets/approved/hero_pl/forms/recurve_bow/"},
+  {"id": "war_bow", "slot": "form_sagitta", "weapon": "sagitta", "name": "War Bow", "effect": "Tall and slow to draw, heavy arrows that fly far", "icon": "res://assets/ui/icons/r10/war_bow.png", "ichor_cost": 12, "stats": {"speed": 0.8, "reach": 1.1, "damage": 1.35}, "tier_pop": 2, "sprite": "res://assets/approved/hero_pl/forms/war_bow/"},
+  {"id": "moon_orb", "slot": "form_arcanum", "weapon": "arcanum", "name": "Moon Orb", "effect": "A ball of pale light on the hand: quicker casts", "icon": "res://assets/ui/icons/r10/moon_orb.png", "ichor_cost": 8, "stats": {"speed": 1.15, "damage": 0.88}, "tier_pop": 1, "focus": "orb"},
+  {"id": "iron_sigil", "slot": "form_arcanum", "weapon": "arcanum", "name": "Iron Sigil", "effect": "A turning sign: slower casts that hit harder", "icon": "res://assets/ui/icons/r10/iron_sigil.png", "ichor_cost": 10, "stats": {"speed": 0.85, "damage": 1.3}, "tier_pop": 2, "focus": "sigil"},
+  {"id": "prism_shard", "slot": "form_arcanum", "weapon": "arcanum", "name": "Prism Shard", "effect": "A cut stone that sharpens every bolt", "icon": "res://assets/ui/icons/r10/prism_shard.png", "ichor_cost": 14, "stats": {"speed": 1.0, "damage": 1.12}, "tier_pop": 3, "focus": "prism"},
+  {"id": "well_stone_1", "slot": "consumable", "name": "Well Stone I", "effect": "Kept for good: 20 more mana", "icon": "res://assets/ui/icons/r10/well_stone_1.png", "ichor_cost": 5, "stats": {"max_mana": 20}, "needs": ""},
+  {"id": "well_stone_2", "slot": "consumable", "name": "Well Stone II", "effect": "Kept for good: 20 more mana", "icon": "res://assets/ui/icons/r10/well_stone_2.png", "ichor_cost": 9, "stats": {"max_mana": 20}, "needs": "well_stone_1"},
+  {"id": "well_stone_3", "slot": "consumable", "name": "Well Stone III", "effect": "Kept for good: 20 more mana", "icon": "res://assets/ui/icons/r10/well_stone_3.png", "ichor_cost": 14, "stats": {"max_mana": 20}, "needs": "well_stone_2"},
+  {"id": "apprentice_cloak", "slot": "armor", "name": "Apprentice Cloak", "effect": "A little more of everything", "icon": "res://assets/ui/icons/r10/apprentice_cloak.png", "ichor_cost": 6, "stats": {"damage_taken_mult": 0.95, "max_mana": 15, "mana_regen": 2}, "look": {"dye": {"coat": "steel@0-1"}, "glow": {}}},
+  {"id": "warden_cloak", "slot": "armor", "name": "Warden Cloak", "effect": "Sea-dark wool: harder to hurt, more mana", "icon": "res://assets/ui/icons/r10/warden_cloak.png", "ichor_cost": 12, "stats": {"damage_taken_mult": 0.88, "max_mana": 25, "mana_regen": 3}, "look": {"dye": {"coat": "sagitta@0-1"}, "glow": {}}},
+  {"id": "sovereign_cloak", "slot": "armor", "name": "Sovereign Cloak", "effect": "Wine-red and heavy: the best of the three", "icon": "res://assets/ui/icons/r10/sovereign_cloak.png", "ichor_cost": 20, "stats": {"damage_taken_mult": 0.8, "max_mana": 40, "mana_regen": 5}, "look": {"dye": {"coat": "ferrum@0-1"}, "glow": {}}}
+ ]
+}

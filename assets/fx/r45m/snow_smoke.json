@@ -1,0 +1,36 @@
+{
+ "cell": [
+  150,
+  100
+ ],
+ "pivot": [
+  75,
+  80
+ ],
+ "pivot_m": [
+  74,
+  80
+ ],
+ "frames": 34,
+ "rows": 1,
+ "fps": 15,
+ "mode": "frames",
+ "erupt": 0,
+ "angles": [],
+ "mirrored": false,
+ "behaviour": "ground",
+ "source": "pixelfx impacts/ground-slam (cell B, picked by eye: proofs/fx_pick/r45_m_snow_smoke.html)",
+ "opts": {
+  "palette": [
+   "#12081a",
+   "#1e2844",
+   "#3a5a88",
+   "#7aa0c8",
+   "#b8d8ee",
+   "#d8ecf8",
+   "#eef8fc"
+  ],
+  "stone": "#3a5a88",
+  "reach": 60
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "name": "r3_main_awaken",
+ "preset": "crisp",
+ "relics": [],
+ "length": 150,
+ "spawn": [200, 448],
+ "facing": 1,
+ "_about": "Run 03 main reel tape (movement lab): stand, run a few steps, a 3-hit sword combo (the finisher flashes gold eyes from stage 3), stand. Run it with `-- --awaken=N` for each stage.",
+ "holds": {"move_right": [[20, 44]], "attack_a": [[60, 62], [76, 78], [92, 94]]}
+}

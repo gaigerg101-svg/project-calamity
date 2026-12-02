@@ -1,0 +1,9 @@
+{
+  "_about": "Run 52 lane R (F2 SNOW BOSS > R52 RIMEFANG): laid over the den table AFTER rimefang_r51.json (RimefangR46.r50_data, bit 32). Arrays REPLACE: every `links` array here is restated in full. Never a tell: every tell, mark and flight cap is Run 50/51's; a strike tick change is a data change here and keeps every tell unchanged (tests/r52_r_data_test.gd).",
+  "_wall_launch": "ANSWERS 3 (26 Nov): the wall launch is dropped from the den's picks (Run 51 Q measured: no wall pair in its 160-520 px range from any hero spot in any phase, so it never played there). r52_drop is read by R49Selector._percepts (fits 0 in every pool: opener, link, closer, forced); the shaft's R46Selector keeps it",
+  "moves": {
+    "wall_launch": {
+      "r52_drop": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+extends Node
+## Run 62 R (THE TRAILER): the launcher of a bot-played take (tools/record.ps1 -Bot). Like tools/bots/walkthrough.tscn's own launcher it makes
+## B's walkthrough driver BY PATH (it reads its flags from the command line: --start=<beat> --nogod --lean --out --class), and beside it the
+## take's logger (tools/r62r/take_log.gd), both children of the root so they outlive every scene change.
+
+
+func _ready() -> void:
+	if not OS.get_cmdline_user_args().has("--r62r_nowalk"):  # --r62r_nowalk: no bot, the JUMP TO beat (--jump=) and the logger's keys
+		var d: Node = Node.new()
+		d.set_script(load("res://tools/bots/walkthrough.gd"))
+		d.set(&"driver", true)
+		d.name = "Walkthrough"
+		get_tree().root.add_child.call_deferred(d)
+	var l: Node = Node.new()
+	l.set_script(load("res://tools/r62r/take_log.gd"))
+	l.name = "R62RTakeLog"
+	get_tree().root.add_child.call_deferred(l)

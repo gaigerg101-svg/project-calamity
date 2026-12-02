@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/wasteland/wasteland_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/wasteland/r44/play_04.png" id="2_play"]
+
+[node name="P04" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 520.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 277.0, 200.0, 320.0, 243.0, 320.0, 290.0, 320.0, 336.0, 320.0, 383.0, 320.0, 412.0, 320.0, 421.0, 321.0, 427.0, 324.0, 430.0, 329.0, 426.0, 367.0, 420.0, 375.0, 415.0, 413.0, 401.0, 419.0, 406.0, 449.0, 393.0, 455.0, 390.0, 487.0, 399.0, 495.0, 404.0, 512.0, 397.0, 520.0, 0.0, 520.0), PackedVector2Array(290.0, 389.0, 293.0, 384.0, 299.0, 381.0, 308.0, 380.0, 330.0, 380.0, 344.0, 380.0, 383.0, 380.0, 401.0, 380.0, 441.0, 380.0, 462.0, 380.0, 505.0, 380.0, 520.0, 380.0, 555.0, 380.0, 589.0, 380.0, 620.0, 380.0, 640.0, 379.0, 640.0, 520.0, 317.0, 520.0, 305.0, 513.0, 306.0, 504.0, 319.0, 495.0, 312.0, 456.0, 301.0, 448.0, 298.0, 419.0, 287.0, 415.0)])
+platforms = Array[Rect2]([Rect2(434.0, 360.0, 64.0, 8.0), Rect2(518.0, 340.0, 64.0, 8.0)])
+walls = Array[Rect2]([Rect2(320.0, 294.0, 40.0, 26.0)])
+items = Array[Dictionary]([{"k": "vent", "x": 530.0, "y": 230.0, "w": 64, "h": 150}])
+greybox = false
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+texture_filter = 1

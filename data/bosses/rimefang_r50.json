@@ -1,0 +1,52 @@
+{
+ "_about": "RIMEFANG'S TELEGRAPHS, Run 50 lane T (GG 25 Nov after Run 49: 'jumps way too fast ... the jump attack are too fast and hard to doge, need to be more telegrphed'). Laid over the R46 (or den) table by RimefangR46.r50_data() while F2 SNOW BOSS > R50 TELEGRAPHS (r50_telegraphs) is ON: dictionaries merge by key, arrays and numbers REPLACE, keys starting with '_' are notes. With the row OFF none of these keys exists and the fight is Run 49's exactly. Old and new numbers side by side in docs/goal50/ITER_T.md. 60 Hz ticks, world px. The rules: every jump ATTACK flies at most 7.5 px a tick at ANY tick of its arc (~2x the hero's run, 3.5-4); its first-met tell >= 45 ticks, learned >= 36 (never < 30); its aim locks lock_f before the leap and never re-aims in flight; claws and slam learned >= 24; a bound (no damage) flies at most 10 px a tick. mark_w = the landing footprint (the drawn leopard is 190-230 px with its tail, its torso ~96; the hit box 48): a crimson bar 3 px tall from the first tell tick, pulsing until the lock, solid with hot ends after, kept through the flight; coil_share = the share of the tell the coil drawing (lane R's keys.coil, else the lowest back socket) holds.",
+ "floors": {"_was": "tell_learned 14", "tell_learned": 20},
+ "r50_hp_mult": 1.75,
+ "_r50_hp_mult": "x his health (rimefang_r46.json hp 260 -> 390; x1.25 before the lance rain; on the final code with every row ON, paired seeds 1-10 + 21-30, the person bot won 14/20 at x1.5 and 10/20 at x1.75: x1.75 (the lead 21:06)): the readable jumps made the fight easy (person 12/20, precision 10/10 at 1.0); the brief: too easy = more HP, never faster jumps",
+ "gait": {"_about": "run_to: speeds up and brakes over ramp_f ticks; the walk below walk_max px a tick, lane R's gallop above, each drawn by distance (walk_stride_px when the walk clip has no stride_px: 64 ticks x 1.4)", "ramp_f": 10, "walk_max": 2.5, "walk_stride_px": 89.6},
+ "bound": {"_about": "every _bound_settle (repositions, the break's leap, drops off a wall): at most px_f a tick at any tick of its arc; apex = min(the caller's, max(apex_min, apex_k x distance))", "px_f": 10.0, "apex_k": 0.15, "apex_min": 30.0},
+ "den": {
+  "_was": "launch_max_px 1000, break_leap_px_f 26, break_leap_max_f 70, floors {30, 14}",
+  "launch_max_px": 520,
+  "break_leap_px_f": 10.0,
+  "break_leap_max_f": 150,
+  "floors": {"tell_first": 30, "tell_learned": 20}
+ },
+ "moves": {
+  "claw_string": {"_was": "tell [30, 16]; [32, 24] at head 1 (the person bot's top HP sink: ready 22-30 ticks into a 32-tick tell)", "tell": [36, 28]},
+  "ice_lances": {"_was": "count [2, 3, 3], warn_f 20, stagger_f 10 (the person bot's top HP sink: a lance's 20-tick warning is shorter than a person's 22-30 tick read)", "count": [2, 2, 3], "warn_f": 30, "stagger_f": 14,
+   "_rain": "Run 49 NEXT 1: the lances RAIN from the top of his screen (no hooks: a spur in the air would float), the first over where he stands, the others rain_dx to either side; each lands on a 40 px footprint shown from the roar's crimson",
+   "rain": true, "_rain_on": "ON (the lead, 20:12): with the rain his health is x1.5 (person 5/10, precision 9/10; at x1.25 the rain made the person 8/10)", "rain_dx": 130, "rain_flank_px": 0, "_flank": "tried 70 (the 2nd and 3rd lances at his own flanks, so the roar is no free punish window): precision stayed 10/10, the person fell 5/10 -> 0/6: OFF", "mark_w": 40},
+  "line_pounce": {
+   "_was": "tell [32, 18], lock_f 10, strike_f 16 for 110-440 px (up to 27.5 px a tick), apex 50",
+   "tell": [48, 38], "lock_f": 16,
+   "flight_px_f": 7.5, "flight_min_f": 16, "apex_k": 0.12, "apex_min": 30.0,
+   "mark_w": 96, "coil_share": 0.5
+  },
+  "flame_pounce": {
+   "_was": "tell [34, 20], lock_f 10, strike_f 12 for 200-560 px (up to 46.7 px a tick), apex 40",
+   "tell": [50, 40], "lock_f": 16,
+   "flight_px_f": 7.5, "flight_min_f": 16, "apex_k": 0.12, "apex_min": 30.0,
+   "mark_w": 96, "coil_share": 0.5,
+   "reach": [200, 480]
+  },
+  "wall_launch": {
+   "_was": "tell [34, 18], lock_f 12, launch_px_f 14, a flat 120-tick limit",
+   "tell": [48, 38], "lock_f": 16,
+   "launch_px_f": 7.5, "launch_slack_f": 10,
+   "mark_w": 96, "mark_h": 60
+  },
+  "chain_dive": {
+   "_was": "tell [36, 20] with a 20-tick climb inside it (no hang left when learned), lock_f 10, dive_px_f 11, strike_f 30",
+   "tell": [48, 38], "lock_f": 16,
+   "dive_px_f": 7.5, "dive_slack_f": 10, "strike_f": 110, "climb_cap_px_f": 10.0,
+   "mark_w": 96
+  },
+  "bounce_ball": {
+   "_was": "tell [40, 26], speed [6.5, 7.5, 8.0], the aimed hop capped at 1.5 x the speed (up to 12 px a tick)",
+   "tell": [48, 38], "speed": [6.5, 7.0, 7.5], "hop_cap_px_f": 7.5,
+   "_mark": "every bounce before the aimed hop is a footprint from the first tell tick: the ball (r 27, its middle 42-53 px up) is low enough to hit him only within ~10-20 px of a bounce, so the danger is the bounce +- (r + his half width + that) = ~100 px",
+   "mark_w": 100
+  }
+ }
+}

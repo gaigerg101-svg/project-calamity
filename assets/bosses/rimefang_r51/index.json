@@ -1,0 +1,51 @@
+{
+ "clips": {
+  "x_pounce_flight": {
+   "from": [
+    "pounce",
+    "coil"
+   ],
+   "to": "flight",
+   "drawn": 2,
+   "from_frames_by": {
+    "pounce": [
+     9,
+     16
+    ],
+    "coil": [
+     0,
+     7
+    ]
+   }
+  },
+  "x_idle_flight": {
+   "from": [
+    "idle",
+    "turn",
+    "flinch"
+   ],
+   "to": "flight",
+   "drawn": 2
+  },
+  "x_plea_death": {
+   "from": [
+    "plea",
+    "plea_in"
+   ],
+   "to": "death",
+   "drawn": 18
+  }
+ },
+ "twins": {
+  "slam": [
+   "slam",
+   "slam_t2",
+   "slam_t2"
+  ],
+  "roar": [
+   "roar",
+   "roar_t2",
+   "roar_t2"
+  ]
+ }
+}

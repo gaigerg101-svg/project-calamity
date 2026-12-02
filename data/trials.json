@@ -1,0 +1,138 @@
+{
+ "version": 1,
+ "note": "Run 22 lane C: the Trials. Three hand-made rooms, every enemy type at least once across the run. A wave starts when the hero passes `at` (x) AND the wave before it is down (gate 'clear', the default); gate 'start' ignores the wave before. A spawn row is [type, x] or [type, x, y]; 'mote_swarm' puts 6 moths in the air round x. The art composers (tools/r22/c_rooms.py) read the same platforms, so a picture can never drift from its floor.",
+ "flow": {"_note": "Run 23 C (fair fights, a fix: no switch): rooms/trials/trials_room.gd keeps two ground bodies space_px apart (space_step px a tick each), steps a body off the hero unpin_step px a tick (to the open side within wall_px of a wall), and a shuffled wave's ground spawns move with its new trigger", "space_px": 14, "space_step": 1, "unpin_step": 3, "wall_px": 32},
+ "rooms": [
+  {
+   "id": "yard",
+   "air": "dust",
+   "title": "THE YARD",
+   "width": 1440,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 1396,
+   "shrine_x": 1262,
+   "elite": ["warded_pilgrim", 1150],
+   "platforms": [[280, 284, 112, "column"], [556, 260, 96, "ledge"], [690, 212, 96, "ledge"], [886, 284, 112, "column"], [1106, 260, 96, "ledge"]],
+   "waves": [
+    {"at": 180, "spawn": [["ichor_thrall", 280]]},
+    {"at": 520, "spawn": [["bloat_hound", 680], ["bloat_hound", 730], ["bloat_hound", 780]]},
+    {"at": 820, "spawn": [["warded_pilgrim", 920], ["gullet_miner", 1060]]},
+    {"at": 900, "spawn": [["thrall_lancer", 1030], ["ichor_thrall", 1090]]},
+    {"at": 1000, "spawn": [["ichor_thrall", 1100], ["bloat_hound", 1130], ["ichor_thrall", 1160]]}
+   ],
+   "teaches": "the sword, the parry (a gold blow), the dodge (a red one), a guarded front beaten from behind; two types at a time"
+  },
+  {
+   "id": "gallery",
+   "air": "embers",
+   "title": "THE GALLERY",
+   "width": 1280,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 1236,
+   "shrine_x": 1110,
+   "elite": ["gilt_duelist", 1000],
+   "platforms": [[140, 272, 112, "balcony"], [334, 224, 112, "balcony"], [528, 176, 112, "balcony"], [722, 224, 112, "balcony"], [916, 272, 112, "balcony"]],
+   "waves": [
+    {"at": 200, "spawn": [["gilt_duelist", 320], ["hollow_acolyte", 470]]},
+    {"at": 500, "spawn": [["lens_warden", 196, 272], ["bloat_hound", 680]]},
+    {"at": 640, "spawn": [["ichor_thrall", 720], ["warded_pilgrim", 770]]},
+    {"at": 760, "spawn": [["mote_swarm", 1000], ["ichor_thrall", 880], ["ichor_thrall", 940]]},
+    {"at": 900, "spawn": [["gilt_duelist", 1010], ["thrall_lancer", 1060], ["hollow_acolyte", 1150]]},
+    {"at": 1000, "ichor": 0.2, "spawn": [["gilt_duelist", 1100], ["hollow_acolyte", 1170]]}
+   ],
+   "hooks": [[584, 112], [1000, 150]], "hooks_r26": [[598, 112], [976, 150]],
+   "teaches": "+ the grapple: the Pilgrim's ward yanked by its hook, a hook ring over the top balcony; the Duelist, the Acolyte's wards"
+  },
+  {
+   "id": "cistern",
+   "air": "arcane",
+   "optional": true,
+   "title": "THE CISTERN",
+   "width": 1360,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 1316, "breather": {"after": 3, "x": 880, "heal": 2, "gap_f": 150},
+   "shrine_x": 1196,
+   "gaps": [[624, 720]],
+   "elite": ["warded_pilgrim", 1160],
+   "platforms": [[258, 284, 96, "slab"], [658, 272, 96, "slab"], [830, 226, 96, "slab"], [1038, 284, 96, "slab"], [1198, 236, 96, "slab"]],
+   "waves": [
+    {"at": 160, "spawn": [["bloat_hound", 310], ["bloat_hound", 350], ["gullet_miner", 480]]},
+    {"at": 340, "spawn": [["warded_pilgrim", 415], ["hollow_acolyte", 500]]},
+    {"at": 790, "spawn": [["mote_swarm", 1000]]},
+    {"at": 820, "spawn": [["lens_warden", 1086, 284]]},
+    {"at": 850, "spawn": [["thrall_lancer", 950], ["gilt_duelist", 990]]},
+    {"at": 1000, "spawn": [["bloat_hound", 1110], ["ichor_thrall", 1140], ["thrall_lancer", 1180]]},
+    {"at": 1060, "ichor": 0.2, "spawn": [["ichor_thrall", 1150], ["thrall_lancer", 1190]]},
+    {"at": 1060, "ichor": 0.2, "spawn": [["gilt_duelist", 1170], ["ichor_thrall", 1200]]}
+   ],
+   "teaches": "+ magic: moths over the water and a Warden on the far slab, shot from the floor; a gap to jump"
+  },
+  {
+   "id": "loft",
+   "air": "dust",
+   "title": "THE BELL LOFT",
+   "width": 1120,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 1076,
+   "elite": ["ox_carrier", 520],
+   "platforms": [[112, 262, 112, "beam"], [896, 262, 112, "beam"], [338, 214, 112, "beam"], [670, 214, 112, "beam"], [504, 160, 112, "beam"]],
+   "waves": [
+    {"at": 150, "spawn": [["ichor_thrall", 250], ["ox_carrier", 320]]},
+    {"at": 0, "spawn": [["mote_swarm", 700]]},
+    {"at": 0, "spawn": [["lens_warden", 168, 262]]},
+    {"at": 600, "spawn": [["ichor_thrall", 690], ["gilt_duelist", 740], ["thrall_lancer", 820]]},
+    {"at": 700, "spawn": [["gilt_duelist", 820], ["ox_carrier", 900]]},
+    {"at": 700, "spawn": [["lens_warden", 952, 262]]},
+    {"at": 820, "spawn": [["thrall_lancer", 940], ["ichor_thrall", 900]]},
+    {"at": 850, "ichor": 0.2, "spawn": [["ichor_thrall", 920], ["warded_pilgrim", 950]]},
+    {"at": 850, "ichor": 0.2, "spawn": [["thrall_lancer", 950], ["bloat_hound", 1000], ["ichor_thrall", 1030]]},
+    {"at": 900, "ichor": 0.2, "spawn": [["ox_carrier", 980], ["gilt_duelist", 1000]]}
+   ],
+   "teaches": "+ the bow: a Warden across the loft on the far beam (a long line); an arena of mixed groups"
+  },
+  {
+   "id": "chapel",
+   "chain_only": true,
+   "air": "embers",
+   "title": "THE CHAPEL",
+   "teaches": "everything at once: mixed groups (a guard, a ward, a sniper, a swarm), one elite Duelist at the end",
+   "width": 1520,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 1476, "reward_x": 1340, "breather": {"after": 4, "x": 830, "heal": 2, "gap_f": 150},
+   "hooks": [[566, 120], [1080, 120]], "hooks_r26": [[573, 120], [1080, 120]], "polish_alt": "Run 27 (GG DECIDE default: take the Chapel take): play.png + props.json are the Run 26 take (the reward pedestal gone); Run 25 kept as play_r25.png + props_r25.json",
+   "platforms": [[200, 262, 102, "tribune"], [430, 214, 102, "tribune"], [700, 262, 102, "tribune"], [960, 214, 102, "tribune"], [1220, 262, 102, "tribune"]],
+   "waves": [
+    {"at": 160, "spawn": [["gilt_duelist", 300], ["bloat_hound", 340], ["hollow_acolyte", 420]]},
+    {"at": 440, "spawn": [["warded_pilgrim", 560], ["ichor_thrall", 540]]},
+    {"at": 480, "spawn": [["lens_warden", 751, 262]]},
+    {"at": 720, "spawn": [["mote_swarm", 900], ["ichor_thrall", 1000], ["thrall_lancer", 940]]},
+    {"at": 900, "spawn": [["ichor_thrall", 1000], ["ox_carrier", 1060], ["hollow_acolyte", 1120]]},
+    {"at": 960, "ichor": 0.2, "spawn": [["warded_pilgrim", 1060], ["ichor_thrall", 1040]]},
+    {"at": 960, "ichor": 0.2, "spawn": [["gilt_duelist", 1060], ["hollow_acolyte", 1120]]},
+    {"at": 1040, "spawn": [["thrall_lancer", 1120], ["ichor_thrall", 1150]]},
+    {"at": 1080, "spawn": [["lens_warden", 1271, 262], ["bloat_hound", 1180]]},
+    {"at": 1100, "spawn": [["gilt_duelist", 1200, -1, "elite"], ["ox_carrier", 1260]]}
+   ]
+  },
+  {
+   "id": "processional",
+   "chain_only": true,
+   "air": "dust",
+   "title": "THE PROCESSIONAL",
+   "teaches": "the breath before the boss: no fight, a last shrine (the Grimoire), the Hall's door",
+   "width": 1040,
+   "floor_y": 320,
+   "start_x": 72,
+   "exit_x": 900,
+   "shrine_x": 690,
+   "door": "hall",
+   "platforms": [[220, 284, 112, "column"], [520, 284, 112, "column"]],
+   "waves": []
+  }
+ ]
+}

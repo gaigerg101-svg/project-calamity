@@ -1,0 +1,50 @@
+{
+ "id": "opening_catch",
+ "kind": "scene",
+ "label": "OPENING: THE CATCH",
+ "desc": "a cut to a drawn close-up: Desire's huge hand rises out of the storm, he falls into it, the fingers close over him; then cut back (Run 18 B, GG: never a black screen, a flash or a comic panel)",
+ "cooldown": 600,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 40,
+   "in_f": 0
+  },
+  {
+   "op": "closeup",
+   "id": "hand_catch",
+   "f": 132,
+   "why": "Run 19 B: 13 drawings close the hand, a still beat, the squeeze; the shot ends on the music's next beat"
+  },
+  {
+   "op": "mark",
+   "name": "catch"
+  },
+  {
+   "op": "wait",
+   "f": 132
+  },
+  {
+   "op": "wait_beat",
+   "why": "Run 19 B: the cut back lands on a beat"
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 16
+  },
+  {
+   "op": "wait",
+   "f": 16
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

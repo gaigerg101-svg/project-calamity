@@ -1,0 +1,118 @@
+{
+ "clip": "magic_starfall",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  4,
+  8,
+  6,
+  4,
+  4,
+  3,
+  3
+ ],
+ "ticks": 36,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/star_a/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/star_a/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/star_a/f04.png",
+   "hold": 4
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/star_a/f06.png",
+   "hold": 8
+  },
+  {
+   "name": "d4",
+   "src": "r7/takes/star_a/f08.png",
+   "hold": 6
+  },
+  {
+   "name": "d5",
+   "src": "r7/takes/star_b/f02.png",
+   "hold": 4
+  },
+  {
+   "name": "d6",
+   "src": "r7/takes/star_b/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "d7",
+   "src": "r7/takes/star_b/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "d8",
+   "src": "r7/takes/star_b/f05.png",
+   "hold": 3
+  }
+ ],
+ "plant": false,
+ "note": "Starfall: both arms to the sky (the stars fall on ticks 15, 19, 23), arms come down. 36 ticks",
+ "release": 3,
+ "sword": [],
+ "tips": [
+  [
+   44,
+   25
+  ],
+  [
+   45,
+   12
+  ],
+  [
+   45,
+   12
+  ],
+  [
+   45,
+   12
+  ],
+  [
+   45,
+   12
+  ],
+  [
+   47,
+   16
+  ],
+  [
+   48,
+   24
+  ],
+  [
+   43,
+   35
+  ],
+  [
+   39,
+   32
+  ]
+ ],
+ "r7": {
+  "manual_sockets": false,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

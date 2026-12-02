@@ -1,0 +1,75 @@
+{
+ "clip": "magic_beam_small_down",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  3,
+  3,
+  4,
+  5
+ ],
+ "ticks": 17,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/beam_fire_down_v3/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/beam_fire_down_v3/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "takes/beam_fire_down_v3/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "d3",
+   "src": "takes/beam_fire_down_v3/f04.png",
+   "hold": 4
+  },
+  {
+   "name": "d4",
+   "src": "takes/beam_fire_down_v3/f06.png",
+   "hold": 5
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   38,
+   46
+  ],
+  [
+   49,
+   37
+  ],
+  [
+   46,
+   37
+  ],
+  [
+   46,
+   37
+  ],
+  [
+   45,
+   37
+  ]
+ ],
+ "release": 1,
+ "dir": "downfwd",
+ "plant": false,
+ "note": "beam fire down (both hands forward and down) (small beam, 17 ticks)"
+}

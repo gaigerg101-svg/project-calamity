@@ -1,0 +1,151 @@
+{
+ "frames": [
+  {
+   "filename": "relic_ram_shock a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_shock a000 1",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_shock a000 2",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   },
+   "duration": 33
+  },
+  {
+   "filename": "relic_ram_shock a000 3",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 48
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "relic_ram_shock.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 192,
+   "h": 48
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 3,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "pickups/collect-burst",
+   "name": "Collect burst",
+   "fps": 30,
+   "loop": false,
+   "frames": 4,
+   "frameSize": [
+    48,
+    48
+   ],
+   "pivot": [
+    24,
+    24
+   ],
+   "columns": 4,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "ichor",
+   "snap": "ichor,white",
+   "options": {
+    "palette": [
+     "#3b1e0a",
+     "#8a4410",
+     "#b8650f",
+     "#e08a14",
+     "#f5ac1c",
+     "#ffc934",
+     "#fff08a",
+     "#ffffff"
+    ],
+    "sparks": [
+     "#fff08a",
+     "#ffc934",
+     "#e08a14",
+     "#8a4410"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="TRAIL_R38_0" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 320.0, 36.0, 317.0, 72.0, 314.0, 108.0, 318.0, 144.0, 320.0, 180.0, 320.0, 232.0, 320.0, 234.0, 316.0, 235.0, 310.0, 237.0, 302.0, 239.0, 295.0, 240.0, 289.0, 241.0, 284.0, 242.0, 284.0, 245.0, 281.0, 251.0, 281.0, 258.0, 280.0, 294.0, 280.0, 330.0, 280.0, 366.0, 280.0, 402.0, 280.0, 438.0, 280.0, 474.0, 280.0, 510.0, 280.0, 546.0, 280.0, 582.0, 280.0, 600.0, 280.0, 630.0, 280.0, 640.0, 246.0, 640.0, 420.0, 0.0, 420.0)])
+walls = Array[Rect2]([])
+platforms = Array[Rect2]([Rect2(568.0, 220.0, 70.0, 8.0), Rect2(490.0, 160.0, 70.0, 8.0), Rect2(568.0, 100.0, 70.0, 8.0), Rect2(490.0, 40.0, 70.0, 8.0), Rect2(568.0, -20.0, 70.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "slot", "x": 220.0, "y": 320.0, "id": "SL0"}, {"k": "spawn", "x": 450.0, "y": 280.0, "kind": "stump", "id": "s1_stump"}])
+greybox = true

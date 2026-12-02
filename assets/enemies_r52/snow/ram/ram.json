@@ -1,0 +1,172 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  48,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "tell": {
+   "row": 2,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 3,
+   "frames": 3,
+   "fps": 10,
+   "loop": false
+  },
+  "yank": {
+   "row": 4,
+   "frames": 2,
+   "fps": 4,
+   "loop": true
+  }
+ },
+ "r52_bar": "full",
+ "_about": "Run 52 lane E: tools/r52e/ram52.py. idle and walk are rig-baked on the ONE approved drawing (4 ticks a drawing); the charge clips, hurt and death are in the extra sheet.",
+ "extra": [
+  {
+   "png": "ram_r52.png",
+   "cell": [
+    82,
+    67
+   ],
+   "anchor": [
+    41,
+    66
+   ],
+   "clips": {
+    "charge_tell": {
+     "row": 0,
+     "frames": 8,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12
+     ],
+     "raw": true
+    },
+    "charge_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "charge_recover": {
+     "row": 2,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 5
+    },
+    "hurt": {
+     "row": 3,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 4,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 5,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

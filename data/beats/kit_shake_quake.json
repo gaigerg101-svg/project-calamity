@@ -1,0 +1,17 @@
+{
+ "id": "kit_shake_quake",
+ "kind": "scene",
+ "label": "KIT: SHAKE, THE GROUND BREAKS",
+ "desc": "trauma shake at the cap, mostly up and down, a long decay",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "trauma",
+   "profile": "quake"
+  },
+  {
+   "op": "wait",
+   "f": 56
+  }
+ ]
+}

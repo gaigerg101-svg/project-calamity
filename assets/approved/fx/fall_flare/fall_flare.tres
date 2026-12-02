@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/fall_flare/fall_flare.png" id="1_8vor0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4axie"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(0, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nehl7"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(34, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_foovc"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(68, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjx1j"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(102, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wirjx"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(136, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stbb7"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(170, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jp4j"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(204, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fxye"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(238, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxqod"]
+atlas = ExtResource("1_8vor0")
+region = Rect2(272, 0, 34, 66)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_4axie")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_nehl7")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_foovc")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_xjx1j")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_wirjx")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_stbb7")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_8jp4j")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_6fxye")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_qxqod")
+}],
+"loop": 0,
+"name": &"a270",
+"speed": 60.0
+}]

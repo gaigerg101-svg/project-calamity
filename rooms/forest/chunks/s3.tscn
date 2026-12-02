@@ -1,0 +1,60 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/s3_play.png" id="2_play"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/s3_play_emit.png" id="3_emit"]
+
+[ext_resource type="Script" path="res://game/world/forest/ichor_cache.gd" id="5_cache"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[node name="S3" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+greybox = false
+top = -360.0
+platforms = Array[Rect2]([Rect2(90, 266, 82, 8), Rect2(120, 212, 82, 8), Rect2(90, 158, 82, 8), Rect2(120, 104, 82, 8), Rect2(110, 40, 100, 8), Rect2(222, 40, 94, 8)])
+walls = Array[Rect2]([Rect2(316, 40, 64, 280)])
+r30_set = true
+r30_platforms = Array[Rect2]([Rect2(172, 89, 88, 8), Rect2(116, 116, 37, 8), Rect2(160, 154, 55, 8), Rect2(89, 207, 56, 8), Rect2(161, 263, 57, 8), Rect2(110, 40, 100, 8), Rect2(222, 40, 94, 8), Rect2(564, 44, 52, 8)])
+r30_platforms_replace = true
+r31_platforms = Array[Rect2]([Rect2(150, 258, 64, 8), Rect2(72, 200, 60, 8), Rect2(150, 146, 61, 8), Rect2(95, 107, 36, 8), Rect2(150, 79, 108, 8), Rect2(100, 29, 122, 8), Rect2(222, 29, 94, 8), Rect2(564, 44, 52, 8)])
+r31_walls = Array[Rect2]([Rect2(316, 29, 69, 291)])
+enemies = Array[Dictionary]([{"scene": "res://game/enemies/forest/sap_lurker.tscn", "x": 70}])
+r30_enemies = Array[Dictionary]([{"scene": "res://game/enemies/forest/sap_lurker.tscn", "x": 70}])
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+[node name="PlayEmit" type="Sprite2D" parent="."]
+z_index = -9
+self_modulate = Color(1.5, 1.5, 1.5, 1)
+texture = ExtResource("3_emit")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+; Run 35 M item 4 (rule M5): breadcrumbs up the climb to the dash: a small amber glint on the ledges the way up uses, so he sees where the next jump is without a line.
+[node name="CrumbA" type="Node2D" parent="."]
+position = Vector2(102, 200)
+script = ExtResource("5_cache")
+cache_id = "s3_crumb_a"
+ichor = 2
+
+[node name="CrumbB" type="Node2D" parent="."]
+position = Vector2(113, 107)
+script = ExtResource("5_cache")
+cache_id = "s3_crumb_b"
+ichor = 2
+
+[node name="CrumbC" type="Node2D" parent="."]
+position = Vector2(166, 29)
+script = ExtResource("5_cache")
+cache_id = "s3_crumb_c"
+ichor = 2
+

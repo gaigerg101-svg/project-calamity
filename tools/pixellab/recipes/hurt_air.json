@@ -1,0 +1,45 @@
+{
+ "clip": "hurt_air",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "centre",
+ "loop": false,
+ "lift": "auto",
+ "centre_y": 22,
+ "drawings": [
+  {
+   "name": "hurt_air_0",
+   "src": "takes/s2_hurtair_a/raw/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "hurt_air_1",
+   "src": "takes/s2_hurtair_a/raw/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "hurt_air_2",
+   "src": "takes/s2_hurtair_a/raw/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "hurt_air_3",
+   "src": "takes/s2_hurtair_a/raw/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "hurt_air_4",
+   "src": "takes/s2_hurtair_a/raw/f06.png",
+   "hold": 3
+  },
+  {
+   "name": "hurt_air_5",
+   "src": "takes/s2_hurtair_a/raw/f08.png",
+   "hold": 6
+  }
+ ]
+}

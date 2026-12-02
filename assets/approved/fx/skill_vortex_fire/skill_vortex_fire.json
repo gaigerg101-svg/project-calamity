@@ -1,0 +1,233 @@
+{
+ "frames": [
+  {
+   "filename": "skill_vortex_fire a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 1",
+   "frame": {
+    "x": 78,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 2",
+   "frame": {
+    "x": 156,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 3",
+   "frame": {
+    "x": 234,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 4",
+   "frame": {
+    "x": 312,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 5",
+   "frame": {
+    "x": 390,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 6",
+   "frame": {
+    "x": 468,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_fire a000 7",
+   "frame": {
+    "x": 546,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 52
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "skill_vortex_fire.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 624,
+   "h": 52
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/path-ember",
+   "name": "Path: Ember finisher",
+   "fps": 10,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    78,
+    52
+   ],
+   "pivot": [
+    1,
+    45
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "umbra,white",
+   "options": {
+    "palette": [
+     "#1a1526",
+     "#8a4410",
+     "#8a4410",
+     "#bf5700",
+     "#bf5700",
+     "#e8823a",
+     "#ffc890",
+     "#f8f2e0"
+    ]
+   }
+  }
+ }
+}

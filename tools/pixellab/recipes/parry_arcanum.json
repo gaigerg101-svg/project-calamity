@@ -1,0 +1,13 @@
+{
+ "clip": "parry_arcanum",
+ "canvas": [64, 64], "baseline": 59, "pivot_x": 32, "align": "clip", "loop": false, "lift": "auto",
+ "drawings": [
+  {"name": "guard_in", "src": "takes/s2_parry_a/raw/f01.png", "hold": 1},
+  {"name": "guard_up", "src": "takes/s2_parry_a/raw/f04.png", "hold": 1},
+  {"name": "guard_hold", "src": "takes/s2_parry_a/raw/f05.png", "hold": 1},
+  {"name": "deflect", "src": "takes/s2_parry_a/raw/f02.png", "hold": 1},
+  {"name": "catch_hold", "src": "takes/s2_parry_a/raw/f06.png", "hold": 1},
+  {"name": "recover_a", "src": "takes/s2_parry_a/raw/f07.png", "hold": 1},
+  {"name": "stand", "src": "takes/s2_parry_a/raw/f00.png", "hold": 1}
+ ]
+}

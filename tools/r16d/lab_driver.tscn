@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/r16d/lab_driver.gd" id="1"]
+
+[node name="R16dLabDriver" type="Node"]
+script = ExtResource("1")

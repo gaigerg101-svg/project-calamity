@@ -1,0 +1,53 @@
+{
+ "cell": [
+  80,
+  72
+ ],
+ "anchor": [
+  40,
+  70
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "gesture": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    8,
+    8,
+    10,
+    10,
+    8,
+    8
+   ]
+  },
+  "talk": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    8,
+    8,
+    10,
+    10,
+    8,
+    8
+   ]
+  }
+ },
+ "_about": "Run 28 lane F: villager 1 for O's town (tools/r28/f_villager_pack.py)"
+}

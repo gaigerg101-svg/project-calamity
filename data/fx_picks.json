@@ -1,0 +1,2017 @@
+{
+ "version": 1,
+ "run": 8,
+ "note": "Builders use only these effects. KEEP = keep what the game has now. The why line carries placement and size notes.",
+ "picks": [
+  {
+   "row": "01",
+   "event": "light hit",
+   "cell": "C",
+   "effect": "pickups/power-star",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "clean four-point flash at the contact point, small: right for a light hit"
+  },
+  {
+   "row": "02",
+   "event": "heavy hit",
+   "cell": "C",
+   "effect": "impacts/blunt-hit",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "crimson burst on the target, already in the game, about 2x the light hit"
+  },
+  {
+   "row": "03",
+   "event": "crit",
+   "cell": "C",
+   "effect": "impacts/crit-hit",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "ring + cross flash already in the game; biggest of the three hit rows"
+  },
+  {
+   "row": "04",
+   "event": "parry",
+   "cell": "C",
+   "effect": "impacts/parry",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "gold four-point flash, already in the game, reads as blocked at once"
+  },
+  {
+   "row": "05",
+   "event": "perfect parry",
+   "cell": "A",
+   "effect": "ice/frost-nova",
+   "palette": [
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "ring of gold spikes on the ground around him: big, and his body stays clear"
+  },
+  {
+   "row": "06",
+   "event": "soft land",
+   "cell": "A",
+   "effect": "nothing",
+   "palette": "bone",
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "nothing: GG said soft landings throw no dust"
+  },
+  {
+   "row": "07",
+   "event": "hard land",
+   "cell": "C",
+   "effect": "impacts/heavy-landing",
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "dust mound and ring at his feet, already in the game, 35% cover"
+  },
+  {
+   "row": "08",
+   "event": "dash",
+   "cell": "KEEP",
+   "effect": null,
+   "palette": "steel",
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "keep the dash the game has now (GG, 9 Nov: the dash is good)"
+  },
+  {
+   "row": "09",
+   "event": "glide",
+   "cell": "A",
+   "effect": "calamity/dash-wind@-90",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "the wind streaks the game has now: thin, above him, body clear. GG has not played them yet"
+  },
+  {
+   "row": "10",
+   "event": "Ichor drop",
+   "cell": "B",
+   "effect": "pickups/crystal-shard",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "one gold shard, 38 x 60, reads as Ichor (essence), not money"
+  },
+  {
+   "row": "11",
+   "event": "Ichor pickup",
+   "cell": "B",
+   "effect": "pickups/xp-orb",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "small gold arc into his chest, 12% cover, fast"
+  },
+  {
+   "row": "12",
+   "event": "level-up / unlock",
+   "cell": "C",
+   "effect": "pickups/loot-beam",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "one gold beam on him, no words; must be drawn behind him"
+  },
+  {
+   "row": "13",
+   "event": "tier-up on the blade",
+   "cell": "B",
+   "effect": "arcane/spell-charge",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "orb gathers at the weapon hand, where the blade is"
+  },
+  {
+   "row": "14",
+   "event": "Seraph Wings flap",
+   "cell": "B",
+   "effect": "calamity/world_wings_flap",
+   "palette": [
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "small wings at body scale (62 x 40), already in the game"
+  },
+  {
+   "row": "15",
+   "event": "Ember Greaves trail",
+   "cell": "C",
+   "effect": "fire/fireball",
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "flame streak behind him; put it at the heels and at half size"
+  },
+  {
+   "row": "16",
+   "event": "Veil blink",
+   "cell": "B",
+   "effect": "spawn/dissolve-burn",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "dark motes rising where he was: quiet, reads as \"gone\""
+  },
+  {
+   "row": "17",
+   "event": "Storm Choker thunderclap",
+   "cell": "B",
+   "effect": "lightning/chain-lightning",
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "chain lightning out from the hand along the ground, body stays clear"
+  },
+  {
+   "row": "18",
+   "event": "Grave Lantern slam",
+   "cell": "A",
+   "effect": "moves/earth-stomp",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#8a4410",
+    "#ffc934",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "stone spikes ahead of him, low cover"
+  },
+  {
+   "row": "19",
+   "event": "burn",
+   "cell": "A",
+   "effect": "status/burning",
+   "palette": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "small flames licking the body"
+  },
+  {
+   "row": "20",
+   "event": "bleed",
+   "cell": "A",
+   "effect": "status/bleeding",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "red drips on the body, 24 x 40"
+  },
+  {
+   "row": "21",
+   "event": "slow",
+   "cell": "B",
+   "effect": "status/frozen",
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "frost at the feet, small"
+  },
+  {
+   "row": "22",
+   "event": "stun",
+   "cell": "A",
+   "effect": "lightning/electrified",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "sparks crawling on the body"
+  },
+  {
+   "row": "23",
+   "event": "Spin Slash",
+   "cell": "B",
+   "effect": "water/whirlpool",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "crimson whirl disc behind him: says \"spin\", body stays readable"
+  },
+  {
+   "row": "24",
+   "event": "Charged Cleave",
+   "cell": "C",
+   "effect": "water/wave-crash",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "crimson wave bursting forward from the chop: the strongest sword effect, as it should be"
+  },
+  {
+   "row": "25",
+   "event": "Reaper",
+   "cell": "A",
+   "effect": "shadow/soul-drain",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "pull lines into one point: says reap / pull; place it at the blade tip"
+  },
+  {
+   "row": "26",
+   "event": "Rune Pillar",
+   "cell": "A",
+   "effect": "holy/holy-pillar",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "rune circle on the ground with rays going up: exactly a rune pillar"
+  },
+  {
+   "row": "27",
+   "event": "Starfall",
+   "cell": "A",
+   "effect": "weather/shooting-stars",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "falling star streaks"
+  },
+  {
+   "row": "28",
+   "event": "Void Orb",
+   "cell": "B",
+   "effect": "shadow/eclipse",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "dark disc with a bright corona: says \"void\"; place it 60 px ahead of him"
+  },
+  {
+   "row": "29",
+   "event": "arrow trail",
+   "cell": "A",
+   "effect": "projectiles/arrow",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "thin teal streak with an arrow head: reads as an arrow"
+  },
+  {
+   "row": "30",
+   "event": "arrow hit",
+   "cell": "B",
+   "effect": "impacts/hit-spark",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "small star spark, already in the game; must be placed at the target, the page shows it at his knee"
+  },
+  {
+   "row": "31",
+   "event": "charged-shot release",
+   "cell": "C",
+   "effect": "water/water-jet",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "thick teal jet: clearly stronger than the normal arrow"
+  },
+  {
+   "row": "32",
+   "event": "room change",
+   "cell": "A",
+   "effect": "transitions/iris",
+   "palette": [
+    "#1a1526",
+    "#2e2742",
+    "#766c98",
+    "#b5b4d0",
+    "#ffc934",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "iris close on him: classic, quiet. A still cannot judge a wipe: watch the loop"
+  },
+  {
+   "row": "33",
+   "event": "death",
+   "cell": "C",
+   "effect": "shadow/curse",
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "spectre and skull rising over the fallen body"
+  },
+  {
+   "row": "34",
+   "event": "respawn",
+   "cell": "A",
+   "effect": "spawn/respawn-beam",
+   "palette": [
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "white column behind him, simple"
+  },
+  {
+   "row": "35",
+   "event": "boss intro",
+   "cell": "B",
+   "effect": "weather/aurora",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "falling gold light: mood for Desire without words"
+  },
+  {
+   "row": "36",
+   "event": "damage number",
+   "cell": "A",
+   "effect": "ui/damage-number",
+   "palette": [
+    "#1a1526",
+    "#2e2742",
+    "#766c98",
+    "#b5b4d0",
+    "#ffc934",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "plain white number; must be redone in our pixel font at a third of this size"
+  },
+  {
+   "row": "37",
+   "event": "HUD hit",
+   "cell": "KEEP",
+   "effect": null,
+   "palette": "tell_dodge",
+   "scale": 1,
+   "who": "Fable (GG to confirm)",
+   "why": "none: the hit feedback belongs in the new HUD art (bar flash), Run 09"
+  },
+  {
+   "row": "38",
+   "event": "weapon tier particle",
+   "cell": "drawn",
+   "effect": "drawn: tier spark (game/actors/weapon_sparks.gd)",
+   "palette": "the tier look's brightest colour + its glow colour (data/weapon_looks.json)",
+   "scale": 1,
+   "who": "lead pick, GG to confirm (Run 09 A4: no pixelfx effect fits; the 3 rendered candidates, assets/wip/ranger_r9/tiers/particle_pick.png, were rings / columns / arcs 60+ px wide)",
+   "why": "a 3 px plus shrinking to 1 px, born on an edge pixel of the blade / limb / bolt, drifts <= 8 px, at most 3 alive (5 at tier 8), 14 ticks: never over the hero"
+  },
+  {
+   "row": "39",
+   "event": "Gale Quill air jump",
+   "cell": "C",
+   "effect": "calamity/dust-puff",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "Run 09 B5: small grey-white air puffs under his boots, stepping on the wind; candidates proofs/r9/b5/jump_puffs_pick.png",
+   "sheet": "acc_gale_puff"
+  },
+  {
+   "row": "40",
+   "event": "Skystep Anklet air jump",
+   "cell": "A",
+   "effect": "calamity/sigil-burst",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "Run 09 B5: a small teal rune ring (reach 14) under his boots, a step on light; candidates proofs/r9/b5/jump_puffs_pick.png",
+   "sheet": "acc_skystep_ring"
+  },
+  {
+   "row": "41",
+   "event": "bow laser (full charge)",
+   "cell": "A",
+   "effect": "arcane/arcane-beam (banded body: white core, teal bands, pulses) as LANCE",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "one solid hot beam, clearly the strongest bow attack; B (helix strands) busy at 1x, C (tractor rings) reads sci-fi. Sheet proofs/r10/c/laser_pick.png. Critic b1: 4/5, agrees"
+  },
+  {
+   "row": "42",
+   "event": "Ember Greaves top-speed dust",
+   "cell": "A",
+   "effect": "calamity/dust-puff (the gale puff, 24x12)",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "the smallest of three; stays below his knees; B and C were mounds as big as his boots. Sheet proofs/r10/b/greaves_dust_pick.png. Replaces row 15 (fire) for the greaves"
+  },
+  {
+   "row": "43",
+   "event": "warp (Veil dash) path",
+   "cell": "A",
+   "effect": "dissolve-out in his own colours + thin violet dithered streak + 1 px speed lines; no silhouettes, no beams",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "GG hated the end beams and the purple ghosts; B and C put violet copies of him on the path. Sheet proofs/r10/b/warp_pick.png. Replaces row 16 for the warp"
+  },
+  {
+   "row": "44",
+   "event": "perfect parry (redone)",
+   "cell": "B",
+   "effect": "impacts/parry gold four-point flash at the catch point + 1 px gold rim outside his outline (3 ticks) + 1 px gold floor line out both ways (10 ticks)",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "row 05 (frost-nova) rendered as a 40 px wall of gold spikes over him for 20 frames: rejected. B covers at most 2.2% of his body; C's spark ticks read as noise. Sheet proofs/r10/b/parry_pick.png. Replaces row 05"
+  },
+  {
+   "row": "45",
+   "event": "ambient air (labs, Bright room = dust; Pitch-black room = arcane motes)",
+   "cell": "A",
+   "effect": "dust: bone/grey motes drifting down-sideways, sparse, behind the play band",
+   "palette": [
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "quietest of three; B (violet arcane) and C (embers) only where the room has magic or a fire source. Sheet proofs/r10/e/motes_pick.png Lane E uses A in the labs and the Bright room, B (arcane) in the Pitch-black room, C nowhere (no fire source). Drawn in code as single palette pixels"
+  },
+  {
+   "row": "46",
+   "event": "Reaper special",
+   "cell": "C",
+   "effect": "path-blood crescent ahead of the blade + a ground line",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "A (soul-drain into the tip) read as a target reticle; B (scythe crescent) sweeps across his legs at ticks 9-12; C reads as a reap and stays ahead of him. Sheet proofs/r10/c/reaper_pick.png. Replaces row 25"
+  },
+  {
+   "row": "47",
+   "event": "Ichor-warped enemy death burst",
+   "cell": "A",
+   "effect": "enemy_burst_a: pixelfx collect-burst (ring + sparks, 40 px), Ichor ramp",
+   "palette": [
+    "#8a4410",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "B (poof) is a cream cloud bigger than the hound and hides it; C (mana-burst) is busy sparks over the body; A is a light ring that stays readable and under hero height. Sheet proofs/r11b/pick_burst_acid.png (lane B, Run 11)"
+  },
+  {
+   "row": "48",
+   "event": "Gullet Miner acid splat + puddle",
+   "cell": "A",
+   "effect": "enemy_acid_a: pixelfx acid-splash (33 px) ending in a low puddle line, enemy ramp",
+   "palette": [
+    "#1f4420",
+    "#3f9a2a",
+    "#86e03a",
+    "#d4ff86"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "A stays low and reads as a puddle you must step out of; B's bubbling pool is busy across the whole frame; C splashes up over the miner's body. Sheet proofs/r11b/pick_burst_acid.png"
+  },
+  {
+   "row": "49",
+   "event": "Ichor finisher extra (tier 8, magic 3rd bolt)",
+   "cell": "B",
+   "effect": "arcane/rune-circle on the floor under the target, arcanum ramp (replaces path_smite, GG's 'thin vertical beam')",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "GG shot 8: the 72x102 smite column read as a stray beam. A (sunburst) is a 95x90 star filling the space in front of him; C (implosion) rings cover him (12%); B stays on the target and on the floor (6%), reads as a magic seal. Sheet proofs/fx_pick/rows/49.png (lane D, Run 12). Recoloured off gold after critic b1: it lands on enemies, and GG: gold only ever means parry"
+  },
+  {
+   "row": "50",
+   "event": "Mage skill: vortex",
+   "cell": "A",
+   "effect": "arcane tornado, arcanum ramp; ground version travels along the floor, air version hangs with its tip free of the ground",
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "A reads as a vortex at game scale; B (blizzard funnel) is too thin to read; C (flat whirlpool) is a floor disc with no height, wrong for the air version. Must spawn ahead of him and draw behind him: on the sheet its top ring covers his head. Sheet proofs/r12/c/vortex_pick.png (lane C, Run 12). Re-picked with the glow-on comparison (proofs/fx_pick/rows/50b.png): at game size the baked halo only adds grain on the tornado, so A stays, no bake, with a runtime light behind it"
+  },
+  {
+   "row": "51",
+   "event": "Wall slide dust",
+   "cell": "C",
+   "effect": "wall_dust_c: fizzle puffs in dust colours, 16x16, rising on the wall at the hand, no sound",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "B hides behind his coat, A shows half; C rises on the wall where it can be seen and stays small. Sheet proofs/r12/a/pick_wall_dust.png (lane A, Run 12)"
+  },
+  {
+   "row": "60",
+   "event": "Three Gifts palm (gold tell)",
+   "cell": "C",
+   "effect": "calamity/world_palm_light",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "reads as a push from the palm, 28% cover; A swamps the screen, B too small for a boss blow (proofs/fx_pick/rows/60.png, Run 13)"
+  },
+  {
+   "row": "61",
+   "event": "Last Gift (gold tell, big)",
+   "cell": "B",
+   "effect": "calamity/world_sunburst",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "peaks at frame 15 of 19, a blow; A takes 45 of 48 frames to peak (proofs/fx_pick/rows/61.png, Run 13)"
+  },
+  {
+   "row": "62",
+   "event": "Dive-bomb impact (red)",
+   "cell": "A",
+   "effect": "impacts/ground-slam",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "ring and cracks, hero still clear at 24%; B covers 68% (proofs/fx_pick/rows/62.png, Run 13)"
+  },
+  {
+   "row": "63",
+   "event": "Wing sweep (red)",
+   "cell": "B",
+   "effect": "melee/scythe-reap",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "the only crescent that reads as a wing; recoloured to tell_dodge because wine is too dark and red must mean dodge (proofs/fx_pick/rows/63.png, Run 13)"
+  },
+  {
+   "row": "64",
+   "event": "Shard ring (gold tell)",
+   "cell": "A",
+   "effect": "calamity/sp-spin-ring",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "clean ring for the spin-up; the shards themselves are drawn pieces (proofs/fx_pick/rows/64.png, Run 13)"
+  },
+  {
+   "row": "65",
+   "event": "Debris throw",
+   "cell": "B",
+   "effect": "explosions/dirt-explosion",
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "real chunks; A reads as dust clouds (proofs/fx_pick/rows/65.png, Run 13)"
+  },
+  {
+   "row": "66",
+   "event": "Sky lance (red)",
+   "cell": "C",
+   "effect": "calamity/sp-pillar-column",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "clearest red column; tile it upward to the screen top, never scale. A is white, so it would not read as dodge (proofs/fx_pick/rows/66.png, Run 13)"
+  },
+  {
+   "row": "67",
+   "event": "Clash (grab parried)",
+   "cell": "B",
+   "effect": "calamity/parry-flash",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "same shape as A at half the cover (proofs/fx_pick/rows/67.png, Run 13)"
+  },
+  {
+   "row": "68",
+   "event": "Her form cracks",
+   "cell": "A",
+   "effect": "shadow/eclipse",
+   "palette": [
+    "#6b4c8a",
+    "#766c98",
+    "#b8a58a",
+    "#f4eee0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "a broken sun behind her; C is a full-screen wipe (proofs/fx_pick/rows/68.png, Run 13)"
+  },
+  {
+   "row": "69",
+   "event": "Fall: flare",
+   "cell": "A",
+   "effect": "calamity/dash-wind@-90",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "small and upward; B throws feathers over him (proofs/fx_pick/rows/69.png, Run 13)"
+  },
+  {
+   "row": "70",
+   "event": "Fall: dive streak",
+   "cell": "B",
+   "effect": "calamity/dash-wind@-90",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "row showed it below him; use the -90 bake so the streaks trail ABOVE him as he dives (proofs/fx_pick/rows/70.png, Run 13)"
+  },
+  {
+   "row": "71",
+   "event": "Final blow",
+   "cell": "B",
+   "effect": "calamity/crit-hit",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "46% cover; A breaks the half-body rule at 54% (proofs/fx_pick/rows/71.png, Run 13)"
+  },
+  {
+   "row": "72",
+   "event": "Beat: aura burst",
+   "cell": "B",
+   "effect": "arcane/mana-burst",
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "a beat may be big (GG); A is too small to carry a zoom (proofs/fx_pick/rows/72.png, Run 13)"
+  },
+  {
+   "row": "73",
+   "event": "Beat: poise break",
+   "cell": "A",
+   "effect": "explosions/implosion",
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "rings and a white core, matches the white flash (proofs/fx_pick/rows/73.png, Run 13)"
+  },
+  {
+   "row": "74",
+   "event": "Beat: perfect parry rings",
+   "cell": "A",
+   "effect": "calamity/sp-spin-ring",
+   "palette": [
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "literal rings, small; C floods the floor (proofs/fx_pick/rows/74.png, Run 13)"
+  },
+  {
+   "row": "75",
+   "event": "Skill elements: one shape each",
+   "cell": "fire C, frost A, storm C, void C, blood B",
+   "effect": "fire calamity/path-ember, frost ice/ice-crystal, storm calamity/path-storm, void arcane/portal, blood calamity/path-blood",
+   "palette": "each element ramp",
+   "scale": 1,
+   "who": "lead pick, GG to confirm",
+   "why": "five distinct silhouettes (tongues, crystal, forked bolt, inward spiral, falling crescent) instead of one cyclone; frost nova, lightning strike and void orb were over the 128 px budget. Row proofs/fx_pick/rows/r13b_elements.png, in-game proofs/r13/b/el_game3.png (Run 13 lane B)"
+  },
+  {
+   "row": "r17a_break",
+   "event": "Desire: a break (the shield or the phase-2 rise), at its chest",
+   "cell": "-",
+   "effect": "calamity/hit-spark (game id hit_spark)",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lane A pick (Run 17), lead to confirm",
+   "why": "the lead hard-failed world_desire_sunburst: a round dithered lavender ball over both fighters (GG: never a round shape on Desire). A short star of crimson and bone sparks, about 20 px at its biggest frame, not round, under half the hero; already the game's approved pixelfx spark"
+  },
+  {
+   "row": "r17a_mark_embers",
+   "event": "Desire: the danger marks of the Hall (embers rising off the floor edge of each mark)",
+   "cell": "-",
+   "effect": "acc_ember_boot (pixelfx rising ember), multiplied crimson-magenta in game (DangerMark.EMBER_TINT)",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lane A pick (Run 17), lead to confirm",
+   "why": "the lead (Build 1): a stroked rectangle read as a debug hitbox; a dithered pulsing fill with ragged edges and short rising embers reads as danger. Small (about 6 x 20 px), one every 7 ticks"
+  },
+  {
+   "row": "r17b_snatch_grasp",
+   "event": "Desire: the Snatch's strike smear, a grasping hand of three talons closing at him (mock-up 08 bottom-middle; Build 1 critic)",
+   "cell": "-",
+   "effect": "melee/claw-swipe (pixelfx), frames 3, 4, 6, turned 90 degrees to rake forward, baked into the strike drawings (tools/r17b/desire_r17.py claw_smear)",
+   "palette": [
+    "#1a0610",
+    "#4e1030",
+    "#7a1238",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffd6dc",
+    "#ffffff"
+   ],
+   "scale": 1,
+   "who": "lane B pick (Run 17), lead to confirm",
+   "why": "the critic: the strike smear was horizontal speed lines, not a grasping hand. Crimson ramp, white core, 3 drawings"
+  },
+  {
+   "row": "r18b_dj",
+   "event": "double jump (air burst)",
+   "cell": "A",
+   "effect": "calamity/dash-wind (rotated 270) + calamity/dust-puff",
+   "palette": [
+    "steel",
+    "white"
+   ],
+   "scale": 1,
+   "who": "Run 18 lane B (GG to confirm)",
+   "why": "GG/lead after Run 17: the old puff was a dotted ring with gold specks; this pushes off the air downward, no ring, no gold. Candidates: proofs/r18/b/dj_air_pick.png, dj_air_combo.png",
+   "ids": [
+    "loco_dj_streaks",
+    "loco_dj_puffs"
+   ]
+  },
+  {
+   "row": "r18a_shot_flare",
+   "event": "Desire: every shot's spawn flare (all three phases)",
+   "cell": "-",
+   "effect": "calamity/hit-spark (game id hit_spark), multiplied gold for a gold shot, crimson-magenta for a red one",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 18 lane A (GG to confirm)",
+   "why": "brief: every shot is animated (spawn flare, trail, death pop); the spark is already the break pick (r17a_break)"
+  },
+  {
+   "row": "r18a_shot_pop",
+   "event": "Desire: every shot's death pop",
+   "cell": "-",
+   "effect": "world_desire_smite_hit_red (red shots) / world_desire_smite_hit (gold and sent-back shots)",
+   "palette": [
+    "#9a1d3c",
+    "#ff3b2f",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 18 lane A (GG to confirm)",
+   "why": "its own hit burst, recoloured; the trail is drawn in code (whole pixels, the shot's last 7 positions)"
+  },
+  {
+   "row": "r18a_blink_feathers",
+   "event": "Desire, tall form: the blink (it comes apart in feathers, reforms on his other side)",
+   "cell": "-",
+   "effect": "holy_feather_burst, multiplied to its ivory and wine",
+   "palette": [
+    "#f8f2e0",
+    "#5a1e2e"
+   ],
+   "scale": 1,
+   "who": "Run 18 lane A (GG to confirm)",
+   "why": "brief: a blink that dissolves into feathers"
+  },
+  {
+   "row": "r20a_spark",
+   "event": "the hero's sword hit spark (on Desire and on enemies)",
+   "cell": "B",
+   "effect": "calamity/hit-impact in a crimson-ember ramp + 1 px ink outline (game id hit_spark_warm)",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e8823a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 20 lane A, the lead's ask (GG to confirm)",
+   "why": "proofs/fx_pick/r20_spark/zoom_tall.png and zoom_sky.png: A (impacts/hit-spark) read best but is 58-130 px, over the 48 px impact budget; B keeps the budget and the aim rows and reads on the pale body where the old pink one (K) vanished; C (umbra cut) read as a second slash. Never gold (gold = parry). F2 FEEL > R20 WARM HIT SPARK"
+  },
+  {
+   "row": "r21c_hits_ferrum",
+   "event": "the hero's sword hits (Run 21: variety)",
+   "cell": "-",
+   "effect": "hit_spark_warm (Run 20) alternating with hit_r21_ferrum_b (calamity/hit-spark: a streak star and a spray); the combo's last hit hit_r21_ferrum_big (calamity/crit-hit)",
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 21 lane C, the lead's ask from GG's APPROVE item 4 (GG to confirm)",
+   "why": "GG_WANTS A11/F5: more polish and variety per weapon; candidates hit-spark / sigil-burst / fizzle-puff / draw-flash / crit-hit rendered in the ramp and looked at (proofs/r21/c/hits_*_before_after.png): fizzle-puff too small to read, draw-flash read as a crosshair; never gold; behind him. F2 FX > R21 HIT VARIETY"
+  },
+  {
+   "row": "r21c_hits_arcanum",
+   "event": "the hero's magic hits (Run 21: variety)",
+   "cell": "-",
+   "effect": "hit_impact_arcanum, hit_r21_arcanum_b (calamity/hit-spark), hit_r21_arcanum_c (calamity/sigil-burst, reach 22: a small widening rune ring), cycled; the charged beam hit_r21_arcanum_big (calamity/crit-hit)",
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 21 lane C, the lead's ask from GG's APPROVE item 4 (GG to confirm)",
+   "why": "GG_WANTS A11/F5: more polish and variety per weapon; candidates hit-spark / sigil-burst / fizzle-puff / draw-flash / crit-hit rendered in the ramp and looked at (proofs/r21/c/hits_*_before_after.png): fizzle-puff too small to read, draw-flash read as a crosshair; never gold; behind him. F2 FX > R21 HIT VARIETY"
+  },
+  {
+   "row": "r21c_hits_sagitta",
+   "event": "the hero's bow hits (Run 21: variety)",
+   "cell": "-",
+   "effect": "hit_impact_sagitta alternating with hit_r21_sagitta_b (calamity/hit-spark); the charged / heavy shot hit_r21_sagitta_big (calamity/crit-hit)",
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Run 21 lane C, the lead's ask from GG's APPROVE item 4 (GG to confirm)",
+   "why": "GG_WANTS A11/F5: more polish and variety per weapon; candidates hit-spark / sigil-burst / fizzle-puff / draw-flash / crit-hit rendered in the ramp and looked at (proofs/r21/c/hits_*_before_after.png): fizzle-puff too small to read, draw-flash read as a crosshair; never gold; behind him. F2 FX > R21 HIT VARIETY"
+  },
+  {
+   "row": "r22a_big_burst",
+   "event": "combo's last hit and the charged shot (per weapon ramp)",
+   "cell": "A",
+   "effect": "calamity/big-hit (shape star)",
+   "palette": [
+    "ferrum",
+    "arcanum",
+    "sagitta"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye among A star / B fan / C blunt-hit (proofs/r22/a/fx_pick/big_burst_ferrum.png): the Run 17/21 crit-hit starburst WITHOUT its ring (the arcs read as a crosshair), a level streak ahead only; ids hit_r22a_<weapon>_big"
+  },
+  {
+   "row": "r22a_bow_third",
+   "event": "bow hit, third look",
+   "cell": "A",
+   "effect": "impacts/bullet-impact",
+   "palette": [
+    "sagitta"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye among A bullet-impact / B upstream hit-spark / C hit-spark seed (proofs/r22/a/fx_pick/bow_burst_sagitta.png): a puncture, sparks thrown back at the shooter; id hit_r22a_sagitta_c"
+  },
+  {
+   "row": "r22a_special_looks",
+   "event": "every special's hit look",
+   "cell": "set",
+   "effect": "big-hit fan / hit-spark / claw-swipe / dagger-flurry / umbra-cut / sigil-burst",
+   "palette": [
+    "ferrum",
+    "arcanum",
+    "sagitta"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "ten sheets, one per special, ids hit_r22a_<weapon>_<special> (HitVariety.SPECIALS); candidate shapes on proofs/r22/a/fx_pick/shapes_ferrum.png; all of them in the weapon's ramp, 0 gold pixels (tests/r22_a_fx_test.gd)"
+  },
+  {
+   "row": "r22c_enemy_nature",
+   "event": "each enemy type's attack: a nature / element touch (D4)",
+   "cell": "set",
+   "effect": "nature/leaf-storm (Thrall, green; Hound, bone), vine-whip (Lancer), healing-bloom (Acolyte), thorns (Duelist), quake (Pilgrim), root-snare (Warden), tornado (Moth, bone), toxic-puddle (Miner, where the spit lands), earth-spike (Ox)",
+   "palette": [
+    "enemy",
+    "bone",
+    "amalgam"
+   ],
+   "scale": 1,
+   "who": "lane C (GG to confirm)",
+   "why": "picked by eye among three each (proofs/r22/c/fx_pick_0.png, fx_pick_1.png): the family colours (human green, animal bone, amalgam magenta), played at the strike (sped up x2-2.6, 20-45 frames), behind the bodies; spore-burst (a mushroom) and fireflies / falling-leaves (they fill the whole cell) were rejected. Sheets assets/enemies/fx/en22_<type>/, data/enemies/<id>.json nature_fx, F2 WORLD > ENEMY NATURE FX; in game: proofs/r22/c/fx_in_game_sheet.png"
+  },
+  {
+   "row": "r23c_enemy_frost",
+   "event": "the Thrall Lancer's lunge: a non-green element family (Run 23 leftover 4; 7 of 10 touches were green). EMBER was tried and not shipped (see why)",
+   "cell": "set",
+   "effect": "ice/ice-spikes on the floor where the lunge pushes off (Lancer, FROST ramp: soul-ink blue, steel, white: the slow status's frost)",
+   "palette": [
+    "frost"
+   ],
+   "scale": 1,
+   "who": "lane C (GG to confirm)",
+   "why": "picked by eye among three (proofs/r23/c/fx_pick_c23_0.png): ice-spikes reads as frost on the floor (frost-breath was dot noise, ice-shatter a cube). Sped up x2.6 (30 frames). 0 gold pixels. Sheet assets/enemies/fx/en23_lancer/ (en22_lancer kept, unused). EMBER (dark wood, wine, copper, peach) was rendered for the Duelist (flamethrower, fire-breath, spirit-flame) and the Acolyte (candle, torch, brazier) and NOT shipped: in game the flame jet read as a ranged beam past the blade (with white) or a flat salmon bar (without), and the Acolyte's three are props, not touches (proofs/r23/c/stills/frost_ember_in_game.png)"
+  },
+  {
+   "row": "r23a_blocked",
+   "event": "a hero blow on a guarded front (lane C's guard: ward, shield, pavise, Duelist / Ox guard)",
+   "cell": "B",
+   "effect": "impacts/hit-spark (steel ramp)",
+   "palette": [
+    "steel"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye among A hit_impact_steel (too small, reads as a weak hit) / B impacts/hit-spark steel (a cross flare, one glancing ray, chips: a clang, a shape no damage burst uses) / C calamity/hit-spark steel (the streak star the sword's own hits use) (proofs/r23/a/fx_pick/block_steel.png). Sheet hit_r23a_block_steel at the contact point replaces the weapon's burst; 0 gold px"
+  },
+  {
+   "row": "r23a_tier_carry",
+   "event": "his next 3 swings / shots after a weapon tier-up",
+   "cell": "A / C / C",
+   "effect": "the arc (Ferrum) or the shot (Arcanum bolt, Sagitta arrow) recoloured by luminance into a 4-colour ramp (game/hero/tier_carry.gdshader)",
+   "palette": [
+    "ferrum: #9a1d3c #e0314a #ff7a66 #f8f2e0",
+    "arcanum: #8f80f0 #b0a4ff #f8f2e0 #ffffff",
+    "sagitta: #2ed0be #9af5dc #f8f2e0 #ffffff"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye among A one step brighter / B hard contrast / C white-hot per weapon (proofs/r23/a/fx_pick/tier_<weapon>.png): Ferrum A (a solid hot crimson arc, clearly not the striped crimson-lavender arc of every other swing; C read peach), Arcanum C and Sagitta C (the small shots only read as changed when the core goes white). No new drawing, 0 gold px (tests/r23_a_tier_test.gd); live: proofs/r23/a/item3_tier_carry_live.png"
+  },
+  {
+   "row": "r23a_big_shapes",
+   "event": "the combo's last hit and the charged shot: each weapon its own big-hit SHAPE",
+   "cell": "A / C / C",
+   "effect": "Ferrum calamity/big-hit shape fan; Arcanum lightning/zap-hit (arcLen 18, sparks 0, smoke off, 21 frames); Sagitta impacts/bullet-impact (seed 31, height 14, ring off, skid off, 8 frames, specks under 4 px dropped)",
+   "palette": [
+    "ferrum",
+    "arcanum",
+    "sagitta"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye against K = Run 22's starburst (proofs/r23/a/fx_pick/big_<weapon>.png). Ferrum: A fan (a cut going through) over B blunt-hit (ends in a dithered dust ring) and C spokes (K's star again). Arcanum: C zap-hit (a crackling knot), then D = C with its incoming arc cut to an 18 px stub (arcLen 18; the full arc trailed ~66 px back toward him) over A implosion and B mana-burst (screen-filling rings, a ring and a ball: banned shapes). Sagitta: C bullet-impact (a puncture, back-spray cone) over A ice-shatter (an ice block: an object, not a hit) and B zap-hit (Arcanum's shape). Sheets hit_r23a_<weapon>_big, 0 gold px. Iteration 23 (critic: the bow's tail read as dashed lines): Sagitta re-picked B of proofs/r23/a/fx_pick/bowbig_sagitta.png: the sparks spray from 14 px up and never skid along the floor (the skid made the dashed row), no half ring (it dithered into a dotted arc), cut at 8 frames while every streak is solid; over A (cut at 7, the dashed row still starting) and C (12 frames, the streaks shrink to 3 px dots). 848 px wide (budget 2560). Arcanum re-picked B of proofs/r23/a/fx_pick/magicbig_arcanum.png: the knot and its fern only (the jinking spark trails faded into dithered dotted arcs; A = solid trails still curled into arcs round the hit, C = A cut at 15), no ozone smoke (a dithered blob), cut at 21 frames before the fern dithers away; 1134 px wide"
+  },
+  {
+   "row": "r23a_parry_bigger",
+   "event": "a perfect parry's flash (the only gold: the parry)",
+   "cell": "B",
+   "effect": "calamity/parry-flash, the Run 11 recipe at scale 0.44, 12 sparks (parry_flash_r23, cell 28x24; was 0.28 / 8 / 22x24)",
+   "palette": [
+    "ichor"
+   ],
+   "scale": 1,
+   "who": "lane A (GG to confirm)",
+   "why": "picked by eye among A 0.36 (barely differs) / B 0.44 (one clear step) / C 0.52 (starts covering his hand) next to K = parry_flash_r11 (proofs/r23/a/fx_pick/parry_ichor.png); live: proofs/r23/a/left5_parry_live.png"
+  },
+  {
+   "row": "r24a_weapon_moment",
+   "event": "a shrine grants the grapple, magic or the bow (Run 24, the chain)",
+   "cell": "C",
+   "effect": "pickups/loot-beam (row 12's sheet, the level-up column) recoloured offline to the weapon's own ramp (tools/r24/a_moment_fx.py: grapple steel, Arcanum violet, Sagitta teal) + the weapon's own icon drawing held over his head, dropping into his hand; the card in the weapon's accent",
+   "palette": [
+    "grapple: #4a4166 #766c98 #b5b4d0 #dcdcec",
+    "arcanum: #2e2273 #5b47c9 #8f80f0 #d0c8ff",
+    "sagitta: #0c3f4c #14808a #2ed0be #9af5dc"
+   ],
+   "scale": 1,
+   "who": "Run 24 lane A (GG to confirm)",
+   "why": "picked by eye among K = OFF (the plain card) / A column + burst (busy; says 'something', not WHAT) / B motes gather into the drawing over his head (too faint on the dark rooms) / C column + the drawing over his head into his hand (the item-get read: what he took, and that it matters) (proofs/r24/a/fx_pick/moment_<key>.png, live in the Yard). 0 gold px (tests/r24_a_moments_test.gd); under 2 s; no hit-stop"
+  },
+  {
+   "row": "r24a_bow_big",
+   "event": "the bow's big hit (the charged / heavy shot): its own shape (Run 23's honest list)",
+   "cell": "B",
+   "effect": "calamity/pierce-through (new, tools/pixelfx/src/fx/calamity/pierce-through.js): a solid shaft out the far side drawn forward to a point, a long flat star, the exit spray forward; reach 36, thick 2, star 26, spark 0.5, 7 frames, specks under 3 px dropped (id hit_r24a_sagitta_big)",
+   "palette": [
+    "sagitta"
+   ],
+   "scale": 1,
+   "who": "Run 24 lane A (GG to confirm)",
+   "why": "picked by eye among K = the Run 23 puncture (its 3rd look bigger) / A 46 px shaft / B 36 px shaft + bigger star (compact, bright) / C 60 px shaft (reads as the laser) (proofs/r24/a/fx_pick/bowshape_sagitta.png); live: proofs/r24/a/item4_bow_big_live.png. No ring, no ball, no dotted streak; 0 gold; overlap with the 3rd look IoU 0.08 (tests/r24_a_bow_big_test.gd)"
+  },
+  {
+   "row": "r25c_enemy_fx",
+   "event": "each enemy type's attack: its own effect, shaped like its attack (Run 25 C2; GG: 'why are multiple enemies using the same animated attack')",
+   "cell": "set",
+   "effect": "calamity/en25-thrall v0 (the censer's ember-wine crescent), en25-hound v0 (lavender-steel charge streaks, dust kicked back), en25-moth v0 (big bone-white flapping wings), en25-acolyte v0 (a solid banded ink-blue ring closing on its hand), en25-pilgrim v1 (a lime front of air), en25-duelist v0 (a steel needle thrust), en25-miner v0 (an amalgam-rose splash crown where the spit lands), en25-warden v1 (the lens's lime muzzle flare), en25-ox v0 (a stone-grey floor crack with ember sparks; the shared yellow impacts_ground_slam gated off); the Lancer keeps en23_lancer (ice)",
+   "palette": [
+    "ember",
+    "soul_ink",
+    "steel",
+    "enemy",
+    "amalgam"
+   ],
+   "scale": 1,
+   "who": "lane C (GG to confirm)",
+   "why": "picked by eye from three takes each, beside the enemy's own attack drawing and the Run 24 effect (proofs/r25/c/fx_pick_<enemy>.png); new pixelfx effects, no shared base, family colours kept, the shape tells them apart. Sheets assets/enemies/fx/en25_<enemy>/, data/enemies/<id>.json attack_fx_r25, F2 WORLD > R25 ENEMY FX (OFF = Run 24's nature touches) | 15 Nov (the critic's 3): each type its own hue (the lime on two only), the moth and acolyte readable at 1x, no gold band anywhere (test)."
+  },
+  {
+   "row": "r25a_big_moment",
+   "event": "the big moment's burst from the item: 8 short rays in the item's own ramp (the dim, the banded light, the item flying into his raised hand in his cast-up drawing, a ray burst in his hand)",
+   "cell": "B",
+   "effect": "the big moment's burst from the item: 8 short rays in the item's own ramp (the dim, the banded light, the item flying into his raised hand in his cast-up drawing, a ray burst in his hand)",
+   "who": "Fable (GG to confirm)",
+   "why": "A's ring read as a target circle round the item, C's filled disc as a ball; B says 'light bursts from it' with no shape GG has banned",
+   "from": [
+    "K (Run 24)",
+    "A rings",
+    "B rays",
+    "C halo + rings + rays"
+   ],
+   "sheet": ""
+  },
+  {
+   "row": "r25a_big_moment_b2",
+   "event": "Build 2 (the critic: the room too dark, the item hardly visible): the room dimmed to ~65 % luminance, the item with a 2 px rim on a lozenge plate (a bright edge, a dark field), 16 rays to 52 px (F's)",
+   "cell": "E",
+   "effect": "Build 2 (the critic: the room too dark, the item hardly visible): the room dimmed to ~65 % luminance, the item with a 2 px rim on a lozenge plate (a bright edge, a dark field), 16 rays to 52 px (F's)",
+   "who": "Fable (GG to confirm)",
+   "why": "E's plate makes the item the brightest thing in the room at full frame; D alone still reads small; F's dim 0.85 barely dims",
+   "from": [
+    "B (Build 1)",
+    "D lighter dim + 2 px rim + longer rays",
+    "E = D + a lozenge plate behind the item",
+    "F = E + 16 rays + dim 0.85"
+   ],
+   "sheet": ""
+  },
+  {
+   "row": "F01",
+   "event": "crunch: light hit",
+   "cell": "KEEP",
+   "effect": "calamity/hit-spark",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "kept (hit_spark): impacts/hit-flash fills the target's silhouette white (the critic's complaint on the boss); impacts/hit-spark's drawing sat off the contact in the strip"
+  },
+  {
+   "row": "F02",
+   "event": "crunch: heavy hit",
+   "cell": "B",
+   "effect": "calamity/big-hit",
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_hit_heavy: a clean ferrum star on the contact, 40% worst cover (front); blunt-hit's dithered puff read as a screen-door cloud"
+  },
+  {
+   "row": "F03",
+   "event": "crunch: kill / big boss blow",
+   "cell": "C",
+   "effect": "calamity/crit-hit",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_hit_kill: ring + cross flash, 22% cover; impacts/impact-frame is a full-screen 320x180 white/inverted frame (brief: no full-screen flash), impacts/crit-hit covers 54%"
+  },
+  {
+   "row": "F04",
+   "event": "fist: punch (and the air kick's blow)",
+   "cell": "A",
+   "effect": "impacts/blunt-hit",
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_punch: the thud only (frames 0-9; its dithered dust tail cut)"
+  },
+  {
+   "row": "F05",
+   "event": "fist: rising kick",
+   "cell": "C",
+   "effect": "calamity/dash-wind@-90",
+   "palette": [
+    "#766c98",
+    "#b8a58a",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_kick_rise: upward wind streaks; melee/uppercut is a glowing ring round a star (an orb shape)"
+  },
+  {
+   "row": "F06",
+   "event": "fist: air kick landing",
+   "cell": "A",
+   "effect": "impacts/heavy-landing",
+   "palette": [
+    "#1a1526",
+    "#23202b",
+    "#3b221f",
+    "#4a4e5c"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_kick_land: baked, not wired (the air kick's landing is the hero's own landing, not in lane F's files); the air kick's blow uses r29f_punch"
+  },
+  {
+   "row": "F07",
+   "event": "dash dust (ground)",
+   "cell": "A",
+   "effect": "calamity/dust-puff",
+   "palette": [
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_dash_dust: lifted Forest dirt (f_ground vanished on the dark floor in the strip)"
+  },
+  {
+   "row": "F08",
+   "event": "dash trail",
+   "cell": "A",
+   "effect": "calamity/dash-wind",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_dash_wind at the start and 5 ticks in; the dithered after-images and speed lines are off (R29 PIXELFX)"
+  },
+  {
+   "row": "F09",
+   "event": "a parried shot",
+   "cell": "A",
+   "effect": "impacts/ricochet",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_ricochet where the parried pod turns back to the heart"
+  },
+  {
+   "row": "F10",
+   "event": "Forest: light shaft",
+   "cell": "none",
+   "effect": "weather/god-rays",
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#766c98"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "NOT picked: all three candidates are dithered stripes (GG_TASTE #2, a screen-door dither inside a shaft)"
+  },
+  {
+   "row": "F11",
+   "event": "Forest: moss drip",
+   "cell": "A",
+   "effect": "water/drip",
+   "palette": [
+    "#0c3f4c",
+    "#4a4e5c",
+    "#14808a"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_drip: for W to place"
+  },
+  {
+   "row": "F12",
+   "event": "Forest: falling leaves",
+   "cell": "B",
+   "effect": "calamity/world_leaf",
+   "palette": [
+    "#1f4420",
+    "#6b4230",
+    "#9c6a42",
+    "#8a4410"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_leaf: one leaf for W to spawn sparsely; weather/falling-leaves is a 322x182x150-frame screen, over every budget"
+  },
+  {
+   "row": "F13",
+   "event": "Sapheart: volley",
+   "cell": "none",
+   "effect": "nature/spore-burst",
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "NOT picked: spore-burst is a round cloud (an orb), the hard darts stay (a body: Run 28's critic asked for darts); impacts/hit-spark as a flare read as dotted crimson specks over the heart (strip): dropped"
+  },
+  {
+   "row": "F14",
+   "event": "Sapheart: root row",
+   "cell": "A",
+   "effect": "nature/root-snare",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_root_burst: bark debris at the root's foot, short (crimson piles stayed 2.7 s after the hit: danger colour on no danger)"
+  },
+  {
+   "row": "F15",
+   "event": "Sapheart: thorn pod burst",
+   "cell": "A",
+   "effect": "nature/thorns",
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_pod_thorns: cropped to ~80 px (its hit box is 64), 8 frames at 2x speed"
+  },
+  {
+   "row": "F16",
+   "event": "Sapheart: the tear (a root snaps)",
+   "cell": "A",
+   "effect": "nature/vine-whip",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_tear: replaces the code sap spray at each snap and break"
+  },
+  {
+   "row": "F17",
+   "event": "Sapheart: sap lance",
+   "cell": "none",
+   "effect": "arcane/arcane-beam",
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "not wired: the lance is in neither phase with R29 SAPHEART SPEC ON (OFF keeps Run 28's drawn beam)"
+  },
+  {
+   "row": "F18",
+   "event": "Sapheart: the kill",
+   "cell": "B",
+   "effect": "nature/leaf-storm",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_kill_leaves + r29f_hit_kill: replace the code splinters, sap and spores; spawn/shatter-death is an actor effect (it shatters a character drawing)"
+  },
+  {
+   "row": "F19",
+   "event": "Sapheart: the spare",
+   "cell": "A",
+   "effect": "nature/healing-bloom",
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_spare_bloom: cold teal, never gold"
+  },
+  {
+   "row": "F20",
+   "event": "Mawroot bite",
+   "cell": "A",
+   "effect": "melee/claw-swipe",
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_maw_bite"
+  },
+  {
+   "row": "F21",
+   "event": "Logroller: the log lands",
+   "cell": "C",
+   "effect": "nature/quake",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_log_land: the rubble row only (cropped above the floor, 2x speed); also the Sapheart's slam and the tear's drop"
+  },
+  {
+   "row": "F22",
+   "event": "Rot Crow dive",
+   "cell": "A",
+   "effect": "calamity/dash-wind",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_crow_dive"
+  },
+  {
+   "row": "F23",
+   "event": "Hanging Husk burst",
+   "cell": "C",
+   "effect": "nature/acid-splash",
+   "palette": [
+    "#5a1e2e",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_husk_burst: low splash; spore-burst covered 69% of him"
+  },
+  {
+   "row": "F24",
+   "event": "Forest enemy death",
+   "cell": "(row F18 B)",
+   "effect": "nature/leaf-storm",
+   "palette": [
+    "#0b0912",
+    "#3b221f",
+    "#6b4230",
+    "#9c6a42"
+   ],
+   "scale": 1,
+   "who": "Fable lane F (Run 29), by eye on proofs/fx_pick rows F..",
+   "why": "r29f_bark_death: bark flakes thrown as a Forest enemy dies (2x, 11 frames). Take 1 explosions/dirt-explosion (row F24 A) = a dithered dome even cropped; spawn/shatter-death and spawn/disintegrate are actor effects (they shatter a character drawing)"
+  },
+  {
+   "row": "r38e_ice_shard",
+   "event": "Rime Wisp shot (a frost needle that spins, flies fast and straight)",
+   "cell": "A",
+   "effect": "ice/ice-lance",
+   "palette": [
+    "#12081a",
+    "#1e2844",
+    "#3a5a88",
+    "#7aa0c8",
+    "#b8d8ee",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "8 baked spin angles of a 14 px faceted lance: pale-blue facets, crimson-hot barbs; B (a stubby cream spear) and C (a pinwheel disc) read as bone and as a saw blade: tools/r38/e_looks.py, proofs/fx_pick/r38_e_ice_shard.html"
+  },
+  {
+   "row": "r38e_slow_beam",
+   "event": "Cairn Warden beam (a slow frost beam that sweeps down to the floor)",
+   "cell": "A",
+   "effect": "arcane/arcane-beam",
+   "palette": [
+    "#12081a",
+    "#1e2844",
+    "#4a6a98",
+    "#7aa0c8",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0",
+    "#fff4ea"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "the body profile of the arcane beam (pale core, crimson body, bright pulses running down it, a flaring mouth, sparks at the end) drawn in code along the sliding row with a frost-blue rim; B (frost breath) is a smoke cone, C (laser grid) a fence"
+  },
+  {
+   "row": "r38e_floor_wave",
+   "event": "Prayer Bell toll (a wave of ice spikes along the ledge)",
+   "cell": "A",
+   "effect": "ice/ice-spikes",
+   "palette": [
+    "#12081a",
+    "#1e2844",
+    "#3a5a88",
+    "#7aa0c8",
+    "#b8d8ee",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "a cream wedge crests along the floor and crimson-tipped blue blades burst up behind it, then shatter: 19 front frames + 10 shatter frames baked (120 px reach = the shock's reach); B (ground slam) is a dust cloud, C (smite) a pillar"
+  },
+  {
+   "row": "r38e_seed_mote",
+   "event": "Lantern Bloom seed (a spiky crimson mote with a tail, slow, arcs)",
+   "cell": "A",
+   "effect": "projectiles/plasma-shot",
+   "palette": [
+    "#12081a",
+    "#1f3a2a",
+    "#3f6a3a",
+    "#86b04a",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffc890",
+    "#fff4ea"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "7 aim angles (-60..60, mirrored for left) of a churning crimson head with leaf-green flecks and a tail that necks into droplets; the arcane orb (C) is a shield-bubble and is banned"
+  },
+  {
+   "row": "r39e_root_glob",
+   "event": "Burrow Maw spit (a knot of root that arcs and bursts into a patch of thorns)",
+   "cell": "C",
+   "effect": "nature/thorns",
+   "palette": [
+    "#12081a",
+    "#2a1a14",
+    "#6b4230",
+    "#3f6a3a",
+    "#86b04a",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "C's tall tapered blades with a crimson ridge are the thorn patch where it lands (drawn in code from that silhouette, 10-tick eruption); A (a boulder travelling across its cell) and B (a plasma knot, the Bloom's seed look) fail as a flight body: the body is a hand-drawn root knot with four turning thorn tips. tools/r38/e_looks39.py, proofs/fx_pick/r39_e_root_glob.html"
+  },
+  {
+   "row": "r39e_ore_chunk",
+   "event": "Gullet Miner throw (a chunk of ore that bounces once)",
+   "cell": "C",
+   "effect": "calamity/ichor-shard",
+   "palette": [
+    "#12081a",
+    "#2a2230",
+    "#5a4a58",
+    "#8a7a80",
+    "#b88a3a",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "C's chipped faceted shard with light in the cracks gives the silhouette: three tumbling chunk shapes, slate faces, bronze veins, the leading face danger-crimson (drawn in code); A (boulder) and B (cannonball) travel across their cell and read as a ball. proofs/fx_pick/r39_e_ore_chunk.html"
+  },
+  {
+   "row": "r39e_bomb",
+   "event": "Grenadier bomb (a fused iron bomb that lands and sits in a ring until it blows)",
+   "cell": "B",
+   "effect": "explosions/grenade",
+   "palette": [
+    "#12081a",
+    "#3b221f",
+    "#6b4230",
+    "#8a4410",
+    "#bf5700",
+    "#e0314a",
+    "#ff5a5a",
+    "#ffd8c0"
+   ],
+   "scale": 1,
+   "who": "Fable lane E (GG to confirm)",
+   "why": "B's dark ball with a fizzing fuse is the body (drawn in code: iron, a bronze rim, a spark that flickers white/amber every 3 ticks); A (cannonball) has no fuse, C (smoke-bomb) is a canister. The blast is a flat star, not a ball. proofs/fx_pick/r39_e_bomb.html"
+  },
+  {
+   "row": "r42l_light_wasteland",
+   "event": "Wasteland light: vents (grate, trench and posts warm in 3 steps through the TELL), rest lamps (cage + ground pool), the Fortress's windows",
+   "cell": "B",
+   "effect": "place-light/banded-pools (code: BandedLight shapes on ROOM_MASK)",
+   "palette": [
+    "#e08a14",
+    "#bf5700",
+    "#cf9d68",
+    "#8a4410"
+   ],
+   "scale": 1,
+   "who": "Fable lane L (lead may overrule)",
+   "why": "B (energy_k 1.0): A is faint at a glance, C pushes the lamp's lip to white and the trench to a flat orange wash. proofs/fx_pick/r42_light_wasteland.html"
+  },
+  {
+   "row": "r42l_light_snow",
+   "event": "Snow light: a warm half-ellipse pool on the snow under every lantern, fire and brazier and his near edge warm",
+   "cell": "B",
+   "effect": "place-light/banded-pools (code)",
+   "palette": [
+    "#e08a14",
+    "#cf9d68"
+   ],
+   "scale": 1,
+   "who": "Fable lane L (lead may overrule)",
+   "why": "B (energy_k 1.0): A reads only as a lighter patch, C goes yellow-white and the pool's edge reads as a disc. proofs/fx_pick/r42_light_snow.html"
+  },
+  {
+   "row": "r42l_light_forest",
+   "event": "Forest light: a flat pool on the moss under each vein and cap and his near edge amber / teal",
+   "cell": "C",
+   "effect": "place-light/banded-pools (code)",
+   "palette": [
+    "#e08a14",
+    "#7fd1b0"
+   ],
+   "scale": 1,
+   "who": "Fable lane L (lead may overrule)",
+   "why": "C (rim + ground pool): B (rim only) is easy to miss; the Forest was already lit, so C stays quiet. proofs/fx_pick/r42_light_forest.html"
+  },
+  {
+   "row": "r45m_gold_seed",
+   "event": "Gold Bloom seed (the parry lesson: a slow gold shot with a living tail, the only gold thing on screen)",
+   "cell": "A",
+   "effect": "projectiles/plasma-shot",
+   "palette": [
+    "#12081a",
+    "#8a5a1e",
+    "#e08a14",
+    "#ffc934",
+    "#fff08a",
+    "#fff4ea"
+   ],
+   "scale": 1,
+   "who": "Fable lane M (lead may overrule)",
+   "why": "A (plasma-shot, gold, aimed, 5 angles x 6 frames mirrored): a comet with a streaming tail that reads as a slow gold shot; B (arcane-orb) came out as a dotted line and C (wisp) vanished on the dark forest: tools/r45m/shots.py, proofs/fx_pick/r45_m_gold_seed.html"
+  },
+  {
+   "row": "r46a_claw",
+   "event": "Rimefang claw smear (rake1 swing; the danger tell of each swipe)",
+   "cell": "B",
+   "effect": "ice/claw-r46-b",
+   "palette": [
+    "#4e1030",
+    "#5a1e2e",
+    "#8c3a57",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead (Run 46, 23 Nov, picked by eye at 1x on the body)",
+   "why": "assets/fx/r46a/claw_b.png: one crescent with three dark claw cuts, cell = the body cell, pivot = the body origin; A (three 1-px streaks) read as thin code lines at game speed (lead), C = streaks + chips + floor flash; proofs/fx_pick/r46_a_claw.html"
+  },
+  {
+   "row": "r46a_slam",
+   "event": "Rimefang slam shockwave (both ways along the floor)",
+   "cell": "A",
+   "effect": "ice/slam-r46-a",
+   "palette": [
+    "#4e1030",
+    "#5a1e2e",
+    "#8c3a57",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead (Run 46, 23 Nov, picked by eye at 1x on the body)",
+   "why": "assets/fx/r46a/slam_a.png: a row of ice blades erupting outward with a crimson lip, pivot = the impact on the floor (boss origin + 80 px forward); B = snow crest, C = floor cracks; proofs/fx_pick/r46_a_slam.html"
+  },
+  {
+   "row": "r46a_roll",
+   "event": "Rimefang roll trail (behind the curled ball)",
+   "cell": "A",
+   "effect": "ice/roll-r46-a",
+   "palette": [
+    "#4e1030",
+    "#5a1e2e",
+    "#8c3a57",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead (Run 46, 23 Nov, picked by eye at 1x on the body)",
+   "why": "assets/fx/r46a/roll_a.png: three solid arc bands hugging the back of the ball, pivot = the ball centre (feet origin + (3, -53)); B (snow chunks) read as specks, C = short arcs + spray; proofs/fx_pick/r46_a_roll.html"
+  },
+  {
+   "row": "r46a_lance",
+   "event": "Rimefang ice lance (the roar's projectile)",
+   "cell": "A",
+   "effect": "ice/lance-r46-a",
+   "palette": [
+    "#4e1030",
+    "#5a1e2e",
+    "#8c3a57",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff3b2f",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "lead (Run 46, 23 Nov, picked by eye at 1x on the body)",
+   "why": "assets/fx/r46a/lance_a.png: faceted crystal spear, crimson core, solid wake; Run 45 lance layout (6 frames x 11 angles, pivot = the point); B = icicle + frost clumps, C = crimson needle; proofs/fx_pick/r46_a_lance.html"
+  },
+  {
+   "row": "R60D1",
+   "event": "the eye ignites (the waking: the first wow)",
+   "cell": "C",
+   "effect": "calamity/eye_ignite",
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#8f80f0",
+    "#9af5dc",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "scale": 1,
+   "who": "Fable (the lead's pick, Run 60 04:15, from proofs/r60/d/fx_pick/fx_pick_2x.png: C sunburst at ~half its reach)",
+   "why": "a white core and turning opal rays that swell, hold and pull back once (11 frames at 12 fps, 52x52, no ring, no bubble, no gold); drawn behind the hero, centred on his eye"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="TuningData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/actors/tuning_data.gd" id="1_tuning"]
+
+[resource]
+script = ExtResource("1_tuning")
+preset_name = "Crisp"
+body_px = 48.0
+fh_airtime_f = 42
+sh_airtime_f = 30
+fh_height_bodies = 1.6667
+fall_gravity_mult = 1.45
+frames_to_max_fall = 19
+fast_fall_mult = 1.15
+fast_fall_gravity_mult = 1.2
+fast_fall_grace_f = 2
+fast_fall_ease_f = 6
+jump_cut_frac = 0.45
+apex_hang_speed_px_s = 69.33
+apex_hang_gravity_mult = 0.93
+double_jump_frac = 0.8
+jumpsquat_f = 0
+short_hop_grace_f = 3
+landing_lag_f = 0
+air_to_run_ratio = 1.0
+frames_to_full_drift = 4
+air_friction_frac = 0.5
+run_speed_px_s = 240.0
+walk_speed_px_s = 120.0
+ground_accel_px_s2 = 4800.0
+ground_friction_px_s2 = 4800.0
+dash_speed_mult = 1.0
+dash_start_frac = 0.45
+dash_f = 0
+skid_f = 0
+run_threshold = 0.7
+coyote_f = 5
+jump_buffer_f = 6
+input_buffer_f = 6
+corner_head_px = 4
+corner_lip_px = 3
+mantle_reach_px = 6
+mantle_f = 14
+drop_through_f = 10
+roll_distance_px = 120.0
+roll_f = 16
+roll_invuln_start_f = 3
+roll_invuln_end_f = 13
+roll_cooldown_f = 24
+pogo_height_bodies = 1.25
+hazard_damage = 1
+hazard_freeze_f = 30
+hitstop_base = 5.0
+hitstop_k = 0.3846
+hitstop_min = 3
+hitstop_cap = 30
+hitstop_tier_mult = PackedFloat32Array(0.75, 1.0, 1.1, 1.25)
+dash_speed_px_f = 14
+dash_len_f = 8
+dash_blend_f = 3
+dash_cd_f = 16
+dash_invuln_f = 4
+dash_tap_f = 13
+dash_air_n = 1
+dash_jump_px_f = 8
+dash_ghost_f = 12
+brake_mult = 2.0
+sources = Dictionary[StringName, String]({
+&"body_px": "kickoff 3: hero standing height 48 px = 1 body (Demo 2 body 1.8 m)",
+&"fh_airtime_f": "Demo 2 data/movement.json profiles.sword.fh_airtime_f (1:1, frames)",
+&"sh_airtime_f": "Demo 2 data/movement.json profiles.sword.sh_airtime_f (1:1, frames)",
+&"fh_height_bodies": "Demo 2 data/movement.json profiles.sword.fh_height_bodies (1:1, bodies)",
+&"fall_gravity_mult": "Demo 2 data/movement.json profiles.sword.fall_gravity_mult (1:1)",
+&"frames_to_max_fall": "Demo 2 data/movement.json profiles.sword.frames_to_max_fall (1:1, frames)",
+&"fast_fall_mult": "Run 09 B4 (GG: fast fall NOT SUPER FAST, just a little): 1.15 (was Demo 2 1.45)",
+&"fast_fall_ease_f": "Run 09 B4: the fast fall eases in over 6 ticks",
+&"fast_fall_gravity_mult": "Run 09 B4 (GG: just a little): 1.2 (was Demo 2 1.5)",
+&"fast_fall_grace_f": "Demo 2 data/config.json movement.fast_fall_grace_frames (1:1, frames)",
+&"jump_cut_frac": "kickoff 5.1: releasing jump cuts upward speed to 45% (new in Demo 3)",
+&"apex_hang_speed_px_s": "Demo 2 data/config.json feel.apex_speed 2.6 m/s x 26.667 (Demo 2 used it for the apex pose; kickoff 5.1 makes it the apex-hang speed band)",
+&"apex_hang_gravity_mult": "Demo 2 data/config.json feel.apex_tuck 0.93 (Demo 2 apex pose scale; kickoff 5.1 makes it the apex gravity multiplier)",
+&"double_jump_frac": "Demo 2 data/movement.json profiles.sword.double_jump_frac (1:1)",
+&"jumpsquat_f": "night doc 6.2: instant take-off",
+&"short_hop_grace_f": "Demo 2 data/config.json movement.short_hop_grace_frames (1:1, frames)",
+&"landing_lag_f": "night doc 6.2: no landing lag",
+&"air_to_run_ratio": "air speed = run speed: 4 px/f, no momentum bleed on jumps",
+&"frames_to_full_drift": "night doc 6.2: full air reversal in about 8 f (2 x 4)",
+&"air_friction_frac": "Demo 2 value",
+&"run_speed_px_s": "night doc 6.2: 240 px/s = exactly 4 px/f",
+&"walk_speed_px_s": "2 px/f",
+&"ground_accel_px_s2": "night doc 6.2: full speed in 3 f (80 px/s per tick)",
+&"ground_friction_px_s2": "night doc 6.2: stop in 3 f",
+&"dash_speed_mult": "night doc 6.2: run-start burst off",
+&"dash_start_frac": "Demo 2 data/movement.json profiles.sword.dash_start_frac (1:1)",
+&"dash_f": "night doc 6.2: run-start burst off",
+&"skid_f": "night doc 6.2: turnaround is instant (turn drawing is visual only)",
+&"run_threshold": "Demo 2 data/config.json input.run_threshold (1:1)",
+&"coyote_f": "Demo 2 data/config.json movement.coyote_frames (1:1, frames)",
+&"jump_buffer_f": "Demo 2 data/config.json movement.jump_buffer_frames (1:1, frames)",
+&"input_buffer_f": "Demo 2 data/config.json movement.input_buffer_frames (1:1, frames)",
+&"corner_head_px": "kickoff 5.1: head bump nudge up to 4 px (new in Demo 3)",
+&"corner_lip_px": "kickoff 5.1: roll into a ledge lip nudges up to 3 px (new in Demo 3)",
+&"mantle_reach_px": "kickoff 5.1: auto mantle when the hands are within 6 px of a ledge top (new in Demo 3)",
+&"mantle_f": "Night 01 E1: 8 -> 14 so the 4 hero_v2 mantle drawings hold 3+ ticks each (builder 1 request)",
+&"drop_through_f": "Demo 2 data/config.json movement.drop_through_frames (1:1, frames)",
+&"roll_distance_px": "kickoff 5.1: roll about 2.5 bodies (Demo 2 dodge.roll_distance was 3.2 m = 85 px)",
+&"roll_f": "Demo 2 data/config.json dodge.roll_frames (1:1, frames)",
+&"roll_invuln_start_f": "Demo 2 data/config.json dodge.roll_invuln_start (1:1, frames)",
+&"roll_invuln_end_f": "Demo 2 data/config.json dodge.roll_invuln_end (1:1, frames)",
+&"roll_cooldown_f": "Demo 2 data/config.json dodge.roll_cooldown_frames (1:1, frames)",
+&"pogo_height_bodies": "new in Demo 3 (kickoff 5.1 pogo as a base move): bounce apex, starting guess",
+&"hazard_damage": "kickoff 5.1: spikes and pits cost a little HP, never a full death",
+&"hazard_freeze_f": "Night 01 E1: 12 -> 30 so the 6-drawing death strip reads (builder 1 request)",
+&"hitstop_base": "Demo 2 data/config.json feel.hitstop_base (1:1, frames)",
+&"hitstop_k": "Demo 2 data/config.json feel.hitstop_k (1:1)",
+&"hitstop_min": "Demo 2 data/config.json feel.hitstop_min (1:1, frames)",
+&"hitstop_cap": "Demo 2 data/config.json feel.hitstop_cap (1:1, frames)",
+&"hitstop_tier_mult": "Demo 2 data/config.json feel.hitstop_t1..t4 (1:1)",
+&"brake_mult": "night doc 6.2: reversing input brakes at 2x decel, turn is instant",
+&"dash_speed_px_f": "night 01 block B (docs/night01/b2_move.md): dash constant speed, whole px/f",
+&"dash_len_f": "night 01 block B (docs/night01/b2_move.md): dash length in frames",
+&"dash_blend_f": "night 01 block B (docs/night01/b2_move.md): last frames blend into run speed",
+&"dash_cd_f": "night 01 block B (docs/night01/b2_move.md): cooldown after the dash ends",
+&"dash_invuln_f": "night doc 6.3: base invincibility = first 4 f",
+&"dash_tap_f": "night doc 6.3: double-tap window 12-15 f",
+&"dash_air_n": "night doc 6.3: one air dash per airtime",
+&"dash_jump_px_f": "night 01 block B (docs/night01/b2_move.md): dash-jump carries at most this speed (full dash speed for a whole airtime is 12 bodies)",
+&"dash_ghost_f": "night 01 block B (docs/night01/b2_move.md): pass through enemies this long after a dash attack starts"
+})

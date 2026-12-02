@@ -1,0 +1,131 @@
+{
+ "clip": "sword_spin",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  4,
+  5
+ ],
+ "ticks": 22,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/spin_a/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/spin_a/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/spin_a/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/spin_b/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d4",
+   "src": "r7/takes/spin_b/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "d5",
+   "src": "r7/takes/spin_b/f05.png",
+   "hold": 3
+  },
+  {
+   "name": "d6",
+   "src": "r7/takes/spin_b/f06.png",
+   "hold": 4
+  },
+  {
+   "name": "d7",
+   "src": "r7/takes/spin_b/f07.png",
+   "hold": 5
+  }
+ ],
+ "plant": false,
+ "note": "Spin Slash: coil, whirl (blade in front on tick 5-6, behind on 7-8), settle. Blow on tick 5, active 4, 22 ticks",
+ "release": 1,
+ "sword": [
+  {
+   "frame": 0,
+   "x": 13,
+   "y": 24,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 1,
+   "x": 16,
+   "y": 25,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 2,
+   "x": 51,
+   "y": 34,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 22,
+   "y": 25,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 4,
+   "x": 51,
+   "y": 26,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 57,
+   "y": 30,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 47,
+   "y": 37,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 7,
+   "x": 44,
+   "y": 38,
+   "angle": 22.5,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "clip": "fall_tumble",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "tumble_0",
+   "src": "takes/r13_tumble_rot/warm/f00.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_1",
+   "src": "takes/r13_tumble_rot/warm/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_2",
+   "src": "takes/r13_tumble_rot/warm/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_3",
+   "src": "takes/r13_tumble_rot/warm/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_4",
+   "src": "takes/r13_tumble_rot/warm/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_5",
+   "src": "takes/r13_tumble_rot/warm/f05.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_6",
+   "src": "takes/r13_tumble_rot/warm/f06.png",
+   "hold": 3
+  },
+  {
+   "name": "tumble_7",
+   "src": "takes/r13_tumble_rot/warm/f07.png",
+   "hold": 3
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

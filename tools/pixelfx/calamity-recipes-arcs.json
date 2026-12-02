@@ -1,0 +1,597 @@
+{
+ "_about": "Run 05 lane B: arcs (arc_*) and finishers (fin_*). Same keys as calamity-recipes.json plus `center` = local coords (cx,cy) of the swing centre for melee/* effects (their origin is the FEET, the blade swings round a point above it): tools/arcs/export_arc.mjs re-centres the painter so every angle row rotates about that point and the sheet pivot sits on it (the game puts the pivot on the hero's chest socket). Build: python tools/arcs/build_arcs.py <id|all> (writes assets/wip/fx/<id>/ and data/fx_catalog_arcs.json). Angles: 9 rows for the facing-right half, 22.5 deg apart rounded to whole degrees; the game mirrors with flip_h for facing left (FxSpawner.pick_variant picks 180-v). Extra keys: speed (play the effect S times faster than authored: rendered at fps*S), skip (seconds of effect time dropped at the start), hits (effect-time seconds of the blows when the effect has no act: the thorn rise times), freeze, angle_offset (the effect's own direction: the uppercut points up, 90; angles stay the blow direction).",
+ "arc_sword_slash": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 58,
+   "spark": 0.4,
+   "a0": -150,
+   "a1": 38,
+   "sy": 0.75,
+   "rot": -12,
+   "width": 20,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 14,
+   "ground": 32,
+   "clip": 999,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   -90,
+   -68,
+   -45,
+   -23,
+   0,
+   23,
+   45,
+   68,
+   90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 30
+ },
+ "arc_sword_double": {
+  "effect": "melee/double-slash",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 30,
+  "center": [
+   0,
+   -26
+  ],
+  "_note": "melee/double-slash is 111 px long forward of the chest: more than one angle row would make the cell taller than 160 (the 9-row cell was 168x222), so one forward row; the game picks it for every aim."
+ },
+ "arc_sword_uppercut": {
+  "effect": "melee/uppercut",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "outline": "#0b0912",
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   -90,
+   -68,
+   -45,
+   -23
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,outline,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 30,
+  "center": [
+   8,
+   -25
+  ],
+  "angle_offset": 90
+ },
+ "arc_sword_down": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 52,
+   "spark": 0.4,
+   "a0": -125,
+   "a1": 8,
+   "sy": 0.8,
+   "rot": 0,
+   "width": 20,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 14,
+   "ground": 32,
+   "clip": 999,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#9a1d3c"
+   ]
+  },
+  "angles": [
+   60,
+   90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 30
+ },
+ "arc_dagger_flurry": {
+  "effect": "calamity/umbra-flurry",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#fff1d8",
+    "#ffffff"
+   ],
+   "sparks": [
+    "#ffffff",
+    "#ffc890",
+    "#e8823a",
+    "#bf5700"
+   ]
+  },
+  "angles": [
+   -23,
+   0,
+   23
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,umbra,white",
+  "ramp": "umbra",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 160,
+  "center": [
+   0,
+   -26
+  ],
+  "_note": "Run 05 B-s2: calamity/umbra-flurry = melee/dagger-flurry with fat lens-shaped crescents (W 9-11, R 17-21) and one broad finishing cut (R 38, W 18); the old one was thin and small. 3 rows (-23, 0, 23) to stay under the 160 px cell cap."
+ },
+ "arc_dagger_thrust": {
+  "effect": "melee/thrust",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2742",
+    "#2e2742",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890"
+   ],
+   "sparks": [
+    "#ffc890",
+    "#e8823a",
+    "#bf5700",
+    "#2e2742"
+   ],
+   "reach": 50
+  },
+  "angles": [
+   -23,
+   0,
+   23
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,umbra,white",
+  "ramp": "umbra",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 30,
+  "center": [
+   0,
+   -26
+  ],
+  "_note": "melee/thrust streaks reach 139 px even with reach 50: 5 rows were 144x190 (over the 160 cap), so 3 rows (-23, 0, 23)."
+ },
+ "fin_thorns": {
+  "effect": "nature/thorns",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "glow": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66"
+   ],
+   "soil": [
+    "#0b0912",
+    "#1a1526",
+    "#1a1526",
+    "#2e2742",
+    "#2e2742",
+    "#4a4166",
+    "#4a4166",
+    "#766c98"
+   ],
+   "count": 6
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,outline,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 1.5,
+  "hits": [
+   0.12,
+   0.195,
+   0.27,
+   0.345,
+   0.42,
+   0.495
+  ],
+  "freeze": 0.05
+ },
+ "fin_earth_spike": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "glow": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "height": 66
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,steel,outline,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 2.0,
+  "hits": [
+   0.34
+  ],
+  "freeze": 0.05,
+  "skip": 0.2
+ },
+ "fin_earth_spike_umbra": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#1a1526",
+    "#2e2742",
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0"
+   ],
+   "glow": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ],
+   "height": 66
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,umbra,steel,white",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 2.0,
+  "hits": [
+   0.34
+  ],
+  "freeze": 0.05,
+  "skip": 0.2
+ },
+ "fin_earth_spike_arcanum": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "glow": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "height": 66
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,arcanum,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 2.0,
+  "hits": [
+   0.34
+  ],
+  "freeze": 0.05,
+  "skip": 0.2
+ },
+ "fin_earth_spike_sagitta": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "glow": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "height": 66
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,sagitta,white",
+  "ramp": "sagitta",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 2.0,
+  "hits": [
+   0.34
+  ],
+  "freeze": 0.05,
+  "skip": 0.2
+ },
+ "fin_vine_whip": {
+  "effect": "nature/vine-whip",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2742",
+    "#2e2742",
+    "#4a4166",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0"
+   ],
+   "thorn": [
+    "#8a4410",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890"
+   ],
+   "soil": [
+    "#0b0912",
+    "#1a1526",
+    "#1a1526",
+    "#2e2742",
+    "#2e2742",
+    "#4a4166",
+    "#4a4166",
+    "#766c98"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,umbra,steel,white",
+  "ramp": "umbra",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 1.0,
+  "hits": [
+   0.556
+  ],
+  "freeze": 0.05
+ },
+ "fin_spore_burst": {
+  "effect": "nature/spore-burst",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "cap": [
+    "#0b0912",
+    "#1a1526",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ],
+   "stem": [
+    "#1a1526",
+    "#2e2742",
+    "#4a4166",
+    "#b5b4d0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,arcanum,steel,white",
+  "ramp": "arcanum",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 1.6,
+  "hits": [
+   1.0
+  ],
+  "freeze": 0.05
+ },
+ "fin_root_snare": {
+  "effect": "nature/root-snare",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "glow": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "outline,sagitta,white",
+  "ramp": "sagitta",
+  "kind": "boss",
+  "max": 320,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 20,
+  "speed": 1.5,
+  "hits": [
+   0.62,
+   1.75
+  ],
+  "freeze": 0.05
+ }
+}

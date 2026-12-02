@@ -1,0 +1,152 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://game/story/contact_shadow.gd" id="r32_shadow"]
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+[ext_resource type="Script" path="res://game/fx/ground_fog.gd" id="2_fog"]
+[ext_resource type="Script" path="res://game/fx/cloud_shadows.gd" id="9_cloud"]
+[ext_resource type="Texture2D" path="res://art/arenas/training31/dummy.png" id="3_dummy"]
+
+[sub_resource type="RectangleShape2D" id="R_Crates"]
+size = Vector2(48, 24)
+
+[sub_resource type="RectangleShape2D" id="R_HayWall"]
+size = Vector2(96, 64)
+
+[sub_resource type="RectangleShape2D" id="R_Landing"]
+size = Vector2(96, 32)
+
+[sub_resource type="RectangleShape2D" id="R_Cart"]
+size = Vector2(56, 32)
+
+[node name="Training31" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "training31"
+room_w = 1600
+floor_gaps = Array[Vector2]([Vector2(433, 492), Vector2(721, 808)])
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(800, 320)
+
+[node name="Door" type="Marker2D" parent="."]
+position = Vector2(60, 320)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(84, 320)
+
+[node name="SerenSpot" type="Marker2D" parent="."]
+position = Vector2(200, 320)
+
+[node name="StepA" type="Marker2D" parent="."]
+position = Vector2(324, 296)
+
+[node name="StepB" type="Marker2D" parent="."]
+position = Vector2(430, 320)
+
+[node name="StepC" type="Marker2D" parent="."]
+position = Vector2(668, 256)
+
+[node name="StepD" type="Marker2D" parent="."]
+position = Vector2(860, 288)
+
+[node name="PostSpot" type="Marker2D" parent="."]
+position = Vector2(980, 320)
+
+[node name="StepF" type="Marker2D" parent="."]
+position = Vector2(1150, 289)
+
+[node name="SackSpot" type="Marker2D" parent="."]
+position = Vector2(1250, 236)
+
+[node name="SparSpot" type="Marker2D" parent="."]
+position = Vector2(1420, 320)
+
+[node name="RiverSpot" type="Marker2D" parent="."]
+position = Vector2(1560, 320)
+
+[node name="RetryB" type="Marker2D" parent="."]
+position = Vector2(400, 320)
+
+[node name="RetryD" type="Marker2D" parent="."]
+position = Vector2(690, 256)
+
+[node name="StileSpot" type="Marker2D" parent="."]
+position = Vector2(324, 296)
+
+[node name="StepSpot" type="Marker2D" parent="."]
+position = Vector2(668, 256)
+
+[node name="LoreSpot_yard1" type="Marker2D" parent="."]
+position = Vector2(250, 320)
+
+[node name="LoreSpot_yard2" type="Marker2D" parent="."]
+position = Vector2(1012, 320)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(1280, 180)
+
+[node name="DummyPivot" type="Marker2D" parent="."]
+position = Vector2(764, 200)
+
+[node name="Dummy" type="Sprite2D" parent="DummyPivot"]
+texture_filter = 1
+texture = ExtResource("3_dummy")
+centered = false
+offset = Vector2(-20, 0)
+position = Vector2(0, 50)
+
+[node name="Solids" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Crates" type="CollisionShape2D" parent="Solids"]
+position = Vector2(324.0, 308.0)
+shape = SubResource("R_Crates")
+
+[node name="HayWall" type="CollisionShape2D" parent="Solids"]
+position = Vector2(668.0, 288.0)
+shape = SubResource("R_HayWall")
+
+[node name="Landing" type="CollisionShape2D" parent="Solids"]
+position = Vector2(860.0, 304.0)
+shape = SubResource("R_Landing")
+
+[node name="Cart" type="CollisionShape2D" parent="Solids"]
+position = Vector2(1154.0, 305.0)
+shape = SubResource("R_Cart")
+
+[node name="GroundFog" type="Node2D" parent="."]
+script = ExtResource("2_fog")
+x_from = -40.0
+x_to = 1640.0
+
+[node name="CloudShadows" type="Node2D" parent="."]
+script = ExtResource("9_cloud")
+x_to = 1640.0
+y_from = 304.0
+
+[node name="R32Shadow_crates" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(324, 320)
+script = ExtResource("r32_shadow")
+width = 50
+
+[node name="R32Shadow_hay" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(668, 321)
+script = ExtResource("r32_shadow")
+width = 98
+
+[node name="R32Shadow_well" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(860, 321)
+script = ExtResource("r32_shadow")
+width = 98
+
+[node name="R32Shadow_cart" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(1154, 320)
+script = ExtResource("r32_shadow")
+width = 58

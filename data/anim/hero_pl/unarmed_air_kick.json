@@ -1,0 +1,94 @@
+{
+ "cell": [
+  80,
+  64
+ ],
+ "anchor": [
+  40,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "tuck",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f0.png",
+   "hold": 2,
+   "shift": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "tuck_b",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f1.png",
+   "hold": 2,
+   "shift": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "strike",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f2.png",
+   "hold": 3,
+   "shift": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "hold",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f3.png",
+   "hold": 3,
+   "shift": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "hold_b",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f4.png",
+   "hold": 3,
+   "shift": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "tuck_out",
+   "src": "assets/wip/r28f/unarmed/takes/airkick_a/f0.png",
+   "hold": 3,
+   "shift": [
+    0,
+    6
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  3,
+  3,
+  3,
+  3
+ ],
+ "ticks": 16,
+ "clip": "unarmed_air_kick",
+ "feet_x": [
+  39.0,
+  39.0,
+  33.0,
+  33.0,
+  33.0,
+  39.0
+ ],
+ "front_foot_x": [
+  39.0,
+  39.0,
+  33.0,
+  33.0,
+  33.0,
+  39.0
+ ],
+ "note": "Run 28 lane F: the empty-handed kit, rig-driven skeleton (tools/r28/f_unarmed_poses.py curves -> PixelLab animate_with_skeleton_v3 on the idle drawing), packed by tools/r28/f_unarmed_pack.py; strip in assets/hero/unarmed/ (HeroPLVisual.UNARMED_DIR)"
+}

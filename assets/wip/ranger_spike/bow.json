@@ -1,0 +1,64 @@
+{
+ "cell": [
+  96,
+  96
+ ],
+ "grip": [
+  48,
+  48
+ ],
+ "angles": 32,
+ "step": 11.25,
+ "columns": 16,
+ "states": {
+  "rest": {
+   "sheet": "bow_rest.png",
+   "nock": null,
+   "tips": [
+    [
+     46,
+     33
+    ],
+    [
+     46,
+     63
+    ]
+   ]
+  },
+  "half": {
+   "sheet": "bow_half.png",
+   "nock": [
+    37,
+    48
+   ],
+   "tips": [
+    [
+     44,
+     33
+    ],
+    [
+     44,
+     63
+    ]
+   ]
+  },
+  "full": {
+   "sheet": "bow_full.png",
+   "nock": [
+    28,
+    48
+   ],
+   "tips": [
+    [
+     42,
+     33
+    ],
+    [
+     42,
+     63
+    ]
+   ]
+  }
+ },
+ "about": "Run 08 A2 spike: assets/wip/ranger_spike/bow_layer.py. angle 0 = aim forward, clockwise on screen; cell k = angle k * step"
+}

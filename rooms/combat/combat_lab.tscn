@@ -1,0 +1,30 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://rooms/combat/combat_lab.gd" id="1_lab"]
+[ext_resource type="PackedScene" path="res://game/actors/hero.tscn" id="2_hero"]
+[ext_resource type="Script" path="res://game/world/pixel_camera.gd" id="3_cam"]
+[ext_resource type="Script" path="res://game/world/lighting/light_rig.gd" id="e1_rig"]
+[ext_resource type="Script" path="res://game/world/weather/ambient_motes.gd" id="e2_motes"]
+[ext_resource type="Script" path="res://game/world/post/post_grade.gd" id="e3_grade"]
+
+[node name="World" type="Node2D"]
+script = ExtResource("1_lab")
+
+[node name="Hero" parent="." instance=ExtResource("2_hero")]
+
+[node name="Effects" type="Node2D" parent="." groups=["fx_layer"]]
+
+[node name="Camera" type="Camera2D" parent="."]
+script = ExtResource("3_cam")
+target_path = NodePath("../Hero")
+
+[node name="Lighting" type="Node2D" parent="."]
+script = ExtResource("e1_rig")
+
+[node name="WeatherBack" type="Node2D" parent="."]
+script = ExtResource("e2_motes")
+kind = &"dust"
+
+[node name="PostGrade" type="CanvasLayer" parent="."]
+layer = 38
+script = ExtResource("e3_grade")

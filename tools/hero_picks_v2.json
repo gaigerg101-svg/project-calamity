@@ -1,0 +1,1367 @@
+{
+ "name": "hero_v2",
+ "out_dir": "assets/wip/hero",
+ "anims": {
+  "idle": {
+   "clip": "fin3/Idle_Loop",
+   "frames": [
+    {
+     "at": 0
+    },
+    {
+     "at": 24
+    },
+    {
+     "at": 50
+    },
+    {
+     "at": 74
+    },
+    {
+     "at": 100
+    },
+    {
+     "at": 124
+    }
+   ],
+   "holds": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "ground": "each",
+   "note": "breathes slowly: 6 drawings x 10 ticks = 60 tick loop"
+  },
+  "run_start": {
+   "clip": "fin3/rs_a",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "fin3/rs_a"
+    },
+    {
+     "i": 0,
+     "clip": "fin3/rs_b",
+     "tags": [
+      "smear"
+     ]
+    }
+   ],
+   "holds": [
+    2,
+    2
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "run": {
+   "clip": "fin3/run_final",
+   "frames": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 2
+    },
+    {
+     "i": 3
+    },
+    {
+     "i": 4
+    },
+    {
+     "i": 5
+    },
+    {
+     "i": 6
+    },
+    {
+     "i": 7
+    },
+    {
+     "i": 8
+    },
+    {
+     "i": 9
+    },
+    {
+     "i": 10
+    },
+    {
+     "i": 11
+    }
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": true,
+   "ground": "anim",
+   "note": "12 drawings x 2 ticks = 24 ticks; foot-locked at 240 px/s (tools/bake_runpick.py), leg+arm swing x1.5"
+  },
+  "skid": {
+   "clip": "fin3/skid_a",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "fin3/skid_a"
+    },
+    {
+     "i": 0,
+     "clip": "fin3/skid_b"
+    },
+    {
+     "i": 0,
+     "clip": "fin3/skid_c"
+    }
+   ],
+   "holds": [
+    2,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "takeoff": {
+   "clip": "fin3/Jump_Start",
+   "frames": [
+    {
+     "at": 6
+    },
+    {
+     "at": 8,
+     "tags": [
+      "smear"
+     ]
+    }
+   ],
+   "holds": [
+    2,
+    2
+   ],
+   "loop": false,
+   "ground": "each",
+   "note": "1-2 drawing stretch, visual only"
+  },
+  "rise": {
+   "clip": "fin3/Jump_Start",
+   "frames": [
+    {
+     "at": 14
+    },
+    {
+     "at": 20
+    },
+    {
+     "at": 30
+    }
+   ],
+   "holds": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "ground": "none"
+  },
+  "apex": {
+   "clip": "fin3/Jump_Loop",
+   "frames": [
+    {
+     "at": 50
+    },
+    {
+     "at": 110
+    }
+   ],
+   "holds": [
+    6,
+    6
+   ],
+   "loop": true,
+   "ground": "none"
+  },
+  "fall": {
+   "clip": "fin3/NinjaJump_Idle_Loop",
+   "frames": [
+    {
+     "at": 20
+    },
+    {
+     "at": 60
+    },
+    {
+     "at": 100
+    }
+   ],
+   "holds": [
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "ground": "none"
+  },
+  "land": {
+   "clip": "fin3/Jump_Land",
+   "frames": [
+    {
+     "at": 8
+    },
+    {
+     "at": 16
+    }
+   ],
+   "holds": [
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "each",
+   "note": "visual only; any input cancels"
+  },
+  "hard_land": {
+   "clip": "fin3/NinjaJump_Land",
+   "frames": [
+    {
+     "at": 4
+    },
+    {
+     "at": 12,
+     "tags": [
+      "smear"
+     ]
+    },
+    {
+     "at": 20
+    }
+   ],
+   "holds": [
+    3,
+    4,
+    5
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "dash": {
+   "clip": "fin3/Sword_Dash",
+   "frames": [
+    {
+     "at": 16
+    },
+    {
+     "at": 24,
+     "tags": [
+      "smear"
+     ]
+    },
+    {
+     "at": 36
+    },
+    {
+     "at": 52
+    }
+   ],
+   "holds": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "anim"
+  },
+  "dash_air": {
+   "clip": "fin3/NinjaJump_Start",
+   "frames": [
+    {
+     "at": 16
+    },
+    {
+     "at": 24
+    },
+    {
+     "at": 32
+    }
+   ],
+   "holds": [
+    3,
+    4,
+    4
+   ],
+   "loop": false,
+   "ground": "none"
+  },
+  "mantle": {
+   "clip": "fin3/ClimbUp_1m",
+   "frames": [
+    {
+     "at": 10
+    },
+    {
+     "at": 18
+    },
+    {
+     "at": 26
+    },
+    {
+     "at": 34
+    }
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": false,
+   "ground": "anim",
+   "note": "4 drawings x 2 ticks = 8 ticks = tuning.mantle_f; request: a longer mantle (12-16 ticks) would read better"
+  },
+  "drop_through": {
+   "clip": "fin3/Crouch_Idle_Loop",
+   "frames": [
+    {
+     "at": 0
+    },
+    {
+     "at": 60
+    }
+   ],
+   "holds": [
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "hurt": {
+   "clip": "fin3/hurt_b",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "fin3/hurt_b"
+    },
+    {
+     "i": 0,
+     "clip": "fin3/hurt_c"
+    }
+   ],
+   "holds": [
+    4,
+    6
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "death": {
+   "clip": "fin3/Death01",
+   "frames": [
+    {
+     "at": 30
+    },
+    {
+     "at": 40
+    },
+    {
+     "at": 48
+    },
+    {
+     "at": 56
+    },
+    {
+     "at": 64
+    },
+    {
+     "at": 90,
+     "tags": [
+      "contact"
+     ]
+    }
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": false,
+   "ground": "each",
+   "note": "6 drawings x 2 ticks = 12 ticks = tuning.hazard_freeze_f; a longer death freeze can use more drawings of the same clip"
+  },
+  "respawn": {
+   "clip": "fin3/LayToIdle",
+   "frames": [
+    {
+     "at": 30
+    },
+    {
+     "at": 38
+    },
+    {
+     "at": 46
+    },
+    {
+     "at": 54
+    },
+    {
+     "at": 62
+    },
+    {
+     "at": 70
+    },
+    {
+     "at": 80
+    },
+    {
+     "at": 90
+    }
+   ],
+   "holds": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "each"
+  },
+  "pogo": {
+   "clip": "fin3/NinjaJump_Idle_Loop",
+   "frames": [
+    {
+     "at": 20,
+     "clip": "fin3/NinjaJump_Idle_Loop"
+    },
+    {
+     "at": 6,
+     "clip": "fin3/Jump_Start",
+     "tags": [
+      "smear"
+     ]
+    }
+   ],
+   "holds": [
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "none"
+  },
+  "slash_1": {
+   "clip": "ferrum_v2/slash_1",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/slash_1",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "ferrum"
+  },
+  "slash_2": {
+   "clip": "ferrum_v2/slash_2",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0
+    },
+    {
+     "i": 6,
+     "clip": "ferrum_v2/slash_2",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "ferrum"
+  },
+  "slash_3": {
+   "clip": "ferrum_v2/slash_3",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    },
+    {
+     "i": 6,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    },
+    {
+     "i": 7,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    },
+    {
+     "i": 8,
+     "clip": "ferrum_v2/slash_3",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "ferrum"
+  },
+  "air_slash": {
+   "clip": "ferrum_v2/air_slash",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 6,
+     "clip": "ferrum_v2/air_slash",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    2,
+    2,
+    4,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "ferrum"
+  },
+  "up_slash": {
+   "clip": "ferrum_v2/up_slash",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 6,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 7,
+     "clip": "ferrum_v2/up_slash",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    4,
+    6
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "ferrum"
+  },
+  "pogo_slash": {
+   "clip": "ferrum_v2/pogo_slash",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/pogo_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/pogo_slash",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/pogo_slash",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/pogo_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/pogo_slash",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    2,
+    6,
+    3,
+    3
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "ferrum"
+  },
+  "dash_slash": {
+   "clip": "ferrum_v2/dash_slash",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0,
+     "tags": [
+      "strike",
+      "smear"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 5,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0
+    },
+    {
+     "i": 6,
+     "clip": "ferrum_v2/dash_slash",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    4,
+    2,
+    4,
+    6
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "ferrum"
+  },
+  "parry_ferrum": {
+   "clip": "ferrum_v2/parry_ferrum",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "ferrum_v2/parry_ferrum",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "ferrum_v2/parry_ferrum",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "ferrum_v2/parry_ferrum",
+     "rig_shift": 0
+    },
+    {
+     "i": 3,
+     "clip": "ferrum_v2/parry_ferrum",
+     "rig_shift": 0
+    },
+    {
+     "i": 4,
+     "clip": "ferrum_v2/parry_ferrum",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    2,
+    6,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "ferrum"
+  },
+  "draw": {
+   "clip": "sagitta_v1/draw",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "hold",
+      "draw"
+     ]
+    }
+   ],
+   "holds": [
+    2,
+    4,
+    5,
+    6,
+    5
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "sagitta"
+  },
+  "quick_shot": {
+   "clip": "sagitta_v1/quick_shot",
+   "frames": [
+    {
+     "i": 1,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/quick_shot",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/quick_shot",
+     "rig_shift": 0
+    },
+    {
+     "i": 0,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "sagitta_v1/quick_shot",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    1,
+    3,
+    5,
+    5,
+    6
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "sagitta"
+  },
+  "heavy_shot": {
+   "clip": "sagitta_v1/heavy_shot",
+   "frames": [
+    {
+     "i": 4,
+     "clip": "sagitta_v1/draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/heavy_shot",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/heavy_shot",
+     "rig_shift": 0
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/heavy_shot",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "sagitta"
+  },
+  "air_draw": {
+   "clip": "sagitta_v1/air_draw",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "hold",
+      "draw"
+     ]
+    }
+   ],
+   "holds": [
+    2,
+    4,
+    5,
+    6,
+    5
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "sagitta"
+  },
+  "air_quick": {
+   "clip": "sagitta_v1/air_quick",
+   "frames": [
+    {
+     "i": 1,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/air_quick",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/air_quick",
+     "rig_shift": 0
+    },
+    {
+     "i": 0,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "sagitta_v1/air_quick",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    1,
+    3,
+    5,
+    5,
+    6
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "sagitta"
+  },
+  "air_heavy": {
+   "clip": "sagitta_v1/air_heavy",
+   "frames": [
+    {
+     "i": 4,
+     "clip": "sagitta_v1/air_draw",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/air_heavy",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/air_heavy",
+     "rig_shift": 0
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/air_heavy",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "sagitta"
+  },
+  "down_shot": {
+   "clip": "sagitta_v1/down_shot",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "sagitta_v1/down_shot",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/down_shot",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/down_shot",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/down_shot",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    2,
+    3,
+    7
+   ],
+   "loop": false,
+   "ground": "none",
+   "weapon": "sagitta"
+  },
+  "backstep_shot": {
+   "clip": "sagitta_v1/backstep_shot",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "sagitta_v1/backstep_shot",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/backstep_shot",
+     "rig_shift": 0,
+     "tags": [
+      "draw"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/backstep_shot",
+     "rig_shift": 0,
+     "tags": [
+      "release"
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/backstep_shot",
+     "rig_shift": 0
+    },
+    {
+     "i": 4,
+     "clip": "sagitta_v1/backstep_shot",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    3,
+    3,
+    3,
+    5,
+    5
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "sagitta"
+  },
+  "parry_sagitta": {
+   "clip": "sagitta_v1/parry_sagitta",
+   "frames": [
+    {
+     "i": 0,
+     "clip": "sagitta_v1/parry_sagitta",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "sagitta_v1/parry_sagitta",
+     "rig_shift": 0,
+     "tags": [
+      "contact"
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "sagitta_v1/parry_sagitta",
+     "rig_shift": 0
+    },
+    {
+     "i": 3,
+     "clip": "sagitta_v1/parry_sagitta",
+     "rig_shift": 0
+    }
+   ],
+   "holds": [
+    4,
+    4,
+    6,
+    8
+   ],
+   "loop": false,
+   "ground": "anim",
+   "weapon": "sagitta"
+  }
+ }
+}

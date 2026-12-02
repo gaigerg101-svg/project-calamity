@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_slash_3"
+source = "Day 01: slash 3 is 3/10/15 = 28 f, no lunge (the finisher's weight is in the follow-through); a held button starts slash 1 on the next frame"
+type = &"ferrum"
+input_kind = &"attack"
+situation = &"ground"
+startup_f = 3
+active_f = 10
+recovery_f = 15
+dash_cancel_from_f = 13
+damage = 3
+hitstop_tier = 3
+impact_tier = &"finisher"
+knockback_px_s = Vector2(260, -120)
+hit_rects = Array[Rect2]([Rect2(-4, -82, 64, 78), Rect2(-4, -84, 65, 85), Rect2(-4, -84, 65, 85), Rect2(-4, -86, 67, 88), Rect2(-4, -86, 67, 88), Rect2(-4, -88, 68, 90), Rect2(-4, -88, 68, 90), Rect2(-4, -90, 69, 92), Rect2(-4, -90, 69, 92), Rect2(-4, -92, 70, 94)])
+move_mode = &"free"
+sprite_anim = &"slash_3"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = 1
+grip_mode = &"one_hand"
+fx_id = &"ferrum_arc_s3"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_spawn_f = 1
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+spark_fx_id = &"hit_spark"
+sfx = &"sfx_swing_heavy_01"
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"ferrum_hit_3_finisher"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 2,
+"sound": &"whoosh_ferrum_slash_3"
+}, {
+"db": 0.0,
+"frame": 3,
+"sound": &"hit_ferrum_slash_3"
+}])
+arc_fx = &"arc_sword_slash"
+arc_f = 0
+finisher_fx = &"fin_thorns"
+legacy_hit_rects = Array[Rect2]([Rect2(-2, -77, 28, 40), Rect2(-2, -77, 28, 40), Rect2(-2, -77, 28, 40), Rect2(-1, -73, 43, 44), Rect2(-1, -73, 43, 44), Rect2(-1, -73, 43, 44), Rect2(3, -43, 39, 39), Rect2(3, -43, 39, 39), Rect2(3, -43, 39, 39), Rect2(3, -43, 39, 39)])
+layer = &"full"
+dirs = 1
+plant = true

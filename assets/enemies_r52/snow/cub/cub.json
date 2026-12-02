@@ -1,0 +1,164 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  48,
+  57
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "freeze": []
+  },
+  "tell": {
+   "row": 2,
+   "frames": 5,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "row": 3,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "r52_bar": "full",
+ "_about": "Run 52 lane E: tools/r52e/cub52.py. idle is rig-baked on the ONE approved drawing; walk = the shipped 4 drawings at 4 ticks; the pounce clips, hurt and death are in the extra sheet.",
+ "extra": [
+  {
+   "png": "cub_r52.png",
+   "cell": [
+    87,
+    56
+   ],
+   "anchor": [
+    45,
+    55
+   ],
+   "clips": {
+    "pounce_tell": {
+     "row": 0,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      3,
+      3,
+      12
+     ],
+     "raw": true
+    },
+    "pounce_strike": {
+     "row": 1,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      2,
+      10,
+      12,
+      10
+     ],
+     "raw": true
+    },
+    "pounce_recover": {
+     "row": 2,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true,
+     "loop_from": 6
+    },
+    "hurt": {
+     "row": 3,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "hurt_back": {
+     "row": 4,
+     "frames": 4,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "death": {
+     "row": 5,
+     "frames": 8,
+     "fps": 15,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    }
+   }
+  }
+ ]
+}

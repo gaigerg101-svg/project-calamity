@@ -1,0 +1,18 @@
+{
+ "_about": "Run 24 lane B: BEGIN is one chain (rooms/showcase/chain.gd): the opening fall -> every Trials room in data/trials.json order (the Cistern whatever its F2 row; the chain_only rooms too) -> the Hall's door -> the finale -> the ending -> the title. start: what the chain's hero owns at the first room (FREE MODE, test mode and SHOWCASE OPEN are ignored while the chain runs). grants: room id -> the step its shrine gives (Progression.grant; lane A's weapon moment plays); a step not taken at the shrine is given at the room's door. start_ichor: the chain's purse at BEGIN. restart_after_s: a death in a room reloads that room this long after (lane A's fall-and-fade plays in the window). lullaby_fade_s: the opening's Lullaby fades out as the Yard comes in. opening_hold_s: how long the opening's end card stands before the Yard.",
+ "start": ["ferrum", "jump", "dash", "parry", "double_jump", "float"],
+ "grants": {"yard": "grapple", "gallery": "arcanum", "cistern": "sagitta"},
+ "rewards": {"chapel": "anchor_greaves"},
+ "_rewards": "Run 25 lane A, cut by GG live (15 Nov: \"there shouldn't be a new upgrade after every single room\"; RETIRE_LIST R25-A3): ONE reward in BEGIN, the Anchor Greaves at the Chapel (the first three rooms each give a weapon). Room id -> the data/gear.json item the room's altar gives ( lane C places the altar: data/trials.json reward_x). Walking over the lit altar (the room clear) takes it with the big moment; one not taken is given at the door. Auto-worn in a free slot, else kept in the Grimoire (Tab). Only while the chain runs: TRIALS, FREE MODE and THE HALL never see them; leave() takes them back. A checkpoint stores them and CONTINUE backfills every earlier room's. Never an item that adds reach or eases the tuned finale (no air jump, wall grip, warp, wings, air dash or air run; run_speed_mult <= 1.15; damage_taken_mult >= 1.0). Grave Lantern and the Quick-Draw Cord are hidden by GG (Run 11) and stay out. A weapon form (Whisper Rapier) is given OWNED, never worn (it would change the locked sword pace): the card says Tab to wear it.",
+ "start_ichor": 0,
+ "restart_after_s": 1.1,
+ "lullaby_fade_s": 1.5,
+ "opening_hold_s": 4.0,
+ "veil_doors": ["gallery", "processional"],
+ "_veil_doors": "Run 24 B (the flow critic's worst joins): these rooms' doors are a threshold of ink: the last veil_px before the door darken in an ordered dither, full ink only across the load, then the next room opens in four steps (ChainVeil). The opening's end card closes the same way into the Yard, where he drops in from the top (drop_in).",
+ "veil_px": 56,
+ "showcase_rooms": ["processional"],
+ "_showcase_rooms": "Run 29 W (GG decision 3; F2 STORY > R29 SHOWCASE ROUTE, rooms/showcase/showcase_route.gd): the only Trials rooms BEGIN plays on the showcase route, in file order: the Processional is the Hall's gate. The Forest (and the Sapheart) -> the climb out (rooms/forest/join_hall.json) -> these -> the finale. The other rooms' shrine steps are given at the climb's end. OFF: every room (Run 28).",
+ "drop_in": true,
+ "drop_max_fall": 420
+}

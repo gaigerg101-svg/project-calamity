@@ -1,0 +1,186 @@
+{
+ "room": "entrance/doors",
+ "made_by": "tools/r25 (lane C, Run 25 leftover 3): measured from 20_portal.png's warm pixels, 15 Nov",
+ "frame": [
+  640,
+  360
+ ],
+ "layers": "layers.json (20_portal at x 0, y 0, parallax 1.0: the rects below are in its own px = the frame's)",
+ "rules": {
+  "lamp": "a wall lamp of the great portal, flanking the doorway (a light source)",
+  "window": "a lit window slit in the curtain wall (a light source)",
+  "door": "the doorway: the Hall's light spills out of it when the leaves open"
+ },
+ "items": [
+  {
+   "id": "lamp_1",
+   "piece": "20_portal:lamp",
+   "class": "structure",
+   "rule": "lamp",
+   "layer": "20_portal",
+   "rect": [
+    234,
+    216,
+    12,
+    10
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 216
+   },
+   "light": {
+    "kind": "lamp",
+    "x": 241,
+    "y": 220,
+    "at": [
+     241,
+     220
+    ],
+    "colour": "#dda46c",
+    "box": [
+     234,
+     216,
+     12,
+     10
+    ],
+    "px": 56
+   }
+  },
+  {
+   "id": "lamp_2",
+   "piece": "20_portal:lamp",
+   "class": "structure",
+   "rule": "lamp",
+   "layer": "20_portal",
+   "rect": [
+    393,
+    216,
+    13,
+    10
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 216
+   },
+   "light": {
+    "kind": "lamp",
+    "x": 400,
+    "y": 220,
+    "at": [
+     400,
+     220
+    ],
+    "colour": "#dca06c",
+    "box": [
+     393,
+     216,
+     13,
+     10
+    ],
+    "px": 55
+   }
+  },
+  {
+   "id": "window_1",
+   "piece": "20_portal:slit",
+   "class": "structure",
+   "rule": "window",
+   "layer": "20_portal",
+   "rect": [
+    72,
+    197,
+    13,
+    37
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 234
+   },
+   "light": {
+    "kind": "window",
+    "x": 78,
+    "y": 215,
+    "at": [
+     78,
+     215
+    ],
+    "colour": "#784222",
+    "box": [
+     72,
+     197,
+     13,
+     37
+    ],
+    "px": 222
+   }
+  },
+  {
+   "id": "window_2",
+   "piece": "20_portal:slit",
+   "class": "structure",
+   "rule": "window",
+   "layer": "20_portal",
+   "rect": [
+    502,
+    197,
+    13,
+    37
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 234
+   },
+   "light": {
+    "kind": "window",
+    "x": 508,
+    "y": 215,
+    "at": [
+     508,
+     215
+    ],
+    "colour": "#784222",
+    "box": [
+     502,
+     197,
+     13,
+     37
+    ],
+    "px": 222
+   }
+  },
+  {
+   "id": "door_1",
+   "piece": "20_portal:doorway",
+   "class": "structure",
+   "rule": "door",
+   "layer": "20_portal",
+   "rect": [
+    292,
+    172,
+    58,
+    130
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 301
+   },
+   "light": {
+    "kind": "door",
+    "x": 320,
+    "y": 260,
+    "at": [
+     320,
+     260
+    ],
+    "colour": "#e8b070",
+    "box": [
+     292,
+     172,
+     58,
+     130
+    ],
+    "px": 0
+   }
+  }
+ ]
+}

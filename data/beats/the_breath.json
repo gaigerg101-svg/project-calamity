@@ -1,0 +1,14 @@
+{
+ "id": "the_breath",
+ "kind": "stinger",
+ "label": "THE BREATH",
+ "desc": "the sound falls away for a second as you reach a boss door",
+ "cooldown": 900,
+ "steps": [
+  {
+   "op": "dip",
+   "db": -14,
+   "f": 70
+  }
+ ]
+}

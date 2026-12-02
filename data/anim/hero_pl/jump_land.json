@@ -1,0 +1,93 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "touch",
+   "src": "takes/J_land/raw/f02.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -14
+   ]
+  },
+  {
+   "name": "squash_a",
+   "src": "takes/J_land/raw/f03.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -14
+   ]
+  },
+  {
+   "name": "squash_b",
+   "src": "takes/J_land/raw/f04.png",
+   "hold": 3,
+   "shift": [
+    -1,
+    -14
+   ]
+  },
+  {
+   "name": "rise_a",
+   "src": "takes/J_land/raw/f06.png",
+   "hold": 3,
+   "shift": [
+    -1,
+    -14
+   ]
+  },
+  {
+   "name": "rise_b",
+   "src": "takes/J_land/raw/f07.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -14
+   ]
+  },
+  {
+   "name": "stand",
+   "src": "takes/J_land/raw/f08.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -14
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  3,
+  3,
+  2,
+  2
+ ],
+ "ticks": 14,
+ "clip": "jump_land",
+ "feet_x": [
+  32.5,
+  32.5,
+  32.5,
+  32.5,
+  32.5,
+  27.5
+ ],
+ "front_foot_x": [
+  32.5,
+  32.5,
+  32.5,
+  32.5,
+  32.5,
+  36.5
+ ]
+}

@@ -1,0 +1,48 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Builds
+exports/
+
+# Big capture files (MP4 proofs stay local; GIFs + PNGs are committed)
+proofs/**/*.mp4
+proofs/**/*.avi
+*.avi
+
+# Python / node / venv
+__pycache__/
+*.pyc
+.venv/
+tools/.venv/
+node_modules/
+
+# Local scratch
+_to_delete/
+*.tmp
+
+# Internal-only references (never shipped, never published)
+docs/ref/*internal_only*
+
+# gdUnit4 reports
+reports/
+
+# Night 02 lane logs
+logs/
+
+# Run 04: pack-derived motion reference (never shipped or published; MOTION_TABLE.md is committed)
+docs/ref/motion/*.png
+docs/ref/motion/*.gif
+docs/ref/motion/*.mp4
+
+# Run 08 B3: tools/export_exe.ps1 output
+builds/
+proofs/r28/gg_spots/
+
+# Run 34 T: tools/record.ps1 takes (Movie Maker frames and mp4s)
+captures/
+
+# Run 63 R: release binaries never go into git (the zips live in release/ untracked; text files are committed)
+release/**/*.zip
+release/**/*.exe
+release/**/*.pck

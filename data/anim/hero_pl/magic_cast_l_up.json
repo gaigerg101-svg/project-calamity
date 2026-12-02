@@ -1,0 +1,95 @@
+{
+ "clip": "magic_cast_l_up",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 15,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/cast_up_left/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/cast_up_left/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "takes/cast_up_left/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "takes/cast_up_left/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d4",
+   "src": "takes/cast_up_left/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d5",
+   "src": "takes/cast_up_left/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "d6",
+   "src": "takes/cast_up_left/f08.png",
+   "hold": 3
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   34,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   30,
+   10
+  ],
+  [
+   33,
+   10
+  ]
+ ],
+ "release": 2,
+ "dir": "up",
+ "plant": false,
+ "note": "standing, up, left hand"
+}

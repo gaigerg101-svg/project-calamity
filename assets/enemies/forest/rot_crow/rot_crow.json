@@ -1,0 +1,174 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  64
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 5,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "dive": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": true
+  },
+  "stuck": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": true
+  },
+  "fly": {
+   "row": 4,
+   "frames": 3,
+   "fps": 10,
+   "loop": true
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 6,
+   "frames": 5,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "_about": "Run 28 lane F: the Rot Crow, tools/r28/f_crow_build.py",
+ "extra": [
+  {
+   "png": "rot_crow_r45.png",
+   "cell": [
+    160,
+    140
+   ],
+   "anchor": [
+    72,
+    134
+   ],
+   "clips": {
+    "dive_tell": {
+     "row": 0,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      7,
+      7,
+      7,
+      7,
+      6,
+      6
+     ],
+     "raw": false
+    },
+    "dive_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      12,
+      12
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "dive_steep": {
+     "row": 2,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      12,
+      12
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "dive_recover": {
+     "row": 3,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "raw": false
+    },
+    "idle_r45": {
+     "row": 4,
+     "frames": 2,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      40,
+      40
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "fly_r45": {
+     "row": 5,
+     "frames": 4,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      6,
+      6,
+      6,
+      6
+     ],
+     "raw": true,
+     "loop_from": 0
+    },
+    "hurt_r45": {
+     "row": 6,
+     "frames": 2,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      8
+     ],
+     "raw": true
+    },
+    "death_r45": {
+     "row": 7,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      10,
+      40
+     ],
+     "raw": true
+    }
+   }
+  }
+ ]
+}

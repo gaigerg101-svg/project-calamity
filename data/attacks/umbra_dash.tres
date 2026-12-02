@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"umbra_dash"
+source = "Day 01 C2: Umbra dash-through strike, attack during a dash: the dash carries on through the target (dash_ghost_f), the daggers cut it once on the way (2/8/8 = 18 f); a fresh press only; the hero never freezes on its hit (HeroCombat._self_freeze)."
+type = &"umbra"
+input_kind = &"dash_attack"
+situation = &"dash"
+startup_f = 2
+active_f = 8
+recovery_f = 8
+dash_cancel_from_f = 10
+damage = 4
+hitstop_tier = 2
+impact_tier = &"medium"
+knockback_px_s = Vector2(-90, -60)
+hit_rects = Array[Rect2]([Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40), Rect2(-30, -42, 84, 40)])
+move_mode = &"free"
+sprite_anim = &"dash_through"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"thrust"
+swing_dir = 1
+tip_socket = &"dagger_r"
+grip_mode = &"daggers"
+fx_id = &"umbra_dash_strike"
+fx_socket = &"feet"
+fx_angle_deg = 0.0
+fx_spawn_f = 0
+fx_windup_f = 28
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 7
+fx_recovery_f = 0
+impact_fx_id = &"hit_impact_umbra"
+sfx = &"sfx_swing_heavy_02"
+sfx_hit = &"sfx_hit_medium_02"
+hit_recipe = &"dagger_hit"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 1,
+"sound": &"whoosh_umbra_dash"
+}, {
+"db": 0.0,
+"frame": 2,
+"sound": &"hit_umbra_dash"
+}])
+layer = &"full"
+dirs = 1
+plant = false

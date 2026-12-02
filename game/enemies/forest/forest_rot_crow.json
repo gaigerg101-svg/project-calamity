@@ -1,0 +1,108 @@
+{
+ "id": "forest_rot_crow",
+ "name": "Rot Crow",
+ "family": "forest",
+ "_note": "Run 28 lane F, Forest enemy #3 (forest_enemies.md rank 3): the AIR enemy, it teaches looking up. Perched 70-120 px up (W gives the perch y). When the hero is below within 160 px it crouches and ruffles (the tell, 38 ticks: the shape first; its eye and beak take the danger crimson from tick 26, when the dive line LOCKS), then DIVES straight along the locked line at 6 px/tick. It crashes into the floor and is STUCK 50 ticks (x2 damage), then flies back to its perch. Step off the line or dash; bow and magic kill it perched (6 hp).",
+ "hp": 6,
+ "poise": 2,
+ "stagger_f": 40,
+ "speed_px_s": 120,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "ichor_burst": true,
+ "weight": "light",
+ "aura": "#7a3f48",
+ "verb": "dives at you from its perch along a line it locks a moment before",
+ "answer": "step off the line or dash when its eye goes crimson; punish it stuck in the floor (x2); shoot it on its perch",
+ "body": [
+  36,
+  24
+ ],
+ "hurtbox": [
+  -14,
+  -22,
+  28,
+  22
+ ],
+ "trigger_px": 160,
+ "lock_f": 26,
+ "dive_px_f": 6.0,
+ "stuck_dmg_mult": 2.0,
+ "cooldown_f": 90,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M (GG 22 Nov: the crow 'just floats and its attack looks awful'): with F2 R45 REAL ATTACKS ON the crow is the bigger PixelLab raven (wings up in the 38-tick tell, a tucked nose-down dive in two bands, the legs tucked) and it swoops TWICE in a row: the second swoop starts after a short gap (26 ticks, then the 38-tick tell again: its eye goes crimson, the line locks), then a long rest (110).",
+  "data": {
+   "body": [
+    44,
+    20
+   ],
+   "hurtbox": [
+    -26,
+    -70,
+    52,
+    64
+   ],
+   "pair_gap_f": 26,
+   "pair_rest_f": 110,
+   "r45_ceiling_px": 120
+  },
+  "attacks": {
+   "dive": {
+    "rect": [
+     -30,
+     -78,
+     60,
+     70
+    ],
+    "tell_at": [
+     24,
+     -66
+    ],
+    "clip_tell": "dive_tell",
+    "clip_attack": "dive_strike",
+    "clip_recover": "dive_recover"
+   }
+  }
+ },
+ "attacks": {
+  "dive": {
+   "tell_f": 38,
+   "active_f": 60,
+   "recover_f": 50,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -22,
+    -26,
+    44,
+    28
+   ],
+   "knock": [
+    160,
+    -120
+   ],
+   "tell_at": [
+    12,
+    -14
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "dive",
+   "clip_recover": "stuck"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "",
+  "block": "",
+  "stagger": ""
+ }
+}

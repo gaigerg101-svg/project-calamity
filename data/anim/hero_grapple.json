@@ -1,0 +1,18 @@
+{
+  "about": "Run 03 A3 pose table: the grapple PULL legs. Same format as hero_air.json (tools/hero_art/hero_anims.mjs merges it). Written BEFORE drawing. GG (8 Nov): 'grapple like Terraria', and the brief: 'a grapple pull pose (not the rise drawing)'. While the rope drags him toward the hook he is not jumping: both hands are up on the rope (the near hand highest, the same grip as swing_fast), the body is stretched and taut along the pull, the legs are NOT tucked: they trail straight behind and a little below the hips with the toes pointed, because the pull drags the body, not the legs (the rise tucks the knees, this one dangles). The speed presses the hair and the coat flat against the body and they flutter against the pull. A pull toward the side (the hook is level or lower) uses the DRAWN lean variant _f (body leans into the pull, legs trail back and up) so there is no runtime rotation. The upper body layer is free to aim and attack over it (the hands-up arms are replaced by the aimed attack drawing). 3 drawings at 10 fps so the flutter reads as speed, not as a walk.",
+  "units": { "same as hero_air.json": "foot_n / foot_f = [x forward of the hips, up above the floor] in game px; fx fy = the far hand; bx by = the near hand; hair coat = lift (negative = pressed down by speed)" },
+  "defaults": { "stow": "sword", "air": true },
+  "anims": {
+    "grapple_pull": {
+      "loop": true, "hold": [4, 4, 4],
+      "variants": { "f": { "lean": 3.2, "foot_dx": -5.0, "hairX": 1.6, "coatX": 1.8 } },
+      "note": "pull up (hook above): body stretched straight, arms up on the rope, legs together and trailing, toes pointed, hair and coat pressed down. The legs differ: the far leg lags 2 px and sways one drawing later than the near leg, so they never match. Secondary: hair and coat lag the body bob by one drawing and overshoot.",
+      "sec": { "hair": { "base": -0.5, "gain": 0.6, "w": 0.55, "z": 0.3 }, "coat": { "base": -0.3, "gain": 0.7, "w": 0.5, "z": 0.3 }, "satch": { "gain": 0.5, "w": 0.5, "z": 0.3 } },
+      "poses": [
+        { "label": "taut: arms up, legs straight and together, toes down", "bob": 0.0, "lean": 0.4, "toe_n": true, "toe_f": true, "foot_n": [-1, 3], "foot_f": [-3, 2], "fx": 5.5, "fy": -38.0, "bx": 7.5, "by": -36.0, "hy": -0.6 },
+        { "label": "far leg swings back, near knee gives a little", "bob": 0.8, "lean": 0.7, "toe_n": true, "toe_f": true, "foot_n": [0, 4], "foot_f": [-5, 3], "fx": 5.5, "fy": -38.5, "bx": 7.5, "by": -36.5, "hy": -0.7 },
+        { "label": "taut again: legs swing forward, hair and coat snap down", "bob": 0.3, "lean": 0.5, "toe_n": true, "toe_f": true, "foot_n": [-3, 3], "foot_f": [-1, 3.5], "fx": 5.5, "fy": -38.0, "bx": 7.5, "by": -36.0, "hy": -0.5 }
+      ]
+    }
+  }
+}

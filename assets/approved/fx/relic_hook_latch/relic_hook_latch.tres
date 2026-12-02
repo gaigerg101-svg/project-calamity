@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/relic_hook_latch/relic_hook_latch.png" id="1_iwem2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7oql"]
+atlas = ExtResource("1_iwem2")
+region = Rect2(0, 0, 44, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx8ag"]
+atlas = ExtResource("1_iwem2")
+region = Rect2(44, 0, 44, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3n384"]
+atlas = ExtResource("1_iwem2")
+region = Rect2(88, 0, 44, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_euj6o"]
+atlas = ExtResource("1_iwem2")
+region = Rect2(132, 0, 44, 36)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_q7oql")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_tx8ag")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_3n384")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_euj6o")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

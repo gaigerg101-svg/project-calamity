@@ -1,0 +1,27 @@
+{
+ "_about": "Run 38 lane U: the ten bought nodes of the new skill tree's MOVE and OTHER pages (docs/goal38/UI_RULES.md, mock docs/goal38/ui/tree_mock*.png). Each only ADDS on top of GG's locked numbers (a node changes nothing until it is bought). stat = the number the hero reads through R38Nodes; its value lives in data/config.json r38u_* (the 'num' key). requires = node ids (or the found power 'kit:<key>'). cost in Ichor. before/after = the panel's stat row (words only). use = key chips of the panel. Read by game/ui/tree/r38_nodes.gd.",
+ "nodes": [
+  {"id": "ledge", "page": "move", "name": "LEDGE", "line": "Jump a hair late: a longer grace after you leave a ledge.", "cost": 1, "requires": [], "col": 0, "row": 1, "hang": "jump", "icon": "ledge",
+   "num": "coyote_ticks", "stat": "GRACE", "before": "6 TICKS", "after": "10 TICKS", "bars": [0.45, 0.8], "use": ["SPACE"], "use_txt": "after a ledge"},
+  {"id": "leap", "page": "move", "name": "HIGH LEAP", "line": "Jump a little higher from the ground.", "cost": 2, "requires": ["ledge"], "col": 1, "row": 1, "hang": "double_jump", "icon": "leap",
+   "num": "jump_mult", "stat": "JUMP", "before": "BASE", "after": "+8%", "bars": [0.5, 0.58], "use": ["SPACE"], "use_txt": "hold for height"},
+  {"id": "reach", "page": "move", "name": "REACH", "line": "The hook flies farther before it falls short.", "cost": 2, "requires": ["kit:grapple"], "col": 2, "row": 1, "hang": "grapple", "icon": "reach",
+   "num": "reach_mult", "stat": "HOOK REACH", "before": "19 TILES", "after": "24 TILES", "bars": [0.5, 0.65], "use": ["E"], "use_txt": "aim, then press"},
+  {"id": "pull", "page": "move", "name": "PULL", "line": "The hook reels you in faster.", "cost": 3, "requires": ["reach"], "col": 3, "row": 1, "hang": "", "icon": "pull",
+   "num": "pull_mult", "stat": "PULL", "before": "BASE", "after": "+35%", "bars": [0.5, 0.67], "use": ["E"], "use_txt": "while hooked"},
+  {"id": "drift", "page": "move", "name": "DRIFT", "line": "Gliding costs less mana and falls slower.", "cost": 2, "requires": ["kit:float"], "col": 5, "row": 1, "hang": "float", "icon": "drift",
+   "num": "drift_mana_mult", "stat": "GLIDE MANA", "before": "6 /S", "after": "4 /S", "bars": [0.6, 0.4], "use": ["SPACE"], "use_txt": "hold in the air"},
+  {"id": "heart", "page": "other", "name": "HEART", "line": "One more heart of health.", "cost": 3, "requires": [], "col": 0, "row": 0, "hang": "", "icon": "heart",
+   "num": "heart_hp", "stat": "HEALTH", "before": "5", "after": "6", "bars": [0.5, 0.6], "use": ["AUTO"], "use_txt": "always on"},
+  {"id": "ward", "page": "other", "name": "WARD", "line": "Stay untouchable a little longer inside a dash.", "cost": 2, "requires": ["heart"], "col": 1, "row": 0, "hang": "", "icon": "ward",
+   "num": "ward_ticks", "stat": "DASH GRACE", "before": "BASE", "after": "+3 TICKS", "bars": [0.5, 0.65], "use": ["SHIFT"], "use_txt": "dash through blows"},
+  {"id": "parry", "page": "other", "name": "PARRY", "line": "A wider window for the golden parry.", "cost": 2, "requires": ["ward"], "col": 2, "row": 0, "hang": "", "icon": "parry",
+   "num": "parry_ticks", "stat": "PARRY WINDOW", "before": "BASE", "after": "+2 TICKS", "bars": [0.5, 0.62], "use": ["F"], "use_txt": "as the blow lands"},
+  {"id": "well", "page": "other", "name": "WELL", "line": "Mana comes back faster once the wait is over.", "cost": 2, "requires": [], "col": 0, "row": 1, "hang": "", "icon": "well",
+   "num": "well_regen", "stat": "MANA BACK", "before": "15 /S", "after": "19 /S", "bars": [0.5, 0.63], "use": ["AUTO"], "use_txt": "always on"},
+  {"id": "magnet", "page": "other", "name": "MAGNET", "line": "Ichor reaches you sooner.", "cost": 1, "requires": ["well"], "col": 1, "row": 1, "hang": "", "icon": "magnet",
+   "num": "magnet_hang", "stat": "WAIT", "before": "24 TICKS", "after": "12 TICKS", "bars": [0.6, 0.3], "use": ["AUTO"], "use_txt": "always on"}
+ ],
+ "weapon_use": {"ferrum": ["J"], "arcanum": ["J"], "sagitta": ["J"]},
+ "found_use": {"jump": ["SPACE"], "double_jump": ["SPACE"], "grapple": ["E"], "dash": ["SHIFT"], "dash2": ["SHIFT"], "float": ["SPACE"], "wings": ["SPACE"]}
+}

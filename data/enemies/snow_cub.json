@@ -1,0 +1,89 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 50,
+ "parry_stagger_f": 60,
+ "id": "snow_cub",
+ "name": "Ichor-touched Cub",
+ "family": "animal",
+ "aura": "#b8a58a",
+ "weight": "light",
+ "_note": "ENEMIES.md E5. Rimefang's young. Question: DASH between them.",
+ "hp": 8,
+ "poise": 3,
+ "stagger_f": 40,
+ "speed_px_s": 96,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "circles at 120-200 px; one crouches crimson 30 ticks then pounces in an arc; the other waits 40 ticks and comes from the other side",
+ "answer": "dash through the arc (the dash's i-frames) or jump it; each is 8 HP",
+ "body": [
+  40,
+  26
+ ],
+ "hurtbox": [
+  -22,
+  -28,
+  44,
+  28
+ ],
+ "orbit_min_px": 120,
+ "orbit_max_px": 200,
+ "pounce_vx": 250,
+ "pounce_vy": -330,
+ "pair_gap_f": 40,
+ "attacks": {
+  "pounce": {
+   "tell_f": 30,
+   "active_f": 34,
+   "recover_f": 42,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -18,
+    -30,
+    44,
+    28
+   ],
+   "knock": [
+    240,
+    -150
+   ],
+   "tell_at": [
+    4,
+    -30
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M: the pounce drawn (PixelLab take of the harnessed cub: it drops low and coils over 7 drawings, rears up, then springs out stretched with its hind legs trailing, lands and shakes out). F2 R45 REAL ATTACKS.",
+  "attacks": {
+   "pounce": {
+    "tell_at": [
+     20,
+     -38
+    ],
+    "clip_tell": "pounce_tell",
+    "clip_attack": "pounce_strike",
+    "clip_recover": "pounce_recover"
+   }
+  }
+ }
+}

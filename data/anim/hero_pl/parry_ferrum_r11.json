@@ -1,0 +1,160 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "raise_a",
+   "src": "r11/parry/warm/in_f1.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "raise_b",
+   "src": "r11/parry/warm/in_f2.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "guard",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "recoil",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1,
+   "shift": [
+    -1,
+    0
+   ]
+  },
+  {
+   "name": "riposte_ready",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "lower_a",
+   "src": "r11/parry/warm/in_f2.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "lower_b",
+   "src": "r11/parry/warm/in_f1.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks": 7,
+ "clip": "parry_ferrum_r11",
+ "feet_x": [
+  24.5,
+  19.5,
+  19.5,
+  18.5,
+  19.5,
+  19.5,
+  24.5
+ ],
+ "front_foot_x": [
+  38.5,
+  41.5,
+  41.5,
+  40.5,
+  41.5,
+  41.5,
+  38.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 42,
+   "y": 37,
+   "angle": 11.25,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 42,
+   "y": 28,
+   "angle": 337.5,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 41,
+   "y": 28,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 40,
+   "y": 28,
+   "angle": 303.75,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 41,
+   "y": 28,
+   "angle": 337.5,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 42,
+   "y": 28,
+   "angle": 348.75,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 42,
+   "y": 37,
+   "angle": 0.0,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 A: a new full-body take drawing with an empty hand; the sword layer draws the blade (tools/pixellab/sword_socket.py apply_manual)"
+ }
+}

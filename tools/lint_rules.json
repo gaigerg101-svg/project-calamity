@@ -1,0 +1,141 @@
+{
+ "_about": "Rules for tools/pixel_lint.py. 'folders' maps the first folder under assets/approved (or assets/wip) to its rule. palette: master | extended (= extended + master, narrowed to the biome ramp when the folder name or a sidecar 'biome' names one) | any. max_size = whole file [w,h]. cell = exact frame grid [w,h] (file size must be a multiple; sidecar frames must fit). max_frame = largest single frame [w,h] (from the sidecar frame rects, else the file height as frame height). anim = run the baseline + flicker checks on strips that have a JSON sidecar listing frames. baseline_tolerance = allowed feet-baseline deviation from the strip median, in px. baseline_skip_words = animation names containing one of these are exempt from the baseline check. Sidecar: <name>.json or <name>.png.json next to the PNG; 'exempt': 'pixel-ok: reason' exempts the file; 'biome': name overrides the folder name.",
+ "palette": "art/palette.json",
+ "default_paths": [
+  "assets/approved"
+ ],
+ "anchors": [
+  "approved",
+  "wip"
+ ],
+ "baseline_tolerance": 1,
+ "baseline_skip_words": [
+  "jump",
+  "fall",
+  "air",
+  "rise",
+  "roll",
+  "dash",
+  "mantle",
+  "death",
+  "pogo"
+ ],
+ "folders": {
+  "hero": {
+   "palette": "master",
+   "cell": [
+    80,
+    64
+   ],
+   "max_size": [
+    2048,
+    1024
+   ],
+   "anim": true
+  },
+  "enemies": {
+   "palette": "master",
+   "max_frame": [
+    128,
+    128
+   ],
+   "max_size": [
+    2048,
+    1024
+   ],
+   "anim": true
+  },
+  "bosses": {
+   "palette": "master",
+   "max_frame": [
+    320,
+    320
+   ],
+   "max_size": [
+    2560,
+    1280
+   ],
+   "anim": true
+  },
+  "fx": {
+   "palette": "master",
+   "max_frame": [
+    320,
+    320
+   ],
+   "max_size": [
+    2560,
+    2048
+   ],
+   "anim": false
+  },
+  "ui": {
+   "palette": "master",
+   "max_size": [
+    640,
+    360
+   ],
+   "anim": false
+  },
+  "bg": {
+   "palette": "extended",
+   "max_size": [
+    2560,
+    720
+   ],
+   "anim": false
+  },
+  "tiles": {
+   "palette": "extended",
+   "cell": [
+    16,
+    16
+   ],
+   "max_size": [
+    512,
+    512
+   ],
+   "anim": false
+  },
+  "fonts": {
+   "palette": "any",
+   "max_size": [
+    512,
+    512
+   ],
+   "anim": false
+  },
+  "hero_rig": {
+   "palette": "master",
+   "max_frame": [
+    112,
+    96
+   ],
+   "max_size": [
+    2048,
+    2048
+   ],
+   "anim": false
+  },
+  "weapons": {
+   "palette": "master",
+   "cell": [
+    80,
+    64
+   ],
+   "max_size": [
+    2048,
+    1024
+   ],
+   "anim": false
+  }
+ },
+ "default": {
+  "palette": "any",
+  "max_size": [
+   2560,
+   1280
+  ],
+  "anim": false
+ }
+}

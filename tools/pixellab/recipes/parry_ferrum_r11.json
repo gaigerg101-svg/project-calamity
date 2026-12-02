@@ -1,0 +1,52 @@
+{
+ "clip": "parry_ferrum_r11",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "raise_a",
+   "src": "r11/parry/warm/in_f1.png",
+   "hold": 1
+  },
+  {
+   "name": "raise_b",
+   "src": "r11/parry/warm/in_f2.png",
+   "hold": 1
+  },
+  {
+   "name": "guard",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1
+  },
+  {
+   "name": "recoil",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1,
+   "dx": -1
+  },
+  {
+   "name": "riposte_ready",
+   "src": "r11/parry/warm/guard.png",
+   "hold": 1
+  },
+  {
+   "name": "lower_a",
+   "src": "r11/parry/warm/in_f2.png",
+   "hold": 1
+  },
+  {
+   "name": "lower_b",
+   "src": "r11/parry/warm/in_f1.png",
+   "hold": 1
+  }
+ ],
+ "cloth_match": false,
+ "cloth_quantile": false
+}

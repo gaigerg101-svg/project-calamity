@@ -1,0 +1,42 @@
+{
+ "clip": "final_blow",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "gather",
+   "src": "takes/r13_blow_a/warm/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "raise",
+   "src": "takes/r13_blow_b/warm/f00.png",
+   "hold": 22
+  },
+  {
+   "name": "coil",
+   "src": "takes/r13_blow_b/warm/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "smear",
+   "src": "takes/r13_blow_b/warm/f06_clean.png",
+   "hold": 2
+  },
+  {
+   "name": "plunge",
+   "src": "takes/r13_blow_b/warm/f08.png",
+   "hold": 40
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

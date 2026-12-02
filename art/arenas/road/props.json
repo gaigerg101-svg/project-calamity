@@ -1,0 +1,90 @@
+{
+ "room": "road",
+ "made_by": "tools/r28/w_road.py (Run 28 lane W)",
+ "room_w": 1280,
+ "floor_y": 320,
+ "plates": {
+  "far": 640,
+  "fg": 1536
+ },
+ "scroll": {
+  "sky": 0.06,
+  "far": 0.0,
+  "mid": 0.5,
+  "play": 1.0,
+  "fg": 1.4
+ },
+ "sky": true,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "signpost",
+   "piece": "gen:town_props_1",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    120,
+    271,
+    45,
+    49
+   ],
+   "tag": "human_trace"
+  },
+  {
+   "id": "barrow",
+   "piece": "gen:town_props_7",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    230,
+    277,
+    50,
+    43
+   ],
+   "tag": "work"
+  },
+  {
+   "id": "woodpile",
+   "piece": "gen:town_props_15",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    330,
+    273,
+    52,
+    47
+   ],
+   "tag": "cluster"
+  },
+  {
+   "id": "dead_tree",
+   "piece": "gen:town_tree_2",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    410,
+    211,
+    106,
+    109
+   ],
+   "tag": "unsettling"
+  },
+  {
+   "id": "bridge",
+   "piece": "code:bridge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    520,
+    289,
+    760,
+    39
+   ]
+  }
+ ]
+}

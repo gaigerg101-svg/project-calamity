@@ -1,0 +1,89 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 50,
+ "parry_stagger_f": 60,
+ "id": "snow_wisp",
+ "name": "Rime Wisp",
+ "family": "amalgam",
+ "aura": "#9cc4de",
+ "weight": "light",
+ "_note": "ENEMIES.md E4. A cold spirit seen only in the aurora's light. Question: READ THE DARK.",
+ "hp": 8,
+ "poise": 3,
+ "stagger_f": 50,
+ "speed_px_s": 42,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "hovers about a body-length over the ground near you; in shadow it is two cyan eyes, in the aurora's light it shows; its eyes flare crimson 40 ticks before it throws a frost needle",
+ "answer": "stand in the aurora's light (it shows and can be struck); in the dark its eyes and its tell stay visible: step out of the needle's glow, then into the light",
+ "body": [
+  24,
+  30
+ ],
+ "hurtbox": [
+  -14,
+  -34,
+  28,
+  34
+ ],
+ "hover_px": 62,
+ "orbit_px": 170,
+ "needle_range_px": 340,
+ "paired_extra_f": 70,
+ "needle_flight_f": 74,
+ "needle_gravity": 0.02,
+ "shard_flight_f": 46,
+ "shard_life_extra_f": 30,
+ "lit_min": 0.5,
+ "attacks": {
+  "needle": {
+   "tell_f": 40,
+   "active_f": 4,
+   "recover_f": 30,
+   "damage": 1,
+   "tell": "red",
+   "knock": [
+    160,
+    -140
+   ],
+   "tell_at": [
+    8,
+    -34
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M: the Wisp's throw drawn (PixelLab take of the hooded wisp: it hunches in and turns its hood away to gather the needle, the hood rim and eyes go crimson, it leans out and throws, then the cloth settles). F2 R45 REAL ATTACKS.",
+  "attacks": {
+   "needle": {
+    "active_f": 6,
+    "recover_f": 36,
+    "tell_at": [
+     6,
+     -42
+    ],
+    "clip_tell": "needle_tell",
+    "clip_attack": "needle_strike",
+    "clip_recover": "needle_recover"
+   }
+  }
+ }
+}

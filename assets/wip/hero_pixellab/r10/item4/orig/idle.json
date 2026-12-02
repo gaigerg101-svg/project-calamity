@@ -1,0 +1,81 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "idle_0",
+   "src": "takes/idle_pmm/raw/f00.png",
+   "hold": 10,
+   "shift": [
+    -1,
+    -8
+   ]
+  },
+  {
+   "name": "idle_1",
+   "src": "takes/idle_pmm/raw/f01.png",
+   "hold": 10,
+   "shift": [
+    -1,
+    -8
+   ]
+  },
+  {
+   "name": "idle_2",
+   "src": "takes/idle_pmm/raw/f02.png",
+   "hold": 10,
+   "shift": [
+    -1,
+    -8
+   ]
+  },
+  {
+   "name": "idle_3",
+   "src": "takes/idle_pmm/raw/f03.png",
+   "hold": 10,
+   "shift": [
+    -1,
+    -8
+   ]
+  },
+  {
+   "name": "idle_4",
+   "src": "takes/idle_pmm/raw/f04.png",
+   "hold": 10,
+   "shift": [
+    -1,
+    -8
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  10,
+  10,
+  10,
+  10,
+  10
+ ],
+ "ticks": 50,
+ "clip": "idle",
+ "feet_x": [
+  27.5,
+  27.5,
+  27.5,
+  27.5,
+  27.5
+ ],
+ "front_foot_x": [
+  36.5,
+  36.5,
+  36.5,
+  36.5,
+  36.5
+ ]
+}

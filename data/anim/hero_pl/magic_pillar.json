@@ -1,0 +1,98 @@
+{
+ "clip": "magic_pillar",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  3,
+  4,
+  6,
+  6,
+  5,
+  9
+ ],
+ "ticks": 36,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/pillar_a/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/pillar_b/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/pillar_b/f04.png",
+   "hold": 4
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/pillar_b/f05.png",
+   "hold": 6
+  },
+  {
+   "name": "d4",
+   "src": "r7/takes/pillar_b/f06.png",
+   "hold": 6
+  },
+  {
+   "name": "d5",
+   "src": "r7/takes/pillar_b/f07.png",
+   "hold": 5
+  },
+  {
+   "name": "d6",
+   "src": "r7/takes/pillar_b/f08.png",
+   "hold": 9
+  }
+ ],
+ "plant": false,
+ "note": "Rune Pillar: lean, kneel and slam the palm into the floor (the pillar rises on tick 9 where the cursor is), rise. 36 ticks",
+ "release": 2,
+ "sword": [],
+ "tips": [
+  [
+   52,
+   35
+  ],
+  [
+   56,
+   32
+  ],
+  [
+   55,
+   36
+  ],
+  [
+   53,
+   33
+  ],
+  [
+   53,
+   33
+  ],
+  [
+   51,
+   25
+  ],
+  [
+   52,
+   35
+  ]
+ ],
+ "r7": {
+  "manual_sockets": false,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

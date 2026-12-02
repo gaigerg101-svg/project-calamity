@@ -1,0 +1,116 @@
+{
+  "about": "Night 02 A4 pose table: the BOW (Sagitta). Upper body only, aimed at the mouse at 16 angles (aim i = -90 + 12 i deg). 'draw' is the sagitta_draw move (22 ticks: raise 2, half draw 3, full draw held 17); 'loose' lays over every shot move (quick, heavy, plasma: 24 ticks: the snap 2, follow-through 4, settle into the stance); 'stance' is the weapon-out aim stance (aim hold). Timing is owned by data/attacks/sagitta_*.tres: the arrow leaves on the 'loose' snap (tick 1).",
+  "source": "tools/pixelfx/src/fx/moves/arrow-shot.js (REST_, AIM, DRAWN, LOOSED: raise the bow, nock, draw to the cheek, the string snaps), retimed to our frames, the walk-forward and the end hold cut",
+  "units": "pose fields are the rig's stock units at aim 0 (forward; y negative = up), sa / sb in radians (0 = forward, negative = up), lean in stock px; the exporter turns every key to each of the 16 aims (hands round the near shoulder) with hero_poses.aimed",
+  "weapon": "bow",
+  "aimed": true,
+  "anims": {
+    "draw": {
+      "move": "sagitta_draw",
+      "hold": [
+        1,
+        2,
+        60
+      ],
+      "poses": [
+        {
+          "label": "raise: the bow arm comes up on the aim, the other hand goes to the string",
+          "role": "anticipation",
+          "lean": 0.4,
+          "fx": 14.0,
+          "fy": -28.0,
+          "bx": 8.0,
+          "by": -26.0,
+          "sa": 0.0,
+          "nocked": true
+        },
+        {
+          "label": "half draw: arm out, the string hand coming back",
+          "role": "draw",
+          "lean": -0.4,
+          "fx": 14.5,
+          "fy": -28.5,
+          "bx": 2.5,
+          "by": -28.0,
+          "sa": 0.0,
+          "nocked": true,
+          "pull": true
+        },
+        {
+          "label": "full draw: the hand at the cheek, held",
+          "role": "hold",
+          "lean": -1.8,
+          "fx": 14.5,
+          "fy": -28.5,
+          "bx": -3.0,
+          "by": -29.0,
+          "sa": 0.0,
+          "nocked": true,
+          "pull": true,
+          "hair": 0.15
+        }
+      ]
+    },
+    "loose": {
+      "move": "sagitta_quick",
+      "hold": [
+        2,
+        4,
+        18
+      ],
+      "poses": [
+        {
+          "label": "loosed: the string snaps forward, the hand flung back, a lean into it",
+          "role": "contact",
+          "lean": 2.0,
+          "fx": 15.0,
+          "fy": -28.5,
+          "bx": -9.0,
+          "by": -31.5,
+          "sa": 0.0,
+          "coat": 0.2,
+          "hairX": 0.6
+        },
+        {
+          "label": "follow-through: the hand opens, the bow arm stays on the aim",
+          "role": "follow",
+          "lean": 1.5,
+          "fx": 14.8,
+          "fy": -28.5,
+          "bx": -5.5,
+          "by": -26.0,
+          "sa": 0.0,
+          "coat": 0.1
+        },
+        {
+          "label": "settle into the aim stance",
+          "role": "recovery",
+          "lean": 1.0,
+          "fx": 14.0,
+          "fy": -28.0,
+          "bx": 4.0,
+          "by": -21.0,
+          "sa": 0.0
+        }
+      ]
+    },
+    "stance": {
+      "move": "aim",
+      "hold": [
+        1
+      ],
+      "poses": [
+        {
+          "label": "aim stance: the bow held out on the aim, the string hand relaxed at the chest",
+          "role": "stance",
+          "lean": 1.0,
+          "fx": 14.0,
+          "fy": -28.0,
+          "bx": 4.0,
+          "by": -21.0,
+          "sa": 0.0
+        }
+      ]
+    }
+  }
+}

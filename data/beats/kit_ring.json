@@ -1,0 +1,37 @@
+{
+ "id": "kit_ring",
+ "kind": "scene",
+ "label": "KIT: SHOCKWAVE RING",
+ "desc": "a ring that pushes the picture outward by whole pixels, with a burst of shake",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 3
+  },
+  {
+   "op": "impact",
+   "f": 2
+  },
+  {
+   "op": "wait",
+   "f": 2
+  },
+  {
+   "op": "ring",
+   "target": "hero"
+  },
+  {
+   "op": "trauma",
+   "profile": "burst",
+   "dir": [
+    1,
+    0
+   ]
+  },
+  {
+   "op": "wait",
+   "f": 40
+  }
+ ]
+}

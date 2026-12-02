@@ -1,0 +1,104 @@
+{
+ "_note": "Run 43 lane L (docs/goal43/ITER_L.md): the Wasteland's living loops (see data/live_snow.json for the shape). vent_steam = LiveVent: tell (grows over the tell), burst (first burst_ticks of the blow), loop + two thinner copies stacked above, end (last end_ticks of the blow); the strip names are kinds.vent_steam.strips. lamp_flame = a small flame in the painted lantern's cage of every WlLantern (at = the cage's flame base from the lamp's foot).",
+ "place": "wasteland",
+ "kinds": {
+  "vent_steam": {
+   "driver": "vent",
+   "z": 0,
+   "burst_ticks": 28,
+   "end_ticks": 36,
+   "loop_tpf": 5,
+   "loop_rise": 40
+  },
+  "lamp_flame": {
+   "strip": "wl_lamp_a",
+   "driver": "lamp",
+   "at": [
+    36,
+    -47
+   ],
+   "z": 3,
+   "fps": 10,
+   "tpf_low": 8,
+   "tpf_high": 4,
+   "glow": 1.8
+  }
+ },
+ "auto": [
+  {
+   "group": "hot_vent",
+   "kind": "vent_steam"
+  },
+  {
+   "group": "wl_lantern",
+   "kind": "lamp_flame"
+  }
+ ],
+ "scenes": {},
+ "scenes_a": {},
+ "_note_r44": "Run 44 A (NEXT item 8): merged when F2 LIFE > R44 LIVING WORLD is ON: the vent steam one grey step dimmer (tools/r44a/vent_dim.py), top grey #8f8aa0 (was #b5b4d0), below every tell at 1x. lm_mast = 2d's landmark in place44 (the burnt signal mast, PixelLab create_image_pro 128 timber cand 0, snapped to the place's ramps): a 1-frame strip behind the play picture (z -11), its foot under the walk line. lm_nest = 3s's landmark: the gunner's sandbag nest (create_image_pro 128x64 cand 0, snapped to the place's ramps) on the shelf behind the Grenadier's spot (12435), behind the play band.",
+ "r44": {
+  "kinds": {
+   "vent_steam": {
+    "strips": {
+     "tell": "r44_vent_tell",
+     "burst": "r44_vent_burst",
+     "loop": "r44_vent_loop",
+     "end": "r44_vent_end",
+     "up": [
+      "r44_vent_loop2",
+      "r44_vent_loop3"
+     ]
+    }
+   },
+   "lm_mast": {
+    "strip": "r44_lm_mast",
+    "driver": "loop",
+    "z": -11,
+    "fps": 1
+   },
+   "lm_pulley": {
+    "strip": "r44_lm_pulley_9",
+    "driver": "ring_pulley",
+    "z": -9,
+    "fps": 1,
+    "snap_ticks": 8
+   },
+   "lm_nest": {
+    "strip": "r44_lm_nest",
+    "driver": "loop",
+    "z": -11,
+    "fps": 1
+   }
+  },
+  "scenes_a": {
+   "place44": [
+    {
+     "kind": "lm_mast",
+     "x": 7125,
+     "y": 324
+    },
+    {
+     "kind": "lm_pulley",
+     "x": 9461,
+     "y": 88
+    },
+    {
+     "kind": "lm_pulley",
+     "x": 9681,
+     "y": 88
+    },
+    {
+     "kind": "lm_pulley",
+     "x": 9921,
+     "y": 88
+    },
+    {
+     "kind": "lm_nest",
+     "x": 12500,
+     "y": 223
+    }
+   ]
+  }
+ }
+}

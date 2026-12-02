@@ -1,0 +1,50 @@
+{
+  "_about": "Run 06 contract (main, Step 0; lane C owns this file and game/autoload/loadout.gd). The hero's loadout: every system reads Loadout, never this file. Options come from V3_RUN_06.md lane C table C1 (pixelfx effect ids in fx). Defaults = what the game did before Run 06.",
+  "defaults": {
+    "weapon": "ferrum",
+    "tier": {"ferrum": 1, "arcanum": 1, "umbra": 1, "sagitta": 1},
+    "path": {"ferrum": "", "arcanum": "", "umbra": "", "sagitta": ""},
+    "rmb_alt": {"ferrum": "", "arcanum": "", "umbra": "", "sagitta": ""},
+    "accessories": ["", ""],
+    "dash_mode": "dash",
+    "test_mode": false,
+    "ichor": 12
+  },
+  "rmb_alts": {
+    "ferrum": [
+      {"id": "", "name": "Dash Slash", "fx": ""},
+      {"id": "spin_slash", "text": "a full turn, hits both sides", "attack": "ferrum_spin_slash", "name": "Spin Slash", "fx": "melee/spin-slash"},
+      {"id": "charged_cleave", "text": "a slow heavy blow (hold to charge comes later)", "attack": "ferrum_charged_cleave", "name": "Charged Cleave", "fx": "melee/heavy-cleave", "hold": true},
+      {"id": "reaper", "text": "a long scythe of shadow", "attack": "ferrum_reaper", "name": "Reaper", "fx": "melee/scythe-reap"}
+    ],
+    "arcanum": [
+      {"id": "", "name": "Arcane Beam", "fx": ""},
+      {"id": "rune_pillar", "text": "a pillar of runes where you aim", "attack": "arcanum_rune_pillar", "name": "Rune Pillar", "fx": "arcane/magic-circle-cast"},
+      {"id": "starfall", "text": "stars fall on an area", "attack": "arcanum_starfall", "name": "Starfall", "fx": "arcane/star-fall"},
+      {"id": "void_orb", "text": "a slow orb that pulls enemies in", "attack": "arcanum_void_orb", "name": "Void Orb", "fx": "shadow/void-orb"}
+    ],
+    "umbra": [
+      {"id": "", "name": "Blink Strike", "fx": ""},
+      {"id": "grasping_hands", "text": "hands of shadow grab the enemy", "attack": "umbra_grasping_hands", "name": "Grasping Hands", "fx": "shadow/grasping-hands"},
+      {"id": "life_steal", "text": "cut and take their life", "attack": "umbra_life_steal", "name": "Life Steal", "fx": "shadow/life-steal"}
+    ],
+    "sagitta": [
+      {"id": "", "name": "Plasma Shot", "fx": ""},
+      {"id": "ice_lance", "text": "a lance that pierces and freezes", "attack": "sagitta_ice_lance", "name": "Ice Lance", "fx": "ice/ice-lance"},
+      {"id": "spirit_arrows", "text": "arrows that home in on enemies", "attack": "sagitta_spirit_arrows", "name": "Spirit Arrows", "fx": "fire/spirit-flame"}
+    ]
+  },
+  "dash_modes": [
+    {"id": "dash", "name": "Dash", "text": "the plain dash"},
+    {"id": "blink", "name": "Blink", "fx": "arcane/blink-out", "text": "teleport a short way, through enemies"},
+    {"id": "hook", "name": "Hook", "fx": "relic_hook_latch", "needs": "line", "text": "yank yourself to the nearest ring or enemy"},
+    {"id": "ram", "name": "Ram", "fx": "impacts/ground-slam", "needs": "rampart", "text": "breaks cracked walls, shoves bodies"}
+  ],
+  "accessories": [
+    {"id": "ember_greaves", "name": "Ember Greaves", "text": "+12% run speed, Ember dash trail", "fx": "fire/fire-ring"},
+    {"id": "seraph_wings", "name": "Seraph Wings", "text": "double jump becomes a wing flap, glide", "fx": "holy/feather-burst"},
+    {"id": "veil_hollow", "name": "Veil of the Hollow", "text": "dash = Blink", "fx": "arcane/blink-out"},
+    {"id": "storm_choker", "name": "Storm Choker", "text": "a perfect parry releases a violet thunderclap", "fx": "lightning/thunderclap"},
+    {"id": "grave_lantern", "name": "Grave Lantern", "text": "hard landing = ground-slam shock", "fx": "impacts/ground-slam"}
+  ]
+}

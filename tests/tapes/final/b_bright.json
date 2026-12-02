@@ -1,0 +1,41 @@
+{
+ "preset": "crisp",
+ "name": "b_bright",
+ "scene": "res://rooms/light/bright_room.tscn",
+ "length": 300,
+ "facing": 1,
+ "holds": {
+  "move_right": [
+   [
+    20,
+    150
+   ]
+  ],
+  "jump": [
+   [
+    70,
+    86
+   ]
+  ],
+  "attack_a": [
+   [
+    170,
+    184
+   ]
+  ],
+  "move_left": [
+   [
+    200,
+    260
+   ]
+  ]
+ },
+ "fx": [
+  {
+   "id": "parry_flash",
+   "frame": 176,
+   "dx": 16,
+   "dy": -26
+  }
+ ]
+}

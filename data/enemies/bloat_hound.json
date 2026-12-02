@@ -1,0 +1,85 @@
+{
+ "id": "bloat_hound",
+ "name": "Bloat Hound",
+ "family": "animal",
+ "_note": "Run 11 lane B, ENEMIES.md row 2. Damage is the doc's halved: the hero has 5 HP, the doc assumed 10.",
+ "hp": 6,
+ "poise": 1,
+ "stagger_f": 40,
+ "speed_px_s": 34,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "weight": "light",
+ "aura": "family",
+ "verb": "sniffs, locks on, charges and bursts (44 px); also bursts when killed",
+ "answer": "dodge (dash through / jump over: it bursts behind you) or parry the gold lunge: it flies back and bursts there",
+ "body": [
+  22,
+  22
+ ],
+ "hurtbox": [
+  -12,
+  -24,
+  24,
+  24
+ ],
+ "sight_px": 190,
+ "charge_px_s": 210,
+ "overshoot_px": 60,
+ "blast_px": 44,
+ "blast_dmg": 2,
+ "blast_enemy_dmg": 6,
+ "gold_last_f": 12,
+ "parry_fly_px_s": 260,
+ "parry_fuse_f": 24,
+ "cooldown_f": 50,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "charge": {
+   "tell_f": 30,
+   "active_f": 120,
+   "recover_f": 0,
+   "damage": 2,
+   "tell": "red",
+   "rect": [
+    -2,
+    -22,
+    18,
+    20
+   ],
+   "knock": [
+    200,
+    -140
+   ],
+   "tell_at": [
+    14,
+    -20
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "run"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_hound_tell",
+  "attack": "enemy_hound_charge",
+  "hurt": "enemy_hound_hurt",
+  "die": "enemy_hound_burst",
+  "block": "",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "rect": [
+   10,
+   -31,
+   24,
+   -14
+  ]
+ },
+ "nature_fx": [{"on": "attack", "fx": "en22_hound", "at": [0, 0]}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en25_hound", "at": [0, 0], "flip": true}]
+}

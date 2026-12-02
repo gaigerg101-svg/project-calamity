@@ -1,0 +1,999 @@
+{
+ "_about": "Run 10 contract 2 (lane C): the skill nodes of the Grimoire's SWORD / MAGIC / BOW / MOVE pages. kind special = a right-click move you own and equip (special = the Loadout rmb alternate id, \"\" = the weapon's base special, owned from the start); kind mod = always on once owned (code asks SkillNodes.has_mod(&\"<mod>\")). cost in Ichor, requires = node ids, pos = [column, row] of the page's skill column. Read by game/combat/skill_nodes.gd. hangs (MOVE page only) = the relic / dash-mode plate the skill is drawn next to (layout only, not a prerequisite). Run 12 contract 3 (lane C): kind skill = the skill key (G) row of the page: skill = the move id (HeroSkills), element = fire|frost|storm|void|blood (optional); one per weapon is equipped (SkillNodes.equipped_skill), the base row is owned from the start.",
+ "nodes": [
+  {
+   "id": "sword_dash_slash",
+   "page": "sword",
+   "name": "DASH SLASH",
+   "desc": "Right click: dash and cut",
+   "kind": "special",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    0
+   ],
+   "special": ""
+  },
+  {
+   "id": "sword_spin",
+   "page": "sword",
+   "name": "SPIN SLASH",
+   "desc": "Right click: a full turn, both sides",
+   "kind": "special",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    1
+   ],
+   "special": "spin_slash"
+  },
+  {
+   "id": "sword_cleave",
+   "page": "sword",
+   "name": "CHARGED CLEAVE",
+   "desc": "Right click: hold for a heavy chop",
+   "kind": "special",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    2
+   ],
+   "special": "charged_cleave"
+  },
+  {
+   "id": "sword_reaper",
+   "page": "sword",
+   "name": "REAPER",
+   "desc": "Right click: a long scythe of shadow",
+   "kind": "special",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    3
+   ],
+   "special": "reaper"
+  },
+  {
+   "id": "sword_dash_reset",
+   "page": "sword",
+   "name": "SECOND WIND",
+   "desc": "A Dash Slash hit gives the dash back",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [
+    "sword_dash_slash"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    0
+   ],
+   "mod": "dash_slash_reset"
+  },
+  {
+   "id": "sword_spin_pull",
+   "page": "sword",
+   "name": "SPIN PULL",
+   "desc": "Spin Slash pulls foes in",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "sword_spin"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    1
+   ],
+   "mod": "spin_pull"
+  },
+  {
+   "id": "sword_cleave_wave",
+   "page": "sword",
+   "name": "SHOCKWAVE",
+   "desc": "A full Cleave sends a ground wave",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "sword_cleave"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    2
+   ],
+   "mod": "cleave_wave"
+  },
+  {
+   "id": "sword_reap_heal",
+   "page": "sword",
+   "name": "SOUL REAP",
+   "desc": "Reaper hits heal you",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "sword_reaper"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    3
+   ],
+   "mod": "reap_heal"
+  },
+  {
+   "id": "sword_bleed",
+   "page": "sword",
+   "name": "BLOOD EDGE",
+   "desc": "The third hit makes them bleed",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    4
+   ],
+   "mod": "third_bleed"
+  },
+  {
+   "id": "sword_echo",
+   "page": "sword",
+   "name": "ECHO EDGE",
+   "desc": "The 3rd swing of a combo cuts again",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    5
+   ],
+   "mod": "echo_edge"
+  },
+  {
+   "id": "magic_beam",
+   "page": "magic",
+   "name": "ARCANE BEAM",
+   "desc": "Right click: a beam across the screen",
+   "kind": "special",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    0
+   ],
+   "special": ""
+  },
+  {
+   "id": "magic_pillar",
+   "page": "magic",
+   "name": "RUNE PILLAR",
+   "desc": "Right click: a pillar under the pointer",
+   "kind": "special",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    1
+   ],
+   "special": "rune_pillar"
+  },
+  {
+   "id": "magic_starfall",
+   "page": "magic",
+   "name": "STARFALL",
+   "desc": "Right click: stars rain on an area",
+   "kind": "special",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    2
+   ],
+   "special": "starfall"
+  },
+  {
+   "id": "magic_void",
+   "page": "magic",
+   "name": "VOID ORB",
+   "desc": "Right click: a slow orb that pulls",
+   "kind": "special",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    3
+   ],
+   "special": "void_orb"
+  },
+  {
+   "id": "magic_beam_shock",
+   "page": "magic",
+   "name": "STORM BEAM",
+   "desc": "Beam hits shock foes",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [
+    "magic_beam"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    0
+   ],
+   "mod": "beam_shock"
+  },
+  {
+   "id": "magic_pillar_twice",
+   "page": "magic",
+   "name": "TWIN PILLAR",
+   "desc": "Rune Pillar rises twice",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "magic_pillar"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    1
+   ],
+   "mod": "pillar_twice"
+  },
+  {
+   "id": "magic_star_seek",
+   "page": "magic",
+   "name": "STAR SEEKER",
+   "desc": "Starfall follows the pointer",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "magic_starfall"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    2
+   ],
+   "mod": "star_seek"
+  },
+  {
+   "id": "magic_void_burst",
+   "page": "magic",
+   "name": "VOID BURST",
+   "desc": "Void Orb bursts when it ends",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "magic_void"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    3
+   ],
+   "mod": "void_burst"
+  },
+  {
+   "id": "magic_bolt_pierce",
+   "page": "magic",
+   "name": "PIERCING BOLT",
+   "desc": "Bolts go through the first foe",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    4
+   ],
+   "mod": "bolt_pierce"
+  },
+  {
+   "id": "magic_bolt_chain",
+   "page": "magic",
+   "name": "ARC CHAIN",
+   "desc": "A bolt that hits leaps to one more foe",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    5
+   ],
+   "mod": "bolt_chain"
+  },
+  {
+   "id": "magic_bolt_bounce",
+   "page": "magic",
+   "name": "REBOUND BOLT",
+   "desc": "Bolts bounce off a wall once",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    6
+   ],
+   "mod": "bolt_bounce"
+  },
+  {
+   "id": "magic_bolt_seek",
+   "page": "magic",
+   "name": "SEEKER BOLT",
+   "desc": "Bolts curve toward the nearest foe",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    7
+   ],
+   "mod": "bolt_seek"
+  },
+  {
+   "id": "bow_laser",
+   "page": "bow",
+   "name": "CHARGED LASER",
+   "desc": "Right click: hold, full charge = laser",
+   "kind": "special",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    0
+   ],
+   "special": ""
+  },
+  {
+   "id": "bow_ice",
+   "page": "bow",
+   "name": "ICE LANCE",
+   "desc": "Right click: a lance that freezes",
+   "kind": "special",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    1
+   ],
+   "special": "ice_lance"
+  },
+  {
+   "id": "bow_spirit",
+   "page": "bow",
+   "name": "SPIRIT ARROWS",
+   "desc": "Right click: arrows that home in",
+   "kind": "special",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    2
+   ],
+   "special": "spirit_arrows"
+  },
+  {
+   "id": "bow_laser_linger",
+   "page": "bow",
+   "name": "SEARING LASER",
+   "desc": "The laser stays and burns again",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "bow_laser"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    0
+   ],
+   "mod": "laser_linger"
+  },
+  {
+   "id": "bow_laser_mark",
+   "page": "bow",
+   "name": "HUNTER MARK",
+   "desc": "Laser-hit foes take double arrows",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "bow_laser"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    2,
+    0
+   ],
+   "mod": "laser_mark"
+  },
+  {
+   "id": "bow_triple",
+   "page": "bow",
+   "name": "TRIPLE SHOT",
+   "desc": "A tap fires three arrows",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    3
+   ],
+   "mod": "triple_shot"
+  },
+  {
+   "id": "bow_ricochet",
+   "page": "bow",
+   "name": "RICOCHET",
+   "desc": "Arrows bounce off a wall once",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    4
+   ],
+   "mod": "ricochet"
+  },
+  {
+   "id": "bow_plasma_split",
+   "page": "bow",
+   "name": "SPLIT PLASMA",
+   "desc": "The plasma arrow splits on a hit",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [
+    "bow_laser"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    1
+   ],
+   "mod": "plasma_split"
+  },
+  {
+   "id": "bow_quick_draw",
+   "page": "bow",
+   "name": "QUICK DRAW",
+   "desc": "The bow draws 25% faster",
+   "kind": "mod",
+   "cost": 3,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    2,
+    3
+   ],
+   "mod": "quick_draw",
+   "stats": {
+    "draw_speed_mult": 1.25
+   },
+   "_note": "Run 11 lane D (GG's answer 1): the Quick-Draw Cord accessory folded into the bow page; Inventory.stat adds an owned node's stats"
+  },
+  {
+   "id": "bow_fletching",
+   "page": "bow",
+   "name": "FLETCHING",
+   "desc": "Arrows pass through one enemy",
+   "kind": "mod",
+   "cost": 3,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    2,
+    4
+   ],
+   "mod": "pierce_one",
+   "stats": {
+    "pierce": 1
+   },
+   "_note": "Run 11 lane D (GG's answer 1): Rope-Maker's Fletching folded into the bow page; Inventory.stat adds an owned node's stats"
+  },
+  {
+   "id": "bow_ice_shatter",
+   "page": "bow",
+   "name": "SHATTER",
+   "desc": "Ice Lance breaks into shards on a hit",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [
+    "bow_ice"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    1,
+    7
+   ],
+   "mod": "ice_shatter"
+  },
+  {
+   "id": "move_double_dash",
+   "page": "move",
+   "name": "DOUBLE DASH",
+   "desc": "Dash twice in a row",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    0
+   ],
+   "mod": "double_dash",
+   "hangs": "dash:dash"
+  },
+  {
+   "id": "move_hit_dash",
+   "page": "move",
+   "name": "FLOW",
+   "desc": "A hit makes the dash ready at once",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    1
+   ],
+   "mod": "hit_dash_ready",
+   "hangs": "dash:dash"
+  },
+  {
+   "id": "move_warp_echo",
+   "page": "move",
+   "name": "WARP ECHO",
+   "desc": "The warp leaves a damaging echo",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    2
+   ],
+   "mod": "warp_echo",
+   "hangs": "dash:blink"
+  },
+  {
+   "id": "move_parry_mana",
+   "page": "move",
+   "name": "CALM MIND",
+   "desc": "A parry fills your mana",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    3
+   ],
+   "mod": "parry_mana"
+  },
+  {
+   "id": "move_dash_cut",
+   "page": "move",
+   "name": "THROUGH CUT",
+   "desc": "The dash cuts the foes you pass",
+   "kind": "mod",
+   "cost": 1,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    4
+   ],
+   "mod": "dash_cut",
+   "hangs": "dash:dash"
+  },
+  {
+   "id": "move_grapple_pull",
+   "page": "move",
+   "name": "REEL IN",
+   "desc": "The grapple pulls light foes to you",
+   "kind": "mod",
+   "cost": 2,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    0,
+    5
+   ],
+   "mod": "grapple_pull",
+   "hangs": "skill:grapple"
+  },
+  {
+   "id": "sword_skill",
+   "page": "sword",
+   "name": "SKYFALL",
+   "desc": "G: rising cut; in air, a meteor plunge",
+   "kind": "skill",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    0
+   ],
+   "skill": "ferrum_skyfall"
+  },
+  {
+   "id": "sword_skill_fire",
+   "page": "sword",
+   "name": "FIRE SKYFALL",
+   "desc": "Burns; flames burst from the floor",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "sword_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    1
+   ],
+   "skill": "ferrum_skyfall",
+   "element": "fire"
+  },
+  {
+   "id": "sword_skill_frost",
+   "page": "sword",
+   "name": "FROST SKYFALL",
+   "desc": "Freezes; ice shards burst up",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "sword_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    2
+   ],
+   "skill": "ferrum_skyfall",
+   "element": "frost"
+  },
+  {
+   "id": "sword_skill_storm",
+   "page": "sword",
+   "name": "STORM SKYFALL",
+   "desc": "Shocks; forked bolts strike",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "sword_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    3
+   ],
+   "skill": "ferrum_skyfall",
+   "element": "storm"
+  },
+  {
+   "id": "sword_skill_void",
+   "page": "sword",
+   "name": "VOID SKYFALL",
+   "desc": "Pulls twice as hard; dark tendrils",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "sword_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    4
+   ],
+   "skill": "ferrum_skyfall",
+   "element": "void"
+  },
+  {
+   "id": "sword_skill_blood",
+   "page": "sword",
+   "name": "BLOOD SKYFALL",
+   "desc": "Bleeds; crescents and falling drops",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "sword_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    5
+   ],
+   "skill": "ferrum_skyfall",
+   "element": "blood"
+  },
+  {
+   "id": "magic_skill",
+   "page": "magic",
+   "name": "ARCANE VORTEX",
+   "desc": "G: a vortex; in air, a hanging spiral",
+   "kind": "skill",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    0
+   ],
+   "skill": "arcanum_vortex"
+  },
+  {
+   "id": "magic_skill_fire",
+   "page": "magic",
+   "name": "FIRE VORTEX",
+   "desc": "Burns; flames burst from the floor",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "magic_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    1
+   ],
+   "skill": "arcanum_vortex",
+   "element": "fire"
+  },
+  {
+   "id": "magic_skill_frost",
+   "page": "magic",
+   "name": "FROST VORTEX",
+   "desc": "Freezes; ice shards burst up",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "magic_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    2
+   ],
+   "skill": "arcanum_vortex",
+   "element": "frost"
+  },
+  {
+   "id": "magic_skill_storm",
+   "page": "magic",
+   "name": "STORM VORTEX",
+   "desc": "Shocks; forked bolts strike",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "magic_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    3
+   ],
+   "skill": "arcanum_vortex",
+   "element": "storm"
+  },
+  {
+   "id": "magic_skill_void",
+   "page": "magic",
+   "name": "VOID VORTEX",
+   "desc": "Pulls twice as hard; dark tendrils",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "magic_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    4
+   ],
+   "skill": "arcanum_vortex",
+   "element": "void"
+  },
+  {
+   "id": "magic_skill_blood",
+   "page": "magic",
+   "name": "BLOOD VORTEX",
+   "desc": "Bleeds; crescents and falling drops",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "magic_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    5
+   ],
+   "skill": "arcanum_vortex",
+   "element": "blood"
+  },
+  {
+   "id": "bow_skill",
+   "page": "bow",
+   "name": "ARROW STORM",
+   "desc": "G: arrow rain; in air, a five-arrow fan",
+   "kind": "skill",
+   "cost": 0,
+   "requires": [],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    0
+   ],
+   "skill": "sagitta_volley"
+  },
+  {
+   "id": "bow_skill_fire",
+   "page": "bow",
+   "name": "FIRE VOLLEY",
+   "desc": "Burns; flames burst from the floor",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "bow_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    1
+   ],
+   "skill": "sagitta_volley",
+   "element": "fire"
+  },
+  {
+   "id": "bow_skill_frost",
+   "page": "bow",
+   "name": "FROST VOLLEY",
+   "desc": "Freezes; ice shards burst up",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "bow_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    2
+   ],
+   "skill": "sagitta_volley",
+   "element": "frost"
+  },
+  {
+   "id": "bow_skill_storm",
+   "page": "bow",
+   "name": "STORM VOLLEY",
+   "desc": "Shocks; forked bolts strike",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "bow_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    3
+   ],
+   "skill": "sagitta_volley",
+   "element": "storm"
+  },
+  {
+   "id": "bow_skill_void",
+   "page": "bow",
+   "name": "VOID VOLLEY",
+   "desc": "Pulls twice as hard; dark tendrils",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "bow_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    4
+   ],
+   "skill": "sagitta_volley",
+   "element": "void"
+  },
+  {
+   "id": "bow_skill_blood",
+   "page": "bow",
+   "name": "BLOOD VOLLEY",
+   "desc": "Bleeds; crescents and falling drops",
+   "kind": "skill",
+   "cost": 2,
+   "requires": [
+    "bow_skill"
+   ],
+   "preview": "",
+   "icon": "",
+   "pos": [
+    3,
+    5
+   ],
+   "skill": "sagitta_volley",
+   "element": "blood"
+  }
+ ]
+}

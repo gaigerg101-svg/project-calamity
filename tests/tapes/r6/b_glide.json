@@ -1,0 +1,45 @@
+{
+ "preset": "crisp",
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "no_ui": true,
+ "dummy_hp": 99999,
+ "follow": 70,
+ "name": "r6b_glide",
+ "_about": "Run 06 B s3: Seraph Wings. A jump, a double jump (the wing flap), then jump held while falling = the glide with the wings out, drifting right. Scene: --lab=combat --acc=seraph_wings",
+ "spawn": [
+  200,
+  320
+ ],
+ "slot_a": "ferrum",
+ "straw_a_x": 1800,
+ "straw_b_x": 1900,
+ "length": 330,
+ "mouse": [
+  [
+   0,
+   330,
+   100,
+   -8
+  ]
+ ],
+ "holds": {
+  "jump": [
+   [
+    30,
+    42
+   ],
+   [
+    78,
+    300
+   ]
+  ],
+  "move_right": [
+   [
+    80,
+    300
+   ]
+  ]
+ }
+}

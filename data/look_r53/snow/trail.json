@@ -1,0 +1,109 @@
+{
+  "_about": "the trail (lead: one lit thing per screen that pulls you forward; fewer, placed; every light lights the play layer; never the parry gold or the danger crimson): 4 travellers' fires (SnowLights' own drawn logs + flame + floor pool) and 6 Ichor seeps (its own drawn crack + a flat pool) on flat walk ground (tools/r53v/flat_spots.py + span_check.py), spaced so a light stands ahead on every screen between Run 37's lanterns and seeps; pools in ember c87038, under the parry ramp's e08a14 / ffc934; lane F's rest lantern (11262, -345) lit only while R53 FLOW acts; the painted front band replaces FrontDrift; bands: a new landmark (a giant's frozen hand in the glacier, hazed like the far range) in sight while the camera is at x ~10100-14800 (lane F's F-01: something new in the back half)",
+  "lights": [
+    {
+      "kind": "lantern",
+      "x": 11262,
+      "y": -389,
+      "when": "r53_flow"
+    },
+    {
+      "kind": "hearth",
+      "x": 980,
+      "y": 100
+    },
+    {
+      "kind": "hearth",
+      "x": 3814,
+      "y": -300
+    },
+    {
+      "kind": "hearth",
+      "x": 6374,
+      "y": -40
+    },
+    {
+      "kind": "hearth",
+      "x": 13546,
+      "y": -41
+    },
+    {
+      "kind": "seep",
+      "x": 4874,
+      "y": 20,
+      "w": 100
+    },
+    {
+      "kind": "seep",
+      "x": 6996,
+      "y": -40,
+      "w": 60
+    },
+    {
+      "kind": "seep",
+      "x": 8352,
+      "y": -40,
+      "w": 100
+    },
+    {
+      "kind": "seep",
+      "x": 12894,
+      "y": 320,
+      "w": 100
+    },
+    {
+      "kind": "hearth",
+      "x": 450,
+      "y": 280
+    },
+    {
+      "kind": "seep",
+      "x": 1512,
+      "y": 112,
+      "w": 100
+    },
+    {
+      "kind": "hearth",
+      "x": 2686,
+      "y": 190
+    },
+    {
+      "kind": "seep",
+      "x": 10084,
+      "y": -40,
+      "w": 100
+    },
+    {
+      "kind": "hearth",
+      "x": 3650,
+      "y": 15
+    },
+    {
+      "kind": "hearth",
+      "x": 15130,
+      "y": -40
+    }
+  ],
+  "front": {
+    "path": "res://art/arenas/snow/trail/front_r53.png",
+    "parallax": 1.3,
+    "bottom": 18,
+    "replace_drift": true
+  },
+  "bands": [
+    {
+      "kind": "far",
+      "path": "res://art/arenas/snow/trail/landmark_r53.png",
+      "scroll": 0.2,
+      "x": 2698,
+      "y": 30,
+      "z": -86
+    }
+  ],
+  "rim": {
+    "step_depth": 48,
+    "step": 0.0,
+    "deep": 0.3,
+    "deep_colour": "141a34"
+  }
+}

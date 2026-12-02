@@ -1,0 +1,75 @@
+{
+ "clip": "magic_beam_fire_up_air",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  3,
+  4,
+  6,
+  10
+ ],
+ "ticks": 25,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/air_up/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/air_up/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "takes/air_up/f04.png",
+   "hold": 4
+  },
+  {
+   "name": "d3",
+   "src": "takes/air_up/f06.png",
+   "hold": 6
+  },
+  {
+   "name": "d4",
+   "src": "takes/air_up/f08.png",
+   "hold": 10
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   35,
+   11
+  ],
+  [
+   38,
+   3
+  ],
+  [
+   38,
+   3
+  ],
+  [
+   38,
+   3
+  ],
+  [
+   38,
+   3
+  ]
+ ],
+ "release": 1,
+ "dir": "up",
+ "plant": false,
+ "note": "beam fire in the air, up (the air cast's arm-up drawings)"
+}

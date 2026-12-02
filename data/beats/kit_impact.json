@@ -1,0 +1,29 @@
+{
+ "id": "kit_impact",
+ "kind": "scene",
+ "label": "KIT: IMPACT FRAME",
+ "desc": "3 ticks: bright shapes white, fighters solid with a dark outline, the scene kept",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 4
+  },
+  {
+   "op": "impact",
+   "f": 3
+  },
+  {
+   "op": "trauma",
+   "profile": "light",
+   "dir": [
+    1,
+    0
+   ]
+  },
+  {
+   "op": "wait",
+   "f": 24
+  }
+ ]
+}

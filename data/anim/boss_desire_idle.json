@@ -1,0 +1,123 @@
+{
+ "move": "idle",
+ "source": "own: a hovering breath, 4 drawings; the robes and hair lag the body by one drawing (follow)",
+ "loop": true,
+ "poses": {
+  "a": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -8,
+   "fy": -17,
+   "fz": 2.5,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -4,
+   "halo": 0.0,
+   "cl": 2.3,
+   "cu": 0.13,
+   "hr": 1.95,
+   "hu": 0.15,
+   "pn": 0.72,
+   "sl": 0.4
+  },
+  "b": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -8.5,
+   "fy": -17,
+   "fz": 2.5,
+   "bx": 8.5,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -6,
+   "hy": 0.15,
+   "lean": 1.2,
+   "halo": 0.0,
+   "cl": 1.32,
+   "cu": 0.04,
+   "hr": 1.04,
+   "hu": 0.05,
+   "pn": 0.43,
+   "sl": 0.4
+  },
+  "c": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -9,
+   "fy": -17.5,
+   "fz": 2.5,
+   "bx": 9,
+   "by": -17.5,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -8,
+   "hy": 0.25,
+   "lean": 2.0,
+   "halo": 0.15,
+   "cl": 0.97,
+   "cu": -0.02,
+   "hr": 0.84,
+   "hu": -0.03,
+   "pn": 0.36,
+   "sl": 0.48
+  },
+  "d": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -8.5,
+   "fy": -17,
+   "fz": 2.5,
+   "bx": 8.5,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -6,
+   "hy": 0.1,
+   "lean": 0.8,
+   "halo": 0.0,
+   "cl": 1.79,
+   "cu": 0.1,
+   "hr": 1.62,
+   "hu": 0.13,
+   "pn": 0.61,
+   "sl": 0.4
+  }
+ },
+ "timeline": [
+  [
+   "a",
+   18
+  ],
+  [
+   "b",
+   18
+  ],
+  [
+   "c",
+   18
+  ],
+  [
+   "d",
+   18
+  ]
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "clip": "dash_slash",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "anticipate",
+   "src": "takes/r12_dashslash_a/warm/f01.png",
+   "hold": 4
+  },
+  {
+   "name": "contact",
+   "src": "takes/r12_dashslash_a/warm/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "follow",
+   "src": "takes/r12_dashslash_a/warm/f07.png",
+   "hold": 6
+  },
+  {
+   "name": "recover",
+   "src": "takes/r12_dashrec_a/warm/f02.png",
+   "hold": 10
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

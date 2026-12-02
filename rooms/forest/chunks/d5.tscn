@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/d5_play.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/deep/river_arch.png" id="3"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/s0_shaft0.png" id="4"]
+[ext_resource type="Script" path="res://game/world/forest/water_band.gd" id="5"]
+[ext_resource type="PackedScene" path="res://rooms/forest/look/d5_look.tscn" id="99_alook"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[node name="D5" type="Node2D"]
+script = ExtResource("1")
+width = 640.0
+greybox = false
+top = -40.0
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+[node name="Ford" type="Node2D" parent="."]
+script = ExtResource("5")
+x_from = 300.0
+x_to = 640.0
+surface_y = 319.0
+depth = 12.0
+far_bank = false
+guard_respawn = false
+
+[node name="RiverArch" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("3")
+centered = false
+position = Vector2(384, 166)
+texture_filter = 1
+
+[node name="LoreSpot_warning" type="Marker2D" parent="."]
+position = Vector2(428, 320)
+
+[node name="RiverIntoRoots" type="Marker2D" parent="."]
+position = Vector2(560, 320)
+
+[node name="ALook" parent="." instance=ExtResource("99_alook")]

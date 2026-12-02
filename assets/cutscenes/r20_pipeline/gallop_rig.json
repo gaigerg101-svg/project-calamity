@@ -1,0 +1,570 @@
+{
+ "source": "assets/cutscenes/r20_pipeline/src/f721.png",
+ "parts": [
+  {
+   "name": "front_far",
+   "poly": [
+    [
+     94,
+     74
+    ],
+    [
+     106,
+     80
+    ],
+    [
+     140,
+     96
+    ],
+    [
+     140,
+     118
+    ],
+    [
+     114,
+     118
+    ],
+    [
+     94,
+     92
+    ]
+   ],
+   "colours": "brown",
+   "pivot": [
+    98,
+    77
+   ],
+   "parent": "torso",
+   "z": 0
+  },
+  {
+   "name": "hind_far",
+   "poly": [
+    [
+     62,
+     84
+    ],
+    [
+     78,
+     72
+    ],
+    [
+     87,
+     76
+    ],
+    [
+     87,
+     92
+    ],
+    [
+     85,
+     116
+    ],
+    [
+     62,
+     116
+    ]
+   ],
+   "colours": "brown",
+   "pivot": [
+    77,
+    78
+   ],
+   "parent": "torso",
+   "z": 1
+  },
+  {
+   "name": "hind_shin",
+   "poly": [
+    [
+     22,
+     92
+    ],
+    [
+     52,
+     90
+    ],
+    [
+     56,
+     98
+    ],
+    [
+     44,
+     118
+    ],
+    [
+     22,
+     118
+    ]
+   ],
+   "colours": "pale",
+   "pivot": [
+    53,
+    95
+   ],
+   "parent": "hind_near",
+   "z": 2
+  },
+  {
+   "name": "front_fore",
+   "poly": [
+    [
+     86,
+     90
+    ],
+    [
+     95,
+     88
+    ],
+    [
+     118,
+     102
+    ],
+    [
+     118,
+     124
+    ],
+    [
+     92,
+     124
+    ],
+    [
+     84,
+     98
+    ]
+   ],
+   "colours": "pale",
+   "pivot": [
+    89,
+    90
+   ],
+   "parent": "front_near",
+   "z": 6
+  },
+  {
+   "name": "hind_near",
+   "poly": [
+    [
+     24,
+     90
+    ],
+    [
+     60,
+     86
+    ],
+    [
+     76,
+     82
+    ],
+    [
+     79,
+     92
+    ],
+    [
+     62,
+     101
+    ],
+    [
+     42,
+     118
+    ],
+    [
+     24,
+     118
+    ]
+   ],
+   "colours": "pale",
+   "pivot": [
+    73,
+    87
+   ],
+   "parent": "torso",
+   "z": 2
+  },
+  {
+   "name": "front_near",
+   "poly": [
+    [
+     80,
+     66
+    ],
+    [
+     90,
+     62
+    ],
+    [
+     93,
+     62
+    ],
+    [
+     93,
+     92
+    ],
+    [
+     118,
+     102
+    ],
+    [
+     118,
+     124
+    ],
+    [
+     92,
+     124
+    ],
+    [
+     84,
+     98
+    ],
+    [
+     78,
+     82
+    ]
+   ],
+   "colours": "pale",
+   "pivot": [
+    88,
+    67
+   ],
+   "parent": "torso",
+   "z": 6
+  },
+  {
+   "name": "head",
+   "poly": [
+    [
+     93,
+     38
+    ],
+    [
+     136,
+     38
+    ],
+    [
+     136,
+     100
+    ],
+    [
+     93,
+     100
+    ]
+   ],
+   "colours": "any",
+   "pivot": [
+    96,
+    54
+   ],
+   "parent": "torso",
+   "z": 5
+  },
+  {
+   "name": "cape",
+   "poly": [
+    [
+     24,
+     22
+    ],
+    [
+     78,
+     22
+    ],
+    [
+     84,
+     40
+    ],
+    [
+     80,
+     58
+    ],
+    [
+     70,
+     84
+    ],
+    [
+     58,
+     92
+    ],
+    [
+     24,
+     92
+    ]
+   ],
+   "colours": "any",
+   "pivot": [
+    82,
+    52
+   ],
+   "parent": "torso",
+   "z": 4
+  },
+  {
+   "name": "torso",
+   "poly": null,
+   "pivot": [
+    82,
+    64
+   ],
+   "parent": null,
+   "z": 3
+  }
+ ],
+ "frames": [
+  {
+   "lift": 0.0,
+   "torso": {
+    "rot": 7.0,
+    "dx": 0.0,
+    "dy": 3.0
+   },
+   "hind_near": {
+    "rot": 6.0
+   },
+   "hind_far": {
+    "rot": -1.200000000000001
+   },
+   "front_near": {
+    "rot": -32.0
+   },
+   "front_far": {
+    "rot": -33.6
+   },
+   "hind_shin": {
+    "rot": 0.0
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": 10.0
+   },
+   "head": {
+    "rot": -0.20000000000000018
+   }
+  },
+  {
+   "lift": 0.0,
+   "torso": {
+    "rot": 2.0,
+    "dx": 0.0,
+    "dy": 2.0
+   },
+   "hind_near": {
+    "rot": -24.0
+   },
+   "hind_far": {
+    "rot": -11.999999999999998
+   },
+   "front_near": {
+    "rot": 6.0
+   },
+   "front_far": {
+    "rot": -9.200000000000001
+   },
+   "hind_shin": {
+    "rot": 18.0
+   },
+   "front_fore": {
+    "rot": -3.0
+   },
+   "cape": {
+    "rot": 5.2
+   },
+   "head": {
+    "rot": -2.6
+   }
+  },
+  {
+   "lift": 0.0,
+   "torso": {
+    "rot": -3.0,
+    "dx": 0.0,
+    "dy": 1.0
+   },
+   "hind_near": {
+    "rot": -52.0
+   },
+   "hind_far": {
+    "rot": -40.8
+   },
+   "front_near": {
+    "rot": 24.0
+   },
+   "front_far": {
+    "rot": 16.799999999999997
+   },
+   "hind_shin": {
+    "rot": 39.0
+   },
+   "front_fore": {
+    "rot": -12.0
+   },
+   "cape": {
+    "rot": 2.0
+   },
+   "head": {
+    "rot": -1.2
+   }
+  },
+  {
+   "lift": 3.0,
+   "torso": {
+    "rot": -9.0,
+    "dx": 0.0,
+    "dy": 0.0
+   },
+   "hind_near": {
+    "rot": 8.0
+   },
+   "hind_far": {
+    "rot": -16.0
+   },
+   "front_near": {
+    "rot": -24.0
+   },
+   "front_far": {
+    "rot": -4.799999999999997
+   },
+   "hind_shin": {
+    "rot": 0.0
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": 2.0
+   },
+   "head": {
+    "rot": 1.7999999999999998
+   }
+  },
+  {
+   "lift": 8.0,
+   "torso": {
+    "rot": -7.0,
+    "dx": 0.0,
+    "dy": 0.0
+   },
+   "hind_near": {
+    "rot": 14.0
+   },
+   "hind_far": {
+    "rot": 11.600000000000001
+   },
+   "front_near": {
+    "rot": -46.0
+   },
+   "front_far": {
+    "rot": -37.2
+   },
+   "hind_shin": {
+    "rot": 0.0
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": -2.8000000000000007
+   },
+   "head": {
+    "rot": 2.999999999999999
+   }
+  },
+  {
+   "lift": 10.0,
+   "torso": {
+    "rot": -1.0,
+    "dx": 0.0,
+    "dy": 0.0
+   },
+   "hind_near": {
+    "rot": 8.0
+   },
+   "hind_far": {
+    "rot": 10.4
+   },
+   "front_near": {
+    "rot": -52.0
+   },
+   "front_far": {
+    "rot": -49.6
+   },
+   "hind_shin": {
+    "rot": 0.0
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": -6.0
+   },
+   "head": {
+    "rot": 0.20000000000000018
+   }
+  },
+  {
+   "lift": 7.0,
+   "torso": {
+    "rot": 4.0,
+    "dx": 0.0,
+    "dy": 0.0
+   },
+   "hind_near": {
+    "rot": -6.0
+   },
+   "hind_far": {
+    "rot": -0.39999999999999947
+   },
+   "front_near": {
+    "rot": -44.0
+   },
+   "front_far": {
+    "rot": -47.2
+   },
+   "hind_shin": {
+    "rot": 4.5
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": -1.2000000000000002
+   },
+   "head": {
+    "rot": -1.0
+   }
+  },
+  {
+   "lift": 2.0,
+   "torso": {
+    "rot": 7.0,
+    "dx": 0.0,
+    "dy": 0.0
+   },
+   "hind_near": {
+    "rot": -12.0
+   },
+   "hind_far": {
+    "rot": -9.6
+   },
+   "front_near": {
+    "rot": -36.0
+   },
+   "front_far": {
+    "rot": -39.2
+   },
+   "hind_shin": {
+    "rot": 9.0
+   },
+   "front_fore": {
+    "rot": -0.0
+   },
+   "cape": {
+    "rot": 6.800000000000001
+   },
+   "head": {
+    "rot": 4.440892098500626e-16
+   }
+  }
+ ],
+ "ground": 121
+}

@@ -1,0 +1,94 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "jolt",
+   "src": "takes/r13_push_a/warm/f01.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "shove",
+   "src": "takes/r13_push_a/warm/f02.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stumble",
+   "src": "takes/r13_push_a/warm/f04.png",
+   "hold": 10,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tip",
+   "src": "takes/r13_push_b/warm/f03.png",
+   "hold": 5,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "drop",
+   "src": "takes/r13_push_b/warm/f05.png",
+   "hold": 5,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "falling",
+   "src": "takes/r13_push_b/warm/f07.png",
+   "hold": 6,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  4,
+  10,
+  5,
+  5,
+  6
+ ],
+ "ticks": 33,
+ "clip": "push_flail",
+ "feet_x": [
+  27.5,
+  18.0,
+  42.5,
+  14.5,
+  30.5,
+  44.5
+ ],
+ "front_foot_x": [
+  36.5,
+  43.0,
+  42.5,
+  14.5,
+  48.0,
+  44.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

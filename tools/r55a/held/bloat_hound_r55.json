@@ -1,0 +1,64 @@
+{
+ "png": "bloat_hound_r55.png",
+ "cell": [
+  42,
+  34
+ ],
+ "anchor": [
+  22,
+  33
+ ],
+ "clips": {
+  "charge_tell_r55": {
+   "row": 0,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    4,
+    4,
+    11,
+    4
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "charge_attack_r55": {
+   "row": 1,
+   "frames": 6,
+   "fps": 30,
+   "loop": true,
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "raw": true,
+   "loop_from": 0
+  },
+  "hurt_r55": {
+   "row": 2,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  }
+ },
+ "aliases": {
+  "hurt": "hurt_r55"
+ },
+ "_about": "Run 55 lane A: tools/r55a/hound55.py (the charge's tell + gallop on its own rig) + trials55.py (drawn hurt); loaded only while R55Scope.enemy_anim()"
+}

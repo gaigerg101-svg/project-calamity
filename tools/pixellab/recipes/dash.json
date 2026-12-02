@@ -1,0 +1,44 @@
+{
+ "clip": "dash",
+ "drawings": [
+  {
+   "name": "dash_0",
+   "src": "takes/D_dash/raw/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "dash_1",
+   "src": "takes/D_dash/raw/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "dash_2",
+   "src": "takes/D_dash/raw/f05.png",
+   "hold": 3
+  },
+  {
+   "name": "dash_3",
+   "src": "takes/D_dash/raw/f06.png",
+   "hold": 3
+  },
+  {
+   "name": "dash_4",
+   "src": "takes/D_dash/raw/f07.png",
+   "hold": 3
+  },
+  {
+   "name": "dash_5",
+   "src": "takes/D_dash/raw/f08.png",
+   "hold": 3
+  }
+ ],
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto"
+}

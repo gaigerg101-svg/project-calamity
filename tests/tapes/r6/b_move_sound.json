@@ -1,0 +1,77 @@
+{
+ "preset": "crisp",
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "no_ui": true,
+ "dummy_hp": 99999,
+ "follow": 70,
+ "name": "r6b_move_sound",
+ "_about": "Run 06 B s3: the movement set on the ledge of the movement lab (x 5960, floor to x 6448): grapple throw, pull, hang and jump off to the right; run left (run start, run, skid); a jump and landing; a double jump; a long fall (he is lifted at tick 620: hard landing); a dash. Scene: --lab=movement --lift=620:150:5920",
+ "spawn": [
+  5960,
+  448
+ ],
+ "slot_a": "ferrum",
+ "relics": [
+  "line",
+  "sigh"
+ ],
+ "length": 820,
+ "mouse": [
+  [
+   0,
+   800,
+   90,
+   -90
+  ]
+ ],
+ "holds": {
+  "grapple": [
+   [
+    12,
+    14
+   ]
+  ],
+  "jump": [
+   [
+    84,
+    88
+   ],
+   [
+    330,
+    340
+   ],
+   [
+    420,
+    426
+   ],
+   [
+    456,
+    460
+   ]
+  ],
+  "move_right": [
+   [
+    88,
+    112
+   ],
+   [
+    740,
+    760
+   ]
+  ],
+  "move_left": [
+   [
+    190,
+    232
+   ]
+  ],
+  "dash": [
+   [
+    748,
+    750
+   ]
+  ]
+ }
+}

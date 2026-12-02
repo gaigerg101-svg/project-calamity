@@ -1,0 +1,42 @@
+{
+ "clip": "reach_out",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "lean",
+   "src": "takes/r13_reach_a/warm/f02.png",
+   "hold": 4
+  },
+  {
+   "name": "strain",
+   "src": "takes/r13_reach_a/warm/f04.png",
+   "hold": 5
+  },
+  {
+   "name": "stretch",
+   "src": "takes/r13_reach_a/warm/f06.png",
+   "hold": 7
+  },
+  {
+   "name": "full",
+   "src": "takes/r13_reach_a/warm/f08.png",
+   "hold": 34
+  },
+  {
+   "name": "caught",
+   "src": "takes/r13_reach_a/warm/f08.png",
+   "hold": 40
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

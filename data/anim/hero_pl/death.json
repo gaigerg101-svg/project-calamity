@@ -1,0 +1,105 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  48,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "death_0",
+   "src": "takes/De_death/raw/f02.png",
+   "hold": 3,
+   "shift": [
+    14,
+    -10
+   ]
+  },
+  {
+   "name": "death_1",
+   "src": "takes/De_death/raw/f03.png",
+   "hold": 3,
+   "shift": [
+    14,
+    -10
+   ]
+  },
+  {
+   "name": "death_2",
+   "src": "takes/De_death/raw/f04.png",
+   "hold": 3,
+   "shift": [
+    14,
+    -10
+   ]
+  },
+  {
+   "name": "death_3",
+   "src": "takes/De_death/raw/f05.png",
+   "hold": 3,
+   "shift": [
+    14,
+    -10
+   ]
+  },
+  {
+   "name": "death_4",
+   "src": "takes/De_death/raw/f06.png",
+   "hold": 4,
+   "shift": [
+    14,
+    -10
+   ]
+  },
+  {
+   "name": "death_5",
+   "src": "takes/De_death/raw/f07.png",
+   "hold": 6,
+   "shift": [
+    14,
+    -11
+   ]
+  },
+  {
+   "name": "death_6",
+   "src": "takes/De_death/raw/f08.png",
+   "hold": 8,
+   "shift": [
+    14,
+    -11
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  3,
+  3,
+  3,
+  4,
+  6,
+  8
+ ],
+ "ticks": 30,
+ "clip": "death",
+ "feet_x": [
+  49.1,
+  44.0,
+  45.0,
+  45.5,
+  47.0,
+  47.5,
+  47.5
+ ],
+ "front_foot_x": [
+  49.1,
+  52.5,
+  61.5,
+  45.5,
+  47.0,
+  47.5,
+  47.5
+ ]
+}

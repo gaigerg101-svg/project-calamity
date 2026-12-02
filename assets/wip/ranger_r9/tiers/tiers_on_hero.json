@@ -1,0 +1,86 @@
+{
+ "ferrum_t1": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "ferrum_t4": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "ferrum_t6": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 4.0,
+  "off_palette": 0
+ },
+ "ferrum_t8": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 5.0,
+  "off_palette": 0
+ },
+ "ferrum_grey_mean_diff": {
+  "1-4": 0.2,
+  "1-6": 0.28,
+  "1-8": 0.06,
+  "4-6": 0.08,
+  "4-8": 0.2,
+  "6-8": 0.28
+ },
+ "sagitta_t1": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "sagitta_t4": {
+  "rim_px": 147,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "sagitta_t6": {
+  "rim_px": 147,
+  "spark_max_px_from_weapon": 2.8,
+  "off_palette": 0
+ },
+ "sagitta_t8": {
+  "rim_px": 147,
+  "spark_max_px_from_weapon": 3.2,
+  "off_palette": 0
+ },
+ "sagitta_grey_mean_diff": {
+  "1-4": 0.72,
+  "1-6": 1.19,
+  "1-8": 1.58,
+  "4-6": 0.47,
+  "4-8": 0.86,
+  "6-8": 0.41
+ },
+ "arcanum_t1": {
+  "rim_px": 0,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "arcanum_t4": {
+  "rim_px": 100,
+  "spark_max_px_from_weapon": 0.0,
+  "off_palette": 0
+ },
+ "arcanum_t6": {
+  "rim_px": 100,
+  "spark_max_px_from_weapon": 2.0,
+  "off_palette": 0
+ },
+ "arcanum_t8": {
+  "rim_px": 100,
+  "spark_max_px_from_weapon": 5.0,
+  "off_palette": 0
+ },
+ "arcanum_grey_mean_diff": {
+  "1-4": 0.69,
+  "1-6": 1.28,
+  "1-8": 1.55,
+  "4-6": 0.64,
+  "4-8": 0.9,
+  "6-8": 0.39
+ }
+}

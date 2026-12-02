@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/npc/story_npc.gd" id="1"]
+
+[node name="Corvin" type="Node2D"]
+script = ExtResource("1")
+npc_id = &"corvin"
+stand_in_tint = Color(0.5, 0.42, 0.36, 1)
+head_px = 40.0

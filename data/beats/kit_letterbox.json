@@ -1,0 +1,27 @@
+{
+ "id": "kit_letterbox",
+ "kind": "scene",
+ "label": "KIT: LETTERBOX",
+ "desc": "bars slide in over 12 ticks, hold, slide out",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 12
+  },
+  {
+   "op": "wait",
+   "f": 50
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 12
+  },
+  {
+   "op": "wait",
+   "f": 12
+  }
+ ]
+}

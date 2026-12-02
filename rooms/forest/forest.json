@@ -1,0 +1,119 @@
+{
+ "_about": "Run 28 W: the Ichor Forest (tools/r28/w_forest.py writes this file, the art and the chunks). World px; art rows are world y + 360.",
+ "floor_y": 320,
+ "land_drop_px": 220,
+ "exit_pad_px": 24,
+ "top": -360,
+ "bottom": 360,
+ "art_y0": -360,
+ "arena_x0": 3840,
+ "layers": [
+  {
+   "id": "p0",
+   "path": "res://art/arenas/forest/p0.png",
+   "scroll": 0.0,
+   "emit": false
+  },
+  {
+   "id": "gwf",
+   "path": "res://art/arenas/forest/gwf.png",
+   "scroll": 0.12,
+   "emit": false
+  },
+  {
+   "id": "l3",
+   "path": "res://art/arenas/forest/l3.png",
+   "scroll": 0.5,
+   "emit": false
+  },
+  {
+   "id": "l5",
+   "path": "res://art/arenas/forest/l5.png",
+   "scroll": 0.85,
+   "emit": false
+  },
+  {
+   "id": "fg",
+   "path": "res://art/arenas/forest/fg.png",
+   "scroll": 1.5,
+   "emit": false
+  }
+ ],
+ "chunks": [
+  {
+   "id": "s0",
+   "path": "res://rooms/forest/chunks/s0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "s1",
+   "path": "res://rooms/forest/chunks/s1.tscn",
+   "x0": 640,
+   "x1": 1280
+  },
+  {
+   "id": "s2",
+   "path": "res://rooms/forest/chunks/s2.tscn",
+   "x0": 1280,
+   "x1": 1920
+  },
+  {
+   "id": "s3",
+   "path": "res://rooms/forest/chunks/s3.tscn",
+   "x0": 1920,
+   "x1": 2560
+  },
+  {
+   "id": "s4",
+   "path": "res://rooms/forest/chunks/s4.tscn",
+   "x0": 2560,
+   "x1": 3200
+  },
+  {
+   "id": "s5",
+   "path": "res://rooms/forest/chunks/s5.tscn",
+   "x0": 3200,
+   "x1": 3840
+  },
+  {
+   "id": "s6",
+   "path": "res://rooms/forest/chunks/s6.tscn",
+   "x0": 3840,
+   "x1": 4800
+  }
+ ],
+ "climb": [
+  [
+   2068,
+   266
+  ],
+  [
+   2068,
+   212
+  ],
+  [
+   2068,
+   158
+  ],
+  [
+   2068,
+   104
+  ],
+  [
+   2068,
+   40
+  ]
+ ],
+ "climb_x": [
+  1920,
+  2300
+ ],
+ "top_zones": [
+  {
+   "x0": 1960,
+   "x1": 2640,
+   "top": -170
+  }
+ ]
+}

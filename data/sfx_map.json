@@ -1,0 +1,2479 @@
+{
+ "_about": "Run 09 contract (lead, Step 0; lane C owns this file and wires it into SoundCues). event -> {layers: [{files: [bare names in audio/sfx/<dir>/], db}], pitch: [min, max], duck_db, duck_ms, pick: 'A|B|C (GG)' }. Each layer is a pool played round robin (3-4 variants). A sound for an event here WINS over data/attack_sounds.json and the old SoundCues table. Game code plays an event with SoundCues.play_id(tree, &'<event>'). Empty files = silent until GG picks on proofs/sfx_pick/index.html. Nobody on the build team can hear: every pick is GG's. Run 09 C5: `replaces` = old sound ids (data/attack_sounds.json, the SoundCues table) that play this event instead once it has files, at the same call (so the same tick); `duck_db`/`duck_ms` dip the music (Music.duck_hit).",
+ "events": {
+  "boss_hurt_golem": {
+   "layers": [
+    {
+     "files": [
+      "boss_hurt_golem_01",
+      "boss_hurt_golem_02",
+      "boss_hurt_golem_03",
+      "boss_hurt_golem_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.92,
+    1.04
+   ],
+   "pick": "Run 11 lane C (lead default, GG to confirm): the golem's hurt layer under the weapon's hit, stone crack (Kenney impactMining, CC0); HitFeedback plays it at most every 20 ticks"
+  },
+  "boss_hurt_desire": {
+   "layers": [
+    {
+     "files": [
+      "boss_hurt_desire_01",
+      "boss_hurt_desire_02",
+      "boss_hurt_desire_03",
+      "boss_hurt_desire_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.92,
+    1.04
+   ],
+   "pick": "Run 11 lane C (lead default, GG to confirm): the Desire's hurt layer under the weapon's hit, soft heavy thud (Kenney impactSoft_heavy, CC0); HitFeedback plays it at most every 20 ticks"
+  },
+  "boss_hurt_worm": {
+   "layers": [
+    {
+     "files": [
+      "boss_hurt_worm_01",
+      "boss_hurt_worm_02",
+      "boss_hurt_worm_03",
+      "boss_hurt_worm_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.92,
+    1.04
+   ],
+   "pick": "Run 11 lane C (lead default, GG to confirm): the worm's hurt layer under the weapon's hit, flesh punch (Kenney impactPunch_heavy, CC0); HitFeedback plays it at most every 20 ticks"
+  },
+  "r11_sword_whoosh_light_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_light_b_01",
+      "r11_sw_whoosh_light_b_02",
+      "r11_sw_whoosh_light_b_03"
+     ],
+     "db": -9.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set B steel and weight (whoosh_light); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_whoosh_light_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_light_c_01",
+      "r11_sw_whoosh_light_c_02",
+      "r11_sw_whoosh_light_c_03"
+     ],
+     "db": -9.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set C brutal (whoosh_light); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_whoosh_medium_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_medium_b_01",
+      "r11_sw_whoosh_medium_b_02",
+      "r11_sw_whoosh_medium_b_03"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set B steel and weight (whoosh_medium); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_whoosh_medium_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_medium_c_01",
+      "r11_sw_whoosh_medium_c_02",
+      "r11_sw_whoosh_medium_c_03"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set C brutal (whoosh_medium); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_whoosh_heavy_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_heavy_b_01",
+      "r11_sw_whoosh_heavy_b_02",
+      "r11_sw_whoosh_heavy_b_03"
+     ],
+     "db": -6.5
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set B steel and weight (whoosh_heavy); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_whoosh_heavy_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_whoosh_heavy_c_01",
+      "r11_sw_whoosh_heavy_c_02",
+      "r11_sw_whoosh_heavy_c_03"
+     ],
+     "db": -6.5
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set C brutal (whoosh_heavy); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_light_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_light_b_01",
+      "r11_sw_hit_light_b_02",
+      "r11_sw_hit_light_b_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set B steel and weight (hit_light); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_light_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_light_c_01",
+      "r11_sw_hit_light_c_02",
+      "r11_sw_hit_light_c_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "pick": "Run 11 lane A sword set C brutal (hit_light); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_heavy_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_heavy_b_01",
+      "r11_sw_hit_heavy_b_02",
+      "r11_sw_hit_heavy_b_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set B steel and weight (hit_heavy); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_heavy_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_heavy_c_01",
+      "r11_sw_hit_heavy_c_02",
+      "r11_sw_hit_heavy_c_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set C brutal (hit_heavy); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_crit_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_crit_b_01",
+      "r11_sw_hit_crit_b_02",
+      "r11_sw_hit_crit_b_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set B steel and weight (hit_crit); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_hit_crit_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_hit_crit_c_01",
+      "r11_sw_hit_crit_c_02",
+      "r11_sw_hit_crit_c_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set C brutal (hit_crit); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_cleave_slam_b": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_cleave_slam_b_01",
+      "r11_sw_cleave_slam_b_02",
+      "r11_sw_cleave_slam_b_03"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set B steel and weight (cleave_slam); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "r11_sword_cleave_slam_c": {
+   "layers": [
+    {
+     "files": [
+      "r11_sw_cleave_slam_c_01",
+      "r11_sw_cleave_slam_c_02",
+      "r11_sw_cleave_slam_c_03"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "Run 11 lane A sword set C brutal (cleave_slam); played through data/sword_sfx.json. B = lead default, GG to confirm"
+  },
+  "mana_empty": {
+   "layers": [
+    {
+     "files": [
+      "fx_cast_magic_fizzle_02",
+      "fx_cast_magic_fizzle_01",
+      "fx_cast_magic_fizzle_02"
+     ],
+     "db": -12.0
+    }
+   ],
+   "pitch": [
+    1.15,
+    1.25
+   ],
+   "pick": "Run 11 lane A: a dash refused for mana. The magic fizzle (out of mana) at -12 dB and a little higher: soft. GG to confirm"
+  },
+  "bow_draw": {
+   "layers": [
+    {
+     "files": [],
+     "db": 0.0,
+     "files_r9_retired": [
+      "r9_bow_draw_01",
+      "r9_bow_draw_02",
+      "r9_bow_draw_03",
+      "r9_bow_draw_04"
+     ]
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "SILENT Run 10: the pre-Run 09 bow had no draw sound (GG: the previous bow sound was good)"
+  },
+  "bow_release": {
+   "layers": [
+    {
+     "files": [
+      "r9_bow_release_01",
+      "r9_bow_release_02",
+      "r9_bow_release_03",
+      "r9_bow_release_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "RETIRED Run 10 (GG: 'Please stop changing the sound effects for the bow. The previous sound effect was good'): the old ids play again and are locked in data/gg_locks.json sounds",
+   "replaces_r9_retired": [
+    "cast_sagitta_quick",
+    "cast_sagitta_quick_air"
+   ]
+  },
+  "arrow_hit": {
+   "layers": [
+    {
+     "files": [
+      "r9_arrow_hit_01",
+      "r9_arrow_hit_02",
+      "r9_arrow_hit_03",
+      "r9_arrow_hit_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "RETIRED Run 10 (GG: 'Please stop changing the sound effects for the bow. The previous sound effect was good'): the old ids play again and are locked in data/gg_locks.json sounds",
+   "replaces_r9_retired": [
+    "proj_impact_arrow"
+   ]
+  },
+  "bow_charged_release": {
+   "layers": [
+    {
+     "files": [
+      "r9_bow_charged_release_01",
+      "r9_bow_charged_release_02",
+      "r9_bow_charged_release_03",
+      "r9_bow_charged_release_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "RETIRED Run 10 (GG: 'Please stop changing the sound effects for the bow. The previous sound effect was good'): the old ids play again and are locked in data/gg_locks.json sounds",
+   "replaces_r9_retired": [
+    "cast_sagitta_heavy",
+    "cast_sagitta_heavy_air"
+   ]
+  },
+  "wing_flap": {
+   "layers": [
+    {
+     "files": [],
+     "db": 0.0,
+     "files_r9_retired": [
+      "r9_wing_flap_01",
+      "r9_wing_flap_02",
+      "r9_wing_flap_03",
+      "r9_wing_flap_04"
+     ]
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "SILENT Run 10 (GG: no sound for the wings)",
+   "replaces_r9_retired": [
+    "acc_wings_flap"
+   ]
+  },
+  "wing_flight": {
+   "layers": [
+    {
+     "files": [],
+     "db": 0.0,
+     "loop": true,
+     "files_r9_retired": [
+      "r9_wing_flight_01",
+      "r9_wing_flight_02",
+      "r9_wing_flight_03",
+      "r9_wing_flight_04"
+     ]
+    }
+   ],
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "pick": "SILENT Run 10 (GG: no sound for the wings (it was loud and constant))"
+  },
+  "wing_land": {
+   "layers": [
+    {
+     "files": [],
+     "db": 0.0,
+     "files_r9_retired": [
+      "r9_wing_land_01",
+      "r9_wing_land_02",
+      "r9_wing_land_03",
+      "r9_wing_land_04"
+     ]
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "SILENT Run 10 (GG: no sound for the wings; the plain cloth landing plays)"
+  },
+  "greaves_step": {
+   "layers": [
+    {
+     "files": [],
+     "db": 0.0,
+     "files_r9_retired": [
+      "r9_greaves_step_01",
+      "r9_greaves_step_02",
+      "r9_greaves_step_03",
+      "r9_greaves_step_04"
+     ]
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "SILENT Run 10 (GG: the greaves' sound plays too much; plain steps)"
+  },
+  "fast_fall_land": {
+   "layers": [
+    {
+     "files": [
+      "r9_fast_fall_land_01",
+      "r9_fast_fall_land_02",
+      "r9_fast_fall_land_03",
+      "r9_fast_fall_land_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "hit_light": {
+   "layers": [
+    {
+     "files": [
+      "r9_hit_light_01",
+      "r9_hit_light_02",
+      "r9_hit_light_03",
+      "r9_hit_light_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "A (lead default, GG to confirm)",
+   "replaces": [
+    "hit_ferrum_slash_1",
+    "hit_ferrum_slash_2",
+    "hit_ferrum_air_slash",
+    "hit_ferrum_up_slash",
+    "hit_ferrum_pogo"
+   ]
+  },
+  "hit_heavy": {
+   "layers": [
+    {
+     "files": [
+      "r9_hit_heavy_01",
+      "r9_hit_heavy_02",
+      "r9_hit_heavy_03",
+      "r9_hit_heavy_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "A (lead default, GG to confirm)",
+   "replaces": [
+    "hit_ferrum_slash_3",
+    "hit_ferrum_dash_slash"
+   ]
+  },
+  "hit_crit": {
+   "layers": [
+    {
+     "files": [
+      "r9_hit_crit_01",
+      "r9_hit_crit_02",
+      "r9_hit_crit_03",
+      "r9_hit_crit_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "duck_db": -3.0,
+   "duck_ms": 150,
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "parry": {
+   "layers": [
+    {
+     "files": [
+      "r9_parry_01",
+      "r9_parry_02",
+      "r9_parry_03",
+      "r9_parry_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "A (lead default, GG to confirm)",
+   "replaces": [
+    "parry_gold"
+   ]
+  },
+  "ichor_pickup": {
+   "layers": [
+    {
+     "files": [
+      "r9_ichor_pickup_01",
+      "r9_ichor_pickup_02",
+      "r9_ichor_pickup_03",
+      "r9_ichor_pickup_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "buy_unlock": {
+   "layers": [
+    {
+     "files": [
+      "r9_buy_unlock_01",
+      "r9_buy_unlock_02",
+      "r9_buy_unlock_03",
+      "r9_buy_unlock_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "tier_up": {
+   "layers": [
+    {
+     "files": [
+      "r9_tier_up_01",
+      "r9_tier_up_02",
+      "r9_tier_up_03",
+      "r9_tier_up_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "A (lead default, GG to confirm)",
+   "_note": "the upgrade plays tier_up_b1 (tiers 2-3), _b2 (4-5), _b3 (6-7), _b4 (8): SoundCues.tier_up_event(tier); tools/sound/build_tier_bands.py"
+  },
+  "equip": {
+   "layers": [
+    {
+     "files": [
+      "r9_equip_01",
+      "r9_equip_02",
+      "r9_equip_03",
+      "r9_equip_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "menu_move": {
+   "layers": [
+    {
+     "files": [
+      "r9_menu_move_01",
+      "r9_menu_move_02",
+      "r9_menu_move_03",
+      "r9_menu_move_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "menu_confirm": {
+   "layers": [
+    {
+     "files": [
+      "r9_menu_confirm_01",
+      "r9_menu_confirm_02",
+      "r9_menu_confirm_03",
+      "r9_menu_confirm_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "cant_afford": {
+   "layers": [
+    {
+     "files": [
+      "r9_cant_afford_01",
+      "r9_cant_afford_02",
+      "r9_cant_afford_03",
+      "r9_cant_afford_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "A (lead default, GG to confirm)"
+  },
+  "tier_up_b1": {
+   "layers": [
+    {
+     "files": [
+      "r9_tier_up_b1_01",
+      "r9_tier_up_b1_02",
+      "r9_tier_up_b1_03",
+      "r9_tier_up_b1_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "band 1 on tier_up A (lead default, GG to confirm)"
+  },
+  "tier_up_b2": {
+   "layers": [
+    {
+     "files": [
+      "r9_tier_up_b2_01",
+      "r9_tier_up_b2_02",
+      "r9_tier_up_b2_03",
+      "r9_tier_up_b2_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "band 2 on tier_up A (lead default, GG to confirm)"
+  },
+  "tier_up_b3": {
+   "layers": [
+    {
+     "files": [
+      "r9_tier_up_b3_01",
+      "r9_tier_up_b3_02",
+      "r9_tier_up_b3_03",
+      "r9_tier_up_b3_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "band 3 on tier_up A (lead default, GG to confirm)"
+  },
+  "tier_up_b4": {
+   "layers": [
+    {
+     "files": [
+      "r9_tier_up_b4_01",
+      "r9_tier_up_b4_02",
+      "r9_tier_up_b4_03",
+      "r9_tier_up_b4_04"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "band 4 on tier_up A (lead default, GG to confirm)"
+  },
+  "foot_stone": {
+   "layers": [
+    {
+     "files": [
+      "fx_foot_stone_01",
+      "fx_foot_stone_02",
+      "fx_foot_stone_03",
+      "fx_foot_stone_04",
+      "fx_foot_stone_05"
+     ],
+     "db": -12.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "Run 10 lane D (rule 2): the same stone steps as data/attack_sounds.json, 3 dB quieter (-9 -> -12 dB): a footstep may play more than 3 times a second only at -12 dB or quieter"
+  },
+  "greaves_kick": {
+   "layers": [
+    {
+     "files": [
+      "r10_greaves_kick_01",
+      "r10_greaves_kick_02",
+      "r10_greaves_kick_03"
+     ],
+     "db": -14.0
+    }
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "pick": "Run 10 lane D (lead default, GG to confirm): a short glassy teal chime (ElevenLabs teal_chime_sweetener v01, trimmed to 0.45 s, faded, -3 dBFS peak), quiet: plays ONCE when the Ember Greaves reach top speed (Events.greaves_top_speed(true)) 3 takes: the chime and two offline pitch variants (-4 %, +4 %), so it never repeats one file."
+  },
+  "warp_out": {
+   "layers": [
+    {
+     "files": [
+      "fx_whoosh_dagger_dash_01",
+      "fx_whoosh_dagger_dash_02",
+      "fx_whoosh_dagger_dash_03",
+      "fx_whoosh_dagger_dash_04"
+     ],
+     "db": -10.0
+    }
+   ],
+   "pitch": [
+    1.1,
+    1.2
+   ],
+   "pick": "Run 10 lane D (lead default, GG to confirm): a quick high swish as he vanishes (the dagger dash whooshes, pitched up)"
+  },
+  "warp_in": {
+   "layers": [
+    {
+     "files": [
+      "fx_cast_magic_air_01",
+      "fx_cast_magic_air_02",
+      "fx_cast_magic_air_03",
+      "fx_cast_magic_air_04"
+     ],
+     "db": -11.0
+    }
+   ],
+   "pitch": [
+    1.05,
+    1.12
+   ],
+   "pick": "Run 10 lane D (lead default, GG to confirm): a soft airy pop as he reappears (the old blink-in files, the same family as dash_blink_in)"
+  },
+  "bow_laser": {
+   "layers": [
+    {
+     "files": [
+      "fx_cast_magic_beam_01",
+      "fx_cast_magic_beam_02",
+      "fx_cast_magic_beam_03",
+      "fx_cast_magic_beam_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    1.12,
+    1.2
+   ],
+   "pick": "Run 10 lane D (lead default, GG to confirm): the magic beam's cast, pitched up for the teal laser; a LAYER over the locked heavy release, never replacing it"
+  },
+  "enemy_hound_tell": {
+   "layers": [
+    {
+     "files": [
+      "enemy_hound_tell_01",
+      "enemy_hound_tell_02",
+      "enemy_hound_tell_03",
+      "enemy_hound_tell_04"
+     ],
+     "db": -6.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Bloat Hound locks on (red tell). Source: Helton Yan Pixel Combat 'DSGNSynth_BUFF-Enemy Debuff' (CC BY)"
+  },
+  "enemy_hound_burst": {
+   "layers": [
+    {
+     "files": [
+      "enemy_hound_burst_01",
+      "enemy_hound_burst_02",
+      "enemy_hound_burst_03",
+      "enemy_hound_burst_04"
+     ],
+     "db": -3.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Bloat Hound bursts. Source: Helton Yan Pixel Combat 'DSGNImpt_EXPLOSION-Crunchy Burst' (CC BY)"
+  },
+  "enemy_hound_hurt": {
+   "layers": [
+    {
+     "files": [
+      "enemy_hound_hurt_01",
+      "enemy_hound_hurt_02",
+      "enemy_hound_hurt_03",
+      "enemy_hound_hurt_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Bloat Hound hurt layer. Source: Helton Yan Pixel Combat 'DSGNMisc_HIT-Fleeting Hit' (CC BY)"
+  },
+  "enemy_pilgrim_tell": {
+   "layers": [
+    {
+     "files": [
+      "enemy_pilgrim_tell_01",
+      "enemy_pilgrim_tell_02",
+      "enemy_pilgrim_tell_03",
+      "enemy_pilgrim_tell_04"
+     ],
+     "db": -6.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Warded Pilgrim leans back to shove (red tell). Source: Helton Yan Pixel Combat 'DSGNSynth_BUFF-Turn Locked' (CC BY)"
+  },
+  "enemy_pilgrim_shove": {
+   "layers": [
+    {
+     "files": [
+      "enemy_pilgrim_shove_01",
+      "enemy_pilgrim_shove_02",
+      "enemy_pilgrim_shove_03",
+      "enemy_pilgrim_shove_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Warded Pilgrim shove. Source: Helton Yan Pixel Combat 'DSGNImpt_MELEE-Hollow Punch' (CC BY)"
+  },
+  "enemy_ward_block": {
+   "layers": [
+    {
+     "files": [
+      "enemy_ward_block_01",
+      "enemy_ward_block_02",
+      "enemy_ward_block_03",
+      "enemy_ward_block_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): a blow blocked by the ward (tink). Source: Helton Yan Pixel Combat 'DSGNMisc_MELEE-Sword Deflect' (CC BY)"
+  },
+  "enemy_ward_yank": {
+   "layers": [
+    {
+     "files": [
+      "enemy_ward_yank_01",
+      "enemy_ward_yank_02",
+      "enemy_ward_yank_03",
+      "enemy_ward_yank_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): the grapple yanks the ward aside. Source: Helton Yan Pixel Combat 'DSGNImpt_EXPLOSION-Forced Interruption' (CC BY)"
+  },
+  "enemy_pilgrim_hurt": {
+   "layers": [
+    {
+     "files": [
+      "enemy_pilgrim_hurt_01",
+      "enemy_pilgrim_hurt_02",
+      "enemy_pilgrim_hurt_03",
+      "enemy_pilgrim_hurt_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Warded Pilgrim hurt layer. Source: Helton Yan Pixel Combat 'DSGNMisc_HIT-Noisy Hit' (CC BY)"
+  },
+  "enemy_miner_tell": {
+   "layers": [
+    {
+     "files": [
+      "enemy_miner_tell_01",
+      "enemy_miner_tell_02",
+      "enemy_miner_tell_03",
+      "enemy_miner_tell_04"
+     ],
+     "db": -6.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gullet Miner throat swells (red tell). Source: Helton Yan Pixel Combat 'DSGNMisc_PROJECTILE-Bubbly Wubbly' (CC BY)"
+  },
+  "enemy_miner_spit": {
+   "layers": [
+    {
+     "files": [
+      "enemy_miner_spit_01",
+      "enemy_miner_spit_02",
+      "enemy_miner_spit_03",
+      "enemy_miner_spit_04"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gullet Miner spits a glob. Source: Helton Yan Pixel Combat 'DSGNMisc_CAST-Slime Ball' (CC BY)"
+  },
+  "enemy_acid_splat": {
+   "layers": [
+    {
+     "files": [
+      "enemy_acid_splat_01",
+      "enemy_acid_splat_02",
+      "enemy_acid_splat_03",
+      "enemy_acid_splat_04"
+     ],
+     "db": -7.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): an acid glob lands, the puddle forms. Source: Helton Yan Pixel Combat 'DSGNMisc_SKILL RELEASE-Wet Splash' (CC BY)"
+  },
+  "enemy_miner_hurt": {
+   "layers": [
+    {
+     "files": [
+      "enemy_miner_hurt_01",
+      "enemy_miner_hurt_02",
+      "enemy_miner_hurt_03",
+      "enemy_miner_hurt_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gullet Miner hurt layer. Source: Helton Yan Pixel Combat 'DSGNMisc_HIT-Gore Pierce' (CC BY)"
+  },
+  "enemy_duelist_tell": {
+   "layers": [
+    {
+     "files": [
+      "enemy_duelist_tell_01",
+      "enemy_duelist_tell_02",
+      "enemy_duelist_tell_03",
+      "enemy_duelist_tell_04"
+     ],
+     "db": -6.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gilt Duelist blade glint (gold tell). Source: Helton Yan Pixel Combat 'SWSH_MOVEMENT-Tiny Chime' (CC BY)"
+  },
+  "enemy_duelist_thrust": {
+   "layers": [
+    {
+     "files": [
+      "enemy_duelist_thrust_01",
+      "enemy_duelist_thrust_02",
+      "enemy_duelist_thrust_03",
+      "enemy_duelist_thrust_04"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gilt Duelist thrust. Source: Helton Yan Pixel Combat 'DSGNMisc_MELEE-Sword Slash' (CC BY)"
+  },
+  "enemy_duelist_guard": {
+   "layers": [
+    {
+     "files": [
+      "enemy_duelist_guard_01",
+      "enemy_duelist_guard_02",
+      "enemy_duelist_guard_03",
+      "enemy_duelist_guard_04"
+     ],
+     "db": -7.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gilt Duelist guards a frontal hit. Source: Helton Yan Pixel Combat 'DSGNMisc_MELEE-Sword Parry' (CC BY)"
+  },
+  "enemy_duelist_riposte": {
+   "layers": [
+    {
+     "files": [
+      "enemy_duelist_riposte_01",
+      "enemy_duelist_riposte_02",
+      "enemy_duelist_riposte_03",
+      "enemy_duelist_riposte_04"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gilt Duelist riposte (red tell). Source: Helton Yan Pixel Combat 'DSGNSynth_BUFF-Execute On Hit' (CC BY)"
+  },
+  "enemy_duelist_hurt": {
+   "layers": [
+    {
+     "files": [
+      "enemy_duelist_hurt_01",
+      "enemy_duelist_hurt_02",
+      "enemy_duelist_hurt_03",
+      "enemy_duelist_hurt_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Gilt Duelist hurt layer. Source: Helton Yan Pixel Combat 'DSGNMisc_HIT-Spell Hit' (CC BY)"
+  },
+  "enemy_die": {
+   "layers": [
+    {
+     "files": [
+      "enemy_die_01",
+      "enemy_die_02",
+      "enemy_die_03",
+      "enemy_die_04"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): an Ichor-warped enemy dies (the Ichor burst). Source: Helton Yan Pixel Combat 'DSGNMisc_SKILL IMPACT-Energy Dissipate' (CC BY)"
+  },
+  "enemy_moth_dart": {
+   "layers": [
+    {
+     "files": [
+      "enemy_moth_dart_01",
+      "enemy_moth_dart_02",
+      "enemy_moth_dart_03",
+      "enemy_moth_dart_04"
+     ],
+     "db": -9.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): a Mote moth darts. Source: Helton Yan Pixel Combat 'SWSH_MOVEMENT-Reso Swish' (CC BY)"
+  },
+  "enemy_moth_pop": {
+   "layers": [
+    {
+     "files": [
+      "enemy_moth_pop_01",
+      "enemy_moth_pop_02",
+      "enemy_moth_pop_03",
+      "enemy_moth_pop_04"
+     ],
+     "db": -8.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): a Mote moth pops. Source: Helton Yan Pixel Combat 'DSGNMisc_SKILL IMPACT-Glassy Sprites' (CC BY)"
+  },
+  "enemy_warden_aim": {
+   "layers": [
+    {
+     "files": [
+      "enemy_warden_aim_01",
+      "enemy_warden_aim_02",
+      "enemy_warden_aim_03",
+      "enemy_warden_aim_04"
+     ],
+     "db": -6.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Lens Warden aims (red aim line). Source: Helton Yan Pixel Combat 'DSGNSynth_CAST-Mecha Laser Prepare' (CC BY)"
+  },
+  "enemy_warden_fire": {
+   "layers": [
+    {
+     "files": [
+      "enemy_warden_fire_01",
+      "enemy_warden_fire_02",
+      "enemy_warden_fire_03",
+      "enemy_warden_fire_04"
+     ],
+     "db": -4.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Lens Warden fires its beam. Source: Helton Yan Pixel Combat 'DSGNMisc_SKILL IMPACT-Highest Laser' (CC BY)"
+  },
+  "enemy_ox_tell": {
+   "layers": [
+    {
+     "files": [
+      "enemy_ox_tell_01",
+      "enemy_ox_tell_02",
+      "enemy_ox_tell_03",
+      "enemy_ox_tell_04"
+     ],
+     "db": -5.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Ox-Carrier rears up (red tell). Source: Helton Yan Pixel Combat 'DSGNSynth_BUFF-Mecha Barrier Fail' (CC BY)"
+  },
+  "enemy_ox_slam": {
+   "layers": [
+    {
+     "files": [
+      "enemy_ox_slam_01",
+      "enemy_ox_slam_02",
+      "enemy_ox_slam_03",
+      "enemy_ox_slam_04"
+     ],
+     "db": -2.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Ox-Carrier slams the ground (shockwave). Source: Helton Yan Pixel Combat 'DSGNImpt_EXPLOSION-Thud' (CC BY)"
+  },
+  "enemy_armor_block": {
+   "layers": [
+    {
+     "files": [
+      "enemy_armor_block_01",
+      "enemy_armor_block_02",
+      "enemy_armor_block_03",
+      "enemy_armor_block_04"
+     ],
+     "db": -9.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): a blow on armour (Ox front, Warden cover). Source: Helton Yan Pixel Combat 'DSGNMisc_HIT-Zap Metal' (CC BY)"
+  },
+  "enemy_acolyte_ward": {
+   "layers": [
+    {
+     "files": [
+      "enemy_acolyte_ward_01",
+      "enemy_acolyte_ward_02",
+      "enemy_acolyte_ward_03",
+      "enemy_acolyte_ward_04"
+     ],
+     "db": -7.0
+    }
+   ],
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "pick": "lane B Run 11 first guess by name (GG to judge): Hollow Acolyte wards its allies. Source: Helton Yan Pixel Combat 'DSGNSynth_BUFF-Bonus Max Shield' (CC BY)"
+  },
+  "level_up": {
+   "layers": [
+    {
+     "files": [
+      "r22_level_up_01",
+      "r22_level_up_02",
+      "r22_level_up_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "new in Run 22 (lane B): the level-up chime, an opal arpeggio; GG to confirm by ear",
+   "_note": "tools/r22/b_sounds.py"
+  },
+  "ichor_tick": {
+   "layers": [
+    {
+     "files": [
+      "r22_ichor_tick_01",
+      "r22_ichor_tick_02",
+      "r22_ichor_tick_03"
+     ],
+     "db": 0.0
+    }
+   ],
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "pick": "new in Run 22 (lane B): the soft tick of the Ichor counter; GG to confirm by ear",
+   "_note": "tools/r22/b_sounds.py"
+  }
+ },
+ "limits": {
+  "_about": "Run 10 lane D (rule 2): per id, at most max_voices sounding at once (<= 2) and min_gap_ms between two starts; SoundCues.voice_gate enforces it in MoveRunner.play_sfx. Written by tools/sound/build_sfx_limits.py; edit a row by hand only to make it stricter.",
+  "boss_hurt_golem": {
+   "max_voices": 1,
+   "min_gap_ms": 330
+  },
+  "boss_hurt_desire": {
+   "max_voices": 1,
+   "min_gap_ms": 330
+  },
+  "boss_hurt_worm": {
+   "max_voices": 1,
+   "min_gap_ms": 330
+  },
+  "_default": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "mana_empty": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "r11_sword_whoosh_light_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_whoosh_light_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_whoosh_medium_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_whoosh_medium_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_whoosh_heavy_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_whoosh_heavy_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_light_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_light_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_heavy_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_heavy_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_crit_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_hit_crit_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_cleave_slam_b": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "r11_sword_cleave_slam_c": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "acc_feathers": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "acc_lantern_slam": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "acc_storm_clap": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "acc_wings_flap": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "alt_cleave_slam": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_cleave_whoosh": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_hands_clench": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_hands_rise": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_ice_shatter": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_life_cut": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_life_drain": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_life_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_reaper_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_reaper_whoosh": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_rune_circle": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_rune_pillar": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_spin_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_spin_whoosh": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_star_cast": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_star_land": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "alt_void_cast": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "arcanum_beam_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "arcanum_impact": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "arcanum_sigil_burst": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "arrow_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "boss_stagger_sting": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "bow_charged_release": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "bow_draw": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "bow_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "bow_laser": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "bow_plasma_charged": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "bow_release": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "buy_unlock": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "cant_afford": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "cast_arcanum_air_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_air_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_beam": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_beam_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_beam_small": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_beam_small_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_bolt_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_bolt_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_down": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_arcanum_fizzle": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_backstep": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_down": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_heavy": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_heavy_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_laser": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_laser_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_plasma": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_plasma_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_plasma_small": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_plasma_small_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_quick": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cast_sagitta_quick_air": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cloth_jump": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "cloth_land": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dagger_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dagger_hit_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_blink_in": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_blink_out": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_ember": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_hook_latch": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_ram_crack": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_skid": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "dash_start": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "equip": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "fast_fall_land": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "ferrum_dash_slash_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "ferrum_hit_1": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "ferrum_hit_2": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "ferrum_hit_3_finisher": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "fin_earth_spike_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "fin_root_snare_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "fin_spore_burst_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "fin_thorns_tick": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "fin_vine_whip_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "foot_stone": {
+   "max_voices": 2,
+   "min_gap_ms": 90
+  },
+  "grapple_latch": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "grapple_pull": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "grapple_release": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "grapple_throw": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "greaves_kick": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "greaves_step": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "hero_hurt": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "hit_arcanum_burst": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_crit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_air_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_dash_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_pogo": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_slash_1": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_slash_2": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_slash_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_ferrum_up_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_heavy": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_light": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_air_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_air_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_air_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_blink": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_dash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_dive": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_flurry_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_flurry_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_flurry_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "hit_umbra_up": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "ichor_pickup": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "land_hard_dust": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "loco_dj_air": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "loco_runstart": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "loco_skid": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "menu_confirm": {
+   "max_voices": 2,
+   "min_gap_ms": 300
+  },
+  "menu_move": {
+   "max_voices": 1,
+   "min_gap_ms": 90
+  },
+  "name_card": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "parry": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "parry_gold": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "parry_late": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "plea_toll": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "proj_flight_arrow": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_flight_bolt": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_flight_chain": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_flight_missile": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_flight_plasma": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_impact_arrow": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_impact_bolt": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_impact_chain": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_impact_missile": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "proj_impact_plasma": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "sfx_swing_heavy_01": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "sfx_swing_heavy_02": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "sfx_swing_light_01": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "sfx_swing_light_02": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "special_arcanum": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "special_ferrum": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "special_sagitta": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "special_umbra": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "stop_end": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "stop_start": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "tier_up": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "tier_up_b1": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "tier_up_b2": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "tier_up_b3": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "tier_up_b4": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "umbra_blink_hit": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "warp_in": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "warp_out": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "whoosh_arcanum_burst": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_air_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_dash_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_pogo": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_slash_1": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_slash_2": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_slash_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_ferrum_up_slash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_air_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_air_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_air_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_blink": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_dash": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_dive": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_flurry_3": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_flurry_l": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_flurry_r": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "whoosh_umbra_up": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "wing_flap": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "wing_flight": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "wing_land": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "enemy_hound_tell": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_hound_burst": {
+   "max_voices": 2,
+   "min_gap_ms": 150
+  },
+  "enemy_hound_hurt": {
+   "max_voices": 1,
+   "min_gap_ms": 200
+  },
+  "enemy_pilgrim_tell": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_pilgrim_shove": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "enemy_ward_block": {
+   "max_voices": 1,
+   "min_gap_ms": 120
+  },
+  "enemy_ward_yank": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "enemy_pilgrim_hurt": {
+   "max_voices": 1,
+   "min_gap_ms": 200
+  },
+  "enemy_miner_tell": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_miner_spit": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "enemy_acid_splat": {
+   "max_voices": 1,
+   "min_gap_ms": 250
+  },
+  "enemy_miner_hurt": {
+   "max_voices": 1,
+   "min_gap_ms": 200
+  },
+  "enemy_duelist_tell": {
+   "max_voices": 1,
+   "min_gap_ms": 200
+  },
+  "enemy_duelist_thrust": {
+   "max_voices": 1,
+   "min_gap_ms": 150
+  },
+  "enemy_duelist_guard": {
+   "max_voices": 1,
+   "min_gap_ms": 120
+  },
+  "enemy_duelist_riposte": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_duelist_hurt": {
+   "max_voices": 1,
+   "min_gap_ms": 200
+  },
+  "enemy_die": {
+   "max_voices": 2,
+   "min_gap_ms": 200
+  },
+  "enemy_moth_dart": {
+   "max_voices": 1,
+   "min_gap_ms": 300
+  },
+  "enemy_moth_pop": {
+   "max_voices": 2,
+   "min_gap_ms": 120
+  },
+  "enemy_warden_aim": {
+   "max_voices": 1,
+   "min_gap_ms": 600
+  },
+  "enemy_warden_fire": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_ox_tell": {
+   "max_voices": 1,
+   "min_gap_ms": 600
+  },
+  "enemy_ox_slam": {
+   "max_voices": 1,
+   "min_gap_ms": 400
+  },
+  "enemy_armor_block": {
+   "max_voices": 1,
+   "min_gap_ms": 120
+  },
+  "enemy_acolyte_ward": {
+   "max_voices": 1,
+   "min_gap_ms": 800
+  },
+  "level_up": {
+   "max_voices": 1,
+   "min_gap_ms": 900
+  },
+  "ichor_tick": {
+   "max_voices": 1,
+   "min_gap_ms": 340
+  }
+ },
+ "trims": {
+  "_about": "Run 10 lane D: per-id gain trims (dB) added on top of the layer dB so each id sits within +/- 3 LU of its category target (tools/sound/loudness_report.py --fix). Locked ids never get a trim.",
+  "acc_feathers": {
+   "db": 6.0,
+   "was_lufs": -39.3,
+   "target": -29.0
+  },
+  "acc_lantern_slam": {
+   "db": -2.0,
+   "was_lufs": -25.0,
+   "target": -29.0
+  },
+  "acc_storm_clap": {
+   "db": -7.7,
+   "was_lufs": -19.3,
+   "target": -29.0
+  },
+  "alt_cleave_slam": {
+   "db": -8.4,
+   "was_lufs": -19.6,
+   "target": -30.0
+  },
+  "alt_life_hit": {
+   "db": -1.6,
+   "was_lufs": -26.4,
+   "target": -30.0
+  },
+  "alt_reaper_hit": {
+   "db": -1.5,
+   "was_lufs": -26.5,
+   "target": -30.0
+  },
+  "alt_rune_pillar": {
+   "db": -4.6,
+   "was_lufs": -23.4,
+   "target": -30.0
+  },
+  "alt_spin_hit": {
+   "db": -6.9,
+   "was_lufs": -21.1,
+   "target": -30.0
+  },
+  "alt_spin_whoosh": {
+   "db": -1.6,
+   "was_lufs": -26.4,
+   "target": -30.0
+  },
+  "bow_charged_release": {
+   "db": -11.6,
+   "was_lufs": -16.4,
+   "target": -30.0
+  },
+  "bow_release": {
+   "db": -9.9,
+   "was_lufs": -18.1,
+   "target": -30.0
+  },
+  "cast_arcanum_down": {
+   "db": -2.1,
+   "was_lufs": -25.9,
+   "target": -30.0
+  },
+  "cast_arcanum_fizzle": {
+   "db": 3.9,
+   "was_lufs": -35.9,
+   "target": -30.0
+  },
+  "cloth_jump": {
+   "db": -1.7,
+   "was_lufs": -31.3,
+   "target": -35.0
+  },
+  "dash_ember": {
+   "db": 6.0,
+   "was_lufs": -38.7,
+   "target": -29.0
+  },
+  "dash_ram_crack": {
+   "db": -3.8,
+   "was_lufs": -23.2,
+   "target": -29.0
+  },
+  "dash_skid": {
+   "db": 2.5,
+   "was_lufs": -33.5,
+   "target": -29.0
+  },
+  "fast_fall_land": {
+   "db": -10.0,
+   "was_lufs": -17.0,
+   "target": -29.0
+  },
+  "fin_earth_spike_hit": {
+   "db": 5.0,
+   "was_lufs": -27.0,
+   "target": -20.0
+  },
+  "fin_spore_burst_hit": {
+   "db": 3.8,
+   "was_lufs": -25.8,
+   "target": -20.0
+  },
+  "fin_thorns_tick": {
+   "db": 6.0,
+   "was_lufs": -28.1,
+   "target": -20.0
+  },
+  "fin_vine_whip_hit": {
+   "db": 6.0,
+   "was_lufs": -28.0,
+   "target": -20.0
+  },
+  "hit_crit": {
+   "db": -2.2,
+   "was_lufs": -15.8,
+   "target": -20.0
+  },
+  "hit_ferrum_dash_slash": {
+   "db": -2.1,
+   "was_lufs": -15.9,
+   "target": -20.0
+  },
+  "hit_ferrum_slash_2": {
+   "db": -2.3,
+   "was_lufs": -15.7,
+   "target": -20.0
+  },
+  "hit_ferrum_slash_3": {
+   "db": -3.2,
+   "was_lufs": -14.8,
+   "target": -20.0
+  },
+  "hit_ferrum_up_slash": {
+   "db": -1.8,
+   "was_lufs": -16.2,
+   "target": -20.0
+  },
+  "hit_umbra_air_3": {
+   "db": -2.3,
+   "was_lufs": -15.7,
+   "target": -20.0
+  },
+  "hit_umbra_blink": {
+   "db": -1.1,
+   "was_lufs": -16.9,
+   "target": -20.0
+  },
+  "hit_umbra_dash": {
+   "db": -2.3,
+   "was_lufs": -15.7,
+   "target": -20.0
+  },
+  "hit_umbra_flurry_3": {
+   "db": -2.3,
+   "was_lufs": -15.7,
+   "target": -20.0
+  },
+  "loco_dj_air": {
+   "db": -1.2,
+   "was_lufs": -25.8,
+   "target": -29.0
+  },
+  "loco_runstart": {
+   "db": 2.4,
+   "was_lufs": -33.4,
+   "target": -29.0
+  },
+  "loco_skid": {
+   "db": -2.2,
+   "was_lufs": -24.8,
+   "target": -29.0
+  },
+  "menu_confirm": {
+   "db": 1.1,
+   "was_lufs": -22.1,
+   "target": -19.0
+  },
+  "menu_move": {
+   "db": 3.2,
+   "was_lufs": -24.2,
+   "target": -19.0
+  },
+  "parry": {
+   "db": -2.9,
+   "was_lufs": -15.1,
+   "target": -20.0
+  },
+  "proj_flight_chain": {
+   "db": -2.4,
+   "was_lufs": -25.6,
+   "target": -30.0
+  },
+  "warp_out": {
+   "db": 4.0,
+   "was_lufs": -35.0,
+   "target": -29.0
+  },
+  "whoosh_arcanum_burst": {
+   "db": -1.8,
+   "was_lufs": -27.2,
+   "target": -31.0
+  },
+  "whoosh_ferrum_dash_slash": {
+   "db": -3.7,
+   "was_lufs": -25.3,
+   "target": -31.0
+  },
+  "whoosh_ferrum_slash_2": {
+   "db": -1.3,
+   "was_lufs": -27.7,
+   "target": -31.0
+  },
+  "whoosh_ferrum_slash_3": {
+   "db": -2.1,
+   "was_lufs": -26.9,
+   "target": -31.0
+  },
+  "whoosh_ferrum_up_slash": {
+   "db": -1.3,
+   "was_lufs": -27.7,
+   "target": -31.0
+  }
+ }
+}

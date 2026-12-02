@@ -1,0 +1,37 @@
+{
+ "clip": "fall_flare",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "swing",
+   "src": "takes/r13_flare_a/warm/f02.png",
+   "hold": 1
+  },
+  {
+   "name": "reach",
+   "src": "takes/r13_flare_a/warm/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "burst",
+   "src": "takes/r13_flare_a/warm/f06.png",
+   "hold": 3
+  },
+  {
+   "name": "open",
+   "src": "takes/r13_flare_a/warm/f08.png",
+   "hold": 6
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

@@ -1,0 +1,33 @@
+{
+ "_about": "Run 37 A: the Falls' painted bands (S3, vertical). y = -1800 * scroll; row r = the screen row at the top of the climb.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/falls/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/falls/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/falls/far.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": -216
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/falls/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -540
+  }
+ ]
+}

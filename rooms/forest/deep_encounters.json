@@ -1,0 +1,211 @@
+{
+ "_about": "Run 31: the Deep Forest's encounters and finds (game/world/forest/deep_encounters.gd). Owned by lane B after F's seed: B tunes the waves (alone -> pair -> mixed with terrain) by the person-pace measurement. x/y are chunk-local; y omitted = the floor. Run 31 B (04:05): d2 gets a third, mixed wave (a thrall + a moth over it); d1's far bank a lone crow after the ferry (met alone, the river behind). (04:10) d4's 3rd wave: a crow + a moth over the canopy's last gap (mixed with terrain). Run 32 L (GG: 'things just spawn in, it's so forced'): wave 0 of every encounter STANDS in the room (placed as its screen streams in, still until he is near); more waves only behind a gate (d0, d2: a locked arena, the entry gate grows behind him), each later enemy entering by 'drop' (from the canopy) or 'burrow' (out of the ground); an encounter without a gate has one wave.",
+ "encounters": [
+  {
+   "id": "d0_moths",
+   "chunk": "d0",
+   "trigger_x": 140,
+   "gate_x": 610,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 330,
+      "y": 250
+     }
+    ],
+    [
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 260,
+      "y": 240
+     },
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 420,
+      "y": 250
+     }
+    ],
+    [
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 300,
+      "y": 236
+     },
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 380,
+      "y": 250
+     },
+     {
+      "scene": "res://game/enemies/forest/hanging_husk.tscn",
+      "x": 520,
+      "y": 232
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d2_thrall",
+   "chunk": "d2",
+   "trigger_x": 120,
+   "gate_x": 620,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/root_thrall.tscn",
+      "x": 440
+     }
+    ],
+    [
+     {
+      "scene": "res://game/enemies/forest/root_thrall.tscn",
+      "x": 380
+     },
+     {
+      "scene": "res://game/enemies/forest/root_thrall.tscn",
+      "x": 540
+     }
+    ],
+    [
+     {
+      "scene": "res://game/enemies/forest/root_thrall.tscn",
+      "x": 360
+     },
+     {
+      "scene": "res://game/enemies/forest/sporemoth.tscn",
+      "x": 500,
+      "y": 240
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d1_far_crow",
+   "chunk": "d1",
+   "trigger_x": 700,
+   "gate_x": -1,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/rot_crow.tscn",
+      "x": 880,
+      "y": 190
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d3_maw",
+   "chunk": "d3",
+   "trigger_x": 180,
+   "gate_x": -1,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/burrow_maw.tscn",
+      "x": 268,
+      "y": 150
+     },
+     {
+      "scene": "res://game/enemies/forest/burrow_maw.tscn",
+      "x": 300,
+      "y": 82
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d4_crows",
+   "chunk": "d4",
+   "trigger_x": 40,
+   "gate_x": -1,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/rot_crow.tscn",
+      "x": 220,
+      "y": -10
+     },
+     {
+      "scene": "res://game/enemies/forest/rot_crow.tscn",
+      "x": 520,
+      "y": -14
+     },
+     {
+      "scene": "res://game/enemies/forest/rot_crow.tscn",
+      "x": 760,
+      "y": -8
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d2_bloom",
+   "chunk": "d2",
+   "trigger_x": 60,
+   "gate_x": -1,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/lantern_bloom.tscn",
+      "x": 520
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d0_bloom",
+   "chunk": "d0",
+   "trigger_x": 20,
+   "gate_x": -1,
+   "waves": [
+    [
+     {
+      "scene": "res://game/enemies/forest/lantern_bloom.tscn",
+      "x": 500
+     }
+    ]
+   ]
+  }
+ ],
+ "caches": [
+  {
+   "id": "d0_cap",
+   "chunk": "d0",
+   "x": 500,
+   "y": 320,
+   "ichor": 4
+  },
+  {
+   "id": "d1_far_bank",
+   "chunk": "d1",
+   "x": 900,
+   "y": 320,
+   "ichor": 4
+  },
+  {
+   "id": "d3_side_ledge",
+   "chunk": "d3",
+   "x": 214,
+   "y": 113,
+   "ichor": 8
+  },
+  {
+   "id": "d4_nest",
+   "chunk": "d4",
+   "x": 150,
+   "y": 29,
+   "ichor": 6
+  }
+ ],
+ "finds": [
+  {
+   "id": "d4_second_wind",
+   "kind": "dash2",
+   "chunk": "d4",
+   "x": 880,
+   "y": 29
+  }
+ ]
+}

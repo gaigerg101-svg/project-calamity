@@ -1,0 +1,66 @@
+{
+  "about": "Night 02 A4 pose table: Ferrum's DASH SLASH (the right-click special), the pixelfx moves/dash-strike poses retimed to data/attacks/ferrum_dash_slash.tres (4 + 4 + 14 = 22 ticks). Upper body only: the legs follow the dash. COCK (the blade wrenched back over the shoulder, two ticks longer than the act's: the wind-up before the cut), CUT (the blade overhead and coming down: the contact), DOWN (low and forward, weight over the front foot), then the guard.",
+  "source": "tools/pixelfx/src/fx/moves/dash-strike.js (GUARD, COCK, CUT_, DOWN), the walk-forward x, the crouch of the feet and the end hold cut; the effect is melee/sword-slash (ferrum_arc_s1) plus impacts/crit-hit",
+  "units": "pose fields are the rig's stock units (y negative = up), sa in radians (0 = blade forward, negative = up), lean in stock px; not aimed (the dash slash goes the way the dash goes, the drawings face it)",
+  "weapon": "sword",
+  "aimed": false,
+  "anims": {
+    "dash_slash": {
+      "move": "ferrum_dash_slash",
+      "hold": [
+        4,
+        2,
+        6,
+        10
+      ],
+      "poses": [
+        {
+          "label": "cock: the blade wrenched back over the shoulder, both hands, weight rocked back",
+          "role": "anticipation",
+          "lean": -2.0,
+          "fx": -7.0,
+          "fy": -35.0,
+          "sa": -2.65,
+          "bx": 9.0,
+          "by": -25.0,
+          "armsFront": true,
+          "coat": 0.5,
+          "hairX": 0.8
+        },
+        {
+          "label": "cut: the blade overhead and coming down through the target",
+          "role": "contact",
+          "lean": 3.0,
+          "fx": 16.0,
+          "fy": -37.0,
+          "sa": -1.45,
+          "bx": -7.0,
+          "by": -24.0,
+          "coat": 0.7,
+          "hairX": 1.0
+        },
+        {
+          "label": "down: the blade low and forward, weight over the front foot",
+          "role": "follow",
+          "lean": 5.0,
+          "fx": 20.0,
+          "fy": -21.0,
+          "sa": 0.62,
+          "bx": -9.0,
+          "by": -24.0,
+          "coat": 0.4
+        },
+        {
+          "label": "guard: back to the ready stance",
+          "role": "recovery",
+          "lean": 1.5,
+          "fx": 12.0,
+          "fy": -21.0,
+          "sa": -0.85,
+          "bx": 6.0,
+          "by": -17.0
+        }
+      ]
+    }
+  }
+}

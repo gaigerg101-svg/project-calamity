@@ -1,0 +1,4 @@
+{"name": "r6_c0_grapple", "_about": "Run 06 C0 proof tape for the movement lab (the ledge of the grapple strip, x 5960): one throw up and to the right, the pull, the hang, then a jump off the rope with the run key held. Run it with --f2.grapple_preset=0|1|2 (SLOW, BALANCED, OLD) to compare the pull speeds.",
+ "preset": "crisp", "relics": ["line"], "length": 170, "spawn": [5960, 448], "facing": 1,
+ "mouse": [[0, 170, 90.0, -90.0]],
+ "holds": {"grapple": [[12, 14]], "jump": [[84, 88]], "move_right": [[88, 170]]}}

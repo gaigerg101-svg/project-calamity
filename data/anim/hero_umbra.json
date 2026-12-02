@@ -1,0 +1,221 @@
+{
+  "about": "Night 02 A4 pose table: the DAGGERS (Umbra). Upper body only, aimed at the mouse at 16 angles. 'stab_l' = the near hand's quick stab (umbra_flurry_l: 11 ticks: wind-up 2, strike 3, recovery 6), 'stab_r' = the far hand's stab (umbra_flurry_r), 'finish' = the cross cut that ends a 3-hit string (umbra_flurry_3: 22 ticks: wind-up 4, cut 4, recovery 14), 'stance' = the weapons-out aim stance (aim hold), 'blink' = the hands drawn in as he blinks. Timing is owned by data/attacks/umbra_*.tres.",
+  "source": "tools/pixelfx/src/fx/melee/dagger-flurry.js (BASE, near() / far() stabs, the big finishing cut), retimed to our frames, the walk-forward (x) and the end hold cut",
+  "units": "pose fields are the rig's stock units at aim 0 (forward; y negative = up), sa / sb in radians (0 = forward, negative = up), lean in stock px; the exporter turns every key to each of the 16 aims (hands round the near shoulder) with hero_poses.aimed",
+  "weapon": "dagger",
+  "offWeapon": "dagger",
+  "aimed": true,
+  "anims": {
+    "stab_l": {
+      "move": "umbra_flurry_l",
+      "hold": [
+        2,
+        3,
+        6
+      ],
+      "poses": [
+        {
+          "label": "wind-up: the near dagger drawn back to the chest",
+          "role": "anticipation",
+          "lean": -1.5,
+          "fx": 4.0,
+          "fy": -26.0,
+          "sa": -1.0,
+          "bx": 6.5,
+          "by": -23.5,
+          "sb": -1.0
+        },
+        {
+          "label": "stab: the near dagger thrown forward on the aim",
+          "role": "contact",
+          "lean": 2.5,
+          "fx": 15.5,
+          "fy": -29.0,
+          "sa": -0.2,
+          "bx": 4.0,
+          "by": -24.0,
+          "sb": -1.0,
+          "coat": 0.15
+        },
+        {
+          "label": "recovery: back to the guard",
+          "role": "recovery",
+          "lean": 1.5,
+          "fx": 9.0,
+          "fy": -26.5,
+          "sa": -0.6,
+          "bx": 5.0,
+          "by": -24.0,
+          "sb": -0.9
+        }
+      ]
+    },
+    "stab_r": {
+      "move": "umbra_flurry_r",
+      "hold": [
+        2,
+        3,
+        6
+      ],
+      "poses": [
+        {
+          "label": "wind-up: the far dagger drawn back",
+          "role": "anticipation",
+          "lean": -1.0,
+          "fx": 6.0,
+          "fy": -23.0,
+          "sa": -0.9,
+          "bx": 5.0,
+          "by": -25.0,
+          "sb": -1.3
+        },
+        {
+          "label": "stab: the far dagger thrown forward on the aim, the near hand back",
+          "role": "contact",
+          "lean": 2.5,
+          "fx": 2.5,
+          "fy": -23.5,
+          "sa": -1.0,
+          "bx": 16.0,
+          "by": -27.0,
+          "sb": -0.1,
+          "coat": 0.15
+        },
+        {
+          "label": "recovery: back to the guard",
+          "role": "recovery",
+          "lean": 1.5,
+          "fx": 8.0,
+          "fy": -25.5,
+          "sa": -0.7,
+          "bx": 8.0,
+          "by": -25.0,
+          "sb": -0.8
+        }
+      ]
+    },
+    "finish": {
+      "move": "umbra_flurry_3",
+      "hold": [
+        4,
+        4,
+        6,
+        8
+      ],
+      "poses": [
+        {
+          "label": "wind-up: both daggers wrenched back, the body coils",
+          "role": "anticipation",
+          "lean": -3.0,
+          "fx": 0.0,
+          "fy": -33.0,
+          "sa": -2.4,
+          "bx": 2.0,
+          "by": -24.0,
+          "sb": -1.3,
+          "hair": 0.3
+        },
+        {
+          "label": "cross cut: the near dagger chops through, the far one sweeping behind it",
+          "role": "contact",
+          "lean": 5.0,
+          "fx": 15.0,
+          "fy": -27.0,
+          "sa": 0.1,
+          "bx": -5.0,
+          "by": -26.0,
+          "sb": -2.4,
+          "coat": 0.4,
+          "hairX": 0.8
+        },
+        {
+          "label": "follow-through: weight forward, the blades low",
+          "role": "recovery",
+          "lean": 4.0,
+          "fx": 13.0,
+          "fy": -24.0,
+          "sa": 0.3,
+          "bx": -3.0,
+          "by": -25.0,
+          "sb": -2.5,
+          "coat": 0.2
+        },
+        {
+          "label": "settle: the blades coming back to the guard, close to the aim stance",
+          "role": "recovery",
+          "lean": 2.2,
+          "fx": 10.0,
+          "fy": -27.0,
+          "sa": -0.35,
+          "bx": 5.0,
+          "by": -24.0,
+          "sb": -0.9
+        }
+      ]
+    },
+    "stance": {
+      "move": "aim",
+      "hold": [
+        1
+      ],
+      "poses": [
+        {
+          "label": "aim stance: the near dagger forward on the aim, the other guarding the chest",
+          "role": "stance",
+          "lean": 1.8,
+          "fx": 9.5,
+          "fy": -27.5,
+          "sa": -0.3,
+          "bx": 5.0,
+          "by": -24.0,
+          "sb": -0.9
+        }
+      ]
+    },
+    "blink": {
+      "move": "umbra_blink",
+      "hold": [
+        3,
+        3,
+        20
+      ],
+      "poses": [
+        {
+          "label": "gather: both daggers drawn in, he folds into the blink",
+          "role": "anticipation",
+          "lean": -2.5,
+          "fx": 2.0,
+          "fy": -24.0,
+          "sa": -1.2,
+          "bx": 4.0,
+          "by": -24.0,
+          "sb": -1.4,
+          "crouch": 2
+        },
+        {
+          "label": "arrive: the daggers cross forward as he reappears",
+          "role": "contact",
+          "lean": 4.0,
+          "fx": 14.0,
+          "fy": -27.5,
+          "sa": -0.1,
+          "bx": 6.0,
+          "by": -26.0,
+          "sb": -0.3,
+          "coat": 0.35
+        },
+        {
+          "label": "settle: the daggers come back to the guard, the aim stance",
+          "role": "recovery",
+          "lean": 1.8,
+          "fx": 9.5,
+          "fy": -27.5,
+          "sa": -0.3,
+          "bx": 5.0,
+          "by": -24.0,
+          "sb": -0.9
+        }
+      ]
+    }
+  }
+}

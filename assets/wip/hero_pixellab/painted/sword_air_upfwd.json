@@ -1,0 +1,128 @@
+{
+ "cell": [
+  128,
+  96
+ ],
+ "anchor": [
+  48,
+  91
+ ],
+ "drawings": [
+  {
+   "name": "anticipate_a",
+   "src": "takes/V1/raw/f02.png",
+   "hold": 3,
+   "shift": [
+    16,
+    -20
+   ]
+  },
+  {
+   "name": "pre_strike",
+   "src": "takes/V1/raw/f03.png",
+   "hold": 1,
+   "shift": [
+    15,
+    -20
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/V1/raw/f04.png",
+   "hold": 1,
+   "shift": [
+    14,
+    -20
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/V1/raw/f05.png",
+   "hold": 2,
+   "shift": [
+    14,
+    -20
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/V1/raw/f06.png",
+   "hold": 1,
+   "shift": [
+    14,
+    -20
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/R2/raw/f04.png",
+   "hold": 4,
+   "shift": [
+    12,
+    -19
+   ]
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/R2/raw/f05.png",
+   "hold": 4,
+   "shift": [
+    6,
+    -18
+   ]
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/R2/raw/f06.png",
+   "hold": 4,
+   "shift": [
+    4,
+    -17
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  1,
+  1,
+  2,
+  1,
+  4,
+  4,
+  4
+ ],
+ "ticks": 20,
+ "clip": "sword_air_upfwd",
+ "feet_x": [
+  48.0,
+  48.0,
+  47.5,
+  48.0,
+  48.0,
+  48.5,
+  48.0,
+  48.0
+ ],
+ "front_foot_x": [
+  76.5,
+  75.5,
+  74.5,
+  74.5,
+  74.5,
+  72.5,
+  66.5,
+  60.5
+ ],
+ "variant_of": "sword_air",
+ "angles": [
+  null,
+  null,
+  null,
+  45,
+  45,
+  27,
+  27,
+  null
+ ]
+}

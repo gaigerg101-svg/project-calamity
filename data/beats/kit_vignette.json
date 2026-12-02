@@ -1,0 +1,17 @@
+{
+ "id": "kit_vignette",
+ "kind": "scene",
+ "label": "KIT: VIGNETTE PULSE",
+ "desc": "dithered ink closes on the edges at once and opens in 4 steps",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "vignette",
+   "f": 48
+  },
+  {
+   "op": "wait",
+   "f": 52
+  }
+ ]
+}

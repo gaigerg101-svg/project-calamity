@@ -1,0 +1,508 @@
+{
+ "r29f_bark_death": {
+  "pixelfx_id": "nature/leaf-storm",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   92
+  ],
+  "fps": 15,
+  "pivot": [
+   44,
+   85
+  ],
+  "frames": 11,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/r29f_bark_death/r29f_bark_death.png",
+  "json": "res://assets/approved/fx/r29f_bark_death/r29f_bark_death.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_bark_death/r29f_bark_death.tres"
+ },
+ "r29f_crow_dive": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   66,
+   34
+  ],
+  "fps": 30,
+  "pivot": [
+   56,
+   16
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_crow_dive/r29f_crow_dive.png",
+  "json": "res://assets/approved/fx/r29f_crow_dive/r29f_crow_dive.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_crow_dive/r29f_crow_dive.tres"
+ },
+ "r29f_dash_dust": {
+  "pixelfx_id": "calamity/dust-puff",
+  "palette_ramp": "f_dust",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   12
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   9
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_dash_dust/r29f_dash_dust.png",
+  "json": "res://assets/approved/fx/r29f_dash_dust/r29f_dash_dust.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_dash_dust/r29f_dash_dust.tres"
+ },
+ "r29f_dash_wind": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   66,
+   34
+  ],
+  "fps": 30,
+  "pivot": [
+   56,
+   16
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_dash_wind/r29f_dash_wind.png",
+  "json": "res://assets/approved/fx/r29f_dash_wind/r29f_dash_wind.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_dash_wind/r29f_dash_wind.tres"
+ },
+ "r29f_drip": {
+  "pixelfx_id": "water/drip",
+  "palette_ramp": "f_mould",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   84
+  ],
+  "fps": 15,
+  "pivot": [
+   25,
+   77
+  ],
+  "frames": 24,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/r29f_drip/r29f_drip.png",
+  "json": "res://assets/approved/fx/r29f_drip/r29f_drip.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_drip/r29f_drip.tres"
+ },
+ "r29f_hit_heavy": {
+  "pixelfx_id": "calamity/big-hit",
+  "palette_ramp": "ferrum",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   56
+  ],
+  "fps": 30,
+  "pivot": [
+   30,
+   53
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_hit_heavy/r29f_hit_heavy.png",
+  "json": "res://assets/approved/fx/r29f_hit_heavy/r29f_hit_heavy.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_hit_heavy/r29f_hit_heavy.tres"
+ },
+ "r29f_hit_kill": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "steel",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   116,
+   80
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   76
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_hit_kill/r29f_hit_kill.png",
+  "json": "res://assets/approved/fx/r29f_hit_kill/r29f_hit_kill.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_hit_kill/r29f_hit_kill.tres"
+ },
+ "r29f_hit_light": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "steel",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   100,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_hit_light/r29f_hit_light.png",
+  "json": "res://assets/approved/fx/r29f_hit_light/r29f_hit_light.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_hit_light/r29f_hit_light.tres"
+ },
+ "r29f_husk_burst": {
+  "pixelfx_id": "nature/acid-splash",
+  "palette_ramp": "f_danger",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   90
+  ],
+  "fps": 15,
+  "pivot": [
+   55,
+   81
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_husk_burst/r29f_husk_burst.png",
+  "json": "res://assets/approved/fx/r29f_husk_burst/r29f_husk_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_husk_burst/r29f_husk_burst.tres"
+ },
+ "r29f_kick_land": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "f_ground",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   138,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   70,
+   29
+  ],
+  "frames": 44,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_kick_land/r29f_kick_land.png",
+  "json": "res://assets/approved/fx/r29f_kick_land/r29f_kick_land.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_kick_land/r29f_kick_land.tres"
+ },
+ "r29f_kick_rise": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "bone",
+  "kind": null,
+  "angles": [
+   -90
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   10
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_kick_rise/r29f_kick_rise.png",
+  "json": "res://assets/approved/fx/r29f_kick_rise/r29f_kick_rise.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_kick_rise/r29f_kick_rise.tres"
+ },
+ "r29f_kill_leaves": {
+  "pixelfx_id": "nature/leaf-storm",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   102,
+   92
+  ],
+  "fps": 15,
+  "pivot": [
+   49,
+   85
+  ],
+  "frames": 36,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/r29f_kill_leaves/r29f_kill_leaves.png",
+  "json": "res://assets/approved/fx/r29f_kill_leaves/r29f_kill_leaves.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_kill_leaves/r29f_kill_leaves.tres"
+ },
+ "r29f_leaf": {
+  "pixelfx_id": "calamity/world_leaf",
+  "palette_ramp": "f_leaf",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   12,
+   12
+  ],
+  "fps": 30,
+  "pivot": [
+   5,
+   5
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/r29f_leaf/r29f_leaf.png",
+  "json": "res://assets/approved/fx/r29f_leaf/r29f_leaf.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_leaf/r29f_leaf.tres"
+ },
+ "r29f_log_land": {
+  "pixelfx_id": "nature/quake",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   116,
+   26
+  ],
+  "fps": 15,
+  "pivot": [
+   57,
+   17
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_log_land/r29f_log_land.png",
+  "json": "res://assets/approved/fx/r29f_log_land/r29f_log_land.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_log_land/r29f_log_land.tres"
+ },
+ "r29f_maw_bite": {
+  "pixelfx_id": "melee/claw-swipe",
+  "palette_ramp": "f_danger",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   5,
+   39
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_maw_bite/r29f_maw_bite.png",
+  "json": "res://assets/approved/fx/r29f_maw_bite/r29f_maw_bite.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_maw_bite/r29f_maw_bite.tres"
+ },
+ "r29f_pod_thorns": {
+  "pixelfx_id": "nature/thorns",
+  "palette_ramp": "f_danger",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   60,
+   48
+  ],
+  "fps": 15,
+  "pivot": [
+   17,
+   43
+  ],
+  "frames": 8,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_pod_thorns/r29f_pod_thorns.png",
+  "json": "res://assets/approved/fx/r29f_pod_thorns/r29f_pod_thorns.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_pod_thorns/r29f_pod_thorns.tres"
+ },
+ "r29f_punch": {
+  "pixelfx_id": "impacts/blunt-hit",
+  "palette_ramp": "bone",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   29,
+   51
+  ],
+  "frames": 6,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_punch/r29f_punch.png",
+  "json": "res://assets/approved/fx/r29f_punch/r29f_punch.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_punch/r29f_punch.tres"
+ },
+ "r29f_ricochet": {
+  "pixelfx_id": "impacts/ricochet",
+  "palette_ramp": "steel",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   202,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   56,
+   32
+  ],
+  "frames": 31,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_ricochet/r29f_ricochet.png",
+  "json": "res://assets/approved/fx/r29f_ricochet/r29f_ricochet.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_ricochet/r29f_ricochet.tres"
+ },
+ "r29f_root_burst": {
+  "pixelfx_id": "nature/root-snare",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   72,
+   38
+  ],
+  "fps": 15,
+  "pivot": [
+   35,
+   29
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_root_burst/r29f_root_burst.png",
+  "json": "res://assets/approved/fx/r29f_root_burst/r29f_root_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_root_burst/r29f_root_burst.tres"
+ },
+ "r29f_spare_bloom": {
+  "pixelfx_id": "nature/healing-bloom",
+  "palette_ramp": "f_teal",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   110
+  ],
+  "fps": 15,
+  "pivot": [
+   37,
+   105
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_spare_bloom/r29f_spare_bloom.png",
+  "json": "res://assets/approved/fx/r29f_spare_bloom/r29f_spare_bloom.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_spare_bloom/r29f_spare_bloom.tres"
+ },
+ "r29f_spore_flare": {
+  "pixelfx_id": "impacts/hit-spark",
+  "palette_ramp": "f_danger",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   100,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   56
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_spore_flare/r29f_spore_flare.png",
+  "json": "res://assets/approved/fx/r29f_spore_flare/r29f_spore_flare.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_spore_flare/r29f_spore_flare.tres"
+ },
+ "r29f_tear": {
+  "pixelfx_id": "nature/vine-whip",
+  "palette_ramp": "f_bark",
+  "kind": null,
+  "angles": [
+   0
+  ],
+  "size": [
+   144,
+   86
+  ],
+  "fps": 15,
+  "pivot": [
+   60,
+   81
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/r29f_tear/r29f_tear.png",
+  "json": "res://assets/approved/fx/r29f_tear/r29f_tear.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/r29f_tear/r29f_tear.tres"
+ }
+}

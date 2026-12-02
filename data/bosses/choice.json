@@ -1,0 +1,9 @@
+{
+ "_about": "Run 29 lane F (GG decision 4: one kill/spare input for every boss): at the end of a boss fight (its plea: it lies beaten, no timer) ATTACK ends it (kill) and HOLDING INTERACT near it spares it. No spare item, no seed, no other key. Every boss reads this file through game/bosses/boss_choice.gd (BossChoice); a boss may override hold_f / range_px in its own data. The prompts are the key caps over the fallen boss.",
+ "kill_action": "attack_a",
+ "spare_action": "interact",
+ "spare_hold_f": 60,
+ "spare_range_px": 110,
+ "prompt_kill": "END IT",
+ "prompt_spare": "HOLD: SPARE IT"
+}

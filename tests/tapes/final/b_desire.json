@@ -1,0 +1,51 @@
+{
+ "preset": "crisp",
+ "name": "b_desire",
+ "scene": "res://rooms/boss/desire_arena.tscn",
+ "length": 430,
+ "spawn": [
+  500,
+  336
+ ],
+ "facing": 1,
+ "desire_x": 760,
+ "desire_intro": 10,
+ "desire_queue": [
+  "fan"
+ ],
+ "desire_stop_at": 260,
+ "holds": {
+  "parry": [
+   [
+    144,
+    152
+   ]
+  ],
+  "move_left": [
+   [
+    326,
+    336
+   ]
+  ],
+  "dash": [
+   [
+    330,
+    332
+   ]
+  ],
+  "move_right": [
+   [
+    194,
+    208
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   0,
+   600,
+   90.0,
+   -24.0
+  ]
+ ]
+}

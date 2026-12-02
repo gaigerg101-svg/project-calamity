@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/enemies/r55/rime_cantor_r55.gd" id="1"]
+
+[node name="RimeCantor" type="CharacterBody2D"]
+script = ExtResource("1")
+enemy_id = &"cantor_r55"

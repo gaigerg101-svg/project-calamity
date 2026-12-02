@@ -1,0 +1,112 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  2,
+  9,
+  9
+ ],
+ "ticks": 21,
+ "clip": "bow_loose_down_r20",
+ "drawings": [
+  {
+   "name": "full",
+   "src": "assets/wip/ranger_r10/keys/down_air_full_east.png",
+   "hold": 1,
+   "kind": "draw"
+  },
+  {
+   "name": "release",
+   "src": "assets/wip/ranger_r10/keys/down_air_full_east.png",
+   "hold": 2,
+   "kind": "loose"
+  },
+  {
+   "name": "follow",
+   "src": "assets/wip/ranger_r10/keys/down_air_full_east.png",
+   "hold": 9,
+   "kind": "loose"
+  },
+  {
+   "name": "recover",
+   "src": "assets/wip/ranger_r10/keys/down_air_full_east.png",
+   "hold": 9,
+   "kind": "loose"
+  }
+ ],
+ "bow": [
+  {
+   "lock": true,
+   "frame": 0,
+   "name": "full",
+   "x": 55,
+   "y": 70,
+   "state": "d31",
+   "draw": 31,
+   "angle_k": 8,
+   "arrow": true,
+   "nock_gap": 0.0,
+   "back": [
+    56,
+    38
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 1,
+   "name": "release",
+   "x": 55,
+   "y": 70,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 8,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    56,
+    38
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 2,
+   "name": "follow",
+   "x": 55,
+   "y": 70,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 8,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    56,
+    38
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 3,
+   "name": "recover",
+   "x": 55,
+   "y": 70,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 8,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    56,
+    38
+   ]
+  }
+ ],
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. bow[i]: the bow hand (x, y, cell px), draw state, angle step, nocked arrow, the nock's gap to the back hand | Run 21 A: the Run 20 drawings kept for F2 FEEL > R21 BOW BANDS FINISHED OFF"
+}

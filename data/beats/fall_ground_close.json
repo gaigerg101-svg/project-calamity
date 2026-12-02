@@ -1,0 +1,22 @@
+{
+ "id": "fall_ground_close",
+ "kind": "stinger",
+ "label": "THE GROUND IS CLOSE",
+ "desc": "the wind cuts out in the last 300 m; the edges close a little",
+ "cooldown": 900,
+ "steps": [
+  {
+   "op": "dip",
+   "db": -30,
+   "f": 300
+  },
+  {
+   "op": "mark",
+   "name": "ground"
+  },
+  {
+   "op": "hook",
+   "id": "fin_wind_out"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "hero_v1",
+ "out_dir": "assets/wip/hero",
+ "fps": 12,
+ "anims": {
+  "idle": {
+   "clip": "Idle_Loop",
+   "frames": [
+    0,
+    38,
+    75,
+    112
+   ],
+   "fps": 4,
+   "loop": true,
+   "ground": true
+  },
+  "run": {
+   "clip": "Sprint_Loop",
+   "frames": [
+    0,
+    6,
+    12,
+    18,
+    23,
+    29,
+    35
+   ],
+   "fps": 12,
+   "loop": true,
+   "ground": true
+  },
+  "rise": {
+   "clip": "Jump_Start",
+   "frames": [
+    40,
+    50
+   ],
+   "fps": 12
+  },
+  "fall": {
+   "clip": "Jump_Loop",
+   "frames": [
+    10,
+    40
+   ],
+   "fps": 12
+  },
+  "land": {
+   "clip": "Jump_Land",
+   "frames": [
+    10,
+    20
+   ],
+   "fps": 12,
+   "ground": true
+  },
+  "roll": {
+   "clip": "Roll",
+   "frames": [
+    28,
+    35,
+    42,
+    50
+   ],
+   "fps": 15,
+   "ground": true
+  }
+ }
+}

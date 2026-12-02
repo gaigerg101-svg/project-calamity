@@ -1,0 +1,32 @@
+{
+ "id": "finale_clash",
+ "kind": "stinger",
+ "label": "FINALE: CLASH",
+ "desc": "her grab parried: freeze, both faces, sparks. Gold: it is a parry",
+ "cooldown": 240,
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 10
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "with_hero": true
+  },
+  {
+   "op": "rings",
+   "target": "hero",
+   "dy": 0,
+   "fx": "beat_rings"
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "unsmash"
+  }
+ ]
+}

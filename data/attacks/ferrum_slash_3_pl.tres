@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_slash_3_pl"
+source = "Run 05 lane A: the PixelLab-body twin of ferrum_slash_3 (F2 BODY > HERO BODY NEW). 15/12/10 = 37 f from the drawing holds [5, 8, 2, 4, 4, 4, 3, 3, 4]: 13 heavy anticipation (blade raised behind, held), 2 smear, contact in the crouch (thorns fire here), 8 follow, 10 recovery rising | Run 07 A rule 3: 7/3/14 = 24 f, the blow lands on tick 8, cancels from f10"
+type = &"ferrum"
+input_kind = &"attack"
+situation = &"ground"
+startup_f = 9
+active_f = 3
+recovery_f = 18
+dash_cancel_from_f = 12
+damage = 3
+hitstop_tier = 3
+impact_tier = &"finisher"
+knockback_px_s = Vector2(260, -120)
+hit_rects = Array[Rect2]([Rect2(30, -79, 70, 55), Rect2(30, -81, 70, 75), Rect2(30, -83, 70, 85)])
+move_mode = &"free"
+sprite_anim = &"sword_hit3"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 1, 1, 1, 1, 2, 3, 4, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9)
+swing_kind = &"slash"
+swing_dir = 1
+grip_mode = &"one_hand"
+fx_socket = &"chest"
+spark_fx_id = &"hit_spark"
+events = Array[Dictionary]([{"frame": 8, "sound": &"whoosh_ferrum_slash_3", "db": -8.0}, {"frame": 9, "sound": &"hit_ferrum_slash_3"}])
+arc_fx = &"arc_r7_sword_hit3"
+arc_f = 8
+finisher_fx = &""
+body_clip = &"sword_hit3"
+body_holds = PackedInt32Array(4, 4, 1, 1, 1, 1, 4, 4, 4, 6)
+hit_recipe = &"ferrum_hit_3_finisher"
+layer = &"full"
+dirs = 1
+plant = true
+cancel_from_f = 12
+cancel_all = true
+run_speed_mult = 0.7
+crit = true
+repeat_from_f = 12
+arc_follow = true

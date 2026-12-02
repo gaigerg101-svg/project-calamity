@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"unarmed_kick"
+source = "Run 28 lane F: the empty-handed kit (before the awakening and whenever the weapon has no mana for its attack; HeroCombat.unarmed_now). Drawings: rig-driven skeleton, tools/r28/f_unarmed_poses.py -> PixelLab. Side kick, the combo's third hit: contact on tick 5 after a 5-tick chamber, 4 active."
+type = &"unarmed"
+input_kind = &"attack"
+situation = &"ground"
+startup_f = 5
+active_f = 4
+recovery_f = 9
+cancel_from_f = 10
+dash_cancel_from_f = 9
+damage = 3
+hitstop_tier = 3
+impact_tier = &"finisher"
+knockback_px_s = Vector2(240, -90)
+hit_rects = Array[Rect2]([Rect2(2, -38, 26, 22), Rect2(2, -38, 26, 22), Rect2(2, -38, 26, 22), Rect2(2, -38, 26, 22)])
+move_mode = &"free"
+sprite_anim = &"unarmed_kick"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5, 5, 5)
+swing_kind = &"none"
+grip_mode = &"none"
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"dagger_hit_3"
+body_clip = &"unarmed_kick"
+body_holds = PackedInt32Array(2, 3, 3, 4, 3, 3)
+dirs = 1
+plant = false

@@ -1,0 +1,118 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "fall_0",
+   "src": "takes/r13_idle_c/warm/f00.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_1",
+   "src": "takes/r13_idle_c/warm/f01.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_2",
+   "src": "takes/r13_idle_c/warm/f02.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_3",
+   "src": "takes/r13_idle_c/warm/f03.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_4",
+   "src": "takes/r13_idle_c/warm/f04.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_5",
+   "src": "takes/r13_idle_c/warm/f05.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_6",
+   "src": "takes/r13_idle_c/warm/f06.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fall_7",
+   "src": "takes/r13_idle_c/warm/f07.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "ticks": 24,
+ "clip": "fall_idle",
+ "feet_x": [
+  32.0,
+  32.5,
+  32.5,
+  32.0,
+  32.5,
+  32.5,
+  32.0,
+  32.5
+ ],
+ "front_foot_x": [
+  32.0,
+  32.5,
+  32.5,
+  32.0,
+  32.5,
+  32.5,
+  32.0,
+  32.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

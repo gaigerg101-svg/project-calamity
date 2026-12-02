@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"arcanum_beam_small_air_pl"
+source = "Run 07 lane B: the full-body twin of arcanum_beam_small_air (F2 BODY > HERO BODY NEW, ATTACK BODY NEW): clip magic_beam_small, one drawing per tick, 17 ticks from the holds [2, 3, 3, 4, 5]."
+type = &"arcanum"
+input_kind = &"shot"
+situation = &"air"
+startup_f = 2
+active_f = 1
+recovery_f = 14
+dash_cancel_from_f = 8
+damage = 4
+hitstop_tier = 2
+impact_tier = &"special"
+knockback_px_s = Vector2(240, -70)
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 8
+air_gravity_mult = 0.3
+sprite_anim = &"magic_beam_small"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"cast"
+grip_mode = &"none"
+impact_fx_id = &"hit_impact_arcanum"
+release_f = 2
+projectile_id = &"arcanum_ray"
+projectile_socket = &"cast_r"
+projectile_speed_px_f = 65.0
+projectile_pierce = 99
+projectile_half = 6.0
+projectile_life_f = 3
+beam_len_px = 130.0
+sfx = &"sfx_swing_heavy_01"
+sfx_f = 2
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"arcanum_beam_hit"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 2,
+"sound": &"cast_arcanum_beam_small_air"
+}])
+body_clip = &"magic_beam_small"
+layer = &"full"
+dirs = 8
+plant = false
+body_holds = PackedInt32Array(2, 3, 3, 4, 5)

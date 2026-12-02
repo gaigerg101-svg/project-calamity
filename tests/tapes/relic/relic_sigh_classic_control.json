@@ -1,0 +1,29 @@
+{
+ "name": "relic_sigh_classic_control",
+ "relics": [],
+ "length": 130,
+ "preset": "classic",
+ "spawn": [
+  4170,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "jump": [
+   [
+    10,
+    30
+   ],
+   [
+    36,
+    60
+   ]
+  ],
+  "move_right": [
+   [
+    10,
+    100
+   ]
+  ]
+ }
+}

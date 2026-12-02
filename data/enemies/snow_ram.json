@@ -1,0 +1,97 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 40,
+ "parry_stagger_f": 60,
+ "id": "snow_ram",
+ "name": "Votive Ram",
+ "family": "animal",
+ "aura": "#9cc4de",
+ "weight": "heavy",
+ "_note": "docs/goal38/ENEMIES.md E6 (Run 38 E). A ram the pass bound to a bronze stake as an offering and the cold kept alive. Question: REACH: the chain draws the line between safe and not.",
+ "hp": 16,
+ "poise": 6,
+ "stagger_f": 50,
+ "speed_px_s": 26,
+ "ichor_drop": 4,
+ "ichor_burst": true,
+ "verb": "paces on a short chain (110 px each way of its bronze stake); when you step inside the chain's reach it stamps twice with crimson eyes and horn-tips (40 ticks), then charges to the END of its chain, whether you are there or not; the chain snaps taut and it is yanked up short",
+ "answer": "stay beyond the chain and shoot or cast it; or bait the charge, dash through or jump it, and hit it while it hangs in the chain (x2): it is open 70 ticks",
+ "body": [
+  44,
+  36
+ ],
+ "hurtbox": [
+  -24,
+  -38,
+  48,
+  38
+ ],
+ "leash_px": 110,
+ "skip_ids": [
+  "s6_ram"
+ ],
+ "skip_why": "Run 39 lead: the ram adds a hit a run in S6, a room already over the 2-hit bar on Run 37's enemies (docs/goal38/ENEMIES.md, Run 39 table): the spawn stays an empty marker",
+ "engage_px": 150,
+ "dy_px": 70,
+ "charge_px_s": 330,
+ "yank_dmg_mult": 2.0,
+ "chain_at": [
+  15,
+  -28
+ ],
+ "attacks": {
+  "charge": {
+   "tell_f": 40,
+   "active_f": 56,
+   "recover_f": 70,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -4,
+    -34,
+    40,
+    30
+   ],
+   "knock": [
+    300,
+    -170
+   ],
+   "tell_at": [
+    14,
+    -40
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "yank"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_armor_block",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M: the charge drawn (PixelLab take of the frost ram: it paws and drops its head, bunches its hind legs over 7 drawings, then gallops out on a 3-drawing stride, then the chain yanks it up and it shakes out over 6). F2 R45 REAL ATTACKS.",
+  "attacks": {
+   "charge": {
+    "tell_at": [
+     22,
+     -34
+    ],
+    "clip_tell": "charge_tell",
+    "clip_attack": "charge_strike",
+    "clip_recover": "charge_recover"
+   }
+  }
+ }
+}

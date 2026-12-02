@@ -1,0 +1,18 @@
+{
+  "name": "menu_cheats",
+  "length": 34,
+  "preset": "crisp",
+  "holds": {},
+  "menu_events": [
+    [20, "open"], [24, "key:6"],
+    [28, "goto:god"], [30, "jump"],
+    [34, "goto:no_cooldowns"], [36, "jump"],
+    [40, "goto:show_hitboxes"],
+    [44, "mouse:360,150"],
+    [80, "search:golem"],
+    [110, "key:Escape"],
+    [118, "stars"],
+    [124, "mouse:300,170"],
+    [132, "key:Escape"], [136, "key:Escape"]
+  ]
+}

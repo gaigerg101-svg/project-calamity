@@ -1,0 +1,104 @@
+{
+  "about": "Night 02 A4 pose table: Morcant's parry with the bow (Sagitta): the bow is held upright in front of the body and the blow is deflected on its limb. Upper body only. Seven drawings laid over the frames exactly like parry_ferrum (guard-up 0,0,1, hold 2, catch 3, riposte-ready 4, lowering 5, 6).",
+  "anim": "parry_sagitta",
+  "source": "moves/arrow-shot.js (the raised bow, the drawn string for riposte-ready), impacts/shield-block.js (the braced catch)",
+  "units": "same as hero_parry_ferrum.json (plus sb = the far dagger's angle, nocked / pull = the bow's arrow and string)",
+  "weapon": "bow",
+  "hold": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "poses": [
+    {
+      "label": "draw: the bow swung up in front, limbs upright",
+      "role": "guard_up",
+      "lean": 0.4,
+      "fx": 8.0,
+      "fy": -31.0,
+      "sa": 0.0,
+      "bx": 5.0,
+      "by": -22.0,
+      "hy": -0.2,
+      "coat": 0.1
+    },
+    {
+      "label": "sweep: the bow comes forward across the body",
+      "role": "guard_up",
+      "lean": 0.2,
+      "fx": 11.0,
+      "fy": -28.5,
+      "sa": 0.0,
+      "bx": 4.0,
+      "by": -21.0,
+      "hy": -0.2,
+      "coat": 0.2
+    },
+    {
+      "label": "deflect guard: the bow held out upright, the lower limb ahead of the hip, the free hand back",
+      "role": "hold",
+      "lean": 0.0,
+      "fx": 12.5,
+      "fy": -27.0,
+      "sa": 0.0,
+      "bx": 2.0,
+      "by": -19.5,
+      "hy": -0.2
+    },
+    {
+      "label": "catch: the blow lands on the limb, the bow tips back, body braced, hair and coat kick",
+      "role": "catch",
+      "lean": -3.0,
+      "fx": 10.5,
+      "fy": -27.5,
+      "sa": 0.35,
+      "bx": 1.0,
+      "by": -21.0,
+      "hy": 0.5,
+      "hair": 1.0,
+      "coat": 0.9
+    },
+    {
+      "label": "riposte-ready: the string drawn, an arrow nocked on the aim",
+      "role": "follow",
+      "lean": -1.4,
+      "fx": 14.0,
+      "fy": -28.5,
+      "sa": 0.0,
+      "bx": -2.0,
+      "by": -28.5,
+      "nocked": true,
+      "pull": true,
+      "hy": -0.3,
+      "hair": 0.2
+    },
+    {
+      "label": "lowering A: the string eased, the bow dipping",
+      "role": "lower",
+      "lean": 0.8,
+      "fx": 12.0,
+      "fy": -27.0,
+      "sa": 0.0,
+      "bx": 4.0,
+      "by": -23.0,
+      "hy": -0.2,
+      "coat": 0.05
+    },
+    {
+      "label": "lowering: the bow arm drops to the low guard",
+      "role": "lower",
+      "lean": 0.6,
+      "fx": 8.0,
+      "fy": -21.0,
+      "sa": -0.2,
+      "bx": 4.5,
+      "by": -17.0,
+      "hy": 0.0,
+      "coat": 0.0
+    }
+  ]
+}

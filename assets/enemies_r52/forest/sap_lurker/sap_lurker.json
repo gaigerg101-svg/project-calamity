@@ -1,0 +1,51 @@
+{
+ "cell": [
+  76,
+  90
+ ],
+ "anchor": [
+  40,
+  83
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 15,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "strike": {
+   "row": 2,
+   "frames": 4,
+   "fps": 15,
+   "loop": false
+  },
+  "open": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": true
+  },
+  "hurt": {
+   "row": 4,
+   "frames": 3,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 5,
+   "frames": 5,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 52 lane E: the cheaper pass (tools/r52e/cheap_pass.py): the shipped drawings, retimed (4+ drawing loops), raw holds with a freeze and an end pose, feet lifted to the anchor row.",
+ "air": true,
+ "r52_bar": "cheap"
+}

@@ -1,0 +1,3 @@
+{"name": "r13e_shatter_on", "preset": "crisp", "_about": "Run 13 E: SHATTER in real play. The Ice Lance (right click) into two dummies in a row; the lance breaks into shards on the first. Compare shatter_off.json.", "mods": ["ice_shatter"], "own": ["bow_ice"], "rmb": {"sagitta": "ice_lance"}, "length": 110, "spawn": [640, 320], "facing": 1, "turret": false, "walker": false, "slot_a": "sagitta", "straw_a_x": 680, "straw_b_x": 714, "mana": 100,
+ "mouse": [[0, 110, 100.0, 0.0]],
+ "holds": {"attack_b": [[20, 22]]}}

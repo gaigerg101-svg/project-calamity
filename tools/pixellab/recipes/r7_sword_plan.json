@@ -1,0 +1,1034 @@
+{
+ "about": "Run 07 A rule 3 (fast first): which drawings of the PAINTED Run 06 clip to keep, their holds (60 Hz ticks), the startup / active frames. Contact tick = startup_f + 1. Read by sword_socket.py and r7_timing.py.",
+ "clips": {
+  "sword_hit1": {
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    5
+   ],
+   "startup": 5,
+   "active": 3
+  },
+  "sword_hit1_upfwd": {
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    5
+   ],
+   "startup": 5,
+   "active": 3
+  },
+  "sword_hit2": {
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    4,
+    5
+   ],
+   "startup": 4,
+   "active": 3,
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      36,
+      43
+     ],
+     [
+      57,
+      43
+     ],
+     [
+      75,
+      26
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      68,
+      31
+     ],
+     [
+      54,
+      39
+     ],
+     [
+      40,
+      42
+     ]
+    ],
+    "angles": [
+     140.0,
+     56.25,
+     337.5,
+     315.0,
+     292.5,
+     270.0,
+     300.0,
+     337.5,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_hit2_upfwd": {
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    4,
+    5
+   ],
+   "startup": 4,
+   "active": 3,
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      36,
+      43
+     ],
+     [
+      57,
+      43
+     ],
+     [
+      75,
+      26
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      74,
+      24
+     ],
+     [
+      68,
+      31
+     ],
+     [
+      54,
+      39
+     ],
+     [
+      40,
+      42
+     ]
+    ],
+    "angles": [
+     140.0,
+     56.25,
+     315.0,
+     303.75,
+     292.5,
+     292.5,
+     315.0,
+     337.5,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_hit3": {
+   "keep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "holds": [
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    6
+   ],
+   "startup": 9,
+   "active": 3,
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      38,
+      18
+     ],
+     [
+      36,
+      17
+     ],
+     [
+      76,
+      44
+     ],
+     [
+      77,
+      35
+     ],
+     [
+      77,
+      35
+     ],
+     [
+      77,
+      35
+     ],
+     [
+      77,
+      35
+     ],
+     [
+      64,
+      41
+     ],
+     [
+      44,
+      42
+     ],
+     [
+      46,
+      44
+     ]
+    ],
+    "angles": [
+     236.25,
+     258.75,
+     315.0,
+     0.0,
+     22.5,
+     45.0,
+     56.25,
+     67.5,
+     78.75,
+     78.75
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_air": {
+   "keep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    3,
+    2,
+    3,
+    4,
+    4
+   ],
+   "startup": 5,
+   "active": 3
+  },
+  "sword_air_upfwd": {
+   "keep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    3,
+    2,
+    3,
+    4,
+    4
+   ],
+   "startup": 5,
+   "active": 3,
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      32,
+      10
+     ],
+     [
+      32,
+      10
+     ],
+     [
+      56,
+      11
+     ],
+     [
+      56,
+      11
+     ],
+     [
+      56,
+      11
+     ],
+     [
+      56,
+      11
+     ],
+     [
+      44,
+      24
+     ],
+     [
+      41,
+      25
+     ]
+    ],
+    "angles": [
+     236.25,
+     213.75,
+     270.0,
+     315.0,
+     315.0,
+     337.5,
+     0.0,
+     22.5
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_air_downfwd": {
+   "keep": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "holds": [
+    3,
+    1,
+    1,
+    3,
+    2,
+    3,
+    4,
+    4
+   ],
+   "startup": 5,
+   "active": 3,
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      32,
+      10
+     ],
+     [
+      27,
+      12
+     ],
+     [
+      56,
+      32
+     ],
+     [
+      56,
+      32
+     ],
+     [
+      56,
+      32
+     ],
+     [
+      56,
+      32
+     ],
+     [
+      54,
+      24
+     ],
+     [
+      49,
+      23
+     ]
+    ],
+    "angles": [
+     236.25,
+     213.75,
+     337.5,
+     22.5,
+     45.0,
+     56.25,
+     56.25,
+     67.5
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_up": {
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "holds": [
+    3,
+    1,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "startup": 4,
+   "active": 3
+  },
+  "sword_down": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      20,
+      24
+     ],
+     [
+      18,
+      27
+     ],
+     [
+      33,
+      49
+     ],
+     [
+      33,
+      49
+     ],
+     [
+      43,
+      57
+     ],
+     [
+      45,
+      60
+     ],
+     [
+      44,
+      57
+     ]
+    ],
+    "angles": [
+     270.0,
+     326.25,
+     90.0,
+     90.0,
+     78.75,
+     67.5,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_down_down": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      20,
+      24
+     ],
+     [
+      18,
+      27
+     ],
+     [
+      33,
+      49
+     ],
+     [
+      33,
+      49
+     ],
+     [
+      43,
+      57
+     ],
+     [
+      45,
+      60
+     ],
+     [
+      44,
+      57
+     ]
+    ],
+    "angles": [
+     270.0,
+     326.25,
+     90.0,
+     90.0,
+     78.75,
+     67.5,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "parry_ferrum": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      43,
+      33
+     ],
+     [
+      41,
+      23
+     ],
+     [
+      41,
+      23
+     ],
+     [
+      41,
+      24
+     ],
+     [
+      41,
+      24
+     ],
+     [
+      41,
+      23
+     ],
+     [
+      43,
+      33
+     ]
+    ],
+    "angles": [
+     11.25,
+     326.25,
+     292.5,
+     326.25,
+     258.75,
+     303.75,
+     22.5
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "dash_slash": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      19,
+      15
+     ],
+     [
+      38,
+      23
+     ],
+     [
+      38,
+      22
+     ],
+     [
+      29,
+      31
+     ]
+    ],
+    "angles": [
+     236.25,
+     0.0,
+     11.25,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_hit1_run": {
+   "manual": {
+    "about": "the fist of the new full-body drawing (read off the 3x sheet), the blade angle of the swing (windup back, up over the head, forward)",
+    "hands": [
+     [
+      19,
+      15
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      37,
+      23
+     ],
+     [
+      38,
+      23
+     ],
+     [
+      38,
+      22
+     ],
+     [
+      34,
+      25
+     ],
+     [
+      33,
+      28
+     ],
+     [
+      29,
+      31
+     ]
+    ],
+    "angles": [
+     236.25,
+     213.75,
+     315.0,
+     0.0,
+     11.25,
+     11.25,
+     33.75,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_air_air": {
+   "manual": {
+    "about": "as sword_hit1_run, the air drawings",
+    "hands": [
+     [
+      32,
+      10
+     ],
+     [
+      31,
+      10
+     ],
+     [
+      58,
+      18
+     ],
+     [
+      58,
+      18
+     ],
+     [
+      58,
+      18
+     ],
+     [
+      56,
+      22
+     ],
+     [
+      51,
+      23
+     ],
+     [
+      45,
+      23
+     ]
+    ],
+    "angles": [
+     236.25,
+     213.75,
+     315.0,
+     0.0,
+     11.25,
+     11.25,
+     33.75,
+     56.25
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_hit2_run": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      29,
+      40
+     ],
+     [
+      55,
+      33
+     ],
+     [
+      62,
+      31
+     ],
+     [
+      62,
+      32
+     ],
+     [
+      62,
+      32
+     ],
+     [
+      62,
+      32
+     ],
+     [
+      60,
+      35
+     ],
+     [
+      55,
+      38
+     ],
+     [
+      50,
+      41
+     ]
+    ],
+    "angles": [
+     140.0,
+     56.25,
+     337.5,
+     315.0,
+     292.5,
+     270.0,
+     300.0,
+     337.5,
+     33.75
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_up_air": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      17,
+      57
+     ],
+     [
+      45,
+      41
+     ],
+     [
+      36,
+      22
+     ],
+     [
+      36,
+      22
+     ],
+     [
+      36,
+      22
+     ],
+     [
+      37,
+      22
+     ],
+     [
+      40,
+      26
+     ]
+    ],
+    "angles": [
+     135.0,
+     0.0,
+     303.75,
+     270.0,
+     281.25,
+     315.0,
+     337.5
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "sword_hit3_run": {
+   "manual": {
+    "about": "Run 07 A session 2: a new full-body take drawing with an empty hand (the fist read off the 3x sheet or the rightmost pixels of a stretched arm), the blade angle of the swing",
+    "hands": [
+     [
+      19,
+      15
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      37,
+      23
+     ],
+     [
+      38,
+      23
+     ],
+     [
+      38,
+      23
+     ],
+     [
+      38,
+      23
+     ],
+     [
+      38,
+      22
+     ],
+     [
+      34,
+      25
+     ],
+     [
+      33,
+      28
+     ],
+     [
+      29,
+      31
+     ]
+    ],
+    "angles": [
+     236.25,
+     213.75,
+     315.0,
+     0.0,
+     22.5,
+     45.0,
+     56.25,
+     67.5,
+     78.75,
+     78.75
+    ],
+    "front": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ }
+}

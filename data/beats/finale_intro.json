@@ -1,0 +1,318 @@
+{
+ "id": "finale_intro",
+ "kind": "scene",
+ "label": "FINALE: ENTERING THE CHAMBER",
+ "desc": "C1 (Run 19 B, GG: 'too fast, you don't know what's happening'; ~17 s: the card lands on the theme's first hit at 0:12.8 of the song, which BeginRun starts on the first tick, every key beat held >= 1.5 s): the door seals behind him in the rain (held), the hall dims, a 2x on his lit eye (held), he walks in while the view travels the nave past the candles and the moonlight shafts and Desire's theme starts; a feather falls through a shaft; Desire's tall form comes down slowly from the rose window, its back to him; it turns its head (a held 2x); the name card on the music's first big hit; the light comes up; control with it far down the nave",
+ "cooldown": 600,
+ "short": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 8
+  },
+  {
+   "op": "mark",
+   "name": "door"
+  },
+  {
+   "op": "mark",
+   "name": "dark"
+  },
+  {
+   "op": "mark",
+   "name": "shaft"
+  },
+  {
+   "op": "mark",
+   "name": "on_her"
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "mark",
+   "name": "turn"
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "alone_ok": true
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "mark",
+   "name": "light_up"
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 10
+  },
+  {
+   "op": "wait",
+   "f": 10
+  },
+  {
+   "op": "cue",
+   "id": "p1_calm"
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ],
+ "later": "short",
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "mark",
+   "name": "start",
+   "why": "Run 19 B: Desire is held (and set at the far end, its back to him) from the first tick, before the doors shot"
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 12
+  },
+  {
+   "op": "closeup",
+   "id": "doors",
+   "f": 300,
+   "hold": true,
+   "why": "Run 19 B: the hero at the great doors in the rain, the doors open (lane C's painted threshold, res://art/arenas/entrance/doors/); skipped while the set is not painted"
+  },
+  {
+   "op": "wait_beat",
+   "why": "Run 19 B: the cut into the Hall on a beat"
+  },
+  {
+   "op": "cue",
+   "id": "cut"
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "hook",
+   "id": "fin_door_seal"
+  },
+  {
+   "op": "trauma",
+   "profile": "door",
+   "dir": [
+    0,
+    1
+   ]
+  },
+  {
+   "op": "mark",
+   "name": "door"
+  },
+  {
+   "op": "wait",
+   "f": 90,
+   "why": "Run 19 B: hold on the sealed doors and the rain (>= 1.5 s)",
+   "unless_doors": true
+  },
+  {
+   "op": "mark",
+   "name": "dark"
+  },
+  {
+   "op": "dip",
+   "db": -12,
+   "f": 110
+  },
+  {
+   "op": "wait",
+   "f": 30
+  },
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -36,
+   "why": "Run 18 B (critic B1: the eye was never seen up close): a 2x on his lit eye in the dark Hall"
+  },
+  {
+   "op": "wait",
+   "f": 45
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "mark",
+   "name": "travel"
+  },
+  {
+   "op": "mark",
+   "name": "music_intro",
+   "why": "Run 19 B: a marker only (the music has one owner: lane C's BeginRun starts the theme on the intro's first tick)"
+  },
+  {
+   "op": "mark",
+   "name": "descend_set"
+  },
+  {
+   "op": "hook",
+   "id": "fin_nave_wind"
+  },
+  {
+   "op": "mark",
+   "name": "shaft"
+  },
+  {
+   "op": "pan",
+   "target": [
+    832,
+    0
+   ],
+   "f": 130,
+   "ease": "inout",
+   "why": "Run 20 C (GG live 13 Nov: 'cut off partially at the top'; his screenshot: Desire cut by the right edge): the nave travel rises as it goes, to a framing of the Hall's upper storey whole (its windows -144..106 and the gallery rail inside the 28 px letterbox; by the room's geometry, not the window picture)"
+  },
+  {
+   "op": "wait",
+   "f": 130,
+   "why": "Run 20 C: it starts down when the travel has arrived (it waits above the frame: never revealed at an edge)"
+  },
+  {
+   "op": "mark",
+   "name": "descend_in"
+  },
+  {
+   "op": "follow",
+   "target": "boss",
+   "f": 230,
+   "dy": -90,
+   "why": "Run 20 C: the view comes down the Hall's height WITH it (from the windows to the floor), its body always whole in the frame"
+  },
+  {
+   "op": "wait",
+   "f": 150
+  },
+  {
+   "op": "hook",
+   "id": "fin_organ_low"
+  },
+  {
+   "op": "wait",
+   "f": 60
+  },
+  {
+   "op": "hook",
+   "id": "fin_wings_open"
+  },
+  {
+   "op": "mark",
+   "name": "on_her"
+  },
+  {
+   "op": "mark",
+   "name": "turn"
+  },
+  {
+   "op": "wait",
+   "f": 10
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "alone_ok": true
+  },
+  {
+   "op": "wait",
+   "f": 40,
+   "why": "Run 19 B: it turns its head (held, with the wait below >= 1.5 s); Run 20 C: 40 (was 70) so the card still lands near the theme's 12.8 s hit after the longer descent"
+  },
+  {
+   "op": "wait_song",
+   "s": 12.8,
+   "max_f": 200,
+   "f": 30,
+   "why": "Run 19 B: the card lands on Desire's theme's first big hit (0:12.8 of the song from the intro's first tick)"
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "pan",
+   "target": [
+    650,
+    184
+   ],
+   "f": 40,
+   "ease": "out"
+  },
+  {
+   "op": "mark",
+   "name": "light_up"
+  },
+  {
+   "op": "card",
+   "text": "DESIRE",
+   "f": 180
+  },
+  {
+   "op": "wait",
+   "f": 200,
+   "why": "Run 19 B: the card held on it"
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 240,
+   "ease": "inout",
+   "why": "Run 19 B (B3: an 8 s still hold read dead): the view travels slowly back down the nave to him while the light comes up"
+  },
+  {
+   "op": "wait",
+   "f": 280
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 12
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "cue",
+   "id": "p1_calm"
+  },
+  {
+   "op": "control",
+   "on": true
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 30,
+   "ease": "out"
+  },
+  {
+   "op": "wait",
+   "f": 30
+  }
+ ],
+ "story": true
+}

@@ -1,0 +1,93 @@
+{
+ "move": "stop_out",
+ "source": "time runs again: both palms snap shut towards you and the halo dims (20 f)",
+ "loop": false,
+ "poses": {
+  "o0": {
+   "turn": 0.8,
+   "hipTurn": 0.9,
+   "headTurn": 0.9,
+   "fx": 15,
+   "fy": -30,
+   "fz": 5,
+   "bx": 15,
+   "by": -28,
+   "bz": 4,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -6,
+   "halo": 1.0,
+   "lean": 4,
+   "cl": 4.5,
+   "cu": 2.76,
+   "hr": 5.2,
+   "hu": 2.9,
+   "pn": 2.0,
+   "sl": 0.9
+  },
+  "o1": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": 9,
+   "fy": -24,
+   "fz": 2.5,
+   "bx": 10,
+   "by": -22,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -5,
+   "halo": 0.6,
+   "lean": 2,
+   "cl": 4.5,
+   "cu": 2.76,
+   "hr": 5.2,
+   "hu": 2.9,
+   "pn": 2.0,
+   "sl": 0.7
+  },
+  "o2": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -8,
+   "fy": -17,
+   "fz": 2.5,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -4,
+   "halo": 0.2,
+   "lean": 1,
+   "cl": 3.38,
+   "cu": 2.04,
+   "hr": 3.9,
+   "hu": 2.16,
+   "pn": 1.55,
+   "sl": 0.5
+  }
+ },
+ "timeline": [
+  [
+   "o0",
+   6
+  ],
+  [
+   "o1",
+   7
+  ],
+  [
+   "o2",
+   7
+  ]
+ ]
+}

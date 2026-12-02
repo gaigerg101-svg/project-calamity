@@ -1,0 +1,85 @@
+{
+ "clip": "magic_beam_charge_air",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": true,
+ "holds": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "ticks": 30,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/charge_air/f01.png",
+   "hold": 5
+  },
+  {
+   "name": "d1",
+   "src": "takes/charge_air/f03.png",
+   "hold": 5
+  },
+  {
+   "name": "d2",
+   "src": "takes/charge_air/f04.png",
+   "hold": 5
+  },
+  {
+   "name": "d3",
+   "src": "takes/charge_air/f05.png",
+   "hold": 5
+  },
+  {
+   "name": "d4",
+   "src": "takes/charge_air/f06.png",
+   "hold": 5
+  },
+  {
+   "name": "d5",
+   "src": "takes/charge_air/f07.png",
+   "hold": 5
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   53,
+   29
+  ],
+  [
+   45,
+   25
+  ],
+  [
+   45,
+   24
+  ],
+  [
+   53,
+   25
+  ],
+  [
+   52,
+   28
+  ],
+  [
+   51,
+   30
+  ]
+ ],
+ "release": 0,
+ "dir": "fwd",
+ "plant": false,
+ "note": "charge loop in the air"
+}

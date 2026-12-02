@@ -1,0 +1,180 @@
+{
+"canvas": [
+112,
+104
+],
+"src": "proofs/r43/e/up/mule_pad.png",
+"joints": [
+{
+"n": "pv",
+"p": null,
+"side": "mid",
+"est": null,
+"x": 38.0,
+"y": 66.0,
+"z": 1
+},
+{
+"n": "ch",
+"p": "pv",
+"side": "mid",
+"est": null,
+"x": 56.0,
+"y": 67.0,
+"z": 1
+},
+{
+"n": "nk",
+"p": "ch",
+"side": "mid",
+"est": null,
+"x": 58.5,
+"y": 69.6,
+"z": 1
+},
+{
+"n": "hd",
+"p": "nk",
+"side": "mid",
+"est": null,
+"x": 70.0,
+"y": 64.0,
+"z": 1
+},
+{
+"n": "ns",
+"p": "hd",
+"side": "mid",
+"est": null,
+"x": 78.0,
+"y": 71.1,
+"z": 1
+},
+{
+"n": "t1",
+"p": "pv",
+"side": "mid",
+"est": null,
+"x": 26.0,
+"y": 66.0,
+"z": 1
+},
+{
+"n": "t3",
+"p": "t1",
+"side": "mid",
+"est": null,
+"x": 21.0,
+"y": 77.0,
+"z": 1
+},
+{
+"n": "hnh",
+"p": "pv",
+"side": "near",
+"est": null,
+"x": 31.2,
+"y": 65.8,
+"z": 1
+},
+{
+"n": "hnk",
+"p": "hnh",
+"side": "near",
+"est": null,
+"x": 28.6,
+"y": 79.0,
+"z": 1
+},
+{
+"n": "hnf",
+"p": "hnk",
+"side": "near",
+"est": null,
+"x": 28.2,
+"y": 88.1,
+"z": 1
+},
+{
+"n": "hfh",
+"p": "pv",
+"side": "far",
+"est": null,
+"x": 40.7,
+"y": 65.4,
+"z": 1
+},
+{
+"n": "hfk",
+"p": "hfh",
+"side": "far",
+"est": null,
+"x": 39.9,
+"y": 78.2,
+"z": 1
+},
+{
+"n": "hff",
+"p": "hfk",
+"side": "far",
+"est": null,
+"x": 41.5,
+"y": 87.2,
+"z": 1
+},
+{
+"n": "fnh",
+"p": "ch",
+"side": "near",
+"est": null,
+"x": 53.3,
+"y": 70.0,
+"z": 1
+},
+{
+"n": "fnk",
+"p": "fnh",
+"side": "near",
+"est": null,
+"x": 53.1,
+"y": 81.8,
+"z": 1
+},
+{
+"n": "fnf",
+"p": "fnk",
+"side": "near",
+"est": null,
+"x": 53.3,
+"y": 90.5,
+"z": 1
+},
+{
+"n": "ffh",
+"p": "ch",
+"side": "far",
+"est": null,
+"x": 63.6,
+"y": 69.2,
+"z": 1
+},
+{
+"n": "ffk",
+"p": "ffh",
+"side": "far",
+"est": null,
+"x": 61.6,
+"y": 80.4,
+"z": 1
+},
+{
+"n": "fff",
+"p": "ffk",
+"side": "far",
+"est": null,
+"x": 61.6,
+"y": 88.5,
+"z": 1
+}
+]
+}

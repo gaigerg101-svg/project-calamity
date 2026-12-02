@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="MOUNTAIN_0" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, -760.0, 400.0, -760.0, 400.0, 420.0, 0.0, 420.0), PackedVector2Array(400.0, 320.0, 640.0, 320.0, 640.0, 420.0, 400.0, 420.0)])
+walls = Array[Rect2]([])
+platforms = Array[Rect2]([Rect2(470.0, -680.0, 170.0, 8.0), Rect2(470.0, -440.0, 170.0, 8.0), Rect2(470.0, -200.0, 170.0, 8.0), Rect2(470.0, 40.0, 170.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "brazier", "x": 560.0, "y": -680.0, "id": "b0"}])
+greybox = true

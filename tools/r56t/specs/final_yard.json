@@ -1,0 +1,54 @@
+{
+ "_about": "Run 56 T final round: the Mill Yard from the novice walk on head 3 (every cap at once: each grid starts the tick its cap first shows; Y8 = the spar's ATTACK recall plate). Set 'stills' to the walk's stills.",
+ "stills": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/walk_t_finyard_01ca27c8//stills",
+ "lessons": [
+  {
+   "id": "Y1",
+   "place": "yard",
+   "input": "jump: SPACE onto / over the crates"
+  },
+  {
+   "id": "Y2",
+   "place": "yard",
+   "input": "jump: SPACE over the channel"
+  },
+  {
+   "id": "Y3",
+   "place": "yard",
+   "input": "jump held: hold SPACE (up the hay)"
+  },
+  {
+   "id": "Y4",
+   "place": "yard",
+   "input": "wait, then jump when the bag swings away"
+  },
+  {
+   "id": "Y5",
+   "place": "yard",
+   "input": "attack: LMB at the barrier"
+  },
+  {
+   "id": "Y6",
+   "place": "yard",
+   "input": "attack x3 (LMB LMB LMB) at the planks"
+  },
+  {
+   "id": "Y7",
+   "place": "yard",
+   "input": "jump, then LMB in the air at the sack"
+  },
+  {
+   "id": "Y8_attack",
+   "place": "yard",
+   "input": "attack her: LMB (move, jump)"
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1_rest",
+   "enter": "story:training",
+   "plus": 900,
+   "what": "the yard before its first cap"
+  }
+ ]
+}

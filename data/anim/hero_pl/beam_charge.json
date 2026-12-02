@@ -1,0 +1,103 @@
+{
+ "clip": "beam_charge",
+ "layer": "upper",
+ "plant": false,
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "belt_row": 38,
+ "overlap": 2,
+ "holds": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "loop": true,
+ "ticks": 30,
+ "dirs": {
+  "fwd": "beam_charge_fwd.png"
+ },
+ "rows": {
+  "fwd": [
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.6
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.5
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.4
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.6
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.5
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.5,
+    "raw_hip_x": 30.4
+   }
+  ]
+ },
+ "tips": {
+  "fwd": [
+   [
+    43,
+    27
+   ],
+   [
+    42,
+    26
+   ],
+   [
+    41,
+    26
+   ],
+   [
+    43,
+    27
+   ],
+   [
+    42,
+    26
+   ],
+   [
+    41,
+    26
+   ]
+  ]
+ },
+ "release": 0,
+ "for": {
+  "beam_charge": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ "note": "beam charge loop (hands held together at the chest, a small tremble). Forward only for now",
+ "source": "assets/wip/hero_pl_b/clips (lane B takes, belt row 38); adopted by tools/pixellab/adopt_upper.py"
+}

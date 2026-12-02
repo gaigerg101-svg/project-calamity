@@ -1,0 +1,105 @@
+{
+ "cell": [
+  128,
+  96
+ ],
+ "anchor": [
+  48,
+  91
+ ],
+ "drawings": [
+  {
+   "name": "anticipate_a",
+   "src": "takes/H3e/raw/f01.png",
+   "hold": 2,
+   "shift": [
+    0,
+    -26
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/H3e/raw/f03.png",
+   "hold": 1,
+   "shift": [
+    0,
+    -26
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/H3e/raw/f04.png",
+   "hold": 4,
+   "shift": [
+    0,
+    -26
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/H3e/raw/f06.png",
+   "hold": 4,
+   "shift": [
+    0,
+    -26
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/R3h/raw/f05.png",
+   "hold": 2,
+   "shift": [
+    2,
+    -20
+   ]
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/R3h/raw/f06.png",
+   "hold": 2,
+   "shift": [
+    0,
+    -18
+   ]
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/R3h/raw/f07.png",
+   "hold": 2,
+   "shift": [
+    0,
+    -16
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  1,
+  4,
+  4,
+  2,
+  2,
+  2
+ ],
+ "ticks": 17,
+ "clip": "sword_down",
+ "feet_x": [
+  47.5,
+  48.0,
+  48.0,
+  48.0,
+  48.5,
+  48.0,
+  48.0
+ ],
+ "front_foot_x": [
+  76.5,
+  75.5,
+  75.5,
+  75.5,
+  71.5,
+  64.5,
+  60.5
+ ]
+}

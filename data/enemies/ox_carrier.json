@@ -1,0 +1,78 @@
+{
+ "id": "ox_carrier",
+ "name": "Ox-Carrier",
+ "family": "amalgam",
+ "_note": "Run 11 lane B, ENEMIES.md row 7. Damage is the doc's halved, rounded up (hero 5 HP). A stun does not cancel its slam.",
+ "hp": 40,
+ "poise": 10,
+ "stagger_f": 90,
+ "speed_px_s": 22,
+ "contact_dmg": 0,
+ "ichor_drop": 6,
+ "weight": "heavy",
+ "aura": "family",
+ "verb": "slow, an armoured front (takes 10 %); rears up and slams a 64 px shockwave along the floor",
+ "answer": "its weak back: the Ichor sac takes x2; get behind it (jump the shockwave, dash through it on the slam, grapple past)",
+ "body": [
+  56,
+  44
+ ],
+ "hurtbox": [
+  -30,
+  -50,
+  60,
+  50
+ ],
+ "front_mult": 0.1,
+ "back_mult": 2.0,
+ "turn_delay_f": 70,
+ "slam_range_px": 76,
+ "stun_breaks_tell": false,
+ "cooldown_f": 70,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 0.5
+ },
+ "attacks": {
+  "slam": {
+   "tell_f": 30,
+   "active_f": 8,
+   "recover_f": 46,
+   "damage": 2,
+   "tell": "red",
+   "rect": [
+    -70,
+    -12,
+    140,
+    12
+   ],
+   "knock": [
+    260,
+    -200
+   ],
+   "tell_at": [
+    24,
+    -52
+   ],
+   "clip_tell": "rear",
+   "clip_attack": "rear",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_ox_tell",
+  "attack": "enemy_ox_slam",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_armor_block",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "pulse": true
+ },
+ "nature_fx": [{"on": "attack", "fx": "en22_ox", "at": [32, 0]}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en25_ox", "at": [28, 0], "flip": true}],
+ "attack_fx_r26": [{"on": "attack", "fx": "en26_ox_3", "at": [28, 0], "flip": true}]
+}

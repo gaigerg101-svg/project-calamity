@@ -1,0 +1,75 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  3,
+  3,
+  4,
+  4,
+  4,
+  5
+ ],
+ "ticks": 23,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "beam_fire_fwd.png",
+  "upfwd": "beam_fire_upfwd.png",
+  "up": "beam_fire_up.png",
+  "downfwd": "beam_fire_downfwd.png",
+  "down": "beam_fire_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "beam_fire",
+ "names": {
+  "fwd": [
+   "beam_fire/f01",
+   "beam_fire/f02",
+   "beam_fire/f03",
+   "beam_fire/f04",
+   "beam_fire/f06",
+   "beam_fire/f08"
+  ],
+  "upfwd": [
+   "beam_fire_upfwd/f01",
+   "beam_fire_upfwd/f02",
+   "beam_fire_upfwd/f03",
+   "beam_fire_upfwd/f04",
+   "beam_fire_upfwd/f06",
+   "beam_fire_upfwd/f08"
+  ],
+  "up": [
+   "beam_fire_up/f01",
+   "beam_fire_up/f02",
+   "beam_fire_up/f03",
+   "beam_fire_up/f04",
+   "beam_fire_up/f06",
+   "beam_fire_up/f08"
+  ],
+  "downfwd": [
+   "beam_fire_downfwd/f01",
+   "beam_fire_downfwd/f04",
+   "beam_fire_downfwd/f05",
+   "beam_fire_downfwd/f06",
+   "beam_fire_downfwd/f07",
+   "beam_fire_downfwd/f08"
+  ],
+  "down": [
+   "beam_fire_down_v3/f01",
+   "beam_fire_down_v3/f02",
+   "beam_fire_down_v3/f03",
+   "beam_fire_down_v3/f04",
+   "beam_fire_down_v3/f06",
+   "beam_fire_down_v3/f08"
+  ]
+ },
+ "note": "beam fire: braced stance, both hands out. Drawings 2-5 are the hold (loop them while firing). Directions: fwd, upfwd, up, downfwd, down"
+}

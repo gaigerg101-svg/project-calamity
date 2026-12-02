@@ -1,0 +1,186 @@
+{
+ "frames": [
+  {
+   "filename": "sagitta_full_draw a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  },
+  {
+   "filename": "sagitta_full_draw a000 1",
+   "frame": {
+    "x": 30,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  },
+  {
+   "filename": "sagitta_full_draw a000 2",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  },
+  {
+   "filename": "sagitta_full_draw a000 3",
+   "frame": {
+    "x": 90,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  },
+  {
+   "filename": "sagitta_full_draw a000 4",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  },
+  {
+   "filename": "sagitta_full_draw a000 5",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 30
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "sagitta_full_draw.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 180,
+   "h": 30
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/draw-flash",
+   "name": "Draw flash",
+   "fps": 30,
+   "loop": false,
+   "frames": 6,
+   "frameSize": [
+    30,
+    30
+   ],
+   "pivot": [
+    15,
+    15
+   ],
+   "columns": 6,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "sagitta",
+   "snap": "sagitta,white",
+   "options": {
+    "palette": [
+     "#0c3f4c",
+     "#14808a",
+     "#2ed0be",
+     "#9af5dc",
+     "#f8f2e0"
+    ]
+   }
+  }
+ }
+}

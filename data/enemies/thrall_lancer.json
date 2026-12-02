@@ -1,0 +1,91 @@
+{
+ "id": "thrall_lancer",
+ "name": "Thrall Lancer",
+ "family": "human",
+ "_note": "Run 16 lane D: the small enemy that TEACHES DODGING (landing room, next to the Thrall that teaches parry). The Gilt Duelist's drawings re-dyed to dark iron with a wine cape (tools/r16d/make_lancer.py); the blade is the one pale thing on it. One verb: it stops 100 px away, COILS for 36 ticks with its body (crouches, the cape flares, the blade levels at the hip; the 'coil' row), then lunges about 100 px. The tell is RED (dodge): it cannot be parried. No gold anywhere on it. Ways out: jump over the low blade, or dash through / away; its aim locks 12 ticks before it goes. It then stands in the deep lunge for 54 ticks: the open recovery.",
+ "hp": 10,
+ "poise": 3,
+ "stagger_f": 60,
+ "speed_px_s": 34,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "weight": "medium",
+ "aura": "#7a3f48",
+ "verb": "stops short, coils low for 36 ticks (the cape flares, the blade levels), then lunges 100 px: red, it cannot be parried",
+ "answer": "dodge: jump over the low blade or dash through it; then hit it while it stands in the lunge (54 ticks)",
+ "body": [
+  16,
+  44
+ ],
+ "hurtbox": [
+  -9,
+  -46,
+  18,
+  46
+ ],
+ "engage_px": 100,
+ "aim_lock_f": 12,
+ "back_step_px_s": 30,
+ "back_step_f": 12,
+ "lunge_px_s": 600,
+ "lunge_f": 10,
+ "lunge_hold_f": 34,
+ "cooldown_f": 70,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "lunge": {
+   "tell_f": 36,
+   "active_f": 12,
+   "recover_f": 54,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    6,
+    -34,
+    44,
+    12
+   ],
+   "knock": [
+    240,
+    -120
+   ],
+   "tell_at": [
+    16,
+    -22
+   ],
+   "clip_tell": "coil",
+   "clip_attack": "lunge",
+   "clip_recover": "lunge"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_duelist_tell",
+  "attack": "enemy_duelist_thrust",
+  "hurt": "enemy_duelist_hurt",
+  "die": "enemy_die",
+  "block": "",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "rect": [
+   4,
+   -42,
+   48,
+   -10
+  ],
+  "colors": [
+   "#f8f2e0",
+   "#b5b4d0",
+   "#f4eee0",
+   "#d9cbb0"
+  ],
+  "pulse": true
+ },
+ "nature_fx": [{"on": "attack", "fx": "en23_lancer", "at": [22, 0], "flip": true}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en23_lancer", "at": [22, 0], "flip": true}]
+}

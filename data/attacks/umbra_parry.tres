@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"umbra_parry"
+source = "Night 02 A3: guard 6 perfect + 8 late frames, whiff recovery 14 f; a perfect parry runs the catch move and opens the counter window (F2 tab PARRY)."
+type = &"umbra"
+input_kind = &"parry"
+situation = &"any"
+startup_f = 0
+active_f = 14
+recovery_f = 14
+dash_cancel_from_f = 18
+damage = 0
+impact_tier = &"parry"
+hit_rects = Array[Rect2]([])
+move_mode = &"free"
+fallback_anim = &"parry_umbra"
+drawing_map = PackedInt32Array(0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6)
+swing_kind = &"none"
+grip_mode = &"daggers"
+hit_recipe = &"parry_perfect"
+parry_riposte_f = 24
+riposte_mult = 2.0
+parry_perfect_f = 6
+guard_up_f = 3
+parry_catch_id = &"umbra_parry_catch"
+repeat = false
+layer = &"full"
+dirs = 1
+plant = true

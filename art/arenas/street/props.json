@@ -1,0 +1,79 @@
+{
+ "room": "street",
+ "made_by": "tools/r27/w_spaces.py street (Run 27 lane W)",
+ "room_w": 800,
+ "floor_y": 320,
+ "plates": {
+  "far": 680,
+  "mid": 740
+ },
+ "sky": true,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "wall_1",
+   "piece": "code:garden_wall",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    0,
+    292,
+    800,
+    28
+   ]
+  },
+  {
+   "id": "house_a",
+   "piece": "gen:house_a",
+   "class": "structure",
+   "rule": "building",
+   "layer": "play",
+   "rect": [
+    -12,
+    163,
+    160,
+    157
+   ]
+  },
+  {
+   "id": "house_b",
+   "piece": "gen:house_b",
+   "class": "structure",
+   "rule": "building",
+   "layer": "play",
+   "rect": [
+    588,
+    153,
+    144,
+    167
+   ]
+  },
+  {
+   "id": "props_1",
+   "piece": "gen:street_props",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    470,
+    264,
+    125,
+    56
+   ]
+  },
+  {
+   "id": "mid_houses",
+   "piece": "gen:street_house_a+b (dark)",
+   "class": "structure",
+   "rule": "building",
+   "layer": "mid",
+   "rect": [
+    0,
+    96,
+    740,
+    224
+   ]
+  }
+ ]
+}

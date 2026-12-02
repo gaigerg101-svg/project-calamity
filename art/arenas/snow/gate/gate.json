@@ -1,0 +1,7 @@
+{
+ "_about": "Run 45 W: the Snow lock's ice gate (PixelLab create_image_pro 64x256, style = the Falls' own ice pillars, snapped to the belltower ramp by tools/r45w/snag_prep.py --biome=belltower): iceT1 a crystal monolith with snow ledges, iceT2 a frozen dead tree. slices: top once, mid repeated, bot (the foot) once; flat = the column's columns at the top row. (iceA..iceC: the first 64x128 set, kept unused.)",
+ "images": {
+  "iceT1": {"file": "res://art/arenas/snow/gate/iceT1.png", "size": [64, 256], "flat": [19, 47], "slices": {"top": [0, 103], "mid": [103, 154], "bot": [176, 256]}},
+  "iceT2": {"file": "res://art/arenas/snow/gate/iceT2.png", "size": [64, 256], "flat": [27, 38], "slices": {"top": [0, 102], "mid": [102, 177], "bot": [187, 256]}}
+ }
+}

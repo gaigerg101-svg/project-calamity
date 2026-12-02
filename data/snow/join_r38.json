@@ -1,0 +1,278 @@
+{
+ "_about": "Run 37 W: written by rooms/snow/_build/build_snow.py (the layout lives there). World px, y down, walk line y 320 on the flat pieces.",
+ "id": "join",
+ "top": 0,
+ "bottom": 360,
+ "floor_y": 320,
+ "start_x": 100,
+ "start_y": 320,
+ "exit_pad_px": 24,
+ "chunks": [
+  {
+   "id": "join_r38_0",
+   "path": "res://rooms/snow/chunks/join_r38_0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "join_r38_1",
+   "path": "res://rooms/snow/chunks/join_r38_1.tscn",
+   "x0": 640,
+   "x1": 1280
+  }
+ ],
+ "next": "pass_end",
+ "subs": [
+  {
+   "id": "j",
+   "x0": 0,
+   "x1": 1280
+  }
+ ],
+ "gusts": [],
+ "shelters": [],
+ "drifts": [
+  [
+   300,
+   420
+  ]
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_j_0",
+   "x": 100,
+   "y": 320
+  }
+ ],
+ "beats": [
+  {
+   "id": "j_a",
+   "sub": "j",
+   "x0": 0,
+   "x1": 640,
+   "ask": "the pass beyond: the last snow, the rib arching over"
+  },
+  {
+   "id": "j_b",
+   "sub": "j",
+   "x0": 640,
+   "x1": 1280,
+   "ask": "the Rib Gate: snow thins to ash, the Fortress far off"
+  }
+ ],
+ "lights": [],
+ "bands": [
+  {
+   "sub": "join",
+   "x0": 0,
+   "json": "res://art/arenas/snow/join/layers.json"
+  }
+ ],
+ "slots": [
+  {
+   "id": "SL6",
+   "sub": "j",
+   "x": 640,
+   "y": 320
+  }
+ ],
+ "joins": {},
+ "pits": [],
+ "plats": [],
+ "room_w": 1280,
+ "route": [
+  {
+   "op": "walk",
+   "x": 560
+  },
+  {
+   "op": "walk",
+   "x": 790
+  },
+  {
+   "op": "walk",
+   "x": 860
+  },
+  {
+   "op": "walk",
+   "x": 1000
+  },
+  {
+   "op": "walk",
+   "x": 1240
+  },
+  {
+   "op": "goto",
+   "x": 1250
+  }
+ ],
+ "ground": [
+  [
+   [
+    0,
+    320
+   ],
+   [
+    36,
+    317
+   ],
+   [
+    72,
+    305
+   ],
+   [
+    108,
+    305
+   ],
+   [
+    144,
+    308
+   ],
+   [
+    180,
+    317
+   ],
+   [
+    216,
+    320
+   ],
+   [
+    252,
+    320
+   ],
+   [
+    288,
+    320
+   ],
+   [
+    324,
+    319
+   ],
+   [
+    360,
+    310
+   ],
+   [
+    396,
+    305
+   ],
+   [
+    432,
+    310
+   ],
+   [
+    468,
+    319
+   ],
+   [
+    490,
+    320
+   ],
+   [
+    560,
+    296
+   ],
+   [
+    596,
+    293
+   ],
+   [
+    632,
+    285
+   ],
+   [
+    668,
+    290
+   ],
+   [
+    704,
+    296
+   ],
+   [
+    740,
+    293
+   ],
+   [
+    790,
+    296
+   ],
+   [
+    860,
+    320
+   ],
+   [
+    896,
+    319
+   ],
+   [
+    932,
+    320
+   ],
+   [
+    968,
+    320
+   ],
+   [
+    1004,
+    320
+   ],
+   [
+    1040,
+    320
+   ],
+   [
+    1076,
+    316
+   ],
+   [
+    1112,
+    311
+   ],
+   [
+    1148,
+    317
+   ],
+   [
+    1184,
+    320
+   ],
+   [
+    1220,
+    319
+   ],
+   [
+    1256,
+    319
+   ],
+   [
+    1280,
+    320
+   ]
+  ]
+ ],
+ "caps": [
+  {
+   "l": null,
+   "r": null
+  }
+ ],
+ "ribbons": [],
+ "items": [
+  {
+   "k": "slot",
+   "x": 640.0,
+   "y": 320.0,
+   "id": "SL6"
+  },
+  {
+   "k": "pole",
+   "x": 260.0,
+   "y": 320.0
+  },
+  {
+   "k": "pole",
+   "x": 1000.0,
+   "y": 320.0
+  }
+ ]
+}

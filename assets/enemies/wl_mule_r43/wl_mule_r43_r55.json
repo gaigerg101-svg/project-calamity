@@ -1,0 +1,96 @@
+{
+ "png": "wl_mule_r43_r55.png",
+ "cell": [
+  78,
+  71
+ ],
+ "anchor": [
+  38,
+  70
+ ],
+ "clips": {
+  "slam_tell_r55": {
+   "row": 0,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    11,
+    4
+   ],
+   "raw": true,
+   "loop_from": 6
+  },
+  "slam_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    2
+   ],
+   "raw": true
+  },
+  "slam_recover_r55": {
+   "row": 2,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  },
+  "hurt_r55": {
+   "row": 3,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "collapse_r55": {
+   "row": 4,
+   "frames": 8,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  }
+ },
+ "aliases": {
+  "rear": "collapse_r55"
+ },
+ "_about": "Run 55 lane A: tools/r55a/mule55.py (method ii: the rig on the R43 drawing + drawn fore legs, batch 30 s1, and the open-mouth head, batch 31 c02, as a part swap; hurt / death ONE drawn pose each, batches 32 c03, 33 c09 / c13); loaded by EnemyArt only while R55Scope.enemy_anim(). aliases: OxCarrier's collapse reads 'rear' when it dies (the slam itself plays slam_*_r55)"
+}

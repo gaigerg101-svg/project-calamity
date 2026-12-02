@@ -1,0 +1,255 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "magic_cast_l_up",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "magic_cast_l_up": {
+   "dir": "",
+   "mask": "masks/magic_cast_l_up.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      33,
+      12
+     ],
+     "back": [
+      27,
+      25
+     ],
+     "hand": [
+      45,
+      26
+     ],
+     "hand_back": [
+      26,
+      34
+     ],
+     "boots_px": 34,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      34,
+      17
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      41,
+      9
+     ],
+     "back": [
+      24,
+      24
+     ],
+     "hand": [
+      34,
+      22
+     ],
+     "hand_back": [
+      19,
+      32
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      16
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      41,
+      9
+     ],
+     "back": [
+      24,
+      24
+     ],
+     "hand": [
+      34,
+      22
+     ],
+     "hand_back": [
+      19,
+      32
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      16
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      41,
+      9
+     ],
+     "back": [
+      24,
+      24
+     ],
+     "hand": [
+      34,
+      22
+     ],
+     "hand_back": [
+      19,
+      32
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      16
+     ]
+    },
+    {
+     "i": 4,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      41,
+      9
+     ],
+     "back": [
+      24,
+      24
+     ],
+     "hand": [
+      34,
+      22
+     ],
+     "hand_back": [
+      19,
+      32
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      16
+     ]
+    },
+    {
+     "i": 5,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      41,
+      9
+     ],
+     "back": [
+      24,
+      24
+     ],
+     "hand": [
+      34,
+      22
+     ],
+     "hand_back": [
+      19,
+      32
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      16
+     ]
+    },
+    {
+     "i": 6,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      38,
+      59
+     ],
+     "head": [
+      32,
+      12
+     ],
+     "back": [
+      25,
+      25
+     ],
+     "hand": [
+      22,
+      35
+     ],
+     "hand_back": [
+      22,
+      35
+     ],
+     "boots_px": 34,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      33,
+      17
+     ]
+    }
+   ]
+  }
+ },
+ "about_r21_eye": "Run 21 A: tools/r21/a_eyes_head.py (the eye on his face, not on the raised hand)"
+}

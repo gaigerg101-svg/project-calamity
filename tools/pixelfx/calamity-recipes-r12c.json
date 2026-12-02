@@ -1,0 +1,573 @@
+{
+  "_about": "Run 12 lane C: the mage skill vortex. Lead pick (fx_picks row 50): A, the arcane tornado (proofs/r12/c/vortex_pick.png), at game size so it never covers him. tools/fx_import.py --recipe <id> --catalog data/fx_catalog_r12c.json",
+  "skill_vortex_a": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#2e2273",
+        "#2e2273",
+        "#5b47c9",
+        "#5b47c9",
+        "#8f80f0",
+        "#d0c8ff",
+        "#f8f2e0"
+      ],
+      "dust": [
+        "#1a1526",
+        "#2e2273",
+        "#5b47c9",
+        "#8f80f0",
+        "#d0c8ff"
+      ],
+      "leaves": [
+        "#2e2273",
+        "#5b47c9",
+        "#8f80f0",
+        "#d0c8ff",
+        "#2e2273",
+        "#5b47c9",
+        "#8f80f0",
+        "#f8f2e0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "arcanum,white",
+    "ramp": "arcanum",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the ground vortex: a funnel standing on the floor, dust at its foot"
+  },
+  "skill_vortex_air": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#2e2273",
+        "#2e2273",
+        "#5b47c9",
+        "#5b47c9",
+        "#8f80f0",
+        "#d0c8ff",
+        "#f8f2e0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "arcanum,white",
+    "ramp": "arcanum",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_vortex_fire": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#8a4410",
+        "#8a4410",
+        "#bf5700",
+        "#bf5700",
+        "#e8823a",
+        "#ffc890",
+        "#f8f2e0"
+      ],
+      "dust": [
+        "#1a1526",
+        "#8a4410",
+        "#bf5700",
+        "#e8823a",
+        "#ffc890"
+      ],
+      "leaves": [
+        "#8a4410",
+        "#bf5700",
+        "#e8823a",
+        "#ffc890",
+        "#8a4410",
+        "#bf5700",
+        "#e8823a",
+        "#f8f2e0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "umbra,white",
+    "ramp": "umbra",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the fire recolour of pick A (row 50): one clear colour per element"
+  },
+  "skill_vortex_air_fire": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#8a4410",
+        "#8a4410",
+        "#bf5700",
+        "#bf5700",
+        "#e8823a",
+        "#ffc890",
+        "#f8f2e0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "umbra,white",
+    "ramp": "umbra",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_vortex_frost": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#4a4166",
+        "#766c98",
+        "#9af5dc",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "dust": [
+        "#4a4166",
+        "#766c98",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "leaves": [
+        "#766c98",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#766c98",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "steel,sagitta_4,white",
+    "ramp": "soul_ink",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the frost recolour of pick A (row 50): one clear colour per element"
+  },
+  "skill_vortex_air_frost": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#4a4166",
+        "#766c98",
+        "#9af5dc",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "steel,sagitta_4,white",
+    "ramp": "steel",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_vortex_storm": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#2e2742",
+        "#4666e0",
+        "#4666e0",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "dust": [
+        "#1a1526",
+        "#2e2742",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0"
+      ],
+      "leaves": [
+        "#2e2742",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0",
+        "#2e2742",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink_blue,night,dusk,white",
+    "ramp": "soul_ink",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the storm funnel on its own ramp"
+  },
+  "skill_vortex_air_storm": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#2e2742",
+        "#4666e0",
+        "#4666e0",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink_blue,night,dusk,white",
+    "ramp": "soul_ink",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_vortex_void": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#0b0912",
+        "#0b0912",
+        "#1a1526",
+        "#1a1526",
+        "#2e2742",
+        "#4a4166",
+        "#766c98",
+        "#b5b4d0"
+      ],
+      "dust": [
+        "#0b0912",
+        "#0b0912",
+        "#1a1526",
+        "#4a4166",
+        "#766c98"
+      ],
+      "leaves": [
+        "#0b0912",
+        "#1a1526",
+        "#4a4166",
+        "#766c98",
+        "#0b0912",
+        "#1a1526",
+        "#4a4166",
+        "#b5b4d0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink,night,dusk,cloth_mid,lavender,steel",
+    "ramp": "steel",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the void funnel on its own ramp"
+  },
+  "skill_vortex_air_void": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#0b0912",
+        "#0b0912",
+        "#1a1526",
+        "#1a1526",
+        "#2e2742",
+        "#4a4166",
+        "#766c98",
+        "#b5b4d0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink,night,dusk,cloth_mid,lavender,steel",
+    "ramp": "steel",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_vortex_blood": {
+    "effect": "calamity/skill-vortex",
+    "opts": {
+      "palette": [
+        "#4e1030",
+        "#4e1030",
+        "#9a1d3c",
+        "#9a1d3c",
+        "#e0314a",
+        "#e0314a",
+        "#ff7a66",
+        "#f8f2e0"
+      ],
+      "dust": [
+        "#4e1030",
+        "#4e1030",
+        "#9a1d3c",
+        "#e0314a",
+        "#ff7a66"
+      ],
+      "leaves": [
+        "#4e1030",
+        "#9a1d3c",
+        "#e0314a",
+        "#ff7a66",
+        "#4e1030",
+        "#9a1d3c",
+        "#e0314a",
+        "#f8f2e0"
+      ],
+      "height": 40,
+      "scale": 0.72,
+      "floating": false,
+      "seed": 4
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ferrum,white",
+    "ramp": "ferrum",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the blood recolour of pick A (row 50): one clear colour per element"
+  },
+  "skill_vortex_air_blood": {
+    "effect": "calamity/skill-spiral",
+    "opts": {
+      "palette": [
+        "#4e1030",
+        "#4e1030",
+        "#9a1d3c",
+        "#9a1d3c",
+        "#e0314a",
+        "#e0314a",
+        "#ff7a66",
+        "#f8f2e0"
+      ],
+      "scale": 0.6,
+      "seed": 5
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ferrum,white",
+    "ramp": "ferrum",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the air form (lead, critic b2): a suspended spiral, no funnel foot"
+  },
+  "skill_burst_fire": {
+    "effect": "calamity/path-ember",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#8a4410",
+        "#8a4410",
+        "#bf5700",
+        "#bf5700",
+        "#e8823a",
+        "#ffc890",
+        "#f8f2e0",
+        "#f8f2e0"
+      ]
+    },
+    "angles": [
+      0
+    ],
+    "snap": "umbra,white",
+    "ramp": "umbra",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 30,
+    "_note": "the fire shape: picked by eye, proofs/r12/c/el_shapes_pick.png"
+  },
+  "skill_burst_frost": {
+    "effect": "ice/ice-spikes",
+    "opts": {
+      "palette": [
+        "#4a4166",
+        "#766c98",
+        "#9af5dc",
+        "#9af5dc",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ],
+      "reach": 44,
+      "height": 34
+    },
+    "angles": [
+      0
+    ],
+    "snap": "steel,sagitta_4,white",
+    "ramp": "steel",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 10,
+    "_note": "the frost shape: picked by eye, proofs/r12/c/el_shapes_pick.png"
+  },
+  "skill_burst_storm": {
+    "effect": "calamity/path-storm",
+    "opts": {
+      "palette": [
+        "#1a1526",
+        "#2e2742",
+        "#4666e0",
+        "#4666e0",
+        "#4666e0",
+        "#b5b4d0",
+        "#f8f2e0",
+        "#f8f2e0",
+        "#f8f2e0"
+      ]
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink_blue,night,dusk,white",
+    "ramp": "soul_ink",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 30,
+    "_note": "the storm shape: picked by eye, proofs/r12/c/el_shapes_pick.png"
+  },
+  "skill_burst_void": {
+    "effect": "shadow/shadow-flames",
+    "opts": {
+      "palette": [
+        "#0b0912",
+        "#0b0912",
+        "#1a1526",
+        "#1a1526",
+        "#2e2742",
+        "#4a4166",
+        "#766c98",
+        "#b5b4d0",
+        "#b5b4d0"
+      ]
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ink,night,dusk,cloth_mid,lavender,steel",
+    "ramp": "steel",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 15,
+    "_note": "the void shape: picked by eye, proofs/r12/c/el_shapes_pick.png"
+  },
+  "skill_burst_blood": {
+    "effect": "calamity/path-blood",
+    "opts": {
+      "palette": [
+        "#4e1030",
+        "#4e1030",
+        "#9a1d3c",
+        "#9a1d3c",
+        "#e0314a",
+        "#e0314a",
+        "#ff7a66",
+        "#f8f2e0",
+        "#f8f2e0"
+      ]
+    },
+    "angles": [
+      0
+    ],
+    "snap": "ferrum,white",
+    "ramp": "ferrum",
+    "kind": "charged",
+    "max": 128,
+    "pad": 1,
+    "fps": 20,
+    "_note": "the blood shape: picked by eye, proofs/r12/c/el_shapes_pick.png"
+  }
+}

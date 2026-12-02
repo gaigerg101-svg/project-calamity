@@ -1,0 +1,19 @@
+{
+ "_about": "Run 56 lane B: the Mill Yard's fg band (R56Bands; WORLD > R56 BACKGROUNDS). The far / mid / near plates are StorySpace's own (art/arenas/training56/*.png, under R56 TUTORIAL). Built by tools/r56b/millyard_bands.py.",
+ "_rule": "fg 5/4 looped, y 320..360 (tufts only below y 326), never over a fighter's body",
+ "spaces": {
+  "training56": {
+   "bands": [
+    {
+     "name": "fg",
+     "png": "res://art/arenas/training56/fg_r56.png",
+     "rate": 1.25,
+     "x": 0,
+     "y": 320,
+     "z": 30,
+     "wrap": true
+    }
+   ]
+  }
+ }
+}

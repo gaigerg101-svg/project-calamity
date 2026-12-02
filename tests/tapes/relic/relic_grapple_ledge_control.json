@@ -1,0 +1,37 @@
+{
+ "name": "relic_grapple_ledge_control",
+ "relics": [],
+ "length": 150,
+ "preset": "classic",
+ "spawn": [
+  5960,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "move_up": [
+   [
+    8,
+    12
+   ]
+  ],
+  "grapple": [
+   [
+    9,
+    11
+   ]
+  ],
+  "jump": [
+   [
+    29,
+    45
+   ]
+  ],
+  "move_right": [
+   [
+    50,
+    82
+   ]
+  ]
+ }
+}

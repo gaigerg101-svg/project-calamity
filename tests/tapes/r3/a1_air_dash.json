@@ -1,0 +1,91 @@
+{
+ "name": "r3_a1_air_dash",
+ "preset": "crisp",
+ "relics": [
+  "sigh",
+  "wings"
+ ],
+ "length": 530,
+ "spawn": [
+  200,
+  448
+ ],
+ "facing": 1,
+ "_about": "Run 03 A1 reel tape for res://rooms/test/movement_lab.tscn (the flat floor at the spawn is about 300 px wide): a jump leaning forward (rise, apex), a double jump, the glide (jump held while falling), land, a high jump + double jump + dive (down held), then four dashes (left, right, left, and one in the air). The dash effect is an F2 value, not a tape key: run the tape with `-- --dash_fx=1`, `=2`, `=3` (0 = none); `-- --awaken=N` shows awakening stage N.",
+ "holds": {
+  "move_right": [
+   [
+    20,
+    46
+   ],
+   [
+    372,
+    402
+   ],
+   [
+    492,
+    520
+   ]
+  ],
+  "move_left": [
+   [
+    300,
+    330
+   ],
+   [
+    444,
+    474
+   ]
+  ],
+  "jump": [
+   [
+    20,
+    40
+   ],
+   [
+    50,
+    52
+   ],
+   [
+    84,
+    132
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    203,
+    205
+   ],
+   [
+    490,
+    508
+   ]
+  ],
+  "move_down": [
+   [
+    216,
+    262
+   ]
+  ],
+  "dash": [
+   [
+    305,
+    307
+   ],
+   [
+    377,
+    379
+   ],
+   [
+    449,
+    451
+   ],
+   [
+    498,
+    500
+   ]
+  ]
+ }
+}

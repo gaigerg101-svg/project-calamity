@@ -1,0 +1,41 @@
+{
+ "_about": "Run 19 lane C (tools/r19/ending_world.py): the ride's panorama for lane B's CinemaBackdrop",
+ "layers": [
+  {
+   "file": "00_sky.png",
+   "parallax": 0.04,
+   "x": -16,
+   "y": -10,
+   "tile_x": false,
+   "drift": 0.0,
+   "rise": 0.15
+  },
+  {
+   "file": "10_sea_far.png",
+   "parallax": 0.15,
+   "x": 0,
+   "y": 238,
+   "tile_x": true,
+   "drift": -0.6,
+   "rise": 0.55
+  },
+  {
+   "file": "20_sea_near.png",
+   "parallax": 0.3,
+   "x": 0,
+   "y": 262,
+   "tile_x": true,
+   "drift": -1.6,
+   "rise": 1.0
+  },
+  {
+   "file": "25_streak_clouds.png",
+   "parallax": 0.6,
+   "x": 0,
+   "y": 40,
+   "tile_x": true,
+   "drift": -6.0,
+   "rise": 1.4
+  }
+ ]
+}

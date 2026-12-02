@@ -1,0 +1,48 @@
+{
+ "_about": "Run 36 lane B: the rot-root serpent, the Forest's new end boss (F2 BOSSES > FOREST BOSS > R36 FOREST BOSS; OFF = the Sapheart). Ticks at 60 Hz. tell_f = ticks of the move's shape before anything hurts (>= 24; a big move >= 36: rules C6 / D2); punish_f = the shown gap after the move (>= 30). game/bosses/forest/rot_serpent.gd reads this file; tests/r36_b_attack_table_test.gd holds every number against the rules. The name is a WORKING name (GG decides the real one).",
+ "name": "THE ROT SERPENT",
+ "hp": 330,
+ "plea_hp": 1,
+ "intro_f": 90,
+ "segments": 14,
+ "wound_every": 3,
+ "seg_damage_mult": 0.5,
+ "seg_gate_f": 6,
+ "any_gate_f": 8,
+ "head_exposed_mult": 1.5,
+ "hurt_quiet_f": 36,
+ "swim_speed": 2.6,
+ "swim_lambda": 250,
+ "under_px": 100,
+ "gap_f": [70, 52],
+ "p2_gap_mult": 0.6,
+ "p2_at": 0.5,
+ "ignite_f": 96,
+ "opening_moves": ["erupt", "spears", "lunge"],
+ "moves": {
+  "erupt": {
+   "tell_f": 44, "colour_f": 8, "lock_f": 28, "punish_f": 56, "big": true,
+   "damage": 1, "travel_speed": 6.5, "travel_max_f": 70, "rise_f": 22, "active_f": 8, "half": 90, "rear_h": 96, "window_f": 56, "sink_f": 28, "w": 20,
+   "weight": 3
+  },
+  "lunge": {
+   "tell_f": 40, "colour_f": 8, "lock_f": 28, "punish_f": 44, "big": true,
+   "damage": 1, "travel_speed": 8.0, "rise_f": 18, "reach": 440, "speed": 11.0, "window_f": 44, "weight": 3
+  },
+  "burst": {
+   "tell_f": 46, "colour_f": 8, "lock_f": 8, "punish_f": 40, "big": true,
+   "damage": 1, "travel_speed": 7.0, "rise_f": 22, "half": 80, "rear_h": 88, "warn_f": 16, "stagger_f": 9, "speed": 1.7, "grav": 0.034, "spread_px": 70,
+   "weight": 3
+  },
+  "spears": {
+   "tell_f": 42, "colour_f": 8, "lock_f": 8, "punish_f": 40, "big": true,
+   "damage": 1, "count": 7, "step_px": 46, "link_f": 6, "hot_f": 26, "active_f": 10, "lie_f": 28, "w": 18, "h": 54, "weight": 3
+  },
+  "arch": {
+   "tell_f": 44, "colour_f": 8, "lock_f": 24, "punish_f": 44, "big": true,
+   "damage": 1, "travel_speed": 8.0, "half_span": 130, "apex": 104, "arc_f": 78, "weight": 2
+  }
+ },
+ "p2_chain": {"erupt": ["burst_small"]},
+ "burst_small": {"count": 3, "warn_f": 16, "speed": 1.6, "grav": 0.034, "spread_px": 60}
+}

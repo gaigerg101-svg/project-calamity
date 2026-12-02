@@ -1,0 +1,91 @@
+{
+ "_about": "Run 12 lane A: wall-slide dust candidates, at most 16 px wide (lead picks by eye from proofs/r12/a/pick_wall_dust.png). No sound.",
+ "wall_dust_a": {
+  "opts": {
+   "kind": "jump"
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "calamity/dust-puff",
+  "kind": "impact",
+  "max": 24,
+  "once": true,
+  "crop": [
+   6,
+   12,
+   6,
+   2
+  ],
+  "_note": "the Gale puff's small jump kick, both sides"
+ },
+ "wall_dust_b": {
+  "opts": {
+   "kind": "jump"
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "calamity/dust-puff",
+  "kind": "impact",
+  "max": 24,
+  "once": true,
+  "crop": [
+   0,
+   12,
+   10,
+   2
+  ],
+  "_note": "one side only of the same kick: puffs roll off the wall into the room"
+ },
+ "wall_dust_c": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "calamity/fizzle-puff",
+  "kind": "impact",
+  "max": 32,
+  "once": true,
+  "crop": [
+   7,
+   12,
+   7,
+   8
+  ],
+  "_note": "the fizzle's puffs (origin = the palm) in dust colours, with three small falling grains"
+ },
+ "loco_wall_dust": {
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "steel,white,lavender,dusk",
+  "ramp": "steel",
+  "pad": 1,
+  "fps": 30,
+  "effect": "calamity/fizzle-puff",
+  "kind": "impact",
+  "max": 32,
+  "once": true,
+  "crop": [
+   7,
+   12,
+   7,
+   8
+  ],
+  "_note": "Run 12 lead pick 51 (wall_dust_c): the wall-slide dust at the hand. loco_ prefix = drawn behind him (FxSpawner.BEHIND_HERO); not in fx_sounds: no sound"
+ }
+}

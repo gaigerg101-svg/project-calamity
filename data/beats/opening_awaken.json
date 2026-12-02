@@ -1,0 +1,72 @@
+{
+ "id": "opening_awaken",
+ "kind": "scene",
+ "label": "OPENING: THE AWAKENING",
+ "desc": "the rain stops in the air, his eye lights, the trail streams from it",
+ "cooldown": 600,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 10
+  },
+  {
+   "op": "dip",
+   "db": -14,
+   "f": 170
+  },
+  {
+   "op": "mark",
+   "name": "hush"
+  },
+  {
+   "op": "wait",
+   "f": 44
+  },
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -26
+  },
+  {
+   "op": "wait",
+   "f": 20
+  },
+  {
+   "op": "mark",
+   "name": "ignite"
+  },
+  {
+   "op": "wait",
+   "f": 64
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "mark",
+   "name": "release"
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 14
+  },
+  {
+   "op": "wait",
+   "f": 14
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

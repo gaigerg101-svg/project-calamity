@@ -1,0 +1,17 @@
+{
+ "id": "finale_lightning",
+ "kind": "stinger",
+ "label": "FINALE: LIGHTNING",
+ "desc": "lightning inside the clouds: a mark for the sky layer, a far thunder hook; the screen never whitens",
+ "cooldown": 600,
+ "steps": [
+  {
+   "op": "mark",
+   "name": "lightning"
+  },
+  {
+   "op": "hook",
+   "id": "fin_thunder_far"
+  }
+ ]
+}

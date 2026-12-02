@@ -1,0 +1,191 @@
+{
+ "hit_r21_arcanum_b": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   68,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   21,
+   57
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_arcanum_b/hit_r21_arcanum_b.png",
+  "json": "res://assets/approved/fx/hit_r21_arcanum_b/hit_r21_arcanum_b.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_arcanum_b/hit_r21_arcanum_b.tres"
+ },
+ "hit_r21_arcanum_big": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   116,
+   116
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   70
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_arcanum_big/hit_r21_arcanum_big.png",
+  "json": "res://assets/approved/fx/hit_r21_arcanum_big/hit_r21_arcanum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_arcanum_big/hit_r21_arcanum_big.tres"
+ },
+ "hit_r21_arcanum_c": {
+  "pixelfx_id": "calamity/sigil-burst",
+  "palette_ramp": "arcanum",
+  "kind": "impact",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   46,
+   40
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   20
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_arcanum_c/hit_r21_arcanum_c.png",
+  "json": "res://assets/approved/fx/hit_r21_arcanum_c/hit_r21_arcanum_c.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_arcanum_c/hit_r21_arcanum_c.tres"
+ },
+ "hit_r21_ferrum_b": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   68,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   21,
+   57
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_ferrum_b/hit_r21_ferrum_b.png",
+  "json": "res://assets/approved/fx/hit_r21_ferrum_b/hit_r21_ferrum_b.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_ferrum_b/hit_r21_ferrum_b.tres"
+ },
+ "hit_r21_ferrum_big": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   116,
+   116
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   70
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_ferrum_big/hit_r21_ferrum_big.png",
+  "json": "res://assets/approved/fx/hit_r21_ferrum_big/hit_r21_ferrum_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_ferrum_big/hit_r21_ferrum_big.tres"
+ },
+ "hit_r21_sagitta_b": {
+  "pixelfx_id": "calamity/hit-spark",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   68,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   21,
+   57
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_sagitta_b/hit_r21_sagitta_b.png",
+  "json": "res://assets/approved/fx/hit_r21_sagitta_b/hit_r21_sagitta_b.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_sagitta_b/hit_r21_sagitta_b.tres"
+ },
+ "hit_r21_sagitta_big": {
+  "pixelfx_id": "calamity/crit-hit",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "size": [
+   116,
+   116
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   70
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/hit_r21_sagitta_big/hit_r21_sagitta_big.png",
+  "json": "res://assets/approved/fx/hit_r21_sagitta_big/hit_r21_sagitta_big.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/hit_r21_sagitta_big/hit_r21_sagitta_big.tres"
+ }
+}

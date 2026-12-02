@@ -1,0 +1,173 @@
+{
+ "id": "seren28",
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  40,
+  77
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 2,
+   "fps": 5,
+   "loop": true,
+   "holds": [
+    12,
+    12
+   ]
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 10,
+   "loop": true,
+   "holds": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "thrust": {
+   "row": 2,
+   "frames": 9,
+   "fps": 14,
+   "loop": false,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    6,
+    8
+   ]
+  },
+  "stance": {
+   "row": 3,
+   "frames": 2,
+   "fps": 5,
+   "loop": true,
+   "holds": [
+    12,
+    12
+   ]
+  },
+  "hurt": {
+   "row": 4,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    6,
+    6,
+    6
+   ]
+  },
+  "block": {
+   "row": 5,
+   "frames": 2,
+   "fps": 7,
+   "loop": false,
+   "holds": [
+    6,
+    12
+   ]
+  },
+  "talk": {
+   "row": 6,
+   "frames": 3,
+   "fps": 8,
+   "loop": true,
+   "holds": [
+    8,
+    8,
+    8
+   ]
+  },
+  "offer_hand": {
+   "row": 7,
+   "frames": 4,
+   "fps": 5,
+   "loop": false,
+   "holds": [
+    5,
+    5,
+    6,
+    30
+   ]
+  },
+  "sit": {
+   "row": 8,
+   "frames": 3,
+   "fps": 4,
+   "loop": false,
+   "holds": [
+    6,
+    8,
+    30
+   ]
+  },
+  "step_back": {
+   "row": 9,
+   "frames": 5,
+   "fps": 6,
+   "loop": false,
+   "holds": [
+    5,
+    5,
+    5,
+    6,
+    30
+   ]
+  },
+  "r59_thrust": {
+   "row": 10,
+   "frames": 11,
+   "fps": 14,
+   "loop": false,
+   "holds": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    3,
+    3,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "r59_cut": {
+   "row": 11,
+   "frames": 11,
+   "fps": 14,
+   "loop": false,
+   "holds": [
+    9,
+    9,
+    9,
+    9,
+    2,
+    3,
+    3,
+    10,
+    10,
+    10,
+    10
+   ]
+  }
+ },
+ "_r28": "Run 28 O: Seren's two fixes (Run 27 judge + GG): the ponytail cut to <= ~10 px from its tie (whole drawn pixels removed, orphans cleared: tools/r28/o_seren_fix.py), a readable hand on the hilt. F2 STORY > R28 SEREN (OFF until judged)."
+}

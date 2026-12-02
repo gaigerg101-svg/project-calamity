@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://tools/r51q/entrance_cap.gd" id="1"]
+[ext_resource type="Script" path="res://tools/r51q/audit_rec.gd" id="2"]
+
+[node name="R51QEntrance" type="Node"]
+script = ExtResource("1")
+
+[node name="Rec" type="Node" parent="."]
+script = ExtResource("2")

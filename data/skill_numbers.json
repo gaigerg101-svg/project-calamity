@@ -1,0 +1,67 @@
+{
+  "_about": "Run 11 lane D: the numbers the Grimoire's info box shows under a skill node (GameSettings-free, read by game/ui/grimoire/skill_numbers.gd). Taken from docs/design/ABILITIES.md (lane A, Run 11) and data/skill_nodes.json; a special's mana cost is read live (F2 MANA > SPECIAL COST). Damage is on one target. Keep in step with ABILITIES.md when a number changes.",
+  "nodes": {
+    "sword_dash_slash": {
+      "damage": "3",
+      "range": "dash + 66 px"
+    },
+    "sword_spin": {
+      "damage": "6",
+      "range": "62 px each side"
+    },
+    "sword_cleave": {
+      "damage": "4-9",
+      "range": "94-118 px"
+    },
+    "sword_reaper": {
+      "damage": "5",
+      "range": "110 px ahead"
+    },
+    "magic_beam": {
+      "damage": "8+6+6",
+      "range": "screen edge"
+    },
+    "magic_pillar": {
+      "damage": "5",
+      "range": "44-116 px"
+    },
+    "magic_starfall": {
+      "damage": "3 a star",
+      "range": "130 px wide"
+    },
+    "magic_void": {
+      "damage": "2 a tick",
+      "range": "106 px"
+    },
+    "bow_laser": {
+      "damage": "12+4x5",
+      "range": "screen edge"
+    },
+    "bow_ice": {
+      "damage": "6 + freeze",
+      "range": "670 px"
+    },
+    "bow_spirit": {
+      "damage": "2 each",
+      "range": "540 px, homing"
+    },
+    "magic_pillar_twice": {
+      "damage": "10 in all"
+    },
+    "bow_laser_linger": {
+      "extra": "lasts 80 ticks"
+    },
+    "bow_triple": {
+      "extra": "3 arrows a tap"
+    },
+    "bow_ricochet": {
+      "extra": "1 bounce"
+    },
+    "bow_quick_draw": {
+      "extra": "draw speed x1.25"
+    },
+    "bow_fletching": {
+      "extra": "pierces 1 foe"
+    }
+  }
+}

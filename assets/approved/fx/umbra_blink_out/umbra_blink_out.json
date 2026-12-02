@@ -1,0 +1,253 @@
+{
+ "frames": [
+  {
+   "filename": "umbra_blink_out a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 1",
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 2",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 3",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 4",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 5",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 6",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 7",
+   "frame": {
+    "x": 350,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  },
+  {
+   "filename": "umbra_blink_out a000 8",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 58
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "umbra_blink_out.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 450,
+   "h": 58
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/hero_blink",
+   "name": "Hero blink",
+   "fps": 30,
+   "loop": false,
+   "frames": 9,
+   "frameSize": [
+    50,
+    58
+   ],
+   "pivot": [
+    24,
+    53
+   ],
+   "columns": 9,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "umbra,white",
+   "options": {
+    "palette": [
+     "#8a4410",
+     "#bf5700",
+     "#e8823a",
+     "#ffc890",
+     "#f8f2e0"
+    ],
+    "dir": "out"
+   }
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  3,
+  3,
+  3,
+  4
+ ],
+ "ticks": 13,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "bow_draw_fwd.png",
+  "upfwd": "bow_draw_upfwd.png",
+  "up": "bow_draw_up.png",
+  "downfwd": "bow_draw_downfwd.png",
+  "down": "bow_draw_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "bow_draw",
+ "names": {
+  "fwd": [
+   "bow_fwd_v2/f02",
+   "bow_fwd_v2/f03",
+   "bow_fwd_v2/f04",
+   "bow_fwd_v2/f05"
+  ],
+  "upfwd": [
+   "bow_upfwd_v3/f01",
+   "bow_upfwd_v3/f02",
+   "bow_upfwd_v3/f03",
+   "bow_upfwd_v3/f04"
+  ],
+  "up": [
+   "bow_up_v5/f01",
+   "bow_up_v5/f02",
+   "bow_up_v5/f03",
+   "bow_up_v5/f04"
+  ],
+  "downfwd": [
+   "bow_downfwd/f01",
+   "bow_downfwd/f03",
+   "bow_downfwd/f04",
+   "bow_downfwd/f05"
+  ],
+  "down": [
+   "bow_down_v3/f01",
+   "bow_down_v3/f02",
+   "bow_down_v3/f03",
+   "bow_down_v3/f04"
+  ]
+ },
+ "note": "Sagitta bow, the draw: 0 ready (bow raised), 1 nock, 2 pull, 3 full draw. For sagitta_quick / sagitta_heavy / sagitta_charge startup. weapon_baked: the bow is in the drawing. down shows the down-forward-ish take bow_down_v3 (a bow pointing straight down is cut by the belt line)",
+ "weapon_baked": true
+}

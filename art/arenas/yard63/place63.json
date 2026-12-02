@@ -1,0 +1,513 @@
+{
+ "_what": "Run 63 W (WORLD > R63 YARD, docs/goal63/W1_YARD_TABLE.md): the yard's three backdrops and each room's kit, read by game/world/r58/tutorial_art/r58_tutorial_art.gd through R63Yard only while the row is ON. sets: a backdrop and its light (tint) per group of rooms; a room with its own \"bands\" shows its own still view of the skyline (x_off px into the picture, flip = mirrored; the lead's readers, round 1: inside a band the rooms read as one room), clipped to the room (the seam stands behind the gate's pier). rooms: per room id its set, its back-wall pieces and its ONE big landmark no neighbour has (x = left edge, y = bottom line under the floor, as place.json), its ground course (pave_<g>_n / face_<g>_n in assets/world/yard63/, or the shipped pave_n / face_n when g is empty), the face of a raised piece (raise), and tex swaps (a kit file -> its recolour, only inside this room). Lane A repaints any yard63 file by name.",
+ "sets": {
+  "b1": {
+   "rooms": [
+    "move",
+    "jump",
+    "drop"
+   ],
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b1.png",
+     "y": 0,
+     "z": -40
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/tutorial58/mid.png",
+     "y": 100,
+     "z": -30
+    }
+   ]
+  },
+  "b2": {
+   "tint": "#c9d3f2",
+   "rooms": [
+    "attack",
+    "air_attack",
+    "dash"
+   ],
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b2.png",
+     "y": 0,
+     "z": -40
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b2.png",
+     "y": -60,
+     "z": -30
+    }
+   ]
+  },
+  "b3": {
+   "tint": "#9fa3d6",
+   "rooms": [
+    "parry",
+    "spar",
+    "weapon"
+   ],
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b3.png",
+     "y": 0,
+     "z": -40
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b3.png",
+     "y": -60,
+     "z": -30
+    }
+   ]
+  }
+ },
+ "rooms": {
+  "move": {
+   "set": "b1",
+   "kit": "KA",
+   "ground": "",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b1.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 0
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/tutorial58/mid.png",
+     "y": 100,
+     "z": -30,
+     "x_off": 0
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_c",
+     "png": "r59/wall59_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_a",
+     "png": "r59/wall59_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "jump": {
+   "set": "b1",
+   "kit": "KB",
+   "ground": "moss",
+   "raise": "pale",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b1.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 1080
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/tutorial58/mid.png",
+     "y": 100,
+     "z": -30,
+     "x_off": 0,
+     "flip": true
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_e",
+     "png": "r59/wall59_e.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_d",
+     "png": "r59/wall59_d.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "drop": {
+   "set": "b1",
+   "kit": "KC",
+   "ground": "earth",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b1.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 388
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/tutorial58/mid.png",
+     "y": 100,
+     "z": -30,
+     "x_off": 308
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_f",
+     "png": "r59/wall59_f.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_a",
+     "png": "r59/wall59_a.png",
+     "x": 338,
+     "y": 2,
+     "z": -20
+    }
+   ],
+   "swap": {
+    "r59/plank59_m.png": "res://assets/world/yard63/plank_oak_m.png",
+    "r59/plank59_l.png": "res://assets/world/yard63/plank_oak_l.png",
+    "r59/plank59_r.png": "res://assets/world/yard63/plank_oak_r.png",
+    "r59/post59_shaft.png": "res://assets/world/yard63/post_shaft_pale.png",
+    "r59/gal_shaft.png": "res://assets/world/yard63/gal_shaft_pale.png",
+    "r59/gal_foot.png": "res://assets/world/yard63/gal_foot_pale.png"
+   }
+  },
+  "attack": {
+   "set": "b2",
+   "kit": "KE",
+   "ground": "flag",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b2.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 168
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b2.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 0
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_b",
+     "png": "r59/wall59_b.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_c",
+     "png": "r59/wall59_c.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "air_attack": {
+   "set": "b2",
+   "kit": "KC",
+   "ground": "earth",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b2.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 1000
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b2.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 320
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_d",
+     "png": "r59/wall59_d.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_f",
+     "png": "r59/wall59_f.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_spears",
+     "png": "lm_spears.png",
+     "x": 30,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  },
+  "dash": {
+   "set": "b2",
+   "kit": "KB",
+   "ground": "moss",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b2.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 300,
+     "flip": true
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b2.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 160
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_e",
+     "png": "r59/wall59_e.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_a",
+     "png": "r59/wall59_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "parry": {
+   "set": "b3",
+   "kit": "KA",
+   "ground": "",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b3.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 168
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b3.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 0
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_c",
+     "png": "r59/wall59_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_d",
+     "png": "r59/wall59_d.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_statue",
+     "png": "lm_statue.png",
+     "x": 140,
+     "y": 2,
+     "z": -19
+    }
+   ],
+   "swap": {
+    "r59/shot59.png": "res://assets/world/yard63/shot63.png"
+   }
+  },
+  "spar": {
+   "set": "b3",
+   "kit": "KD",
+   "ground": "",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b3.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 1000
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b3.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 320
+    }
+   ],
+   "pieces": [
+    {
+     "name": "bal_0",
+     "png": "r59/balustrade59.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_1",
+     "png": "r59/balustrade59.png",
+     "x": 305,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_2",
+     "png": "r59/balustrade59.png",
+     "x": 610,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "weapon": {
+   "set": "b3",
+   "kit": "KE",
+   "ground": "flag",
+   "bands": [
+    {
+     "name": "far",
+     "png": "res://art/arenas/yard63/far_b3.png",
+     "y": 0,
+     "z": -40,
+     "x_off": 300,
+     "flip": true
+    },
+    {
+     "name": "mid",
+     "png": "res://art/arenas/yard63/mid_b3.png",
+     "y": -60,
+     "z": -30,
+     "x_off": 160
+    }
+   ],
+   "pieces": [
+    {
+     "name": "w_b",
+     "png": "r59/wall59_b.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "w_f",
+     "png": "r59/wall59_f.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_banner",
+     "png": "lm_banner.png",
+     "x": 250,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  }
+ },
+ "_b1_wide": "lane A made B1 wide (r63a 6b5d85cf2, 04:58): far_b1.png 1920 = today's far at 0-1048 + a second painting of the same evening at 1048-1840 + an 80 px mirrored edge, the seam at 1048 (no view within 1030-1066): MOVE 0-640 (the tower on its crag), JUMP 1080-1720 (the twin gate towers, the wall, the bridge), DROP 388-1028 (the massif and its rock pillar); the mid band stays today's mid.png",
+ "_r64w_unplaced": {
+  "move": [
+   {
+    "name": "lm_tree",
+    "png": "res://assets/world/yard63/lm_tree.png",
+    "x": 150,
+    "y": 2,
+    "z": -19
+   }
+  ],
+  "jump": [
+   {
+    "name": "lm_hooded",
+    "png": "res://assets/world/yard63/lm_hooded.png",
+    "x": 338,
+    "y": 2,
+    "z": -19
+   }
+  ],
+  "drop": [
+   {
+    "name": "lm_belltower",
+    "png": "res://assets/world/yard63/lm_belltower.png",
+    "x": 330,
+    "y": 2,
+    "z": -19
+   }
+  ],
+  "attack": [
+   {
+    "name": "lm_crates",
+    "png": "res://art/arenas/wasteland/props/crates.png",
+    "x": 40,
+    "y": 2,
+    "z": -19
+   }
+  ],
+  "dash": [
+   {
+    "name": "lm_gate",
+    "png": "res://art/arenas/training56/kit_gate.png",
+    "x": 440,
+    "y": 2,
+    "z": -19
+   }
+  ],
+  "spar": [
+   {
+    "name": "lm_lantern_l",
+    "png": "lm_lantern.png",
+    "x": 120,
+    "y": 2,
+    "z": -19
+   },
+   {
+    "name": "lm_lantern_r",
+    "png": "lm_lantern.png",
+    "x": 500,
+    "y": 2,
+    "z": -19
+   }
+  ]
+ },
+ "_r64w_what": "Run 64 W (P2, GG 2 Dec 07:56: \"quickly remove statue from tutorial that random tree at the start and anything else that contrast too heavy\"): the landmarks whose darkest or palest 2 % of tones lie more than 5 L* outside their own room's back walls are un-placed (kept here, the files untouched); python tools/r64w/yard_tones.py measures placed and un-placed. The rooms still differ by their painted skyline (bands), kit and ground."
+}

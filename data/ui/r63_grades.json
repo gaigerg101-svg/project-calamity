@@ -1,0 +1,79 @@
+{
+ "_about": "Run 63 G (STORY > R63 GRADES; GG 1 Dec ~22:00: 'medals for areas like a tally on top right ... with points and all collectables and upgardes ... a live score and grade will encirage player not just to speedrun through'). The rules page: docs/goal63/G_RULES.md (v2, the critic's fixes). Every number here is his to edit. 'points': what each event pays (kill / wave / find / gift / boss once per game per key). 'medal': SILVER = ratio >= silver AND >= kill_share of the area's foes killed; OPAL = ratio >= opal, every find, <= opal_deaths deaths (and the kill share); the grade follows the medal (C / B / A), S = OPAL at ratio >= s with 0 deaths. 'areas': only what cannot be read from the placement: 'gifts' (the Kit keys the route gives in that area: an UPGRADE each) and 'par_s' (1.5 x the person-paced fight-everything time; re-read after the last flip). The foes, waves and finds are read from the placement at runtime (R63Grades.placed / foes). HOME VALLEY is not graded. 'fight_idle_f': a fight ends after this many quiet ticks; 'streak_f': kills this close chain a streak.",
+ "points": {
+  "kill": 100,
+  "streak_step": 20,
+  "streak_cap": 100,
+  "wave": 150,
+  "wave_last": 150,
+  "parry": 150,
+  "parry_perfect": 50,
+  "parry_cap": 3,
+  "clean": 100,
+  "find": 250,
+  "upgrade": 500,
+  "boss": 1000,
+  "boss_nohit": 900,
+  "boss_hit_cost": 300,
+  "time": 500,
+  "death": -100
+ },
+ "medal": {
+  "silver": 0.6,
+  "opal": 0.85,
+  "opal_deaths": 1,
+  "kill_share": 0.75,
+  "s": 1.0
+ },
+ "fight_idle_f": 180,
+ "streak_f": 180,
+ "card_f": 330,
+ "card_skip_f": 20,
+ "card_wait_f": 90,
+ "card_wait_beat_f": 240,
+ "_profile": "G4 (STORY > R63 PROFILE): after the chapter's end the save is kept as FINISHED; the map then travels: 'travel' = the JUMP TO beat of each area's first room (ENTER / a click on the emblem), 'refight' = the beat at each boss's arena (B / a click on the boss icon). He keeps his kit, level and purse (re-applied after the beat).",
+ "travel": {
+  "home": "town",
+  "forest": "forest_edge",
+  "deep": "deep_start",
+  "snow": "snow_s1",
+  "wasteland": "wasteland_w1",
+  "cairnspire": "cairnspire_r59"
+ },
+ "refight": {
+  "deep": "sapheart",
+  "snow": "@den",
+  "wasteland": "wasteland_r57",
+  "cairnspire": "cairnspire_r59_hall"
+ },
+ "_travel_off": "Run 63 G fix 1 (the lead 07:00): the FINISHED profile's travel and refight to these areas are NOT YET (a freeze from the town to the Snow, 3 of 3 on d8e4422d6, not reproduced on 1b381b629: cut until it is found).",
+ "travel_off": ["snow"],
+ "refight_off": ["snow"],
+ "_par": "PAR (the lead 03:40: 'set par_s generously from K's person times x1.5'; docs/goal63/C1_TABLE.md): the Snow trail ON 255 s by its person bot -> the Snow's four pieces after W's cut + the den ~ 870 s -> x1.5 = 1300; the Wasteland's five fight rooms ON 128-153 s of its 20 rooms -> the area + three gauntlets + the machine ~ 660 s -> x1.5 = 1000; the Forest and the Deep have no person time (the meter's bot dies at level 1): their foes and K's x1.2 room factor -> 300 / 320 s -> x1.5 = 450 / 480; Cairnspire is a boss-only area (the winning attempt): the fight's 100-180 s claim -> 240.",
+ "areas": {
+  "forest": {
+   "gifts": [],
+   "par_s": 450
+  },
+  "deep": {
+   "gifts": [
+    "dash2",
+    "double_jump",
+    "grapple"
+   ],
+   "par_s": 480
+  },
+  "snow": {
+   "gifts": [],
+   "par_s": 1300
+  },
+  "wasteland": {
+   "gifts": [],
+   "par_s": 1000
+  },
+  "cairnspire": {
+   "gifts": [],
+   "par_s": 240
+  }
+ }
+}

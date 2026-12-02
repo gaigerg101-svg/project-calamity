@@ -1,0 +1,4 @@
+{"name": "r3_a3_grapple", "_about": "Run 03 A3 reel tape for the movement lab (the ledge of the grapple strip, x 5960). Hook up and forward (the mouse points up and right), the pull speeds up, the SWORD swings while he is pulled and the hook stays (mouse aim), then a jump in the middle of the pull lets go: the speed is kept (0.4 s with no friction, the run key held) and the swing goes on in the air. Watch: the grapple pull legs, the swing on top of them, the speed on release.",
+ "preset": "crisp", "relics": ["line"], "length": 150, "spawn": [5960, 448], "facing": 1,
+ "mouse": [[0, 150, 90.0, -90.0]],
+ "holds": {"grapple": [[9, 11]], "attack_a": [[12, 60]], "jump": [[15, 30]], "move_right": [[15, 150]]}}

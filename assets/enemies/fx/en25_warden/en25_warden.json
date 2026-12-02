@@ -1,0 +1,225 @@
+{
+ "frames": [
+  {
+   "filename": "en25_warden_1 a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 1",
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 2",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 3",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 4",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 5",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 6",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_warden_1 a000 7",
+   "frame": {
+    "x": 350,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 36
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "en25_warden.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 400,
+   "h": 36
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/en25-warden",
+   "name": "Warden lens fire",
+   "fps": 30,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    50,
+    36
+   ],
+   "pivot": [
+    1,
+    34
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "enemy",
+   "snap": "enemy,steel,white",
+   "options": {
+    "v": 1
+   },
+   "source": "calamity/en25-warden v1 (Run 25 C2, picked by eye on proofs/r25/c/fx_pick_warden.png)"
+  }
+ }
+}

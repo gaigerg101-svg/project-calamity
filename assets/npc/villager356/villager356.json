@@ -1,0 +1,55 @@
+{
+ "cell": [
+  80,
+  72
+ ],
+ "anchor": [
+  40,
+  70
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    12,
+    10,
+    12,
+    10,
+    12,
+    10
+   ]
+  },
+  "gesture": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    8,
+    8,
+    10,
+    10,
+    8,
+    8
+   ]
+  },
+  "talk": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": false,
+   "holds": [
+    8,
+    8,
+    10,
+    10,
+    8,
+    8
+   ]
+  }
+ },
+ "_about": "Run 56 lane A: villager3 with its standing clips rebuilt on rigid parts (tools/r56a/idle56.py); every other clip as villager3"
+}

@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/dash_thin/dash_thin.png" id="1_mngid"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yu2tk"]
+atlas = ExtResource("1_mngid")
+region = Rect2(0, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqheu"]
+atlas = ExtResource("1_mngid")
+region = Rect2(50, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kr36"]
+atlas = ExtResource("1_mngid")
+region = Rect2(100, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ar5rh"]
+atlas = ExtResource("1_mngid")
+region = Rect2(150, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8esc"]
+atlas = ExtResource("1_mngid")
+region = Rect2(200, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me708"]
+atlas = ExtResource("1_mngid")
+region = Rect2(250, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_esdbu"]
+atlas = ExtResource("1_mngid")
+region = Rect2(300, 0, 50, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdftv"]
+atlas = ExtResource("1_mngid")
+region = Rect2(350, 0, 50, 2)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_yu2tk")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_fqheu")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_0kr36")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ar5rh")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_x8esc")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_me708")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_esdbu")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_cdftv")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

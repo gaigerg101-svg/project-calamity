@@ -1,0 +1,86 @@
+{
+ "cell": [
+  256,
+  240
+ ],
+ "source": "assets/bosses/rimefang_r46/slam.png",
+ "parts": [
+  {
+   "name": "jaw",
+   "z": 9,
+   "pivot": [
+    140,
+    104
+   ],
+   "parent": "head",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "head",
+   "z": 8,
+   "pivot": [
+    140,
+    112
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "farm",
+   "z": 5,
+   "pivot": [
+    152,
+    120
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "narm",
+   "z": 6,
+   "pivot": [
+    112,
+    124
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "tail",
+   "z": -2,
+   "pivot": [
+    92,
+    198
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "torso",
+   "z": 1,
+   "pivot": [
+    108,
+    168
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hips",
+   "z": 0,
+   "pivot": [
+    105,
+    186
+   ],
+   "parent": null,
+   "joint": null,
+   "bone": null
+  }
+ ]
+}

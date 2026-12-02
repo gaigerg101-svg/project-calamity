@@ -1,0 +1,1282 @@
+{
+ "co_w1": {
+  "job": "79016a93-dd0f-4563-9a1c-7eb2c7c61a2c",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 119,
+  "seed": 11,
+  "what": "cast_open windup, wings open"
+ },
+ "co_w2": {
+  "job": "a0c58965-3996-4135-9060-6694bd20db88",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 119,
+  "seed": 12,
+  "what": "cast_open windup, wings open"
+ },
+ "g1": {
+  "job": "e966591c-7d3c-41ac-9432-ee67d75337fc",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 768,
+  "last": 768,
+  "seed": 21,
+  "what": "glide loop"
+ },
+ "g2": {
+  "job": "bf209221-0255-4494-8812-2a8871ec39d0",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 768,
+  "last": 768,
+  "seed": 22,
+  "what": "glide loop"
+ },
+ "co_h1": {
+  "job": "b2866680-3293-4c63-aa74-4f543a05d93d",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 119,
+  "seed": 31,
+  "what": "cast_open hold breath"
+ },
+ "co_h2": {
+  "job": "6dfa91c5-fd72-4e8d-8e58-ec31c6f5e1fd",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 119,
+  "seed": 32,
+  "what": "cast_open hold breath"
+ },
+ "co_r1": {
+  "job": "a97b5a00-04b3-47bf-9fa6-ab06b93db455",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 103,
+  "seed": 33,
+  "what": "cast_open recover"
+ },
+ "co_r2": {
+  "job": "c948891d-2b32-4c86-aadf-8998c009da16",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 103,
+  "seed": 34,
+  "what": "cast_open recover"
+ },
+ "pw_w1": {
+  "job": "e7963c81-8ee7-4708-81bd-cecd1a569f49",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 117,
+  "seed": 41,
+  "what": "plunge windup coil"
+ },
+ "pw_w2": {
+  "job": "1a11a5ff-86d4-487d-b807-431d655e3d1e",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 117,
+  "seed": 42,
+  "what": "plunge windup coil"
+ },
+ "pw_h1": {
+  "job": "4cbd5997-5f68-4416-8ecd-3402ccb2dfb0",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 117,
+  "last": 117,
+  "seed": 51,
+  "what": "plunge coil breath"
+ },
+ "pw_h2": {
+  "job": "63171de9-1458-4c2b-be63-8df3465df85f",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 117,
+  "last": 117,
+  "seed": 52,
+  "what": "plunge coil breath"
+ },
+ "pl_s1": {
+  "job": "5faf62f0-3d4b-485f-aa2a-e06b9c156e96",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 777,
+  "last": 118,
+  "seed": 61,
+  "what": "plunge dive"
+ },
+ "pl_s2": {
+  "job": "9e082982-4e7a-4355-8965-c359536b5b03",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 777,
+  "last": 118,
+  "seed": 62,
+  "what": "plunge dive"
+ },
+ "pl_r1": {
+  "job": "74724051-8a7a-4733-8973-85eda173cb7c",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 118,
+  "last": 103,
+  "seed": 71,
+  "what": "plunge recover"
+ },
+ "pl_r2": {
+  "job": "dbceb271-a469-46a3-b6f4-9ce1cd8f71cd",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 118,
+  "last": 103,
+  "seed": 72,
+  "what": "plunge recover"
+ },
+ "la_w1": {
+  "job": "b98fdfa7-81d1-4acf-a303-cdd08d4ca674",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 92,
+  "seed": 81,
+  "what": "lance windup arm up"
+ },
+ "la_w2": {
+  "job": "75024b16-ddfe-451a-a2fa-85fc962210b3",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 92,
+  "seed": 82,
+  "what": "lance windup arm up"
+ },
+ "la_h1": {
+  "job": "40cee9b0-a366-44c2-952d-3d5fa92725bf",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 92,
+  "last": 92,
+  "seed": 91,
+  "what": "lance hold breath"
+ },
+ "la_h2": {
+  "job": "9a11cf45-4fee-4a62-8694-131957f8c133",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 92,
+  "last": 92,
+  "seed": 92,
+  "what": "lance hold breath"
+ },
+ "la_r1": {
+  "job": "abe7950c-153b-4de5-8176-ba7a7db19692",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 92,
+  "last": 103,
+  "seed": 101,
+  "what": "lance recover"
+ },
+ "la_r2": {
+  "job": "7b9c8201-7b4b-48ea-ad7a-52a04f32d94d",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 92,
+  "last": 103,
+  "seed": 102,
+  "what": "lance recover"
+ },
+ "cu_w1": {
+  "job": "ffef7e6d-df64-44e0-aad7-8d682f40cec0",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 273,
+  "seed": 111,
+  "what": "curtain windup wings up"
+ },
+ "cu_w2": {
+  "job": "80988104-cce2-4263-81dd-92df66dfa93f",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 273,
+  "seed": 112,
+  "what": "curtain windup wings up"
+ },
+ "cu_h1": {
+  "job": "2631f1e6-befd-45c1-9417-d5d30230d359",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 273,
+  "last": 273,
+  "seed": 121,
+  "what": "curtain hold breath"
+ },
+ "cu_h2": {
+  "job": "bb2c39a7-09d4-4665-8527-c62112e6f7a2",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 273,
+  "last": 273,
+  "seed": 122,
+  "what": "curtain hold breath"
+ },
+ "ey_w1": {
+  "job": "2d9952f9-7d6d-4867-a7e4-c1006f3ec18d",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 120,
+  "seed": 131,
+  "what": "eyes windup hands to face"
+ },
+ "ey_w2": {
+  "job": "00bb3642-33ff-415c-974a-910ea19156fa",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 120,
+  "seed": 132,
+  "what": "eyes windup hands to face"
+ },
+ "ey_h1": {
+  "job": "64365eeb-ad9f-4b3a-a85c-bd6dd0b9df35",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 120,
+  "seed": 141,
+  "what": "eyes hold breath"
+ },
+ "ey_r1": {
+  "job": "72628655-ae78-4835-8d2f-0968e9037252",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 103,
+  "seed": 151,
+  "what": "eyes recover"
+ },
+ "ey_r2": {
+  "job": "3f708071-ef7f-4318-b0f1-7538f07fd625",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 103,
+  "seed": 152,
+  "what": "eyes recover"
+ },
+ "st_in1": {
+  "job": "2a5acee1-0d9a-4f5e-b279-6e6748f56264",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 114,
+  "last": 115,
+  "seed": 161,
+  "what": "stagger tumble in"
+ },
+ "st_in2": {
+  "job": "4faf2e7d-3835-4b04-869a-1dd83ef1b9af",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 114,
+  "last": 115,
+  "seed": 162,
+  "what": "stagger tumble in"
+ },
+ "st_h1": {
+  "job": "63ce6eae-1c45-4b1f-864d-66bb0c221e85",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 115,
+  "last": 115,
+  "seed": 171,
+  "what": "stagger hang breath"
+ },
+ "st_out1": {
+  "job": "3bcfb819-4f34-47db-8a72-c277f339f001",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 115,
+  "last": 103,
+  "seed": 181,
+  "what": "stagger right itself"
+ },
+ "st_out2": {
+  "job": "9aa7911c-401c-4d01-8b5d-00679278e0bb",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 115,
+  "last": 103,
+  "seed": 182,
+  "what": "stagger right itself"
+ },
+ "g3": {
+  "job": "69a13a7f-39e0-4f8d-8852-963c42ecc5b1",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 768,
+  "last": 768,
+  "seed": 201,
+  "what": "glide calm hover"
+ },
+ "g4": {
+  "job": "0d4f3580-d43c-4ee3-8a2e-786afb37dc3c",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 768,
+  "last": 768,
+  "seed": 202,
+  "what": "glide calm hover"
+ },
+ "g5": {
+  "job": "1c929636-2d53-4a22-a016-a3b3e8858375",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 768,
+  "last": 765,
+  "seed": 203,
+  "what": "glide slow wing beat 768->765"
+ },
+ "hv1": {
+  "job": "44b10191-4944-4145-9257-5e4caec771b6",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 103,
+  "seed": 211,
+  "what": "stance 103 calm hover loop (ext for the recovers)"
+ },
+ "hv2": {
+  "job": "29a0f849-9df9-415a-857c-2ae6518f6c32",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 103,
+  "seed": 212,
+  "what": "stance 103 calm hover loop (ext)"
+ },
+ "hv3": {
+  "job": "86a74ddd-312c-4f53-b01e-5d06dc1a9e92",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 103,
+  "seed": 213,
+  "what": "stance 103 calm hover loop 16 fr (ext)"
+ },
+ "mn_ih1": {
+  "job": "84d6b03b-e5fc-4138-8951-ad36a7b7ac6d",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 753,
+  "seed": 301,
+  "what": "monster idle breath 753 (ext for m_hurt etc)"
+ },
+ "mn_ih2": {
+  "job": "a2a7cc02-117c-49f5-af01-be3eee1dac61",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 753,
+  "seed": 302,
+  "what": "monster idle breath 753"
+ },
+ "mn_w1": {
+  "job": "f1c9664d-2171-4a0b-8ceb-53fb6860b95a",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 860,
+  "seed": 311,
+  "what": "m_windup rear up 753->860"
+ },
+ "mn_w2": {
+  "job": "57a190af-d23a-4a33-9590-ec99872b14ae",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 860,
+  "seed": 312,
+  "what": "m_windup rear up"
+ },
+ "mn_wh1": {
+  "job": "739941c9-899d-4a43-9a0c-427351711ed6",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 860,
+  "last": 860,
+  "seed": 321,
+  "what": "m_windup hold breath 860"
+ },
+ "mn_wh2": {
+  "job": "e32ce292-c3fc-4980-aa62-0465fcc85960",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 860,
+  "last": 860,
+  "seed": 322,
+  "what": "m_windup hold breath 860"
+ },
+ "kn_h1": {
+  "job": "5474861d-60e6-4854-a1d1-35276aa45491",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 223,
+  "last": 223,
+  "seed": 331,
+  "what": "kneel breath 223 (grasp/stoop recover)"
+ },
+ "kn_h2": {
+  "job": "88ec2fdb-cdb7-41ba-b638-8cd654000205",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 223,
+  "last": 223,
+  "seed": 332,
+  "what": "kneel breath 223"
+ },
+ "kn_up1": {
+  "job": "26a156d8-3e61-4f48-be4d-7245cb96e302",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 223,
+  "last": 236,
+  "seed": 341,
+  "what": "kneel rise 223->236"
+ },
+ "kn_up2": {
+  "job": "461f9329-dbf4-41b7-ac5b-2a6c4a025eea",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 223,
+  "last": 236,
+  "seed": 342,
+  "what": "kneel rise 223->236"
+ },
+ "ms_a1": {
+  "job": "09eec42b-dffe-4793-a093-ccf299724d03",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 862,
+  "last": 864,
+  "seed": 351,
+  "what": "m_strike lunge 862->864"
+ },
+ "ms_a2": {
+  "job": "d20aa020-14d6-48f8-adca-c0559aab4633",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 862,
+  "last": 864,
+  "seed": 352,
+  "what": "m_strike lunge 862->864"
+ },
+ "ms_b1": {
+  "job": "12abedd8-e6e2-4527-8b17-86374632a1b9",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 864,
+  "last": 753,
+  "seed": 361,
+  "what": "m_strike recoil 864->753"
+ },
+ "ms_b2": {
+  "job": "1752d1f6-335b-4146-9fde-b04612b980b3",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 864,
+  "last": 753,
+  "seed": 362,
+  "what": "m_strike recoil 864->753"
+ },
+ "ms_c1": {
+  "job": "aca22e23-742b-43ad-a0d9-ebec8d60edf4",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 862,
+  "last": 863,
+  "seed": 371,
+  "what": "m_strike 862->863"
+ },
+ "ms_c2": {
+  "job": "424648b9-a23a-4763-b4dc-275e52eecdd3",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 862,
+  "last": 863,
+  "seed": 372,
+  "what": "m_strike 862->863"
+ },
+ "ms_d1": {
+  "job": "992420ea-92b3-4175-a18f-cfe53174d3b1",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 863,
+  "last": 864,
+  "seed": 381,
+  "what": "m_strike 863->864"
+ },
+ "ms_d2": {
+  "job": "2c96de5a-40bb-41da-a737-e37b93f28b29",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 863,
+  "last": 864,
+  "seed": 382,
+  "what": "m_strike 863->864"
+ },
+ "rc164a": {
+  "job": "51dd842d-73ed-4670-84e5-ebd0839a5143",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 164,
+  "seed": 391,
+  "what": "shed_recover 753->164"
+ },
+ "rc164b": {
+  "job": "f3beac68-99a9-491c-871e-5dd06fbdbea1",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 164,
+  "seed": 392,
+  "what": "shed_recover 753->164"
+ },
+ "ex236": {
+  "job": "ccc6b005-737b-421d-a1bc-781639c593e3",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 236,
+  "last": 236,
+  "seed": 401,
+  "what": "stance 236 crawl loop (ext for grasp/stoop recover)"
+ },
+ "ex164": {
+  "job": "034436e2-4756-4d53-863d-622e82a5a60b",
+  "frames": 12,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 164,
+  "last": 164,
+  "seed": 411,
+  "what": "stance 164 crawl loop (ext for the recovers)"
+ },
+ "ey_w3": {
+  "job": "788735ac-3711-4479-bc29-9e4f742bdffe",
+  "frames": 20,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 120,
+  "seed": 501,
+  "what": "eyes windup slow 20fr"
+ },
+ "ey_w4": {
+  "job": "83ec05b0-1e14-425c-a1f7-37f72407baa0",
+  "frames": 20,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 120,
+  "seed": 502,
+  "what": "eyes windup slow 20fr"
+ },
+ "ey_r3": {
+  "job": "f3b66b13-c605-414d-b6ea-3a0513d92e92",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 103,
+  "seed": 511,
+  "what": "eyes recover slow 16fr"
+ },
+ "ey_r4": {
+  "job": "0eebad86-e640-4526-8a8f-1527c814b79e",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 103,
+  "seed": 512,
+  "what": "eyes recover slow 16fr"
+ },
+ "co_r3": {
+  "job": "34d9321e-8207-4f9a-85d5-ba297d1835e9",
+  "frames": 24,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 103,
+  "seed": 521,
+  "what": "cast_open recover smooth 24fr"
+ },
+ "co_r4": {
+  "job": "c5e262d0-b044-401b-b261-9bd45dcd9956",
+  "frames": 24,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 103,
+  "seed": 522,
+  "what": "cast_open recover smooth 24fr"
+ },
+ "pl_r3": {
+  "job": "3b636e49-16c2-43ea-a0b2-7224012aa310",
+  "frames": 24,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 118,
+  "last": 103,
+  "seed": 531,
+  "what": "plunge recover smooth 24fr"
+ },
+ "st_in3": {
+  "job": "6fb454a3-0217-4a3c-90be-e16622755cb4",
+  "frames": 24,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 114,
+  "last": 115,
+  "seed": 541,
+  "what": "stagger tumble smooth 24fr"
+ },
+ "es1a": {
+  "job": "7a8e89dc-e096-4c27-b9be-4ee8f3f67c54",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 613,
+  "seed": 601,
+  "what": "eyes windup short call 103->613"
+ },
+ "es1b": {
+  "job": "d3ffc65d-f5f9-4520-81dd-5069a4b7dd7e",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 613,
+  "seed": 602,
+  "what": "eyes windup short 103->613"
+ },
+ "es2a": {
+  "job": "dca70f3e-0abe-49b6-8e3e-585062f57862",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 613,
+  "last": 614,
+  "seed": 611,
+  "what": "eyes windup short 613->614"
+ },
+ "es2b": {
+  "job": "64aab455-697f-4686-84b2-5bb5039fecd7",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 613,
+  "last": 614,
+  "seed": 612,
+  "what": "eyes windup short 613->614"
+ },
+ "es3a": {
+  "job": "9d5f3085-fb32-4486-9c4e-342993f67ded",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 614,
+  "last": 615,
+  "seed": 621,
+  "what": "eyes windup short 614->615"
+ },
+ "es3b": {
+  "job": "a0733041-bfd4-441c-9ad7-827a6f3a2188",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 614,
+  "last": 615,
+  "seed": 622,
+  "what": "eyes windup short 614->615"
+ },
+ "es4a": {
+  "job": "f199f7a9-e2d3-4fa0-9039-3ba82908bfd1",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 615,
+  "last": 120,
+  "seed": 631,
+  "what": "eyes windup short 615->120"
+ },
+ "es4b": {
+  "job": "999f52d8-aa9e-4b35-9587-6eacdaf45817",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 615,
+  "last": 120,
+  "seed": 632,
+  "what": "eyes windup short 615->120"
+ },
+ "ch1": {
+  "job": "b17771b0-6823-4bc9-a208-aeb2cc43160b",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 607,
+  "seed": 701,
+  "what": "cast windup hop 103->607"
+ },
+ "ch2": {
+  "job": "c49bcb47-f302-4c56-85ea-a7a884f0a0f5",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 607,
+  "last": 608,
+  "seed": 711,
+  "what": "cast windup hop 607->608"
+ },
+ "ch3": {
+  "job": "06e452fc-741d-4224-b454-b952e0153cda",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 608,
+  "last": 609,
+  "seed": 721,
+  "what": "cast windup hop 608->609"
+ },
+ "ch4": {
+  "job": "102a17ee-433d-47cb-88a4-2a56b6db5758",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 609,
+  "last": 119,
+  "seed": 731,
+  "what": "cast windup hop 609->119"
+ },
+ "cr1": {
+  "job": "c0c14c30-49bb-45a7-bcf5-1671b8beb61b",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 119,
+  "last": 610,
+  "seed": 741,
+  "what": "cast recover hop 119->610"
+ },
+ "cr2": {
+  "job": "d0358f42-4cee-4cc4-8beb-d5d0282c7521",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 610,
+  "last": 611,
+  "seed": 751,
+  "what": "cast recover hop 610->611"
+ },
+ "cr3": {
+  "job": "09de8b31-0475-41cc-9723-cfe4443e7aae",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 611,
+  "last": 617,
+  "seed": 761,
+  "what": "cast recover hop 611->617"
+ },
+ "cr4": {
+  "job": "086aef62-8052-484f-854b-8a457a986411",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 617,
+  "last": 612,
+  "seed": 771,
+  "what": "cast recover hop 617->612"
+ },
+ "cr5": {
+  "job": "bf503711-24f4-4343-993e-377203ec6028",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 612,
+  "last": 103,
+  "seed": 781,
+  "what": "cast recover hop 612->103"
+ },
+ "er1": {
+  "job": "58b00605-300e-425c-b75f-2d6bb2883ec3",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 120,
+  "last": 616,
+  "seed": 801,
+  "what": "eyes recover hop 120->616"
+ },
+ "er2": {
+  "job": "bc3803b4-1a14-4f45-9fec-5c95010ac8fa",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 616,
+  "last": 617,
+  "seed": 811,
+  "what": "eyes recover hop 616->617"
+ },
+ "er3": {
+  "job": "fd6764a6-dc91-4163-a5a9-0dd36fd7c5c8",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 617,
+  "last": 618,
+  "seed": 821,
+  "what": "eyes recover hop 617->618"
+ },
+ "er4": {
+  "job": "63175f95-2ae7-4e8b-bc5a-674c923526e5",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 618,
+  "last": 592,
+  "seed": 831,
+  "what": "eyes recover hop 618->592"
+ },
+ "er5": {
+  "job": "2df265ec-3f2f-4567-b6d3-53b2a3b7bcda",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 592,
+  "last": 103,
+  "seed": 841,
+  "what": "eyes recover hop 592->103"
+ },
+ "sh1": {
+  "job": "c49b4471-5baf-48d2-ad16-23e56752788a",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 114,
+  "last": 587,
+  "seed": 901,
+  "what": "stagger tumble hop 114->587"
+ },
+ "sh2": {
+  "job": "fe66e407-569e-4764-bcfd-8f6096ec8976",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 587,
+  "last": 588,
+  "seed": 911,
+  "what": "stagger tumble hop 587->588"
+ },
+ "sh3": {
+  "job": "a7c0723f-49dc-4d60-b9ba-89c178d42b84",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 588,
+  "last": 589,
+  "seed": 921,
+  "what": "stagger tumble hop 588->589"
+ },
+ "sh4": {
+  "job": "d6d3b165-4fda-4a9c-b460-186cf89d37e9",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 589,
+  "last": 115,
+  "seed": 931,
+  "what": "stagger tumble hop 589->115"
+ },
+ "pk1": {
+  "job": "57dd1fea-ae36-4d28-b0a0-fe8e7fa703f2",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 599,
+  "seed": 1001,
+  "what": "plunge windup hop 103->599"
+ },
+ "pk2": {
+  "job": "6840a9b4-0117-4a3c-9097-69a6a3a5149b",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 599,
+  "last": 600,
+  "seed": 1011,
+  "what": "plunge windup hop 599->600"
+ },
+ "pk3": {
+  "job": "417dabfa-ee6f-4f4f-9857-569c0cbe1553",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 600,
+  "last": 601,
+  "seed": 1021,
+  "what": "plunge windup hop 600->601"
+ },
+ "pk4": {
+  "job": "1cba60b9-12e5-43da-9d0f-419ad94e0d1e",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 601,
+  "last": 117,
+  "seed": 1031,
+  "what": "plunge windup hop 601->117"
+ },
+ "mh1": {
+  "job": "b8ea071d-b87b-4988-9dc7-8aa7bbab3b0e",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 753,
+  "last": 858,
+  "seed": 1101,
+  "what": "m_windup hop 753->858"
+ },
+ "mh2": {
+  "job": "443280f9-f100-4fa5-86ff-bbbe70726798",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 858,
+  "last": 859,
+  "seed": 1111,
+  "what": "m_windup hop 858->859"
+ },
+ "mh3": {
+  "job": "53207a63-3c92-4fd8-8fb3-4dc078226bf8",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 859,
+  "last": 860,
+  "seed": 1121,
+  "what": "m_windup hop 859->860"
+ },
+ "kh1": {
+  "job": "5567ab2d-5c05-4e1b-b36a-3b637c677cc1",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 223,
+  "last": 230,
+  "seed": 1201,
+  "what": "kneel rise hop 223->230"
+ },
+ "kh2": {
+  "job": "d05ae18b-b01a-42d7-8579-d3fa9cfec0af",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 230,
+  "last": 232,
+  "seed": 1211,
+  "what": "kneel rise hop 230->232"
+ },
+ "kh3": {
+  "job": "80d3ebb8-fc94-4ee1-be7b-bf56a0783a09",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 232,
+  "last": 234,
+  "seed": 1221,
+  "what": "kneel rise hop 232->234"
+ },
+ "kh4": {
+  "job": "515ab963-4e37-417d-be3d-2eb80397a1d0",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 234,
+  "last": 236,
+  "seed": 1231,
+  "what": "kneel rise hop 234->236"
+ },
+ "pr1": {
+  "job": "90b5d9f1-80ba-40cd-a126-f1dcb78f022f",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 118,
+  "last": 604,
+  "seed": 1301,
+  "what": "plunge recover hop 118->604"
+ },
+ "pr2": {
+  "job": "127dbe76-2cb0-4d49-b438-f86ccdddd9c9",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 604,
+  "last": 605,
+  "seed": 1311,
+  "what": "plunge recover hop 604->605"
+ },
+ "pr3": {
+  "job": "040ff161-675a-4d68-8314-07f806108663",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 605,
+  "last": 606,
+  "seed": 1321,
+  "what": "plunge recover hop 605->606"
+ },
+ "pr4": {
+  "job": "96a2531b-1fdc-461e-aa18-2f0b666285b6",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 606,
+  "last": 103,
+  "seed": 1331,
+  "what": "plunge recover hop 606->103"
+ },
+ "so1": {
+  "job": "5d938530-8e44-42d5-a885-b306aaf848f8",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 115,
+  "last": 590,
+  "seed": 1401,
+  "what": "stagger out hop 115->590"
+ },
+ "so2": {
+  "job": "4f376c97-aa0d-4a1f-9eae-41d907a70f8b",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 590,
+  "last": 591,
+  "seed": 1411,
+  "what": "stagger out hop 590->591"
+ },
+ "so3": {
+  "job": "44e268dd-d9d3-4f69-88a1-2a0009303726",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 591,
+  "last": 592,
+  "seed": 1421,
+  "what": "stagger out hop 591->592"
+ },
+ "sc1": {
+  "job": "91fe112f-985b-40e1-b59b-736ba39a103a",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 74,
+  "last": 262,
+  "seed": 1501,
+  "what": "scythe_recover hold breath 74->262"
+ },
+ "sc2": {
+  "job": "bf3e3674-e3c1-4fc3-9574-cdd51dda2f97",
+  "frames": 16,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 74,
+  "last": 262,
+  "seed": 1502,
+  "what": "scythe_recover hold breath 74->262"
+ },
+ "lw1": {
+  "job": "ec30c3ca-18e1-4c8c-b723-6a2130f855f7",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 240,
+  "seed": 1601,
+  "what": "lance windup hop 103->240"
+ },
+ "lw3": {
+  "job": "30deba1b-9b69-46d2-92b6-844a8cc6ece6",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 241,
+  "last": 92,
+  "seed": 1611,
+  "what": "lance windup hop 241->92"
+ },
+ "lw1b": {
+  "job": "2e945350-965e-4493-8f94-48703488c6e9",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 103,
+  "last": 240,
+  "seed": 1602,
+  "what": "lance windup hop 103->240 take b"
+ },
+ "lw3b": {
+  "job": "6a2aaf8e-3720-46c7-9e62-acae4ef43a00",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 241,
+  "last": 92,
+  "seed": 1612,
+  "what": "lance windup hop 241->92 take b"
+ },
+ "mu2": {
+  "job": "539ca4a8-780e-4952-a2df-2bf3c378e6bf",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 197,
+  "last": 405,
+  "seed": 1701,
+  "what": "m_hurt hop 197->405"
+ },
+ "mu2b": {
+  "job": "9fa8a635-edb7-47a4-bd4c-b6fb26e7e279",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 197,
+  "last": 405,
+  "seed": 1702,
+  "what": "m_hurt hop 197->405 b"
+ },
+ "mu3": {
+  "job": "ea038490-817a-4a1d-8bdf-8d801eb5b3c9",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 405,
+  "last": 754,
+  "seed": 1711,
+  "what": "m_hurt hop 405->754"
+ },
+ "mu3b": {
+  "job": "af738715-8a79-4590-9c2e-484f641cabcb",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "cloister",
+  "first": 405,
+  "last": 754,
+  "seed": 1712,
+  "what": "m_hurt hop 405->754 b"
+ },
+ "hu1": {
+  "job": "0e9c26c3-a4aa-42d0-8ec3-012c2989cdc9",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 583,
+  "last": 583,
+  "seed": 1801,
+  "what": "hurt hang breath"
+ },
+ "hu2": {
+  "job": "f4bbdf7d-ebf5-439d-ae08-9674fbfd88c1",
+  "frames": 8,
+  "tool": "animate_image_pixminimax",
+  "phase": "fall",
+  "first": 583,
+  "last": 583,
+  "seed": 1802,
+  "what": "hurt hang breath b"
+ }
+}

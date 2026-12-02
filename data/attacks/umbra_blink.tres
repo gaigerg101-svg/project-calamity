@@ -1,0 +1,59 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"umbra_blink"
+source = "Night 02 A4: blink strike (pixelfx arcane/blink-out + blink-in light, melee/dagger-flurry cut): 6/4/16 = 26 f; he jumps on frame 4, at most blink_px along the aim (to the pointer when it is nearer, never into a wall), i-frames 2-14."
+type = &"umbra"
+input_kind = &"special"
+situation = &"any"
+startup_f = 6
+active_f = 4
+recovery_f = 16
+dash_cancel_from_f = 14
+damage = 4
+hitstop_tier = 2
+impact_tier = &"special"
+knockback_px_s = Vector2(220, -80)
+hit_rects = Array[Rect2]([Rect2(-26, -46, 60, 50), Rect2(-26, -46, 60, 50), Rect2(-26, -46, 60, 50), Rect2(-26, -46, 60, 50)])
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 14
+air_gravity_mult = 0.1
+sprite_anim = &"dag_blink"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = 1
+tip_socket = &"dagger_r"
+grip_mode = &"daggers"
+fx_id = &"umbra_blink_out"
+fx_socket = &"feet"
+fx_spawn_f = 0
+fx_event_ids = PackedStringArray("umbra_cut_3")
+fx_event_sockets = PackedStringArray("chest")
+fx_event_frames = PackedInt32Array(5)
+fx_event_angles = PackedFloat32Array(0.0)
+impact_fx_id = &"hit_impact_umbra"
+blink_px = 96.0
+blink_f = 4
+invuln_from_f = 2
+invuln_to_f = 14
+sfx = &"sfx_swing_heavy_02"
+sfx_hit = &"sfx_hit_medium_02"
+hit_recipe = &"umbra_blink_hit"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 5,
+"sound": &"whoosh_umbra_blink"
+}, {
+"db": 0.0,
+"frame": 6,
+"sound": &"hit_umbra_blink"
+}])
+layer = &"full"
+dirs = 1
+plant = false

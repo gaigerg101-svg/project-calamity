@@ -1,0 +1,200 @@
+{
+ "pilgrim": "res://game/enemies/snow/frozen_pilgrim.tscn",
+ "warden": "res://game/enemies/snow/cairn_warden.tscn",
+ "bell": "res://game/enemies/snow/prayer_bell.tscn",
+ "wisp": "res://game/enemies/snow/rime_wisp.tscn",
+ "cub": "res://game/enemies/snow/ichor_cub.tscn",
+ "ram": "res://game/enemies/snow/votive_ram.tscn",
+ "stump": "res://game/enemies/snow/rime_stump.tscn",
+ "tort": "res://game/enemies/snow/glacier_tortoise.tscn",
+ "exam": "res://game/enemies/snow/snow_exam.tscn",
+ "_overlay": {
+  "_about": "Run 40 E (lead 18:12): who stands where, on top of lanes A/B's layouts (their chunk items stay theirs; their spawn ids are the keys). spawns.<id>: dx/dy = px moved from the layout's own spot, wake = px he comes within before it stirs, kind = another kind; add: new spawns [{piece, id, kind, x, y (world px), wake}]. Read by SnowEnemies.placed()/added(). Empty = the layouts' spawns exactly. Every entry says why (docs/goal40/ITER_E.md has the before/after numbers).",
+  "spawns": {
+   "s1_a": {"wake": 200, "why": "Run 41 E: the first Pilgrim (the hump's top, x 1506) stood awake from the chunk's load and walked at him as he climbed (cold S1: 1 hit a run at x 1430); now it stands until he is within 200 px"},
+   "s1_c": {"wake": 200, "why": "Run 41 E: the third Pilgrim (the slope, x 3146): the same (cold S1: 1 hit a run at x 2950-2990)"},
+   "s2_a": {"wake": 230, "why": "the first Warden is taught from the cairn lee: it wakes when he stands on the cairn top (its band passes under him), never at him on the open floor before it"},
+   "s5_b": {"wake": 280, "why": "the arena cub stood still until he came near: it ran 600 px back along the ridge to him before the lantern (off screen)"},
+   "s5_c": {"dx": 80, "wake": 120, "why": "the second cub joins after the first is met alone (P7), at the arena's far end, still on the thin ice. Run 41 E: dx 150 -> 80 so nothing of E's stands in x 3950-4170 (A rebuilds the block between the arena pit and the chasm)"},
+   "s5_ram": {"kind": "tort", "wake": 260, "row": "r42e_new_enemies", "why": "Run 42 E: trio 1 (the flat x 5120-5561) is the Wisp + a Glacier Tortoise instead of the ram while F2 R42 NEW ENEMIES is ON (OFF = the ram, Run 41 exactly): the shard covers a slow shell he cannot hurt from the front (FLANK); the ram stays in S2, S3, the Exam"},
+   "s5_d": {"wake": 220, "why": "Run 41 E: trio 1's Wisp had no wake: it left its flat as the chunk streamed in and needled him on the cracking span (room d, thin ice + dash: a fall IS that room's enemy; 2 of 3 runs hit at x 4790-4903). Now it waits at 5330 until he is within 220 px (x 5110)"},
+   "s5_e": {"off": true, "why": "Run 41 E: trio 1 is the Wisp + the ram (the shard covers the chain); its Pilgrim cost 1.0 hits a run cold at the drop-in landing even moved +100 with wake 140 (Run 40: wake 200, 1.3), and the Pilgrim is met in S1 x4, S6 and the Exam. S5 3.67 -> see ITER_E"},
+   "s5_f": {"dx": 200, "wake": 200, "grounded": 30, "why": "trio 2's cub stays on its flat until he lands from the hook: it crossed the hook gap toward him and fell into the Ichor pit. Run 41 E (lead 02:55, a blow never at a landing he cannot see coming): +200 px (6430, 400 px from the landing), wake 200 and only after he has stood on the ground 30 ticks, so its first pounce starts >= 200 px from where he lands (it pounced at 31-100 px, 1 hit a run)"},
+   "s5_cub2": {"off": true, "why": "trio 2 back to the Run 37 MAP's cub + Warden (Run 38 added this second cub; Run 39 lead rule 5: an addition that costs a hit in a room over the bar comes out): S5 3.00 -> 2.33"},
+   "s5_g": {"dx": 180, "why": "trio 2's Warden at the flat's far end (6670): its beam no longer covers the cub fight; it guards the dash jump"},
+   "s3_a": {"dx": 60, "wake": 110, "why": "Run 41 E: the first Bell moves to the plank's far end (x 620 of the 480-640 plank): the route lands at its near end 39 px from it and the first toll caught him on landing (S3 cold 1 hit a run); now it is 100+ px off, asleep until he is on the plank, and its glow is seen for 36 ticks before the first toll"},
+   "s3_ram": {"dx": -90, "why": "Run 41 E: the ram's stake 90 px left (x 90): his stand at x 310 on the stage-2 shelf was inside its 150 px engage (S3 cold: 1 hit a run); now 220 px off, the ring at 560 is still reached outside the chain's line"},
+   "s6_b": {"dx": 70, "wake": 90, "why": "the descent Pilgrim stood where the drop from ledge 4 lands (ledge 5 centre): the far end, asleep until he is near: S6 5.33 -> 1.67 (Pilgrim 5 hits -> 0)"},
+   "s6_c": {"dx": 400, "wake": 120, "why": "the cavern cubs stood where the last drop lands (~1040) and pounced on the landing: now between the landing and the climb (1200/1290, the level floor), asleep until he walks up to them; they bar the way, so the pair is still fought: S6 3.00 -> 1.00 (cub hits 5 -> 0, killed 2/2 every run). Tried first: 550/650 behind the landing (he walked past them: the question deleted)"},
+   "s6_d": {"dx": 390, "wake": 120, "why": "the second cub of the pair, 90 px on"},
+   "s6_g": {"dx": 86, "wake": 160, "why": "B's buttress pair (rest ledge 1520-1734, y 144): the Bell at the ledge's far end (1700): its 120 px shock lines leave a pocket at the left end to watch the beat; it tolls only once he is up"},
+   "s6_e": {"dx": -44, "wake": 110, "why": "the buttress Wisp wakes when he stands on the ledge, not while he hops up the shelves (5 needle hits there)"}
+  },
+  "add": [
+   {"piece": "trail", "id": "s2_wisp", "kind": "wisp", "x": 10600, "y": -30, "wake": 140, "why": "Run 41 E (lead 00:30, GG: need more enemies, build up): S2 n3 the hook ascent (zig-zag planks up from the gorge, then rings (10720,-150), (10870,-265), (11010,-330) to the high road): a Wisp asleep over the top plank wakes when he stands on it (wake 200, dy 170) and throws its slow needle (40-tick eye tell, 74 ticks in the air) while he swings = the grapple under fire, the first time. A kind met for the first time here, alone on its screen, in daylight (lit 1: no aurora in the trail)"},
+   {"piece": "ridge", "id": "s5_exam", "kind": "exam", "x": 9640, "y": 130, "why": "Run 41 E: THE EXAM at A's yard (S5 n, floors 9600-9760 / 9880-10240 / 10360-10440 at y 130, lees 9760-9880 and 10240-10360 65 up): the controller stands at the post (9640); its waves are in \"_exam\".s5_exam"},
+   {"piece": "falls", "id": "s3_d", "kind": "bell", "x": 1030, "y": -2720, "wake": 260, "why": "Run 41 E (lead 00:30): S3's top: one Bell on the exit lip after the icicle climb (the shaft tops out at x 742; the exit rect is 1160-1280): its tolls cover 868-1152, so he arrives tired from the shaft and has to read a beat and cross 270 px of lip; asleep until he steps off the shaft's top; the bell met alone on S3's first stages first (s3_a)"},
+   {"piece": "ridge", "id": "s5_l_wisp", "kind": "wisp", "x": 9450, "y": 130, "wake": 590, "why": "B's room l, the crossing under fire (thin ice 8858-9358, a rock pillar 9078-9138 the only stand): a Wisp on the far bank covers the crossing; it wakes when he steps on the first plate (~8860). The Wisp is met alone at s5_a first"}
+  ]
+ }  ,
+ "_exam": {
+  "s5_exam": {
+   "_about": "Run 41 E, the Snow's exam (docs/goal41/ITER_E.md). dx / dy from the controller at the post (9640, 130): floor y 130 on F1 9600-9760, F2 9880-10240 (the ram's run), F3 10360-10440; lees 9760-9880 and 10240-10360 (top 65 up). Every member stands asleep and frozen from the first frame; wave n stirs when wave n-1 is down + gap_f. W1 = the shove and the beam (JUMP, COMMIT), W2 = the cub pair perched on the right lee (DASH), W3 = the ram + the Wisp + the Bell (REACH, DARK, RHYTHM); never more than 3 awake.",
+   "trigger_dx": 60,
+   "gap_f": 150,
+   "waves": [
+    [{"kind": "pilgrim", "dx": 290, "face": -1}, {"kind": "warden", "dx": 585, "face": -1}],
+    [{"kind": "cub", "dx": 625, "dy": -65, "face": -1}, {"kind": "cub", "dx": 685, "dy": -65, "face": -1}],
+    [{"kind": "ram", "dx": 420, "face": -1}, {"kind": "wisp", "dx": 520, "dy": -55}, {"kind": "bell", "dx": 750}]
+   ]
+  }
+ },
+ "_overlay_r61": {
+  "_about": "Run 61 D (GG 1 Dec 08:05, N20: 'prioritize better enemy placement and the enemies arent really threatnening'): laid over _overlay ONLY with WORLD > R61 SNOW ON (R61SnowKinds.merged_overlay; OFF = _overlay exactly). Read by the person bot at real damage, xp 40 pinned (tools/r61d/snow_meter.tscn; proofs/r61/d/meter/): today's 0-hit rooms get a kind ON the line of play, the door's two Wardens (10 hits and a death for the person bot) lose one. Every entry says why.",
+  "spawns": {
+   "s2_c": {"off": true, "row": "r63_snow", "why": "r63_s2c_off: Run 63 W (WORLD > R63 SNOW): the person bot at real damage with K's enemy HP took 6 hits and died once in cp_s2_climber (the climber + two Wardens, proofs/r63/w/snow_hits_trail2.txt): the second Warden (s2_i2, x 13920) stands down; the first stays (each beam alone)"},
+   "s6_h": {
+    "off": true,
+    "why": "the Hollow Mountain's door: two Wardens beamed the person bot 10 times and killed it (meter: lantern:s6_door 10 hits, 1 death; the walk's ASSIST at 2299,-760 is the same spot): one Warden (s6_f) stays, the door reads one beam at a time"
+   },
+   "s6_f": {
+    "dx": 210,
+    "why": "the Hollow Mountain's door: the one Warden left stood ON the shelf between the hook's landing (2160) and the door (2440): the walk's ASSIST at (2299,-760) every build (it blocks the only lane); it now stands inside the door (x 2540; the exit rect is 2440-2560): he crosses its beam (60-tick tell) to reach the door; at x 2460 its body still stopped him at 2429 (the meter's ASSIST, 11:33)"
+   },
+   "s2_ram2": {
+    "dx": -100,
+    "why": "s2_h: with the Ram's leash 240 (row ON) the Ram at 12400 charged to the lip of the drop (12712) and knocked the walk's bot onto an ice ledge below it: M's walk 'stuck 3 s at (12701, 42)' twice (12:45); at 12300 its charge ends 150 px short of the lip"
+   }
+  },
+  "add": [
+   {
+    "piece": "trail",
+    "id": "r61_s1n1_cub",
+    "kind": "cub",
+    "x": 4900,
+    "y": 20,
+    "wake": 200,
+    "why": "s1_n1: the crown road now steps DOWN to the floor at y 20 (planks 4435-4765) and cp_s1_crown took 0 hits: a Cub where he lands chases him onto the floor (the Cub's first meeting, alone: its pounce tell is 30 ticks)"
+   },
+   {
+    "piece": "trail",
+    "id": "r61_s1n2_wisp",
+    "kind": "wisp",
+    "x": 5700,
+    "y": -150,
+    "wake": 320,
+    "why": "s1_n2: the lantern:s1_rest room read 0 with the Wisp over the hollow (behind him): it now hangs AHEAD, over the climb to the lantern (5700,-150), so its needle comes at his face while he climbs"
+   },
+   {
+    "piece": "trail",
+    "id": "r61_s2a_ram",
+    "kind": "ram",
+    "x": 6100,
+    "y": -40,
+    "wake": 260,
+    "why": "s2_a: the Cairn Trail's first room (cp_s2_0 -> the shrine) took 0 hits: a Ram before the mound charges along the walk line (its leash is 240 with the row ON)"
+   },
+   {
+    "piece": "trail",
+    "id": "r61_s2b_wisp",
+    "kind": "wisp",
+    "x": 6555,
+    "y": -200,
+    "wake": 240,
+    "why": "s2_b 'broken ice: a chasm crossed on ledges' had no enemy: a Wisp high over the middle ledge (y -200: at -102 it hovered ON the ledge he lands on: the meter's ASSIST ri=74, 12:06) throws its slow needle (40-tick eye tell) while he hops ledge to ledge; this is now the Wisp's first meeting (before s2_n3's), alone on its screen, in daylight"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5c_pilgrim",
+    "kind": "pilgrim",
+    "x": 3000,
+    "y": 320,
+    "wake": 220,
+    "why": "s5_c 'a fir tower in the dark, the steps down' and cp_s5_0 took 0 hits: a Pilgrim at the foot of the steps, where he lands"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5j_cub",
+    "kind": "cub",
+    "x": 7380,
+    "y": -40,
+    "wake": 200,
+    "why": "s5_j 'a cub and a Warden, the mountain's mouth' had neither: a Cub on the ledge he lands on after the jump at 7233 (the Warden of s5_i is one screen back)"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5k_cub",
+    "kind": "cub",
+    "x": 8760,
+    "y": 130,
+    "wake": 200,
+    "why": "s5_k/s5_l: cp_s5_end took 0 hits: a Cub on the landing (drops 8552-8672 to y 130) before the thin-ice crossing, so he crosses with it at his heels"
+   },
+   {
+    "piece": "trail",
+    "id": "s2_wisp",
+    "kind": "wisp",
+    "x": 11060,
+    "y": -400,
+    "wake": 300,
+    "why": "Run 61 D: the s2_n3 hook ascent's Wisp moved AHEAD of him (lead 11:05: 'place them ahead, not behind'): over the high road's start (11060,-400), so he swings up the three rings toward its needle (was over the bottom plank at 10600, behind him once he climbed: cp_s2_ring read 0 hits)"
+   },
+   {
+    "piece": "trail",
+    "id": "r61_s2n4_stump",
+    "kind": "stump",
+    "x": 11250,
+    "y": -345,
+    "why": "GG live 13:36 / the lead: cp_s2_ring read 0 (the bot swings past the Wisp): a Rime Stump ON the high road where the last ring lands him (11250,-345): its gold bite is a parry he can make or jump"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5a_cub",
+    "kind": "cub",
+    "x": 1800,
+    "y": 130,
+    "wake": 220,
+    "why": "cp_s5_0 read 0: a Cub at the top of the crest of steps (1800,130), where the steps land him"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5f_wisp",
+    "kind": "wisp",
+    "x": 5000,
+    "y": -60,
+    "wake": 320,
+    "why": "cp_s5_1 read 0: a Wisp AHEAD over the drops of s5_f (4814-4934) throws at him as he steps down the ledges"
+   },
+   {
+    "piece": "ridge",
+    "id": "r61_s5m_stump",
+    "kind": "stump",
+    "x": 9480,
+    "y": 130,
+    "why": "cp_s5_end read 0: a Rime Stump on the far bank of the thin-ice crossing (9480,130): he lands from the ice into its gold bite (parry it or jump it)"
+   },
+   {
+    "piece": "mountain",
+    "id": "r61_s6a_cub",
+    "kind": "cub",
+    "x": 560,
+    "y": -320,
+    "wake": 200,
+    "why": "cp_s6_0 read 0 (the bot drops past the ledges): a Cub ON the ledge the descent lands on at (560,-320)"
+   },
+   {
+    "piece": "mountain",
+    "id": "r61_s6d_wisp",
+    "kind": "wisp",
+    "x": 2300,
+    "y": -840,
+    "wake": 300,
+    "why": "cp_s6_mid read 0: a Wisp in the air above the door's shelf (2300,-840), ahead of him as he lands from the last hook (at (2180,-640) it hung in front of the rock wall: the lead's look rule, in game 14:05)"
+   }
+  ],
+  "drop_add": [
+   "s2_wisp"
+  ],
+  "_dropped": "r61_s2n5_wisp (a Wisp over s2_n5's planks): placed behind him it took 0 hits; placed ahead (12150,-230) its needles knocked the person bot off s2_h's ice ledges: cp_s2_climber 1 -> 6 hits and a death (meter trail_on_3). Removed: s2_n4 / s2_n5 are a jump stretch (the gust on the high road, the dash, the planks) and read 0 as such."
+ }
+}

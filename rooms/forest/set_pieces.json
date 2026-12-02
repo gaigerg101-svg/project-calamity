@@ -1,0 +1,13 @@
+{
+ "_about": "Run 45 W: the Forest's set pieces (game/world/forest/set_piece.gd): one landmark per bare screen, standing on the floor line, behind the hero. PixelLab create_image_pro with the Forest's own 11-colour palette (hollow ramp + the orange rim light), tools/r45w/prop_prep.py. base = the sprite pixel on the floor line; light = a small warm light at the lantern. Rows: x = world px, y = the floor line. The Sapheart arena (chunk s6, x 3840-4800) was three screens of one flat empty floor.",
+ "images": {
+  "arch": {"file": "res://art/arenas/forest/set/arch.png", "size": [124, 95], "base": [59, 95]},
+  "log": {"file": "res://art/arenas/forest/set/log.png", "size": [118, 51], "base": [63, 51]},
+  "grave": {"file": "res://art/arenas/forest/set/grave.png", "size": [69, 67], "base": [36, 67], "light": {"at": [16, 20], "color": "#dc9a64", "energy": 0.9, "radius": 90}}
+ },
+ "pieces": [
+  {"id": "arena_arch", "room": "forest", "x": 4030, "y": 320, "image": "arch"},
+  {"id": "arena_grave", "room": "forest", "x": 4340, "y": 320, "image": "grave"},
+  {"id": "arena_log", "room": "forest", "x": 4660, "y": 320, "image": "log"}
+ ]
+}

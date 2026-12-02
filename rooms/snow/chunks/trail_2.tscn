@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="TRAIL_2" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 280.0, 28.0, 280.0, 28.0, 224.0, 92.0, 224.0, 92.0, 168.0, 156.0, 168.0, 156.0, 112.0, 296.0, 112.0, 296.0, 168.0, 336.0, 168.0, 360.0, 168.0, 360.0, 224.0, 400.0, 224.0, 424.0, 224.0, 424.0, 280.0, 464.0, 280.0, 488.0, 280.0, 548.0, 280.0, 548.0, 100.0, 640.0, 100.0, 640.0, 420.0, 0.0, 420.0)])
+walls = Array[Rect2]([])
+platforms = Array[Rect2]([Rect2(378.0, 220.0, 70.0, 8.0), Rect2(456.0, 160.0, 70.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "spawn", "x": 226.0, "y": 112.0, "kind": "pilgrim", "id": "s1_a"}])
+greybox = true

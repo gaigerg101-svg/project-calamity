@@ -1,0 +1,5 @@
+el63 notes (1 Dec night)
+- One take only (use _1 or _2 for both): sapheart_canopy_crash (_2), sapheart_stagger (_1).
+- A few events have a spare _3 take.
+- Not made: up_bow_shatter (ElevenLabs gave no download). Reuse up_bow_freeze_3 for it, or leave it silent.
+- ElevenLabs picked the lengths itself (auto), so most files run 1-3 s. Trim each footstep and landing to its first hit (about 0.25-0.5 s, short fade-out) before use.

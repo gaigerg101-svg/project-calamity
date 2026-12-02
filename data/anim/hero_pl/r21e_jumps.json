@@ -1,0 +1,14018 @@
+{
+"about": "Run 21 E: tools/r21/e_jumps.py (body jump between two sword drawings, px, facing right)",
+"jumps": {
+"apex:0>sword_air:0": [
+14,
+-9
+],
+"apex:0>sword_air_air:0": [
+8,
+-14
+],
+"apex:0>sword_air_downfwd:0": [
+8,
+-14
+],
+"apex:0>sword_air_upfwd:0": [
+8,
+-14
+],
+"apex:0>sword_cleave_charge:0": [
+-3,
+-13
+],
+"apex:0>sword_cleave_charge_run:0": [
+2,
+-7
+],
+"apex:0>sword_cleave_hit_air:0": [
+1,
+-10
+],
+"apex:0>sword_cleave_hit_run:0": [
+0,
+-10
+],
+"apex:0>sword_cleave_hit_run_r10:0": [
+2,
+-8
+],
+"apex:0>sword_down:0": [
+-4,
+-7
+],
+"apex:0>sword_down_down:0": [
+-4,
+-7
+],
+"apex:0>sword_hit1:0": [
+14,
+-3
+],
+"apex:0>sword_hit1_heavy:0": [
+14,
+-4
+],
+"apex:0>sword_hit1_quick:0": [
+14,
+-4
+],
+"apex:0>sword_hit1_run:0": [
+-13,
+-7
+],
+"apex:0>sword_hit1_upfwd:0": [
+14,
+-3
+],
+"apex:0>sword_hit2:0": [
+12,
+-7
+],
+"apex:0>sword_hit2_run:0": [
+-14,
+-5
+],
+"apex:0>sword_hit2_upfwd:0": [
+12,
+-7
+],
+"apex:0>sword_hit3:0": [
+13,
+-4
+],
+"apex:0>sword_hit3_run:0": [
+-13,
+-7
+],
+"apex:0>sword_reap_air:0": [
+-1,
+-8
+],
+"apex:0>sword_reap_run:0": [
+1,
+-6
+],
+"apex:0>sword_spin:0": [
+1,
+-9
+],
+"apex:0>sword_spin_air:0": [
+0,
+-9
+],
+"apex:0>sword_spin_run:0": [
+0,
+-6
+],
+"apex:0>sword_spin_run_r10:0": [
+2,
+-8
+],
+"apex:0>sword_up_air:0": [
+-5,
+-6
+],
+"apex:1>sword_air:0": [
+12,
+-9
+],
+"apex:1>sword_air_air:0": [
+9,
+-10
+],
+"apex:1>sword_air_downfwd:0": [
+9,
+-10
+],
+"apex:1>sword_air_upfwd:0": [
+9,
+-10
+],
+"apex:1>sword_cleave_charge:0": [
+-4,
+-13
+],
+"apex:1>sword_cleave_charge_run:0": [
+1,
+6
+],
+"apex:1>sword_cleave_hit_air:0": [
+0,
+-7
+],
+"apex:1>sword_hit1:0": [
+12,
+-3
+],
+"apex:1>sword_hit1_heavy:0": [
+10,
+-5
+],
+"apex:1>sword_hit1_quick:0": [
+10,
+-5
+],
+"apex:1>sword_hit1_run:0": [
+-10,
+3
+],
+"apex:1>sword_hit1_upfwd:0": [
+12,
+-3
+],
+"apex:1>sword_hit2:0": [
+11,
+-6
+],
+"apex:1>sword_hit2_run:0": [
+-14,
+3
+],
+"apex:1>sword_hit2_upfwd:0": [
+11,
+-6
+],
+"apex:1>sword_hit3:0": [
+11,
+-5
+],
+"apex:1>sword_hit3_run:0": [
+-10,
+3
+],
+"apex:1>sword_reap_run:0": [
+1,
+7
+],
+"apex:1>sword_up:0": [
+5,
+-1
+],
+"apex:2>sword_air:0": [
+14,
+-3
+],
+"apex:2>sword_air_air:0": [
+7,
+-6
+],
+"apex:2>sword_air_downfwd:0": [
+7,
+-6
+],
+"apex:2>sword_air_upfwd:0": [
+7,
+-6
+],
+"apex:2>sword_cleave_charge:0": [
+-6,
+0
+],
+"apex:2>sword_cleave_hit_air:0": [
+-1,
+-6
+],
+"apex:2>sword_down:0": [
+-6,
+1
+],
+"apex:2>sword_down_down:0": [
+-6,
+1
+],
+"apex:2>sword_hit1:0": [
+14,
+3
+],
+"apex:2>sword_hit1_heavy:0": [
+14,
+6
+],
+"apex:2>sword_hit1_quick:0": [
+14,
+6
+],
+"apex:2>sword_hit1_run:0": [
+-10,
+0
+],
+"apex:2>sword_hit1_upfwd:0": [
+14,
+3
+],
+"apex:2>sword_hit2:0": [
+12,
+-2
+],
+"apex:2>sword_hit2_run:0": [
+-14,
+-2
+],
+"apex:2>sword_hit2_upfwd:0": [
+12,
+-2
+],
+"apex:2>sword_hit3:0": [
+14,
+2
+],
+"apex:2>sword_hit3_run:0": [
+-10,
+0
+],
+"apex:2>sword_reap_air:0": [
+-2,
+-7
+],
+"apex:3>sword_air:0": [
+14,
+-3
+],
+"apex:3>sword_air_air:0": [
+7,
+-6
+],
+"apex:3>sword_air_downfwd:0": [
+7,
+-6
+],
+"apex:3>sword_air_upfwd:0": [
+7,
+-6
+],
+"apex:3>sword_cleave_charge:0": [
+-6,
+0
+],
+"apex:3>sword_cleave_hit_air:0": [
+-1,
+-6
+],
+"apex:3>sword_down:0": [
+-6,
+1
+],
+"apex:3>sword_down_down:0": [
+-6,
+1
+],
+"apex:3>sword_hit1:0": [
+14,
+2
+],
+"apex:3>sword_hit1_heavy:0": [
+14,
+6
+],
+"apex:3>sword_hit1_quick:0": [
+14,
+6
+],
+"apex:3>sword_hit1_run:0": [
+-10,
+0
+],
+"apex:3>sword_hit1_upfwd:0": [
+14,
+2
+],
+"apex:3>sword_hit2:0": [
+12,
+-1
+],
+"apex:3>sword_hit2_run:0": [
+-14,
+-2
+],
+"apex:3>sword_hit2_upfwd:0": [
+12,
+-1
+],
+"apex:3>sword_hit3:0": [
+14,
+1
+],
+"apex:3>sword_hit3_run:0": [
+-10,
+0
+],
+"apex:3>sword_reap_air:0": [
+-2,
+-7
+],
+"apex:4>sword_air:0": [
+14,
+-3
+],
+"apex:4>sword_air_air:0": [
+7,
+-5
+],
+"apex:4>sword_air_downfwd:0": [
+7,
+-5
+],
+"apex:4>sword_air_upfwd:0": [
+7,
+-5
+],
+"apex:4>sword_cleave_charge:0": [
+-5,
+0
+],
+"apex:4>sword_cleave_hit_air:0": [
+-1,
+-5
+],
+"apex:4>sword_down:0": [
+-6,
+0
+],
+"apex:4>sword_down_down:0": [
+-6,
+0
+],
+"apex:4>sword_hit1:0": [
+14,
+3
+],
+"apex:4>sword_hit1_heavy:0": [
+14,
+7
+],
+"apex:4>sword_hit1_quick:0": [
+14,
+7
+],
+"apex:4>sword_hit1_run:0": [
+-10,
+0
+],
+"apex:4>sword_hit1_upfwd:0": [
+14,
+3
+],
+"apex:4>sword_hit2:0": [
+12,
+-1
+],
+"apex:4>sword_hit2_run:0": [
+-13,
+-2
+],
+"apex:4>sword_hit2_upfwd:0": [
+12,
+-1
+],
+"apex:4>sword_hit3:0": [
+14,
+7
+],
+"apex:4>sword_hit3_run:0": [
+-10,
+0
+],
+"apex:4>sword_reap_air:0": [
+-3,
+-6
+],
+"idle:0>sword_air:0": [
+14,
+-4
+],
+"idle:0>sword_air_air:0": [
+10,
+-5
+],
+"idle:0>sword_air_downfwd:0": [
+10,
+-5
+],
+"idle:0>sword_air_upfwd:0": [
+10,
+-5
+],
+"idle:0>sword_hit1:0": [
+14,
+2
+],
+"idle:0>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:0>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:0>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:0>sword_hit1_upfwd:0": [
+14,
+2
+],
+"idle:0>sword_hit2:0": [
+14,
+0
+],
+"idle:0>sword_hit2_run:0": [
+-9,
+-2
+],
+"idle:0>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:0>sword_hit3:0": [
+14,
+2
+],
+"idle:0>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:0>sword_reap_air:0": [
+3,
+-6
+],
+"idle:0>sword_reap_run:0": [
+5,
+0
+],
+"idle:0>sword_spin:0": [
+6,
+-1
+],
+"idle:0>sword_spin_run:0": [
+5,
+-1
+],
+"idle:0>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:0>sword_up:0": [
+8,
+0
+],
+"idle:1>sword_air:0": [
+14,
+-4
+],
+"idle:1>sword_air_air:0": [
+10,
+-5
+],
+"idle:1>sword_air_downfwd:0": [
+10,
+-5
+],
+"idle:1>sword_air_upfwd:0": [
+10,
+-5
+],
+"idle:1>sword_hit1:0": [
+14,
+2
+],
+"idle:1>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:1>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:1>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:1>sword_hit1_upfwd:0": [
+14,
+2
+],
+"idle:1>sword_hit2:0": [
+14,
+0
+],
+"idle:1>sword_hit2_run:0": [
+-9,
+-2
+],
+"idle:1>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:1>sword_hit3:0": [
+14,
+2
+],
+"idle:1>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:1>sword_reap_air:0": [
+3,
+-6
+],
+"idle:1>sword_reap_run:0": [
+5,
+0
+],
+"idle:1>sword_spin:0": [
+6,
+-1
+],
+"idle:1>sword_spin_run:0": [
+5,
+-1
+],
+"idle:1>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:1>sword_up:0": [
+8,
+0
+],
+"idle:2>sword_air:0": [
+14,
+-4
+],
+"idle:2>sword_air_air:0": [
+10,
+-7
+],
+"idle:2>sword_air_downfwd:0": [
+10,
+-7
+],
+"idle:2>sword_air_upfwd:0": [
+10,
+-7
+],
+"idle:2>sword_hit1:0": [
+14,
+2
+],
+"idle:2>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:2>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:2>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:2>sword_hit1_upfwd:0": [
+14,
+2
+],
+"idle:2>sword_hit2:0": [
+14,
+0
+],
+"idle:2>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:2>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:2>sword_hit3:0": [
+14,
+2
+],
+"idle:2>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:2>sword_reap_air:0": [
+3,
+-6
+],
+"idle:2>sword_reap_run:0": [
+5,
+0
+],
+"idle:2>sword_spin:0": [
+6,
+-1
+],
+"idle:2>sword_spin_run:0": [
+6,
+-1
+],
+"idle:2>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:2>sword_up:0": [
+8,
+0
+],
+"idle:3>sword_air:0": [
+14,
+-1
+],
+"idle:3>sword_air_air:0": [
+10,
+-7
+],
+"idle:3>sword_air_downfwd:0": [
+10,
+-7
+],
+"idle:3>sword_air_upfwd:0": [
+10,
+-7
+],
+"idle:3>sword_hit1:0": [
+14,
+0
+],
+"idle:3>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:3>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:3>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:3>sword_hit1_upfwd:0": [
+14,
+0
+],
+"idle:3>sword_hit2:0": [
+14,
+0
+],
+"idle:3>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:3>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:3>sword_hit3:0": [
+14,
+2
+],
+"idle:3>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:3>sword_reap_run:0": [
+5,
+0
+],
+"idle:3>sword_spin:0": [
+6,
+-1
+],
+"idle:3>sword_spin_run:0": [
+6,
+-1
+],
+"idle:3>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:3>sword_up:0": [
+8,
+0
+],
+"idle:4>sword_air:0": [
+14,
+-6
+],
+"idle:4>sword_air_air:0": [
+11,
+-5
+],
+"idle:4>sword_air_downfwd:0": [
+11,
+-5
+],
+"idle:4>sword_air_upfwd:0": [
+11,
+-5
+],
+"idle:4>sword_hit1:0": [
+14,
+0
+],
+"idle:4>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:4>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:4>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:4>sword_hit1_upfwd:0": [
+14,
+0
+],
+"idle:4>sword_hit2:0": [
+14,
+0
+],
+"idle:4>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:4>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:4>sword_hit3:0": [
+14,
+1
+],
+"idle:4>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:4>sword_reap_air:0": [
+3,
+-7
+],
+"idle:4>sword_reap_run:0": [
+5,
+0
+],
+"idle:4>sword_spin:0": [
+6,
+-1
+],
+"idle:4>sword_spin_run:0": [
+6,
+-1
+],
+"idle:4>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:4>sword_up:0": [
+8,
+0
+],
+"idle:5>sword_air:0": [
+14,
+-6
+],
+"idle:5>sword_air_air:0": [
+10,
+-7
+],
+"idle:5>sword_air_downfwd:0": [
+10,
+-7
+],
+"idle:5>sword_air_upfwd:0": [
+10,
+-7
+],
+"idle:5>sword_cleave_charge_run:0": [
+5,
+-1
+],
+"idle:5>sword_hit1:0": [
+14,
+0
+],
+"idle:5>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:5>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:5>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:5>sword_hit1_upfwd:0": [
+14,
+0
+],
+"idle:5>sword_hit2:0": [
+14,
+0
+],
+"idle:5>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:5>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:5>sword_hit3:0": [
+14,
+1
+],
+"idle:5>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:5>sword_reap_air:0": [
+3,
+-7
+],
+"idle:5>sword_reap_run:0": [
+5,
+0
+],
+"idle:5>sword_spin:0": [
+6,
+-1
+],
+"idle:5>sword_spin_run:0": [
+6,
+-1
+],
+"idle:5>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:5>sword_up:0": [
+8,
+0
+],
+"idle:6>sword_air:0": [
+14,
+-6
+],
+"idle:6>sword_air_air:0": [
+10,
+-7
+],
+"idle:6>sword_air_downfwd:0": [
+10,
+-7
+],
+"idle:6>sword_air_upfwd:0": [
+10,
+-7
+],
+"idle:6>sword_hit1:0": [
+14,
+0
+],
+"idle:6>sword_hit1_heavy:0": [
+14,
+2
+],
+"idle:6>sword_hit1_quick:0": [
+14,
+2
+],
+"idle:6>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:6>sword_hit1_upfwd:0": [
+14,
+0
+],
+"idle:6>sword_hit2:0": [
+14,
+0
+],
+"idle:6>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:6>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:6>sword_hit3:0": [
+14,
+2
+],
+"idle:6>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:6>sword_reap_air:0": [
+3,
+-7
+],
+"idle:6>sword_reap_run:0": [
+5,
+0
+],
+"idle:6>sword_spin:0": [
+6,
+-1
+],
+"idle:6>sword_spin_run:0": [
+6,
+-1
+],
+"idle:6>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:6>sword_up:0": [
+8,
+0
+],
+"idle:7>sword_air:0": [
+14,
+-6
+],
+"idle:7>sword_air_air:0": [
+11,
+-4
+],
+"idle:7>sword_air_downfwd:0": [
+11,
+-4
+],
+"idle:7>sword_air_upfwd:0": [
+11,
+-4
+],
+"idle:7>sword_hit1:0": [
+14,
+0
+],
+"idle:7>sword_hit1_heavy:0": [
+14,
+1
+],
+"idle:7>sword_hit1_quick:0": [
+14,
+1
+],
+"idle:7>sword_hit1_run:0": [
+-6,
+-1
+],
+"idle:7>sword_hit1_upfwd:0": [
+14,
+0
+],
+"idle:7>sword_hit2:0": [
+14,
+0
+],
+"idle:7>sword_hit2_run:0": [
+-8,
+0
+],
+"idle:7>sword_hit2_upfwd:0": [
+14,
+0
+],
+"idle:7>sword_hit3:0": [
+14,
+2
+],
+"idle:7>sword_hit3_run:0": [
+-6,
+-1
+],
+"idle:7>sword_reap_air:0": [
+3,
+-6
+],
+"idle:7>sword_reap_run:0": [
+5,
+0
+],
+"idle:7>sword_spin:0": [
+6,
+-1
+],
+"idle:7>sword_spin_run:0": [
+5,
+-1
+],
+"idle:7>sword_spin_run_r10:0": [
+5,
+0
+],
+"idle:7>sword_up:0": [
+8,
+0
+],
+"jump_fall:0>sword_air:0": [
+11,
+-8
+],
+"jump_fall:0>sword_air_air:0": [
+9,
+-9
+],
+"jump_fall:0>sword_air_downfwd:0": [
+9,
+-9
+],
+"jump_fall:0>sword_air_upfwd:0": [
+9,
+-9
+],
+"jump_fall:0>sword_cleave_charge:0": [
+-5,
+-13
+],
+"jump_fall:0>sword_cleave_charge_run:0": [
+1,
+7
+],
+"jump_fall:0>sword_cleave_hit_air:0": [
+0,
+-6
+],
+"jump_fall:0>sword_cleave_hit_run:0": [
+0,
+5
+],
+"jump_fall:0>sword_cleave_hit_run_r10:0": [
+-1,
+6
+],
+"jump_fall:0>sword_hit1:0": [
+11,
+-2
+],
+"jump_fall:0>sword_hit1_heavy:0": [
+9,
+-4
+],
+"jump_fall:0>sword_hit1_quick:0": [
+9,
+-4
+],
+"jump_fall:0>sword_hit1_run:0": [
+-9,
+3
+],
+"jump_fall:0>sword_hit1_upfwd:0": [
+11,
+-2
+],
+"jump_fall:0>sword_hit2:0": [
+11,
+-5
+],
+"jump_fall:0>sword_hit2_run:0": [
+-13,
+4
+],
+"jump_fall:0>sword_hit2_upfwd:0": [
+11,
+-5
+],
+"jump_fall:0>sword_hit3:0": [
+11,
+-4
+],
+"jump_fall:0>sword_hit3_run:0": [
+-9,
+3
+],
+"jump_fall:0>sword_reap_run:0": [
+0,
+5
+],
+"jump_fall:0>sword_spin_run_r10:0": [
+-1,
+5
+],
+"jump_fall:0>sword_up:0": [
+5,
+0
+],
+"jump_fall:1>sword_air:0": [
+14,
+2
+],
+"jump_fall:1>sword_air_air:0": [
+8,
+1
+],
+"jump_fall:1>sword_air_downfwd:0": [
+8,
+1
+],
+"jump_fall:1>sword_air_upfwd:0": [
+8,
+1
+],
+"jump_fall:1>sword_cleave_charge_run:0": [
+0,
+7
+],
+"jump_fall:1>sword_cleave_hit:0": [
+-2,
+8
+],
+"jump_fall:1>sword_cleave_hit_run:0": [
+0,
+6
+],
+"jump_fall:1>sword_cleave_hit_run_r10:0": [
+-2,
+7
+],
+"jump_fall:1>sword_down:0": [
+-5,
+6
+],
+"jump_fall:1>sword_down_down:0": [
+-5,
+6
+],
+"jump_fall:1>sword_hit1:0": [
+14,
+8
+],
+"jump_fall:1>sword_hit1_heavy:0": [
+14,
+6
+],
+"jump_fall:1>sword_hit1_quick:0": [
+14,
+6
+],
+"jump_fall:1>sword_hit1_run:0": [
+-9,
+5
+],
+"jump_fall:1>sword_hit1_upfwd:0": [
+14,
+8
+],
+"jump_fall:1>sword_hit2:0": [
+11,
+6
+],
+"jump_fall:1>sword_hit2_run:0": [
+-13,
+5
+],
+"jump_fall:1>sword_hit2_upfwd:0": [
+11,
+6
+],
+"jump_fall:1>sword_hit3:0": [
+11,
+11
+],
+"jump_fall:1>sword_hit3_run:0": [
+-9,
+5
+],
+"jump_fall:1>sword_reap:0": [
+0,
+12
+],
+"jump_fall:1>sword_reap_run:0": [
+0,
+5
+],
+"jump_fall:1>sword_spin:0": [
+4,
+7
+],
+"jump_fall:1>sword_spin_run:0": [
+2,
+5
+],
+"jump_fall:1>sword_spin_run_r10:0": [
+-2,
+5
+],
+"jump_fall:1>sword_up:0": [
+4,
+9
+],
+"jump_fall:1>sword_up_air:0": [
+-3,
+5
+],
+"jump_fall:2>sword_air:0": [
+14,
+1
+],
+"jump_fall:2>sword_air_air:0": [
+8,
+-6
+],
+"jump_fall:2>sword_air_downfwd:0": [
+8,
+-6
+],
+"jump_fall:2>sword_air_upfwd:0": [
+8,
+-6
+],
+"jump_fall:2>sword_cleave_charge_run:0": [
+2,
+5
+],
+"jump_fall:2>sword_down:0": [
+-6,
+1
+],
+"jump_fall:2>sword_down_down:0": [
+-6,
+1
+],
+"jump_fall:2>sword_hit1:0": [
+14,
+7
+],
+"jump_fall:2>sword_hit1_heavy:0": [
+10,
+0
+],
+"jump_fall:2>sword_hit1_quick:0": [
+10,
+0
+],
+"jump_fall:2>sword_hit1_run:0": [
+-12,
+-1
+],
+"jump_fall:2>sword_hit1_upfwd:0": [
+14,
+7
+],
+"jump_fall:2>sword_hit2:0": [
+11,
+-2
+],
+"jump_fall:2>sword_hit2_run:0": [
+-14,
+5
+],
+"jump_fall:2>sword_hit2_upfwd:0": [
+11,
+-2
+],
+"jump_fall:2>sword_hit3:0": [
+11,
+1
+],
+"jump_fall:2>sword_hit3_run:0": [
+-12,
+-1
+],
+"jump_fall:2>sword_reap:0": [
+0,
+6
+],
+"jump_fall:2>sword_up:0": [
+4,
+7
+],
+"jump_fall:3>sword_air:0": [
+14,
+1
+],
+"jump_fall:3>sword_air_air:0": [
+8,
+-7
+],
+"jump_fall:3>sword_air_downfwd:0": [
+8,
+-7
+],
+"jump_fall:3>sword_air_upfwd:0": [
+8,
+-7
+],
+"jump_fall:3>sword_cleave_charge:0": [
+-6,
+-12
+],
+"jump_fall:3>sword_cleave_charge_run:0": [
+0,
+9
+],
+"jump_fall:3>sword_cleave_hit_run:0": [
+1,
+7
+],
+"jump_fall:3>sword_cleave_hit_run_r10:0": [
+0,
+9
+],
+"jump_fall:3>sword_down:0": [
+-5,
+1
+],
+"jump_fall:3>sword_down_down:0": [
+-5,
+1
+],
+"jump_fall:3>sword_hit1:0": [
+14,
+7
+],
+"jump_fall:3>sword_hit1_heavy:0": [
+9,
+-2
+],
+"jump_fall:3>sword_hit1_quick:0": [
+9,
+-2
+],
+"jump_fall:3>sword_hit1_run:0": [
+-10,
+6
+],
+"jump_fall:3>sword_hit1_upfwd:0": [
+14,
+7
+],
+"jump_fall:3>sword_hit2:0": [
+10,
+-3
+],
+"jump_fall:3>sword_hit2_run:0": [
+-14,
+6
+],
+"jump_fall:3>sword_hit2_upfwd:0": [
+10,
+-3
+],
+"jump_fall:3>sword_hit3:0": [
+11,
+-2
+],
+"jump_fall:3>sword_hit3_run:0": [
+-10,
+6
+],
+"jump_fall:3>sword_reap:0": [
+1,
+5
+],
+"jump_fall:3>sword_reap_run:0": [
+1,
+9
+],
+"jump_fall:3>sword_up:0": [
+4,
+9
+],
+"jump_land:0>sword_air:0": [
+14,
+-1
+],
+"jump_land:0>sword_air_air:0": [
+9,
+-9
+],
+"jump_land:0>sword_air_downfwd:0": [
+9,
+-9
+],
+"jump_land:0>sword_air_upfwd:0": [
+9,
+-9
+],
+"jump_land:0>sword_cleave_hit_air:0": [
+2,
+-5
+],
+"jump_land:0>sword_cleave_hit_run_r10:0": [
+2,
+5
+],
+"jump_land:0>sword_hit1:0": [
+14,
+5
+],
+"jump_land:0>sword_hit1_heavy:0": [
+11,
+-5
+],
+"jump_land:0>sword_hit1_quick:0": [
+11,
+-5
+],
+"jump_land:0>sword_hit1_run:0": [
+-7,
+2
+],
+"jump_land:0>sword_hit1_upfwd:0": [
+14,
+5
+],
+"jump_land:0>sword_hit2:0": [
+12,
+-5
+],
+"jump_land:0>sword_hit2_run:0": [
+-10,
+-1
+],
+"jump_land:0>sword_hit2_upfwd:0": [
+12,
+-5
+],
+"jump_land:0>sword_hit3:0": [
+14,
+-1
+],
+"jump_land:0>sword_hit3_run:0": [
+-7,
+2
+],
+"jump_land:0>sword_spin:0": [
+6,
+-1
+],
+"jump_land:0>sword_up:0": [
+6,
+0
+],
+"jump_land:1>sword_air:0": [
+14,
+-6
+],
+"jump_land:1>sword_air_air:0": [
+8,
+-11
+],
+"jump_land:1>sword_air_downfwd:0": [
+8,
+-11
+],
+"jump_land:1>sword_air_upfwd:0": [
+8,
+-11
+],
+"jump_land:1>sword_cleave_hit_air:0": [
+0,
+-12
+],
+"jump_land:1>sword_cleave_hit_run:0": [
+0,
+-5
+],
+"jump_land:1>sword_down:0": [
+-3,
+-6
+],
+"jump_land:1>sword_down_down:0": [
+-3,
+-6
+],
+"jump_land:1>sword_hit1:0": [
+14,
+0
+],
+"jump_land:1>sword_hit1_heavy:0": [
+14,
+-2
+],
+"jump_land:1>sword_hit1_quick:0": [
+14,
+-2
+],
+"jump_land:1>sword_hit1_run:0": [
+-10,
+-6
+],
+"jump_land:1>sword_hit1_upfwd:0": [
+14,
+0
+],
+"jump_land:1>sword_hit2:0": [
+11,
+-8
+],
+"jump_land:1>sword_hit2_run:0": [
+-12,
+-6
+],
+"jump_land:1>sword_hit2_upfwd:0": [
+11,
+-8
+],
+"jump_land:1>sword_hit3:0": [
+12,
+-5
+],
+"jump_land:1>sword_hit3_run:0": [
+-10,
+-6
+],
+"jump_land:1>sword_reap_air:0": [
+0,
+-11
+],
+"jump_land:1>sword_reap_run:0": [
+1,
+-5
+],
+"jump_land:1>sword_spin:0": [
+4,
+-6
+],
+"jump_land:1>sword_spin_air:0": [
+2,
+-7
+],
+"jump_land:2>sword_air:0": [
+14,
+-10
+],
+"jump_land:2>sword_air_air:0": [
+9,
+-13
+],
+"jump_land:2>sword_air_downfwd:0": [
+9,
+-13
+],
+"jump_land:2>sword_air_upfwd:0": [
+9,
+-13
+],
+"jump_land:2>sword_cleave_charge:0": [
+-3,
+-8
+],
+"jump_land:2>sword_cleave_charge_run:0": [
+2,
+-7
+],
+"jump_land:2>sword_cleave_hit:0": [
+0,
+-6
+],
+"jump_land:2>sword_cleave_hit_air:0": [
+1,
+-13
+],
+"jump_land:2>sword_cleave_hit_run:0": [
+1,
+-7
+],
+"jump_land:2>sword_cleave_hit_run_r10:0": [
+2,
+-8
+],
+"jump_land:2>sword_down:0": [
+-3,
+-7
+],
+"jump_land:2>sword_down_down:0": [
+-3,
+-7
+],
+"jump_land:2>sword_hit1:0": [
+14,
+-4
+],
+"jump_land:2>sword_hit1_heavy:0": [
+13,
+-4
+],
+"jump_land:2>sword_hit1_quick:0": [
+13,
+-4
+],
+"jump_land:2>sword_hit1_run:0": [
+-10,
+-9
+],
+"jump_land:2>sword_hit1_upfwd:0": [
+14,
+-4
+],
+"jump_land:2>sword_hit2:0": [
+11,
+-9
+],
+"jump_land:2>sword_hit2_run:0": [
+-12,
+-8
+],
+"jump_land:2>sword_hit2_upfwd:0": [
+11,
+-9
+],
+"jump_land:2>sword_hit3:0": [
+13,
+-5
+],
+"jump_land:2>sword_hit3_run:0": [
+-10,
+-9
+],
+"jump_land:2>sword_reap_air:0": [
+0,
+-12
+],
+"jump_land:2>sword_reap_run:0": [
+2,
+-7
+],
+"jump_land:2>sword_spin:0": [
+4,
+-7
+],
+"jump_land:2>sword_spin_air:0": [
+1,
+-9
+],
+"jump_land:2>sword_spin_run:0": [
+2,
+-7
+],
+"jump_land:2>sword_spin_run_r10:0": [
+2,
+-6
+],
+"jump_land:3>sword_air:0": [
+14,
+-10
+],
+"jump_land:3>sword_air_air:0": [
+9,
+-13
+],
+"jump_land:3>sword_air_downfwd:0": [
+9,
+-13
+],
+"jump_land:3>sword_air_upfwd:0": [
+9,
+-13
+],
+"jump_land:3>sword_cleave_charge:0": [
+-3,
+-8
+],
+"jump_land:3>sword_cleave_charge_run:0": [
+3,
+-5
+],
+"jump_land:3>sword_cleave_hit:0": [
+0,
+-6
+],
+"jump_land:3>sword_cleave_hit_air:0": [
+1,
+-13
+],
+"jump_land:3>sword_cleave_hit_run:0": [
+1,
+-6
+],
+"jump_land:3>sword_cleave_hit_run_r10:0": [
+2,
+-6
+],
+"jump_land:3>sword_down:0": [
+-4,
+-8
+],
+"jump_land:3>sword_down_down:0": [
+-4,
+-8
+],
+"jump_land:3>sword_hit1:0": [
+14,
+-4
+],
+"jump_land:3>sword_hit1_heavy:0": [
+12,
+-5
+],
+"jump_land:3>sword_hit1_quick:0": [
+12,
+-5
+],
+"jump_land:3>sword_hit1_run:0": [
+-9,
+-7
+],
+"jump_land:3>sword_hit1_upfwd:0": [
+14,
+-4
+],
+"jump_land:3>sword_hit2:0": [
+12,
+-7
+],
+"jump_land:3>sword_hit2_run:0": [
+-12,
+-6
+],
+"jump_land:3>sword_hit2_upfwd:0": [
+12,
+-7
+],
+"jump_land:3>sword_hit3:0": [
+14,
+-4
+],
+"jump_land:3>sword_hit3_run:0": [
+-9,
+-7
+],
+"jump_land:3>sword_reap_air:0": [
+1,
+-11
+],
+"jump_land:3>sword_reap_run:0": [
+2,
+-5
+],
+"jump_land:3>sword_spin:0": [
+5,
+-4
+],
+"jump_land:3>sword_spin_air:0": [
+1,
+-6
+],
+"jump_land:3>sword_spin_run:0": [
+3,
+-5
+],
+"jump_land:3>sword_up:0": [
+6,
+-5
+],
+"jump_land:4>sword_air:0": [
+14,
+-10
+],
+"jump_land:4>sword_air_air:0": [
+9,
+-9
+],
+"jump_land:4>sword_air_downfwd:0": [
+9,
+-9
+],
+"jump_land:4>sword_air_upfwd:0": [
+9,
+-9
+],
+"jump_land:4>sword_cleave_charge:0": [
+-2,
+-5
+],
+"jump_land:4>sword_cleave_charge_run:0": [
+5,
+-1
+],
+"jump_land:4>sword_cleave_hit_air:0": [
+2,
+-13
+],
+"jump_land:4>sword_cleave_hit_run_r10:0": [
+5,
+-1
+],
+"jump_land:4>sword_down:0": [
+-4,
+-6
+],
+"jump_land:4>sword_down_down:0": [
+-4,
+-6
+],
+"jump_land:4>sword_hit1:0": [
+14,
+-4
+],
+"jump_land:4>sword_hit1_heavy:0": [
+14,
+-2
+],
+"jump_land:4>sword_hit1_quick:0": [
+14,
+-2
+],
+"jump_land:4>sword_hit1_run:0": [
+-7,
+-3
+],
+"jump_land:4>sword_hit1_upfwd:0": [
+14,
+-4
+],
+"jump_land:4>sword_hit2:0": [
+13,
+-3
+],
+"jump_land:4>sword_hit2_run:0": [
+-10,
+-4
+],
+"jump_land:4>sword_hit2_upfwd:0": [
+13,
+-3
+],
+"jump_land:4>sword_hit3:0": [
+14,
+1
+],
+"jump_land:4>sword_hit3_run:0": [
+-7,
+-3
+],
+"jump_land:4>sword_reap_air:0": [
+2,
+-7
+],
+"jump_land:4>sword_spin:0": [
+6,
+-1
+],
+"jump_land:4>sword_spin_run:0": [
+5,
+-1
+],
+"jump_land:4>sword_spin_run_r10:0": [
+5,
+0
+],
+"jump_land:4>sword_up:0": [
+6,
+0
+],
+"jump_land:5>sword_air:0": [
+14,
+-4
+],
+"jump_land:5>sword_air_air:0": [
+11,
+-6
+],
+"jump_land:5>sword_air_downfwd:0": [
+11,
+-6
+],
+"jump_land:5>sword_air_upfwd:0": [
+11,
+-6
+],
+"jump_land:5>sword_hit1:0": [
+14,
+2
+],
+"jump_land:5>sword_hit1_heavy:0": [
+14,
+2
+],
+"jump_land:5>sword_hit1_quick:0": [
+14,
+2
+],
+"jump_land:5>sword_hit1_run:0": [
+-6,
+-1
+],
+"jump_land:5>sword_hit1_upfwd:0": [
+14,
+2
+],
+"jump_land:5>sword_hit2:0": [
+14,
+0
+],
+"jump_land:5>sword_hit2_run:0": [
+-9,
+-2
+],
+"jump_land:5>sword_hit2_upfwd:0": [
+14,
+0
+],
+"jump_land:5>sword_hit3:0": [
+14,
+2
+],
+"jump_land:5>sword_hit3_run:0": [
+-6,
+-1
+],
+"jump_land:5>sword_reap:0": [
+4,
+5
+],
+"jump_land:5>sword_reap_air:0": [
+3,
+-6
+],
+"jump_land:5>sword_reap_run:0": [
+5,
+0
+],
+"jump_land:5>sword_spin:0": [
+6,
+-1
+],
+"jump_land:5>sword_spin_run:0": [
+6,
+-1
+],
+"jump_land:5>sword_spin_run_r10:0": [
+5,
+0
+],
+"jump_land:5>sword_up:0": [
+8,
+0
+],
+"jump_rise:0>sword_air:0": [
+14,
+-3
+],
+"jump_rise:0>sword_air_air:0": [
+9,
+-8
+],
+"jump_rise:0>sword_air_downfwd:0": [
+9,
+-8
+],
+"jump_rise:0>sword_air_upfwd:0": [
+9,
+-8
+],
+"jump_rise:0>sword_cleave_charge:0": [
+-2,
+-5
+],
+"jump_rise:0>sword_cleave_hit_air:0": [
+2,
+-13
+],
+"jump_rise:0>sword_cleave_hit_run_r10:0": [
+5,
+-2
+],
+"jump_rise:0>sword_down:0": [
+-3,
+-6
+],
+"jump_rise:0>sword_down_down:0": [
+-3,
+-6
+],
+"jump_rise:0>sword_hit1:0": [
+14,
+3
+],
+"jump_rise:0>sword_hit1_heavy:0": [
+14,
+-3
+],
+"jump_rise:0>sword_hit1_quick:0": [
+14,
+-3
+],
+"jump_rise:0>sword_hit1_run:0": [
+-9,
+-6
+],
+"jump_rise:0>sword_hit1_upfwd:0": [
+14,
+3
+],
+"jump_rise:0>sword_hit2:0": [
+13,
+-4
+],
+"jump_rise:0>sword_hit2_run:0": [
+-10,
+-4
+],
+"jump_rise:0>sword_hit2_upfwd:0": [
+13,
+-4
+],
+"jump_rise:0>sword_hit3:0": [
+14,
+0
+],
+"jump_rise:0>sword_hit3_run:0": [
+-9,
+-6
+],
+"jump_rise:0>sword_spin:0": [
+6,
+-1
+],
+"jump_rise:0>sword_spin_air:0": [
+3,
+-5
+],
+"jump_rise:0>sword_spin_run:0": [
+5,
+-2
+],
+"jump_rise:0>sword_spin_run_r10:0": [
+5,
+-1
+],
+"jump_rise:0>sword_up:0": [
+6,
+0
+],
+"jump_rise:1>sword_air:0": [
+14,
+-6
+],
+"jump_rise:1>sword_air_air:0": [
+10,
+-7
+],
+"jump_rise:1>sword_air_downfwd:0": [
+10,
+-7
+],
+"jump_rise:1>sword_air_upfwd:0": [
+10,
+-7
+],
+"jump_rise:1>sword_cleave_hit_air:0": [
+3,
+-11
+],
+"jump_rise:1>sword_hit1:0": [
+14,
+0
+],
+"jump_rise:1>sword_hit1_heavy:0": [
+13,
+0
+],
+"jump_rise:1>sword_hit1_quick:0": [
+13,
+0
+],
+"jump_rise:1>sword_hit1_run:0": [
+-7,
+-3
+],
+"jump_rise:1>sword_hit1_upfwd:0": [
+14,
+0
+],
+"jump_rise:1>sword_hit2:0": [
+13,
+-2
+],
+"jump_rise:1>sword_hit2_run:0": [
+-9,
+-2
+],
+"jump_rise:1>sword_hit2_upfwd:0": [
+13,
+-2
+],
+"jump_rise:1>sword_hit3:0": [
+14,
+2
+],
+"jump_rise:1>sword_hit3_run:0": [
+-7,
+-3
+],
+"jump_rise:1>sword_reap_air:0": [
+3,
+-8
+],
+"jump_rise:1>sword_spin:0": [
+6,
+0
+],
+"jump_rise:1>sword_spin_run:0": [
+5,
+0
+],
+"jump_rise:1>sword_spin_run_r10:0": [
+5,
+1
+],
+"jump_rise:1>sword_up:0": [
+7,
+0
+],
+"jump_rise:2>sword_air:0": [
+14,
+-6
+],
+"jump_rise:2>sword_air_air:0": [
+11,
+-7
+],
+"jump_rise:2>sword_air_downfwd:0": [
+11,
+-7
+],
+"jump_rise:2>sword_air_upfwd:0": [
+11,
+-7
+],
+"jump_rise:2>sword_cleave_charge:0": [
+0,
+-5
+],
+"jump_rise:2>sword_cleave_charge_run:0": [
+6,
+-2
+],
+"jump_rise:2>sword_cleave_hit_air:0": [
+3,
+-6
+],
+"jump_rise:2>sword_cleave_hit_run:0": [
+3,
+-7
+],
+"jump_rise:2>sword_hit1:0": [
+14,
+0
+],
+"jump_rise:2>sword_hit1_heavy:0": [
+14,
+0
+],
+"jump_rise:2>sword_hit1_quick:0": [
+14,
+0
+],
+"jump_rise:2>sword_hit1_run:0": [
+-10,
+-2
+],
+"jump_rise:2>sword_hit1_upfwd:0": [
+14,
+0
+],
+"jump_rise:2>sword_hit2:0": [
+14,
+-3
+],
+"jump_rise:2>sword_hit2_run:0": [
+-12,
+3
+],
+"jump_rise:2>sword_hit2_upfwd:0": [
+14,
+-3
+],
+"jump_rise:2>sword_hit3:0": [
+14,
+0
+],
+"jump_rise:2>sword_hit3_run:0": [
+-10,
+-2
+],
+"jump_rise:2>sword_spin_run:0": [
+6,
+-6
+],
+"jump_rise:2>sword_up:0": [
+8,
+1
+],
+"jump_rise:3>sword_air:0": [
+14,
+-5
+],
+"jump_rise:3>sword_air_air:0": [
+11,
+-9
+],
+"jump_rise:3>sword_air_downfwd:0": [
+11,
+-9
+],
+"jump_rise:3>sword_air_upfwd:0": [
+11,
+-9
+],
+"jump_rise:3>sword_cleave_charge:0": [
+0,
+-6
+],
+"jump_rise:3>sword_cleave_charge_run:0": [
+5,
+-2
+],
+"jump_rise:3>sword_cleave_hit_air:0": [
+3,
+-5
+],
+"jump_rise:3>sword_cleave_hit_run_r10:0": [
+5,
+-3
+],
+"jump_rise:3>sword_hit1:0": [
+14,
+1
+],
+"jump_rise:3>sword_hit1_heavy:0": [
+14,
+1
+],
+"jump_rise:3>sword_hit1_quick:0": [
+14,
+1
+],
+"jump_rise:3>sword_hit1_run:0": [
+-11,
+-2
+],
+"jump_rise:3>sword_hit1_upfwd:0": [
+14,
+1
+],
+"jump_rise:3>sword_hit2:0": [
+14,
+-3
+],
+"jump_rise:3>sword_hit2_run:0": [
+-13,
+0
+],
+"jump_rise:3>sword_hit2_upfwd:0": [
+14,
+-3
+],
+"jump_rise:3>sword_hit3:0": [
+14,
+3
+],
+"jump_rise:3>sword_hit3_run:0": [
+-11,
+-2
+],
+"jump_rise:3>sword_reap_run:0": [
+5,
+-2
+],
+"jump_rise:3>sword_spin_run:0": [
+6,
+-4
+],
+"jump_rise:3>sword_spin_run_r10:0": [
+5,
+-3
+],
+"jump_rise:3>sword_up:0": [
+9,
+2
+],
+"jump_rise:4>sword_air:0": [
+14,
+-5
+],
+"jump_rise:4>sword_air_air:0": [
+11,
+-9
+],
+"jump_rise:4>sword_air_downfwd:0": [
+11,
+-9
+],
+"jump_rise:4>sword_air_upfwd:0": [
+11,
+-9
+],
+"jump_rise:4>sword_cleave_charge:0": [
+0,
+-6
+],
+"jump_rise:4>sword_cleave_charge_run:0": [
+5,
+-2
+],
+"jump_rise:4>sword_hit1:0": [
+14,
+1
+],
+"jump_rise:4>sword_hit1_heavy:0": [
+14,
+1
+],
+"jump_rise:4>sword_hit1_quick:0": [
+14,
+1
+],
+"jump_rise:4>sword_hit1_run:0": [
+-10,
+-2
+],
+"jump_rise:4>sword_hit1_upfwd:0": [
+14,
+1
+],
+"jump_rise:4>sword_hit2:0": [
+14,
+-2
+],
+"jump_rise:4>sword_hit2_run:0": [
+-13,
+0
+],
+"jump_rise:4>sword_hit2_upfwd:0": [
+14,
+-2
+],
+"jump_rise:4>sword_hit3:0": [
+14,
+4
+],
+"jump_rise:4>sword_hit3_run:0": [
+-10,
+-2
+],
+"jump_rise:4>sword_reap_run:0": [
+5,
+-1
+],
+"jump_rise:4>sword_spin_run_r10:0": [
+5,
+-2
+],
+"jump_rise:4>sword_up:0": [
+9,
+2
+],
+"sword_air:4>sword_air_air:0": [
+-13,
+4
+],
+"sword_air:4>sword_air_downfwd:0": [
+-13,
+4
+],
+"sword_air:4>sword_air_upfwd:0": [
+-13,
+4
+],
+"sword_air:4>sword_cleave_charge:0": [
+-14,
+-5
+],
+"sword_air:4>sword_cleave_charge_run:0": [
+-14,
+-6
+],
+"sword_air:4>sword_cleave_hit:0": [
+-14,
+7
+],
+"sword_air:4>sword_cleave_hit_air:0": [
+-14,
+2
+],
+"sword_air:4>sword_cleave_hit_run:0": [
+-14,
+-9
+],
+"sword_air:4>sword_cleave_hit_run_r10:0": [
+-14,
+-7
+],
+"sword_air:4>sword_down:0": [
+-14,
+4
+],
+"sword_air:4>sword_down_down:0": [
+-14,
+4
+],
+"sword_air:4>sword_hit1:0": [
+-4,
+6
+],
+"sword_air:4>sword_hit1_heavy:0": [
+-11,
+3
+],
+"sword_air:4>sword_hit1_quick:0": [
+-11,
+3
+],
+"sword_air:4>sword_hit1_run:0": [
+-14,
+-10
+],
+"sword_air:4>sword_hit1_upfwd:0": [
+-4,
+6
+],
+"sword_air:4>sword_hit2:0": [
+-2,
+5
+],
+"sword_air:4>sword_hit2_run:0": [
+-14,
+-12
+],
+"sword_air:4>sword_hit2_upfwd:0": [
+-2,
+5
+],
+"sword_air:4>sword_hit3:0": [
+-13,
+13
+],
+"sword_air:4>sword_hit3_run:0": [
+-14,
+-10
+],
+"sword_air:4>sword_reap:0": [
+-14,
+-1
+],
+"sword_air:4>sword_reap_air:0": [
+-14,
+-9
+],
+"sword_air:4>sword_reap_run:0": [
+-14,
+-6
+],
+"sword_air:4>sword_spin:0": [
+-14,
+5
+],
+"sword_air:4>sword_spin_air:0": [
+-14,
+3
+],
+"sword_air:4>sword_spin_run:0": [
+-14,
+-7
+],
+"sword_air:4>sword_spin_run_r10:0": [
+-14,
+-7
+],
+"sword_air:4>sword_up:0": [
+-14,
+4
+],
+"sword_air:4>sword_up_air:0": [
+-14,
+1
+],
+"sword_air:5>sword_air:6": [
+-7,
+2
+],
+"sword_air:5>sword_air_air:0": [
+-9,
+-5
+],
+"sword_air:5>sword_air_downfwd:0": [
+-9,
+-5
+],
+"sword_air:5>sword_air_upfwd:0": [
+-9,
+-5
+],
+"sword_air:5>sword_cleave_charge:0": [
+-14,
+-4
+],
+"sword_air:5>sword_cleave_charge_run:0": [
+-14,
+0
+],
+"sword_air:5>sword_cleave_hit:0": [
+-14,
+-2
+],
+"sword_air:5>sword_cleave_hit_air:0": [
+-14,
+-1
+],
+"sword_air:5>sword_cleave_hit_run:0": [
+-14,
+-1
+],
+"sword_air:5>sword_cleave_hit_run_r10:0": [
+-14,
+0
+],
+"sword_air:5>sword_down:0": [
+-14,
+4
+],
+"sword_air:5>sword_down_down:0": [
+-14,
+4
+],
+"sword_air:5>sword_hit1:0": [
+-1,
+5
+],
+"sword_air:5>sword_hit1_heavy:0": [
+-2,
+5
+],
+"sword_air:5>sword_hit1_quick:0": [
+-2,
+5
+],
+"sword_air:5>sword_hit1_run:0": [
+-14,
+-11
+],
+"sword_air:5>sword_hit1_upfwd:0": [
+-1,
+5
+],
+"sword_air:5>sword_hit2:0": [
+-10,
+8
+],
+"sword_air:5>sword_hit2_run:0": [
+-14,
+-12
+],
+"sword_air:5>sword_hit2_upfwd:0": [
+-10,
+8
+],
+"sword_air:5>sword_hit3:0": [
+-9,
+10
+],
+"sword_air:5>sword_hit3_run:0": [
+-14,
+-11
+],
+"sword_air:5>sword_reap:0": [
+-14,
+5
+],
+"sword_air:5>sword_reap_air:0": [
+-14,
+-1
+],
+"sword_air:5>sword_reap_run:0": [
+-14,
+0
+],
+"sword_air:5>sword_spin:0": [
+-14,
+4
+],
+"sword_air:5>sword_spin_air:0": [
+-14,
+-8
+],
+"sword_air:5>sword_spin_run:0": [
+-14,
+0
+],
+"sword_air:5>sword_spin_run_r10:0": [
+-14,
+0
+],
+"sword_air:5>sword_up:0": [
+-13,
+5
+],
+"sword_air:5>sword_up_air:0": [
+-14,
+0
+],
+"sword_air:6>sword_air:7": [
+-6,
+1
+],
+"sword_air:6>sword_cleave_charge:0": [
+-14,
+-1
+],
+"sword_air:6>sword_cleave_charge_run:0": [
+-10,
+3
+],
+"sword_air:6>sword_cleave_hit:0": [
+-13,
+4
+],
+"sword_air:6>sword_cleave_hit_air:0": [
+-10,
+-2
+],
+"sword_air:6>sword_cleave_hit_run:0": [
+-12,
+1
+],
+"sword_air:6>sword_cleave_hit_run_r10:0": [
+-10,
+2
+],
+"sword_air:6>sword_down:0": [
+-14,
+0
+],
+"sword_air:6>sword_down_down:0": [
+-14,
+0
+],
+"sword_air:6>sword_hit1:0": [
+6,
+4
+],
+"sword_air:6>sword_hit1_run:0": [
+-14,
+-6
+],
+"sword_air:6>sword_hit1_upfwd:0": [
+6,
+4
+],
+"sword_air:6>sword_hit2_run:0": [
+-14,
+-11
+],
+"sword_air:6>sword_hit3:0": [
+1,
+6
+],
+"sword_air:6>sword_hit3_run:0": [
+-14,
+-6
+],
+"sword_air:6>sword_reap:0": [
+-10,
+8
+],
+"sword_air:6>sword_reap_air:0": [
+-10,
+-2
+],
+"sword_air:6>sword_reap_run:0": [
+-10,
+3
+],
+"sword_air:6>sword_spin:0": [
+-8,
+2
+],
+"sword_air:6>sword_spin_air:0": [
+-11,
+-3
+],
+"sword_air:6>sword_spin_run:0": [
+-9,
+2
+],
+"sword_air:6>sword_spin_run_r10:0": [
+-9,
+2
+],
+"sword_air:6>sword_up:0": [
+-6,
+4
+],
+"sword_air:6>sword_up_air:0": [
+-14,
+4
+],
+"sword_air:7>sword_cleave_charge:0": [
+-9,
+1
+],
+"sword_air:7>sword_cleave_hit:0": [
+-5,
+2
+],
+"sword_air:7>sword_cleave_hit_air:0": [
+-5,
+-5
+],
+"sword_air:7>sword_cleave_hit_run:0": [
+-6,
+2
+],
+"sword_air:7>sword_cleave_hit_run_r10:0": [
+-5,
+2
+],
+"sword_air:7>sword_down:0": [
+-10,
+1
+],
+"sword_air:7>sword_down_down:0": [
+-10,
+1
+],
+"sword_air:7>sword_hit1:0": [
+14,
+-2
+],
+"sword_air:7>sword_hit1_heavy:0": [
+11,
+-1
+],
+"sword_air:7>sword_hit1_quick:0": [
+11,
+-1
+],
+"sword_air:7>sword_hit1_run:0": [
+-14,
+-5
+],
+"sword_air:7>sword_hit1_upfwd:0": [
+14,
+-2
+],
+"sword_air:7>sword_hit2:0": [
+7,
+1
+],
+"sword_air:7>sword_hit2_run:0": [
+-14,
+3
+],
+"sword_air:7>sword_hit2_upfwd:0": [
+7,
+1
+],
+"sword_air:7>sword_hit3:0": [
+8,
+3
+],
+"sword_air:7>sword_hit3_run:0": [
+-14,
+-5
+],
+"sword_air:7>sword_reap:0": [
+-2,
+8
+],
+"sword_air:7>sword_reap_air:0": [
+-5,
+3
+],
+"sword_air:7>sword_spin_air:0": [
+-4,
+-7
+],
+"sword_air:7>sword_up_air:0": [
+-7,
+5
+],
+"sword_air_air:4>sword_air:0": [
+8,
+4
+],
+"sword_air_air:4>sword_cleave_charge:0": [
+-9,
+0
+],
+"sword_air_air:4>sword_cleave_charge_run:0": [
+-5,
+7
+],
+"sword_air_air:4>sword_cleave_hit:0": [
+-6,
+6
+],
+"sword_air_air:4>sword_cleave_hit_air:0": [
+-6,
+3
+],
+"sword_air_air:4>sword_cleave_hit_run:0": [
+-5,
+6
+],
+"sword_air_air:4>sword_cleave_hit_run_r10:0": [
+-5,
+6
+],
+"sword_air_air:4>sword_down:0": [
+-10,
+6
+],
+"sword_air_air:4>sword_down_down:0": [
+-10,
+6
+],
+"sword_air_air:4>sword_hit1:0": [
+8,
+10
+],
+"sword_air_air:4>sword_hit1_heavy:0": [
+6,
+10
+],
+"sword_air_air:4>sword_hit1_quick:0": [
+6,
+10
+],
+"sword_air_air:4>sword_hit1_run:0": [
+-14,
+2
+],
+"sword_air_air:4>sword_hit1_upfwd:0": [
+8,
+10
+],
+"sword_air_air:4>sword_hit2:0": [
+6,
+6
+],
+"sword_air_air:4>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_air_air:4>sword_hit2_upfwd:0": [
+6,
+6
+],
+"sword_air_air:4>sword_hit3:0": [
+7,
+8
+],
+"sword_air_air:4>sword_hit3_run:0": [
+-14,
+2
+],
+"sword_air_air:4>sword_reap:0": [
+-4,
+10
+],
+"sword_air_air:4>sword_reap_air:0": [
+-7,
+3
+],
+"sword_air_air:4>sword_reap_run:0": [
+-5,
+7
+],
+"sword_air_air:4>sword_spin:0": [
+-4,
+5
+],
+"sword_air_air:4>sword_spin_air:0": [
+-7,
+5
+],
+"sword_air_air:4>sword_spin_run:0": [
+-5,
+6
+],
+"sword_air_air:4>sword_spin_run_r10:0": [
+-5,
+7
+],
+"sword_air_air:4>sword_up:0": [
+0,
+8
+],
+"sword_air_air:4>sword_up_air:0": [
+-9,
+6
+],
+"sword_air_air:5>sword_air:0": [
+6,
+3
+],
+"sword_air_air:5>sword_cleave_charge:0": [
+-12,
+3
+],
+"sword_air_air:5>sword_cleave_charge_run:0": [
+-7,
+6
+],
+"sword_air_air:5>sword_cleave_hit:0": [
+-9,
+7
+],
+"sword_air_air:5>sword_cleave_hit_air:0": [
+-9,
+-1
+],
+"sword_air_air:5>sword_cleave_hit_run:0": [
+-9,
+6
+],
+"sword_air_air:5>sword_cleave_hit_run_r10:0": [
+-8,
+5
+],
+"sword_air_air:5>sword_down:0": [
+-14,
+4
+],
+"sword_air_air:5>sword_down_down:0": [
+-14,
+4
+],
+"sword_air_air:5>sword_hit1:0": [
+6,
+9
+],
+"sword_air_air:5>sword_hit1_heavy:0": [
+4,
+9
+],
+"sword_air_air:5>sword_hit1_quick:0": [
+4,
+9
+],
+"sword_air_air:5>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_air_air:5>sword_hit1_upfwd:0": [
+6,
+9
+],
+"sword_air_air:5>sword_hit2_run:0": [
+-14,
+-4
+],
+"sword_air_air:5>sword_hit3:0": [
+5,
+5
+],
+"sword_air_air:5>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_air_air:5>sword_reap:0": [
+-6,
+8
+],
+"sword_air_air:5>sword_reap_air:0": [
+-9,
+0
+],
+"sword_air_air:5>sword_reap_run:0": [
+-8,
+5
+],
+"sword_air_air:5>sword_spin:0": [
+-5,
+3
+],
+"sword_air_air:5>sword_spin_air:0": [
+-9,
+1
+],
+"sword_air_air:5>sword_spin_run:0": [
+-7,
+6
+],
+"sword_air_air:5>sword_spin_run_r10:0": [
+-8,
+5
+],
+"sword_air_air:5>sword_up:0": [
+-5,
+9
+],
+"sword_air_air:5>sword_up_air:0": [
+-11,
+3
+],
+"sword_air_air:6>sword_air:0": [
+6,
+2
+],
+"sword_air_air:6>sword_cleave_charge:0": [
+-12,
+-1
+],
+"sword_air_air:6>sword_cleave_charge_run:0": [
+-7,
+4
+],
+"sword_air_air:6>sword_cleave_hit:0": [
+-11,
+8
+],
+"sword_air_air:6>sword_cleave_hit_air:0": [
+-8,
+-1
+],
+"sword_air_air:6>sword_cleave_hit_run:0": [
+-8,
+3
+],
+"sword_air_air:6>sword_cleave_hit_run_r10:0": [
+-8,
+4
+],
+"sword_air_air:6>sword_down:0": [
+-14,
+6
+],
+"sword_air_air:6>sword_down_down:0": [
+-14,
+6
+],
+"sword_air_air:6>sword_hit1:0": [
+6,
+8
+],
+"sword_air_air:6>sword_hit1_heavy:0": [
+4,
+8
+],
+"sword_air_air:6>sword_hit1_quick:0": [
+4,
+8
+],
+"sword_air_air:6>sword_hit1_run:0": [
+-14,
+-2
+],
+"sword_air_air:6>sword_hit1_upfwd:0": [
+6,
+8
+],
+"sword_air_air:6>sword_hit2_run:0": [
+-14,
+-6
+],
+"sword_air_air:6>sword_hit3:0": [
+4,
+5
+],
+"sword_air_air:6>sword_hit3_run:0": [
+-14,
+-2
+],
+"sword_air_air:6>sword_reap:0": [
+-6,
+7
+],
+"sword_air_air:6>sword_reap_air:0": [
+-9,
+1
+],
+"sword_air_air:6>sword_reap_run:0": [
+-8,
+4
+],
+"sword_air_air:6>sword_spin:0": [
+-5,
+3
+],
+"sword_air_air:6>sword_spin_air:0": [
+-10,
+1
+],
+"sword_air_air:6>sword_spin_run:0": [
+-8,
+8
+],
+"sword_air_air:6>sword_spin_run_r10:0": [
+-9,
+4
+],
+"sword_air_air:6>sword_up:0": [
+-5,
+10
+],
+"sword_air_air:6>sword_up_air:0": [
+-12,
+3
+],
+"sword_air_air:7>sword_air:0": [
+8,
+3
+],
+"sword_air_air:7>sword_cleave_charge:0": [
+-13,
+0
+],
+"sword_air_air:7>sword_cleave_charge_run:0": [
+-8,
+5
+],
+"sword_air_air:7>sword_cleave_hit:0": [
+-10,
+7
+],
+"sword_air_air:7>sword_cleave_hit_air:0": [
+-9,
+-1
+],
+"sword_air_air:7>sword_cleave_hit_run:0": [
+-8,
+4
+],
+"sword_air_air:7>sword_cleave_hit_run_r10:0": [
+-8,
+6
+],
+"sword_air_air:7>sword_down:0": [
+-12,
+5
+],
+"sword_air_air:7>sword_down_down:0": [
+-12,
+5
+],
+"sword_air_air:7>sword_hit1:0": [
+8,
+9
+],
+"sword_air_air:7>sword_hit1_heavy:0": [
+4,
+8
+],
+"sword_air_air:7>sword_hit1_quick:0": [
+4,
+8
+],
+"sword_air_air:7>sword_hit1_run:0": [
+-14,
+1
+],
+"sword_air_air:7>sword_hit1_upfwd:0": [
+8,
+9
+],
+"sword_air_air:7>sword_hit2_run:0": [
+-14,
+-6
+],
+"sword_air_air:7>sword_hit3_run:0": [
+-14,
+1
+],
+"sword_air_air:7>sword_reap:0": [
+-6,
+8
+],
+"sword_air_air:7>sword_reap_air:0": [
+-9,
+0
+],
+"sword_air_air:7>sword_reap_run:0": [
+-8,
+5
+],
+"sword_air_air:7>sword_spin:0": [
+-5,
+3
+],
+"sword_air_air:7>sword_spin_air:0": [
+-10,
+2
+],
+"sword_air_air:7>sword_spin_run:0": [
+-7,
+8
+],
+"sword_air_air:7>sword_spin_run_r10:0": [
+-9,
+7
+],
+"sword_air_air:7>sword_up:0": [
+-5,
+11
+],
+"sword_air_air:7>sword_up_air:0": [
+-12,
+3
+],
+"sword_air_downfwd:4>sword_air:0": [
+8,
+-1
+],
+"sword_air_downfwd:4>sword_cleave_charge:0": [
+-10,
+-6
+],
+"sword_air_downfwd:4>sword_cleave_charge_run:0": [
+-6,
+4
+],
+"sword_air_downfwd:4>sword_cleave_hit:0": [
+-6,
+3
+],
+"sword_air_downfwd:4>sword_cleave_hit_air:0": [
+-7,
+-3
+],
+"sword_air_downfwd:4>sword_cleave_hit_run:0": [
+-7,
+5
+],
+"sword_air_downfwd:4>sword_cleave_hit_run_r10:0": [
+-6,
+2
+],
+"sword_air_downfwd:4>sword_down:0": [
+-12,
+3
+],
+"sword_air_downfwd:4>sword_down_down:0": [
+-12,
+3
+],
+"sword_air_downfwd:4>sword_hit1:0": [
+8,
+5
+],
+"sword_air_downfwd:4>sword_hit1_heavy:0": [
+5,
+6
+],
+"sword_air_downfwd:4>sword_hit1_quick:0": [
+5,
+6
+],
+"sword_air_downfwd:4>sword_hit1_run:0": [
+-14,
+-4
+],
+"sword_air_downfwd:4>sword_hit1_upfwd:0": [
+8,
+5
+],
+"sword_air_downfwd:4>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_air_downfwd:4>sword_hit3:0": [
+5,
+4
+],
+"sword_air_downfwd:4>sword_hit3_run:0": [
+-14,
+-4
+],
+"sword_air_downfwd:4>sword_reap:0": [
+-4,
+6
+],
+"sword_air_downfwd:4>sword_reap_air:0": [
+-9,
+-3
+],
+"sword_air_downfwd:4>sword_reap_run:0": [
+-6,
+4
+],
+"sword_air_downfwd:4>sword_spin:0": [
+-6,
+0
+],
+"sword_air_downfwd:4>sword_spin_air:0": [
+-7,
+2
+],
+"sword_air_downfwd:4>sword_spin_run:0": [
+-7,
+4
+],
+"sword_air_downfwd:4>sword_spin_run_r10:0": [
+-6,
+2
+],
+"sword_air_downfwd:4>sword_up_air:0": [
+-10,
+5
+],
+"sword_air_downfwd:5>sword_air:0": [
+8,
+-1
+],
+"sword_air_downfwd:5>sword_cleave_charge:0": [
+-10,
+-6
+],
+"sword_air_downfwd:5>sword_cleave_charge_run:0": [
+-6,
+4
+],
+"sword_air_downfwd:5>sword_cleave_hit:0": [
+-6,
+3
+],
+"sword_air_downfwd:5>sword_cleave_hit_air:0": [
+-7,
+-3
+],
+"sword_air_downfwd:5>sword_cleave_hit_run:0": [
+-7,
+5
+],
+"sword_air_downfwd:5>sword_cleave_hit_run_r10:0": [
+-6,
+2
+],
+"sword_air_downfwd:5>sword_down:0": [
+-12,
+3
+],
+"sword_air_downfwd:5>sword_down_down:0": [
+-12,
+3
+],
+"sword_air_downfwd:5>sword_hit1:0": [
+8,
+5
+],
+"sword_air_downfwd:5>sword_hit1_heavy:0": [
+5,
+6
+],
+"sword_air_downfwd:5>sword_hit1_quick:0": [
+5,
+6
+],
+"sword_air_downfwd:5>sword_hit1_run:0": [
+-14,
+-4
+],
+"sword_air_downfwd:5>sword_hit1_upfwd:0": [
+8,
+5
+],
+"sword_air_downfwd:5>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_air_downfwd:5>sword_hit3:0": [
+5,
+4
+],
+"sword_air_downfwd:5>sword_hit3_run:0": [
+-14,
+-4
+],
+"sword_air_downfwd:5>sword_reap:0": [
+-4,
+6
+],
+"sword_air_downfwd:5>sword_reap_air:0": [
+-9,
+-3
+],
+"sword_air_downfwd:5>sword_reap_run:0": [
+-6,
+4
+],
+"sword_air_downfwd:5>sword_spin:0": [
+-6,
+0
+],
+"sword_air_downfwd:5>sword_spin_air:0": [
+-7,
+2
+],
+"sword_air_downfwd:5>sword_spin_run:0": [
+-7,
+4
+],
+"sword_air_downfwd:5>sword_spin_run_r10:0": [
+-6,
+2
+],
+"sword_air_downfwd:5>sword_up_air:0": [
+-10,
+5
+],
+"sword_air_downfwd:6>sword_cleave_charge:0": [
+-14,
+-1
+],
+"sword_air_downfwd:6>sword_cleave_charge_run:0": [
+-9,
+4
+],
+"sword_air_downfwd:6>sword_cleave_hit:0": [
+-13,
+8
+],
+"sword_air_downfwd:6>sword_cleave_hit_air:0": [
+-10,
+-1
+],
+"sword_air_downfwd:6>sword_cleave_hit_run:0": [
+-10,
+3
+],
+"sword_air_downfwd:6>sword_cleave_hit_run_r10:0": [
+-10,
+4
+],
+"sword_air_downfwd:6>sword_down:0": [
+-14,
+5
+],
+"sword_air_downfwd:6>sword_down_down:0": [
+-14,
+5
+],
+"sword_air_downfwd:6>sword_hit1:0": [
+4,
+8
+],
+"sword_air_downfwd:6>sword_hit1_heavy:0": [
+2,
+8
+],
+"sword_air_downfwd:6>sword_hit1_quick:0": [
+2,
+8
+],
+"sword_air_downfwd:6>sword_hit1_run:0": [
+-14,
+-3
+],
+"sword_air_downfwd:6>sword_hit1_upfwd:0": [
+4,
+8
+],
+"sword_air_downfwd:6>sword_hit2_run:0": [
+-14,
+-7
+],
+"sword_air_downfwd:6>sword_hit3:0": [
+2,
+5
+],
+"sword_air_downfwd:6>sword_hit3_run:0": [
+-14,
+-3
+],
+"sword_air_downfwd:6>sword_reap:0": [
+-8,
+7
+],
+"sword_air_downfwd:6>sword_reap_air:0": [
+-11,
+1
+],
+"sword_air_downfwd:6>sword_reap_run:0": [
+-10,
+4
+],
+"sword_air_downfwd:6>sword_spin:0": [
+-7,
+3
+],
+"sword_air_downfwd:6>sword_spin_air:0": [
+-12,
+1
+],
+"sword_air_downfwd:6>sword_spin_run:0": [
+-10,
+8
+],
+"sword_air_downfwd:6>sword_spin_run_r10:0": [
+-11,
+4
+],
+"sword_air_downfwd:6>sword_up:0": [
+-7,
+10
+],
+"sword_air_downfwd:6>sword_up_air:0": [
+-14,
+3
+],
+"sword_air_downfwd:7>sword_air:0": [
+6,
+3
+],
+"sword_air_downfwd:7>sword_cleave_charge:0": [
+-14,
+-1
+],
+"sword_air_downfwd:7>sword_cleave_charge_run:0": [
+-10,
+5
+],
+"sword_air_downfwd:7>sword_cleave_hit:0": [
+-12,
+7
+],
+"sword_air_downfwd:7>sword_cleave_hit_air:0": [
+-11,
+-1
+],
+"sword_air_downfwd:7>sword_cleave_hit_run:0": [
+-10,
+4
+],
+"sword_air_downfwd:7>sword_cleave_hit_run_r10:0": [
+-10,
+6
+],
+"sword_air_downfwd:7>sword_down:0": [
+-14,
+5
+],
+"sword_air_downfwd:7>sword_down_down:0": [
+-14,
+5
+],
+"sword_air_downfwd:7>sword_hit1:0": [
+6,
+9
+],
+"sword_air_downfwd:7>sword_hit1_heavy:0": [
+2,
+8
+],
+"sword_air_downfwd:7>sword_hit1_quick:0": [
+2,
+8
+],
+"sword_air_downfwd:7>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_air_downfwd:7>sword_hit1_upfwd:0": [
+6,
+9
+],
+"sword_air_downfwd:7>sword_hit2_run:0": [
+-14,
+-7
+],
+"sword_air_downfwd:7>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_air_downfwd:7>sword_reap:0": [
+-8,
+8
+],
+"sword_air_downfwd:7>sword_reap_air:0": [
+-11,
+0
+],
+"sword_air_downfwd:7>sword_reap_run:0": [
+-10,
+5
+],
+"sword_air_downfwd:7>sword_spin:0": [
+-7,
+3
+],
+"sword_air_downfwd:7>sword_spin_air:0": [
+-12,
+2
+],
+"sword_air_downfwd:7>sword_spin_run:0": [
+-9,
+8
+],
+"sword_air_downfwd:7>sword_spin_run_r10:0": [
+-11,
+7
+],
+"sword_air_downfwd:7>sword_up:0": [
+-7,
+11
+],
+"sword_air_downfwd:7>sword_up_air:0": [
+-14,
+3
+],
+"sword_air_upfwd:4>sword_air:0": [
+5,
+2
+],
+"sword_air_upfwd:4>sword_cleave_charge:0": [
+-12,
+1
+],
+"sword_air_upfwd:4>sword_cleave_charge_run:0": [
+-7,
+6
+],
+"sword_air_upfwd:4>sword_cleave_hit:0": [
+-9,
+3
+],
+"sword_air_upfwd:4>sword_cleave_hit_air:0": [
+-8,
+4
+],
+"sword_air_upfwd:4>sword_cleave_hit_run:0": [
+-9,
+4
+],
+"sword_air_upfwd:4>sword_cleave_hit_run_r10:0": [
+-9,
+4
+],
+"sword_air_upfwd:4>sword_down:0": [
+-14,
+6
+],
+"sword_air_upfwd:4>sword_down_down:0": [
+-14,
+6
+],
+"sword_air_upfwd:4>sword_hit1:0": [
+5,
+8
+],
+"sword_air_upfwd:4>sword_hit1_heavy:0": [
+2,
+5
+],
+"sword_air_upfwd:4>sword_hit1_quick:0": [
+2,
+5
+],
+"sword_air_upfwd:4>sword_hit1_run:0": [
+-14,
+3
+],
+"sword_air_upfwd:4>sword_hit1_upfwd:0": [
+5,
+8
+],
+"sword_air_upfwd:4>sword_hit2_run:0": [
+-14,
+5
+],
+"sword_air_upfwd:4>sword_hit3_run:0": [
+-14,
+3
+],
+"sword_air_upfwd:4>sword_reap:0": [
+-6,
+9
+],
+"sword_air_upfwd:4>sword_reap_air:0": [
+-8,
+7
+],
+"sword_air_upfwd:4>sword_reap_run:0": [
+-7,
+6
+],
+"sword_air_upfwd:4>sword_spin:0": [
+-5,
+6
+],
+"sword_air_upfwd:4>sword_spin_air:0": [
+-8,
+5
+],
+"sword_air_upfwd:4>sword_spin_run:0": [
+-6,
+5
+],
+"sword_air_upfwd:4>sword_spin_run_r10:0": [
+-5,
+6
+],
+"sword_air_upfwd:4>sword_up:0": [
+-3,
+5
+],
+"sword_air_upfwd:4>sword_up_air:0": [
+-12,
+6
+],
+"sword_air_upfwd:5>sword_air:0": [
+5,
+2
+],
+"sword_air_upfwd:5>sword_air_upfwd:6": [
+-9,
+6
+],
+"sword_air_upfwd:5>sword_cleave_charge:0": [
+-12,
+1
+],
+"sword_air_upfwd:5>sword_cleave_charge_run:0": [
+-7,
+6
+],
+"sword_air_upfwd:5>sword_cleave_hit:0": [
+-9,
+3
+],
+"sword_air_upfwd:5>sword_cleave_hit_air:0": [
+-8,
+4
+],
+"sword_air_upfwd:5>sword_cleave_hit_run:0": [
+-9,
+4
+],
+"sword_air_upfwd:5>sword_cleave_hit_run_r10:0": [
+-9,
+4
+],
+"sword_air_upfwd:5>sword_down:0": [
+-14,
+6
+],
+"sword_air_upfwd:5>sword_down_down:0": [
+-14,
+6
+],
+"sword_air_upfwd:5>sword_hit1:0": [
+5,
+8
+],
+"sword_air_upfwd:5>sword_hit1_heavy:0": [
+2,
+5
+],
+"sword_air_upfwd:5>sword_hit1_quick:0": [
+2,
+5
+],
+"sword_air_upfwd:5>sword_hit1_run:0": [
+-14,
+3
+],
+"sword_air_upfwd:5>sword_hit1_upfwd:0": [
+5,
+8
+],
+"sword_air_upfwd:5>sword_hit2_run:0": [
+-14,
+5
+],
+"sword_air_upfwd:5>sword_hit3_run:0": [
+-14,
+3
+],
+"sword_air_upfwd:5>sword_reap:0": [
+-6,
+9
+],
+"sword_air_upfwd:5>sword_reap_air:0": [
+-8,
+7
+],
+"sword_air_upfwd:5>sword_reap_run:0": [
+-7,
+6
+],
+"sword_air_upfwd:5>sword_spin:0": [
+-5,
+6
+],
+"sword_air_upfwd:5>sword_spin_air:0": [
+-8,
+5
+],
+"sword_air_upfwd:5>sword_spin_run:0": [
+-6,
+5
+],
+"sword_air_upfwd:5>sword_spin_run_r10:0": [
+-5,
+6
+],
+"sword_air_upfwd:5>sword_up:0": [
+-3,
+5
+],
+"sword_air_upfwd:5>sword_up_air:0": [
+-12,
+6
+],
+"sword_air_upfwd:6>sword_air:0": [
+14,
+2
+],
+"sword_air_upfwd:6>sword_air_air:0": [
+9,
+0
+],
+"sword_air_upfwd:6>sword_air_downfwd:0": [
+9,
+0
+],
+"sword_air_upfwd:6>sword_cleave_charge_run:0": [
+2,
+5
+],
+"sword_air_upfwd:6>sword_cleave_hit:0": [
+-1,
+8
+],
+"sword_air_upfwd:6>sword_down:0": [
+-4,
+6
+],
+"sword_air_upfwd:6>sword_down_down:0": [
+-4,
+6
+],
+"sword_air_upfwd:6>sword_hit1:0": [
+14,
+8
+],
+"sword_air_upfwd:6>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_air_upfwd:6>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_air_upfwd:6>sword_hit1_run:0": [
+-12,
+3
+],
+"sword_air_upfwd:6>sword_hit1_upfwd:0": [
+14,
+8
+],
+"sword_air_upfwd:6>sword_hit2:0": [
+13,
+0
+],
+"sword_air_upfwd:6>sword_hit2_run:0": [
+-9,
+-5
+],
+"sword_air_upfwd:6>sword_hit2_upfwd:0": [
+13,
+0
+],
+"sword_air_upfwd:6>sword_hit3:0": [
+14,
+5
+],
+"sword_air_upfwd:6>sword_hit3_run:0": [
+-12,
+3
+],
+"sword_air_upfwd:6>sword_reap:0": [
+4,
+7
+],
+"sword_air_upfwd:6>sword_spin:0": [
+5,
+3
+],
+"sword_air_upfwd:6>sword_spin_run:0": [
+2,
+8
+],
+"sword_air_upfwd:6>sword_up:0": [
+5,
+10
+],
+"sword_air_upfwd:7>sword_air:0": [
+14,
+-1
+],
+"sword_air_upfwd:7>sword_air_air:0": [
+10,
+-1
+],
+"sword_air_upfwd:7>sword_air_downfwd:0": [
+10,
+-1
+],
+"sword_air_upfwd:7>sword_cleave_charge_run:0": [
+2,
+5
+],
+"sword_air_upfwd:7>sword_cleave_hit:0": [
+0,
+7
+],
+"sword_air_upfwd:7>sword_cleave_hit_run_r10:0": [
+2,
+6
+],
+"sword_air_upfwd:7>sword_down:0": [
+-6,
+2
+],
+"sword_air_upfwd:7>sword_down_down:0": [
+-6,
+2
+],
+"sword_air_upfwd:7>sword_hit1:0": [
+14,
+5
+],
+"sword_air_upfwd:7>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_air_upfwd:7>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_air_upfwd:7>sword_hit1_run:0": [
+-12,
+3
+],
+"sword_air_upfwd:7>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_air_upfwd:7>sword_hit2:0": [
+13,
+0
+],
+"sword_air_upfwd:7>sword_hit2_run:0": [
+-9,
+-3
+],
+"sword_air_upfwd:7>sword_hit2_upfwd:0": [
+13,
+0
+],
+"sword_air_upfwd:7>sword_hit3:0": [
+14,
+4
+],
+"sword_air_upfwd:7>sword_hit3_run:0": [
+-12,
+3
+],
+"sword_air_upfwd:7>sword_reap:0": [
+4,
+8
+],
+"sword_air_upfwd:7>sword_reap_run:0": [
+2,
+5
+],
+"sword_air_upfwd:7>sword_spin:0": [
+5,
+3
+],
+"sword_air_upfwd:7>sword_spin_run:0": [
+3,
+8
+],
+"sword_air_upfwd:7>sword_spin_run_r10:0": [
+1,
+7
+],
+"sword_air_upfwd:7>sword_up:0": [
+5,
+11
+],
+"sword_cleave_charge:0>sword_air:0": [
+14,
+3
+],
+"sword_cleave_charge:0>sword_air_air:0": [
+12,
+-3
+],
+"sword_cleave_charge:0>sword_air_downfwd:0": [
+12,
+-3
+],
+"sword_cleave_charge:0>sword_air_upfwd:0": [
+12,
+-3
+],
+"sword_cleave_charge:0>sword_cleave_charge_run:0": [
+6,
+1
+],
+"sword_cleave_charge:0>sword_hit1:0": [
+14,
+9
+],
+"sword_cleave_charge:0>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_cleave_charge:0>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_cleave_charge:0>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_cleave_charge:0>sword_hit2:0": [
+14,
+2
+],
+"sword_cleave_charge:0>sword_hit2_run:0": [
+-8,
+2
+],
+"sword_cleave_charge:0>sword_hit2_upfwd:0": [
+14,
+2
+],
+"sword_cleave_charge:0>sword_hit3:0": [
+14,
+4
+],
+"sword_cleave_charge:0>sword_reap:0": [
+5,
+11
+],
+"sword_cleave_charge:0>sword_reap_run:0": [
+5,
+0
+],
+"sword_cleave_charge:0>sword_spin:0": [
+7,
+6
+],
+"sword_cleave_charge:0>sword_spin_run:0": [
+7,
+0
+],
+"sword_cleave_charge:0>sword_up:0": [
+10,
+2
+],
+"sword_cleave_charge:0>sword_up_air:0": [
+0,
+7
+],
+"sword_cleave_charge:1>sword_air:0": [
+14,
+-5
+],
+"sword_cleave_charge:1>sword_air_air:0": [
+9,
+-9
+],
+"sword_cleave_charge:1>sword_air_downfwd:0": [
+9,
+-9
+],
+"sword_cleave_charge:1>sword_air_upfwd:0": [
+9,
+-9
+],
+"sword_cleave_charge:1>sword_cleave_hit_air:0": [
+3,
+-9
+],
+"sword_cleave_charge:1>sword_hit1:0": [
+14,
+1
+],
+"sword_cleave_charge:1>sword_hit1_heavy:0": [
+12,
+1
+],
+"sword_cleave_charge:1>sword_hit1_quick:0": [
+12,
+1
+],
+"sword_cleave_charge:1>sword_hit1_run:0": [
+-11,
+-6
+],
+"sword_cleave_charge:1>sword_hit1_upfwd:0": [
+14,
+1
+],
+"sword_cleave_charge:1>sword_hit2:0": [
+11,
+-5
+],
+"sword_cleave_charge:1>sword_hit2_run:0": [
+-13,
+-4
+],
+"sword_cleave_charge:1>sword_hit2_upfwd:0": [
+11,
+-5
+],
+"sword_cleave_charge:1>sword_hit3:0": [
+11,
+-1
+],
+"sword_cleave_charge:1>sword_hit3_run:0": [
+-11,
+-6
+],
+"sword_cleave_charge:1>sword_reap_air:0": [
+3,
+-6
+],
+"sword_cleave_charge:1>sword_spin_air:0": [
+1,
+-8
+],
+"sword_cleave_charge:1>sword_up:0": [
+5,
+0
+],
+"sword_cleave_charge:1>sword_up_air:0": [
+-5,
+-3
+],
+"sword_cleave_charge:2>sword_air:0": [
+14,
+3
+],
+"sword_cleave_charge:2>sword_air_air:0": [
+12,
+-3
+],
+"sword_cleave_charge:2>sword_air_downfwd:0": [
+12,
+-3
+],
+"sword_cleave_charge:2>sword_air_upfwd:0": [
+12,
+-3
+],
+"sword_cleave_charge:2>sword_cleave_charge_run:0": [
+6,
+1
+],
+"sword_cleave_charge:2>sword_hit1:0": [
+14,
+9
+],
+"sword_cleave_charge:2>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_cleave_charge:2>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_cleave_charge:2>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_cleave_charge:2>sword_hit2:0": [
+14,
+2
+],
+"sword_cleave_charge:2>sword_hit2_run:0": [
+-8,
+2
+],
+"sword_cleave_charge:2>sword_hit2_upfwd:0": [
+14,
+2
+],
+"sword_cleave_charge:2>sword_hit3:0": [
+14,
+4
+],
+"sword_cleave_charge:2>sword_reap:0": [
+5,
+11
+],
+"sword_cleave_charge:2>sword_reap_run:0": [
+5,
+0
+],
+"sword_cleave_charge:2>sword_spin:0": [
+7,
+6
+],
+"sword_cleave_charge:2>sword_spin_run:0": [
+7,
+0
+],
+"sword_cleave_charge:2>sword_up:0": [
+10,
+2
+],
+"sword_cleave_charge:2>sword_up_air:0": [
+0,
+7
+],
+"sword_cleave_charge:3>sword_air:0": [
+14,
+-5
+],
+"sword_cleave_charge:3>sword_air_air:0": [
+9,
+-9
+],
+"sword_cleave_charge:3>sword_air_downfwd:0": [
+9,
+-9
+],
+"sword_cleave_charge:3>sword_air_upfwd:0": [
+9,
+-9
+],
+"sword_cleave_charge:3>sword_cleave_hit_air:0": [
+3,
+-9
+],
+"sword_cleave_charge:3>sword_hit1:0": [
+14,
+1
+],
+"sword_cleave_charge:3>sword_hit1_heavy:0": [
+12,
+1
+],
+"sword_cleave_charge:3>sword_hit1_quick:0": [
+12,
+1
+],
+"sword_cleave_charge:3>sword_hit1_run:0": [
+-11,
+-6
+],
+"sword_cleave_charge:3>sword_hit1_upfwd:0": [
+14,
+1
+],
+"sword_cleave_charge:3>sword_hit2:0": [
+11,
+-5
+],
+"sword_cleave_charge:3>sword_hit2_run:0": [
+-13,
+-4
+],
+"sword_cleave_charge:3>sword_hit2_upfwd:0": [
+11,
+-5
+],
+"sword_cleave_charge:3>sword_hit3:0": [
+11,
+-1
+],
+"sword_cleave_charge:3>sword_hit3_run:0": [
+-11,
+-6
+],
+"sword_cleave_charge:3>sword_reap_air:0": [
+3,
+-6
+],
+"sword_cleave_charge:3>sword_spin_air:0": [
+1,
+-8
+],
+"sword_cleave_charge:3>sword_up:0": [
+5,
+0
+],
+"sword_cleave_charge:3>sword_up_air:0": [
+-5,
+-3
+],
+"sword_cleave_charge_run:12>sword_air:0": [
+14,
+3
+],
+"sword_cleave_charge_run:12>sword_air_air:0": [
+8,
+-4
+],
+"sword_cleave_charge_run:12>sword_air_downfwd:0": [
+8,
+-4
+],
+"sword_cleave_charge_run:12>sword_air_upfwd:0": [
+8,
+-4
+],
+"sword_cleave_charge_run:12>sword_hit1:0": [
+14,
+9
+],
+"sword_cleave_charge_run:12>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_cleave_charge_run:12>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_cleave_charge_run:12>sword_hit1_run:0": [
+-11,
+3
+],
+"sword_cleave_charge_run:12>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_cleave_charge_run:12>sword_hit2:0": [
+13,
+4
+],
+"sword_cleave_charge_run:12>sword_hit2_run:0": [
+-14,
+4
+],
+"sword_cleave_charge_run:12>sword_hit2_upfwd:0": [
+13,
+4
+],
+"sword_cleave_charge_run:12>sword_hit3:0": [
+14,
+3
+],
+"sword_cleave_charge_run:12>sword_hit3_run:0": [
+-11,
+3
+],
+"sword_cleave_charge_run:12>sword_reap:0": [
+0,
+11
+],
+"sword_cleave_charge_run:12>sword_spin:0": [
+2,
+7
+],
+"sword_cleave_charge_run:12>sword_up:0": [
+4,
+9
+],
+"sword_cleave_charge_run:12>sword_up_air:0": [
+-3,
+6
+],
+"sword_cleave_charge_run:13>sword_air:0": [
+14,
+2
+],
+"sword_cleave_charge_run:13>sword_air_air:0": [
+9,
+-5
+],
+"sword_cleave_charge_run:13>sword_air_downfwd:0": [
+9,
+-5
+],
+"sword_cleave_charge_run:13>sword_air_upfwd:0": [
+9,
+-5
+],
+"sword_cleave_charge_run:13>sword_down:0": [
+-5,
+1
+],
+"sword_cleave_charge_run:13>sword_down_down:0": [
+-5,
+1
+],
+"sword_cleave_charge_run:13>sword_hit1:0": [
+14,
+8
+],
+"sword_cleave_charge_run:13>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_cleave_charge_run:13>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_cleave_charge_run:13>sword_hit1_run:0": [
+-10,
+2
+],
+"sword_cleave_charge_run:13>sword_hit1_upfwd:0": [
+14,
+8
+],
+"sword_cleave_charge_run:13>sword_hit2:0": [
+12,
+2
+],
+"sword_cleave_charge_run:13>sword_hit2_run:0": [
+-13,
+3
+],
+"sword_cleave_charge_run:13>sword_hit2_upfwd:0": [
+12,
+2
+],
+"sword_cleave_charge_run:13>sword_hit3:0": [
+14,
+3
+],
+"sword_cleave_charge_run:13>sword_hit3_run:0": [
+-10,
+2
+],
+"sword_cleave_charge_run:13>sword_reap:0": [
+1,
+10
+],
+"sword_cleave_charge_run:13>sword_up:0": [
+4,
+9
+],
+"sword_cleave_charge_run:13>sword_up_air:0": [
+-4,
+5
+],
+"sword_cleave_charge_run:14>sword_air:0": [
+14,
+1
+],
+"sword_cleave_charge_run:14>sword_air_air:0": [
+7,
+-6
+],
+"sword_cleave_charge_run:14>sword_air_downfwd:0": [
+7,
+-6
+],
+"sword_cleave_charge_run:14>sword_air_upfwd:0": [
+7,
+-6
+],
+"sword_cleave_charge_run:14>sword_hit1:0": [
+14,
+7
+],
+"sword_cleave_charge_run:14>sword_hit1_heavy:0": [
+14,
+6
+],
+"sword_cleave_charge_run:14>sword_hit1_quick:0": [
+14,
+6
+],
+"sword_cleave_charge_run:14>sword_hit1_run:0": [
+-11,
+1
+],
+"sword_cleave_charge_run:14>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_cleave_charge_run:14>sword_hit2:0": [
+14,
+1
+],
+"sword_cleave_charge_run:14>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_cleave_charge_run:14>sword_hit2_upfwd:0": [
+14,
+1
+],
+"sword_cleave_charge_run:14>sword_hit3:0": [
+14,
+1
+],
+"sword_cleave_charge_run:14>sword_hit3_run:0": [
+-11,
+1
+],
+"sword_cleave_charge_run:14>sword_reap:0": [
+0,
+8
+],
+"sword_cleave_charge_run:14>sword_up:0": [
+4,
+6
+],
+"sword_cleave_charge_run:15>sword_air:0": [
+14,
+1
+],
+"sword_cleave_charge_run:15>sword_air_air:0": [
+8,
+-6
+],
+"sword_cleave_charge_run:15>sword_air_downfwd:0": [
+8,
+-6
+],
+"sword_cleave_charge_run:15>sword_air_upfwd:0": [
+8,
+-6
+],
+"sword_cleave_charge_run:15>sword_down:0": [
+-5,
+0
+],
+"sword_cleave_charge_run:15>sword_down_down:0": [
+-5,
+0
+],
+"sword_cleave_charge_run:15>sword_hit1:0": [
+14,
+7
+],
+"sword_cleave_charge_run:15>sword_hit1_heavy:0": [
+13,
+6
+],
+"sword_cleave_charge_run:15>sword_hit1_quick:0": [
+13,
+6
+],
+"sword_cleave_charge_run:15>sword_hit1_run:0": [
+-9,
+-1
+],
+"sword_cleave_charge_run:15>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_cleave_charge_run:15>sword_hit2:0": [
+11,
+-2
+],
+"sword_cleave_charge_run:15>sword_hit2_run:0": [
+-13,
+1
+],
+"sword_cleave_charge_run:15>sword_hit2_upfwd:0": [
+11,
+-2
+],
+"sword_cleave_charge_run:15>sword_hit3:0": [
+13,
+2
+],
+"sword_cleave_charge_run:15>sword_hit3_run:0": [
+-9,
+-1
+],
+"sword_cleave_charge_run:15>sword_reap:0": [
+0,
+8
+],
+"sword_cleave_charge_run:15>sword_spin_air:0": [
+0,
+-6
+],
+"sword_cleave_charge_run:15>sword_up:0": [
+5,
+1
+],
+"sword_cleave_hit:3>sword_air:0": [
+14,
+-3
+],
+"sword_cleave_hit:3>sword_air_air:0": [
+5,
+-8
+],
+"sword_cleave_hit:3>sword_air_downfwd:0": [
+5,
+-8
+],
+"sword_cleave_hit:3>sword_air_upfwd:0": [
+5,
+-8
+],
+"sword_cleave_hit:3>sword_cleave_charge:0": [
+-11,
+-2
+],
+"sword_cleave_hit:3>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_cleave_hit:3>sword_cleave_hit_run_r10:0": [
+-6,
+-1
+],
+"sword_cleave_hit:3>sword_down:0": [
+-9,
+-3
+],
+"sword_cleave_hit:3>sword_down_down:0": [
+-9,
+-3
+],
+"sword_cleave_hit:3>sword_hit1:0": [
+14,
+3
+],
+"sword_cleave_hit:3>sword_hit1_heavy:0": [
+12,
+4
+],
+"sword_cleave_hit:3>sword_hit1_quick:0": [
+12,
+4
+],
+"sword_cleave_hit:3>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_cleave_hit:3>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_cleave_hit:3>sword_hit2:0": [
+3,
+5
+],
+"sword_cleave_hit:3>sword_hit2_run:0": [
+-14,
+-2
+],
+"sword_cleave_hit:3>sword_hit2_upfwd:0": [
+3,
+5
+],
+"sword_cleave_hit:3>sword_hit3:0": [
+5,
+8
+],
+"sword_cleave_hit:3>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_cleave_hit:3>sword_reap:0": [
+-4,
+5
+],
+"sword_cleave_hit:3>sword_reap_air:0": [
+-7,
+-7
+],
+"sword_cleave_hit:3>sword_reap_run:0": [
+-5,
+-1
+],
+"sword_cleave_hit:3>sword_spin_air:0": [
+-6,
+-6
+],
+"sword_cleave_hit:3>sword_spin_run_r10:0": [
+-7,
+0
+],
+"sword_cleave_hit:3>sword_up_air:0": [
+-11,
+3
+],
+"sword_cleave_hit:4>sword_air:0": [
+14,
+-3
+],
+"sword_cleave_hit:4>sword_air_air:0": [
+3,
+-6
+],
+"sword_cleave_hit:4>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_cleave_hit:4>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_cleave_hit:4>sword_cleave_charge:0": [
+-11,
+-1
+],
+"sword_cleave_hit:4>sword_cleave_hit_air:0": [
+-5,
+0
+],
+"sword_cleave_hit:4>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_cleave_hit:4>sword_down:0": [
+-8,
+-3
+],
+"sword_cleave_hit:4>sword_down_down:0": [
+-8,
+-3
+],
+"sword_cleave_hit:4>sword_hit1:0": [
+14,
+3
+],
+"sword_cleave_hit:4>sword_hit1_heavy:0": [
+12,
+4
+],
+"sword_cleave_hit:4>sword_hit1_quick:0": [
+12,
+4
+],
+"sword_cleave_hit:4>sword_hit1_run:0": [
+-13,
+-1
+],
+"sword_cleave_hit:4>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_cleave_hit:4>sword_hit2:0": [
+12,
+0
+],
+"sword_cleave_hit:4>sword_hit2_run:0": [
+-14,
+-2
+],
+"sword_cleave_hit:4>sword_hit2_upfwd:0": [
+12,
+0
+],
+"sword_cleave_hit:4>sword_hit3:0": [
+11,
+6
+],
+"sword_cleave_hit:4>sword_hit3_run:0": [
+-13,
+-1
+],
+"sword_cleave_hit:4>sword_reap:0": [
+-3,
+6
+],
+"sword_cleave_hit:4>sword_reap_air:0": [
+-8,
+0
+],
+"sword_cleave_hit:4>sword_reap_run:0": [
+-5,
+-1
+],
+"sword_cleave_hit:4>sword_spin_air:0": [
+-8,
+2
+],
+"sword_cleave_hit:4>sword_up_air:0": [
+-10,
+3
+],
+"sword_cleave_hit:5>sword_air:0": [
+14,
+-4
+],
+"sword_cleave_hit:5>sword_air_air:0": [
+6,
+-7
+],
+"sword_cleave_hit:5>sword_air_downfwd:0": [
+6,
+-7
+],
+"sword_cleave_hit:5>sword_air_upfwd:0": [
+6,
+-7
+],
+"sword_cleave_hit:5>sword_cleave_charge:0": [
+-8,
+-2
+],
+"sword_cleave_hit:5>sword_down:0": [
+-7,
+-2
+],
+"sword_cleave_hit:5>sword_down_down:0": [
+-7,
+-2
+],
+"sword_cleave_hit:5>sword_hit1:0": [
+14,
+2
+],
+"sword_cleave_hit:5>sword_hit1_heavy:0": [
+13,
+3
+],
+"sword_cleave_hit:5>sword_hit1_quick:0": [
+13,
+3
+],
+"sword_cleave_hit:5>sword_hit1_run:0": [
+-12,
+-1
+],
+"sword_cleave_hit:5>sword_hit1_upfwd:0": [
+14,
+2
+],
+"sword_cleave_hit:5>sword_hit2:0": [
+13,
+0
+],
+"sword_cleave_hit:5>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_cleave_hit:5>sword_hit2_upfwd:0": [
+13,
+0
+],
+"sword_cleave_hit:5>sword_hit3:0": [
+13,
+3
+],
+"sword_cleave_hit:5>sword_hit3_run:0": [
+-12,
+-1
+],
+"sword_cleave_hit:5>sword_reap:0": [
+0,
+6
+],
+"sword_cleave_hit:5>sword_up_air:0": [
+-6,
+2
+],
+"sword_cleave_hit:6>sword_air:0": [
+14,
+-6
+],
+"sword_cleave_hit:6>sword_air_air:0": [
+8,
+-5
+],
+"sword_cleave_hit:6>sword_air_downfwd:0": [
+8,
+-5
+],
+"sword_cleave_hit:6>sword_air_upfwd:0": [
+8,
+-5
+],
+"sword_cleave_hit:6>sword_down:0": [
+-6,
+1
+],
+"sword_cleave_hit:6>sword_down_down:0": [
+-6,
+1
+],
+"sword_cleave_hit:6>sword_hit1:0": [
+14,
+0
+],
+"sword_cleave_hit:6>sword_hit1_heavy:0": [
+13,
+1
+],
+"sword_cleave_hit:6>sword_hit1_quick:0": [
+13,
+1
+],
+"sword_cleave_hit:6>sword_hit1_run:0": [
+-10,
+-4
+],
+"sword_cleave_hit:6>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_cleave_hit:6>sword_hit2:0": [
+11,
+0
+],
+"sword_cleave_hit:6>sword_hit2_run:0": [
+-12,
+-3
+],
+"sword_cleave_hit:6>sword_hit2_upfwd:0": [
+11,
+0
+],
+"sword_cleave_hit:6>sword_hit3:0": [
+11,
+2
+],
+"sword_cleave_hit:6>sword_hit3_run:0": [
+-10,
+-4
+],
+"sword_cleave_hit:6>sword_reap:0": [
+0,
+5
+],
+"sword_cleave_hit:6>sword_reap_air:0": [
+0,
+-6
+],
+"sword_cleave_hit:6>sword_up:0": [
+6,
+2
+],
+"sword_cleave_hit:6>sword_up_air:0": [
+-3,
+5
+],
+"sword_cleave_hit_air:3>sword_air:0": [
+13,
+-4
+],
+"sword_cleave_hit_air:3>sword_air_air:0": [
+5,
+2
+],
+"sword_cleave_hit_air:3>sword_air_downfwd:0": [
+5,
+2
+],
+"sword_cleave_hit_air:3>sword_air_upfwd:0": [
+5,
+2
+],
+"sword_cleave_hit_air:3>sword_cleave_charge:0": [
+-7,
+-4
+],
+"sword_cleave_hit_air:3>sword_cleave_charge_run:0": [
+-1,
+8
+],
+"sword_cleave_hit_air:3>sword_cleave_hit:0": [
+-4,
+7
+],
+"sword_cleave_hit_air:3>sword_cleave_hit_run_r10:0": [
+-2,
+6
+],
+"sword_cleave_hit_air:3>sword_down:0": [
+-8,
+5
+],
+"sword_cleave_hit_air:3>sword_down_down:0": [
+-8,
+5
+],
+"sword_cleave_hit_air:3>sword_hit1:0": [
+13,
+2
+],
+"sword_cleave_hit_air:3>sword_hit1_heavy:0": [
+10,
+3
+],
+"sword_cleave_hit_air:3>sword_hit1_quick:0": [
+10,
+3
+],
+"sword_cleave_hit_air:3>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:3>sword_hit1_upfwd:0": [
+13,
+2
+],
+"sword_cleave_hit_air:3>sword_hit2:0": [
+9,
+1
+],
+"sword_cleave_hit_air:3>sword_hit2_run:0": [
+-14,
+-2
+],
+"sword_cleave_hit_air:3>sword_hit2_upfwd:0": [
+9,
+1
+],
+"sword_cleave_hit_air:3>sword_hit3:0": [
+11,
+2
+],
+"sword_cleave_hit_air:3>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:3>sword_reap:0": [
+0,
+6
+],
+"sword_cleave_hit_air:3>sword_reap_run:0": [
+-2,
+8
+],
+"sword_cleave_hit_air:3>sword_spin_run_r10:0": [
+-2,
+6
+],
+"sword_cleave_hit_air:3>sword_up:0": [
+1,
+10
+],
+"sword_cleave_hit_air:3>sword_up_air:0": [
+-6,
+4
+],
+"sword_cleave_hit_air:4>sword_air:0": [
+13,
+-4
+],
+"sword_cleave_hit_air:4>sword_air_air:0": [
+5,
+2
+],
+"sword_cleave_hit_air:4>sword_air_downfwd:0": [
+5,
+2
+],
+"sword_cleave_hit_air:4>sword_air_upfwd:0": [
+5,
+2
+],
+"sword_cleave_hit_air:4>sword_cleave_charge:0": [
+-7,
+-4
+],
+"sword_cleave_hit_air:4>sword_cleave_charge_run:0": [
+-1,
+8
+],
+"sword_cleave_hit_air:4>sword_cleave_hit:0": [
+-4,
+7
+],
+"sword_cleave_hit_air:4>sword_cleave_hit_run_r10:0": [
+-2,
+6
+],
+"sword_cleave_hit_air:4>sword_down:0": [
+-8,
+5
+],
+"sword_cleave_hit_air:4>sword_down_down:0": [
+-8,
+5
+],
+"sword_cleave_hit_air:4>sword_hit1:0": [
+13,
+2
+],
+"sword_cleave_hit_air:4>sword_hit1_heavy:0": [
+10,
+3
+],
+"sword_cleave_hit_air:4>sword_hit1_quick:0": [
+10,
+3
+],
+"sword_cleave_hit_air:4>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:4>sword_hit1_upfwd:0": [
+13,
+2
+],
+"sword_cleave_hit_air:4>sword_hit2:0": [
+9,
+1
+],
+"sword_cleave_hit_air:4>sword_hit2_run:0": [
+-14,
+-2
+],
+"sword_cleave_hit_air:4>sword_hit2_upfwd:0": [
+9,
+1
+],
+"sword_cleave_hit_air:4>sword_hit3:0": [
+11,
+2
+],
+"sword_cleave_hit_air:4>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:4>sword_reap:0": [
+0,
+6
+],
+"sword_cleave_hit_air:4>sword_reap_run:0": [
+-2,
+8
+],
+"sword_cleave_hit_air:4>sword_spin_run_r10:0": [
+-2,
+6
+],
+"sword_cleave_hit_air:4>sword_up:0": [
+1,
+10
+],
+"sword_cleave_hit_air:4>sword_up_air:0": [
+-6,
+4
+],
+"sword_cleave_hit_air:5>sword_air:0": [
+14,
+0
+],
+"sword_cleave_hit_air:5>sword_air_air:0": [
+5,
+-1
+],
+"sword_cleave_hit_air:5>sword_air_downfwd:0": [
+5,
+-1
+],
+"sword_cleave_hit_air:5>sword_air_upfwd:0": [
+5,
+-1
+],
+"sword_cleave_hit_air:5>sword_cleave_charge_run:0": [
+0,
+6
+],
+"sword_cleave_hit_air:5>sword_down:0": [
+-7,
+2
+],
+"sword_cleave_hit_air:5>sword_down_down:0": [
+-7,
+2
+],
+"sword_cleave_hit_air:5>sword_hit1:0": [
+14,
+6
+],
+"sword_cleave_hit_air:5>sword_hit1_heavy:0": [
+10,
+1
+],
+"sword_cleave_hit_air:5>sword_hit1_quick:0": [
+10,
+1
+],
+"sword_cleave_hit_air:5>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:5>sword_hit1_upfwd:0": [
+14,
+6
+],
+"sword_cleave_hit_air:5>sword_hit2:0": [
+10,
+-1
+],
+"sword_cleave_hit_air:5>sword_hit2_run:0": [
+-14,
+-4
+],
+"sword_cleave_hit_air:5>sword_hit2_upfwd:0": [
+10,
+-1
+],
+"sword_cleave_hit_air:5>sword_hit3:0": [
+12,
+1
+],
+"sword_cleave_hit_air:5>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_cleave_hit_air:5>sword_reap:0": [
+0,
+5
+],
+"sword_cleave_hit_air:5>sword_spin_run:0": [
+0,
+7
+],
+"sword_cleave_hit_air:6>sword_air:0": [
+10,
+-7
+],
+"sword_cleave_hit_air:6>sword_air_air:0": [
+7,
+-1
+],
+"sword_cleave_hit_air:6>sword_air_downfwd:0": [
+7,
+-1
+],
+"sword_cleave_hit_air:6>sword_air_upfwd:0": [
+7,
+-1
+],
+"sword_cleave_hit_air:6>sword_cleave_charge:0": [
+-5,
+-11
+],
+"sword_cleave_hit_air:6>sword_cleave_charge_run:0": [
+0,
+9
+],
+"sword_cleave_hit_air:6>sword_cleave_hit_run:0": [
+1,
+7
+],
+"sword_cleave_hit_air:6>sword_cleave_hit_run_r10:0": [
+0,
+9
+],
+"sword_cleave_hit_air:6>sword_down:0": [
+-5,
+1
+],
+"sword_cleave_hit_air:6>sword_down_down:0": [
+-5,
+1
+],
+"sword_cleave_hit_air:6>sword_hit1:0": [
+10,
+-1
+],
+"sword_cleave_hit_air:6>sword_hit1_heavy:0": [
+10,
+-4
+],
+"sword_cleave_hit_air:6>sword_hit1_quick:0": [
+10,
+-4
+],
+"sword_cleave_hit_air:6>sword_hit1_run:0": [
+-10,
+6
+],
+"sword_cleave_hit_air:6>sword_hit1_upfwd:0": [
+10,
+-1
+],
+"sword_cleave_hit_air:6>sword_hit2:0": [
+11,
+-3
+],
+"sword_cleave_hit_air:6>sword_hit2_run:0": [
+-13,
+6
+],
+"sword_cleave_hit_air:6>sword_hit2_upfwd:0": [
+11,
+-3
+],
+"sword_cleave_hit_air:6>sword_hit3:0": [
+11,
+-2
+],
+"sword_cleave_hit_air:6>sword_hit3_run:0": [
+-10,
+6
+],
+"sword_cleave_hit_air:6>sword_reap_run:0": [
+0,
+9
+],
+"sword_cleave_hit_air:6>sword_spin_run_r10:0": [
+-1,
+9
+],
+"sword_cleave_hit_air:6>sword_up:0": [
+4,
+10
+],
+"sword_cleave_hit_run:10>sword_air:0": [
+14,
+0
+],
+"sword_cleave_hit_run:10>sword_air_air:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:10>sword_air_downfwd:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:10>sword_air_upfwd:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:10>sword_cleave_charge:0": [
+-7,
+2
+],
+"sword_cleave_hit_run:10>sword_cleave_hit:0": [
+-4,
+5
+],
+"sword_cleave_hit_run:10>sword_down:0": [
+-7,
+3
+],
+"sword_cleave_hit_run:10>sword_down_down:0": [
+-7,
+3
+],
+"sword_cleave_hit_run:10>sword_hit1:0": [
+14,
+6
+],
+"sword_cleave_hit_run:10>sword_hit1_heavy:0": [
+14,
+6
+],
+"sword_cleave_hit_run:10>sword_hit1_quick:0": [
+14,
+6
+],
+"sword_cleave_hit_run:10>sword_hit1_run:0": [
+-11,
+3
+],
+"sword_cleave_hit_run:10>sword_hit1_upfwd:0": [
+14,
+6
+],
+"sword_cleave_hit_run:10>sword_hit2:0": [
+13,
+4
+],
+"sword_cleave_hit_run:10>sword_hit2_run:0": [
+-14,
+2
+],
+"sword_cleave_hit_run:10>sword_hit2_upfwd:0": [
+13,
+4
+],
+"sword_cleave_hit_run:10>sword_hit3:0": [
+14,
+5
+],
+"sword_cleave_hit_run:10>sword_hit3_run:0": [
+-11,
+3
+],
+"sword_cleave_hit_run:10>sword_reap:0": [
+1,
+7
+],
+"sword_cleave_hit_run:10>sword_up:0": [
+2,
+5
+],
+"sword_cleave_hit_run:10>sword_up_air:0": [
+-6,
+6
+],
+"sword_cleave_hit_run:11>sword_air:0": [
+14,
+-2
+],
+"sword_cleave_hit_run:11>sword_air_air:0": [
+6,
+-5
+],
+"sword_cleave_hit_run:11>sword_air_downfwd:0": [
+6,
+-5
+],
+"sword_cleave_hit_run:11>sword_air_upfwd:0": [
+6,
+-5
+],
+"sword_cleave_hit_run:11>sword_cleave_charge:0": [
+-7,
+0
+],
+"sword_cleave_hit_run:11>sword_cleave_hit_air:0": [
+1,
+-7
+],
+"sword_cleave_hit_run:11>sword_down:0": [
+-7,
+1
+],
+"sword_cleave_hit_run:11>sword_down_down:0": [
+-7,
+1
+],
+"sword_cleave_hit_run:11>sword_hit1:0": [
+14,
+4
+],
+"sword_cleave_hit_run:11>sword_hit1_heavy:0": [
+13,
+4
+],
+"sword_cleave_hit_run:11>sword_hit1_quick:0": [
+13,
+4
+],
+"sword_cleave_hit_run:11>sword_hit1_run:0": [
+-10,
+0
+],
+"sword_cleave_hit_run:11>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_cleave_hit_run:11>sword_hit2:0": [
+13,
+1
+],
+"sword_cleave_hit_run:11>sword_hit2_run:0": [
+-13,
+1
+],
+"sword_cleave_hit_run:11>sword_hit2_upfwd:0": [
+13,
+1
+],
+"sword_cleave_hit_run:11>sword_hit3:0": [
+11,
+4
+],
+"sword_cleave_hit_run:11>sword_hit3_run:0": [
+-10,
+0
+],
+"sword_cleave_hit_run:11>sword_reap:0": [
+0,
+7
+],
+"sword_cleave_hit_run:11>sword_reap_air:0": [
+0,
+-6
+],
+"sword_cleave_hit_run:11>sword_spin_air:0": [
+0,
+-6
+],
+"sword_cleave_hit_run:11>sword_up_air:0": [
+-6,
+5
+],
+"sword_cleave_hit_run:12>sword_air:0": [
+14,
+-2
+],
+"sword_cleave_hit_run:12>sword_air_air:0": [
+8,
+-7
+],
+"sword_cleave_hit_run:12>sword_air_downfwd:0": [
+8,
+-7
+],
+"sword_cleave_hit_run:12>sword_air_upfwd:0": [
+8,
+-7
+],
+"sword_cleave_hit_run:12>sword_cleave_hit_air:0": [
+0,
+-8
+],
+"sword_cleave_hit_run:12>sword_down:0": [
+-5,
+-1
+],
+"sword_cleave_hit_run:12>sword_down_down:0": [
+-5,
+-1
+],
+"sword_cleave_hit_run:12>sword_hit1:0": [
+14,
+4
+],
+"sword_cleave_hit_run:12>sword_hit1_heavy:0": [
+11,
+4
+],
+"sword_cleave_hit_run:12>sword_hit1_quick:0": [
+11,
+4
+],
+"sword_cleave_hit_run:12>sword_hit1_run:0": [
+-10,
+-2
+],
+"sword_cleave_hit_run:12>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_cleave_hit_run:12>sword_hit2:0": [
+9,
+1
+],
+"sword_cleave_hit_run:12>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_cleave_hit_run:12>sword_hit2_upfwd:0": [
+9,
+1
+],
+"sword_cleave_hit_run:12>sword_hit3:0": [
+10,
+6
+],
+"sword_cleave_hit_run:12>sword_hit3_run:0": [
+-10,
+-2
+],
+"sword_cleave_hit_run:12>sword_reap:0": [
+2,
+6
+],
+"sword_cleave_hit_run:12>sword_reap_air:0": [
+-2,
+-6
+],
+"sword_cleave_hit_run:12>sword_spin_air:0": [
+0,
+-7
+],
+"sword_cleave_hit_run:12>sword_up:0": [
+6,
+1
+],
+"sword_cleave_hit_run:12>sword_up_air:0": [
+-5,
+5
+],
+"sword_cleave_hit_run:9>sword_air:0": [
+14,
+-2
+],
+"sword_cleave_hit_run:9>sword_air_air:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:9>sword_air_downfwd:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:9>sword_air_upfwd:0": [
+5,
+-3
+],
+"sword_cleave_hit_run:9>sword_cleave_charge:0": [
+-5,
+2
+],
+"sword_cleave_hit_run:9>sword_down:0": [
+-5,
+0
+],
+"sword_cleave_hit_run:9>sword_down_down:0": [
+-5,
+0
+],
+"sword_cleave_hit_run:9>sword_hit1:0": [
+14,
+4
+],
+"sword_cleave_hit_run:9>sword_hit1_heavy:0": [
+12,
+4
+],
+"sword_cleave_hit_run:9>sword_hit1_quick:0": [
+12,
+4
+],
+"sword_cleave_hit_run:9>sword_hit1_run:0": [
+-13,
+0
+],
+"sword_cleave_hit_run:9>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_cleave_hit_run:9>sword_hit2:0": [
+8,
+0
+],
+"sword_cleave_hit_run:9>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_cleave_hit_run:9>sword_hit2_upfwd:0": [
+8,
+0
+],
+"sword_cleave_hit_run:9>sword_hit3:0": [
+11,
+4
+],
+"sword_cleave_hit_run:9>sword_hit3_run:0": [
+-13,
+0
+],
+"sword_cleave_hit_run:9>sword_reap:0": [
+1,
+5
+],
+"sword_cleave_hit_run:9>sword_up_air:0": [
+-5,
+6
+],
+"sword_cleave_hit_run_r10:10>sword_air:0": [
+14,
+1
+],
+"sword_cleave_hit_run_r10:10>sword_air_air:0": [
+7,
+-4
+],
+"sword_cleave_hit_run_r10:10>sword_air_downfwd:0": [
+7,
+-4
+],
+"sword_cleave_hit_run_r10:10>sword_air_upfwd:0": [
+7,
+-4
+],
+"sword_cleave_hit_run_r10:10>sword_cleave_charge:0": [
+-5,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_cleave_hit_air:0": [
+5,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_down:0": [
+-6,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_down_down:0": [
+-6,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_hit1:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:10>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_cleave_hit_run_r10:10>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_cleave_hit_run_r10:10>sword_hit1_run:0": [
+-9,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:10>sword_hit2:0": [
+14,
+1
+],
+"sword_cleave_hit_run_r10:10>sword_hit2_run:0": [
+-12,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_hit2_upfwd:0": [
+14,
+1
+],
+"sword_cleave_hit_run_r10:10>sword_hit3:0": [
+11,
+12
+],
+"sword_cleave_hit_run_r10:10>sword_hit3_run:0": [
+-9,
+0
+],
+"sword_cleave_hit_run_r10:10>sword_reap:0": [
+3,
+7
+],
+"sword_cleave_hit_run_r10:10>sword_spin_air:0": [
+2,
+-6
+],
+"sword_cleave_hit_run_r10:10>sword_up:0": [
+5,
+2
+],
+"sword_cleave_hit_run_r10:10>sword_up_air:0": [
+-3,
+5
+],
+"sword_cleave_hit_run_r10:7>sword_air:0": [
+14,
+-3
+],
+"sword_cleave_hit_run_r10:7>sword_air_air:0": [
+5,
+-4
+],
+"sword_cleave_hit_run_r10:7>sword_air_downfwd:0": [
+5,
+-4
+],
+"sword_cleave_hit_run_r10:7>sword_air_upfwd:0": [
+5,
+-4
+],
+"sword_cleave_hit_run_r10:7>sword_down:0": [
+-5,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_down_down:0": [
+-5,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_hit1:0": [
+14,
+3
+],
+"sword_cleave_hit_run_r10:7>sword_hit1_heavy:0": [
+10,
+7
+],
+"sword_cleave_hit_run_r10:7>sword_hit1_quick:0": [
+10,
+7
+],
+"sword_cleave_hit_run_r10:7>sword_hit1_run:0": [
+-11,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_cleave_hit_run_r10:7>sword_hit2:0": [
+9,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_hit2_run:0": [
+-13,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_hit2_upfwd:0": [
+9,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_hit3:0": [
+11,
+5
+],
+"sword_cleave_hit_run_r10:7>sword_hit3_run:0": [
+-11,
+0
+],
+"sword_cleave_hit_run_r10:7>sword_reap:0": [
+1,
+7
+],
+"sword_cleave_hit_run_r10:7>sword_up_air:0": [
+-5,
+5
+],
+"sword_cleave_hit_run_r10:8>sword_air:0": [
+14,
+0
+],
+"sword_cleave_hit_run_r10:8>sword_air_air:0": [
+10,
+-3
+],
+"sword_cleave_hit_run_r10:8>sword_air_downfwd:0": [
+10,
+-3
+],
+"sword_cleave_hit_run_r10:8>sword_air_upfwd:0": [
+10,
+-3
+],
+"sword_cleave_hit_run_r10:8>sword_hit1:0": [
+14,
+6
+],
+"sword_cleave_hit_run_r10:8>sword_hit1_heavy:0": [
+12,
+6
+],
+"sword_cleave_hit_run_r10:8>sword_hit1_quick:0": [
+12,
+6
+],
+"sword_cleave_hit_run_r10:8>sword_hit1_run:0": [
+-10,
+1
+],
+"sword_cleave_hit_run_r10:8>sword_hit1_upfwd:0": [
+14,
+6
+],
+"sword_cleave_hit_run_r10:8>sword_hit2:0": [
+11,
+2
+],
+"sword_cleave_hit_run_r10:8>sword_hit2_run:0": [
+-13,
+2
+],
+"sword_cleave_hit_run_r10:8>sword_hit2_upfwd:0": [
+11,
+2
+],
+"sword_cleave_hit_run_r10:8>sword_hit3:0": [
+11,
+4
+],
+"sword_cleave_hit_run_r10:8>sword_hit3_run:0": [
+-10,
+1
+],
+"sword_cleave_hit_run_r10:8>sword_reap:0": [
+2,
+6
+],
+"sword_cleave_hit_run_r10:8>sword_up:0": [
+6,
+5
+],
+"sword_cleave_hit_run_r10:9>sword_air:0": [
+14,
+1
+],
+"sword_cleave_hit_run_r10:9>sword_air_air:0": [
+7,
+-2
+],
+"sword_cleave_hit_run_r10:9>sword_air_downfwd:0": [
+7,
+-2
+],
+"sword_cleave_hit_run_r10:9>sword_air_upfwd:0": [
+7,
+-2
+],
+"sword_cleave_hit_run_r10:9>sword_cleave_charge:0": [
+-6,
+1
+],
+"sword_cleave_hit_run_r10:9>sword_cleave_hit:0": [
+-2,
+5
+],
+"sword_cleave_hit_run_r10:9>sword_hit1:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:9>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:9>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:9>sword_hit1_run:0": [
+-10,
+3
+],
+"sword_cleave_hit_run_r10:9>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_cleave_hit_run_r10:9>sword_hit2:0": [
+14,
+5
+],
+"sword_cleave_hit_run_r10:9>sword_hit2_run:0": [
+-14,
+3
+],
+"sword_cleave_hit_run_r10:9>sword_hit2_upfwd:0": [
+14,
+5
+],
+"sword_cleave_hit_run_r10:9>sword_hit3:0": [
+14,
+6
+],
+"sword_cleave_hit_run_r10:9>sword_hit3_run:0": [
+-10,
+3
+],
+"sword_cleave_hit_run_r10:9>sword_reap:0": [
+2,
+9
+],
+"sword_cleave_hit_run_r10:9>sword_up:0": [
+4,
+5
+],
+"sword_cleave_hit_run_r10:9>sword_up_air:0": [
+-4,
+6
+],
+"sword_down:3>sword_air:0": [
+14,
+13
+],
+"sword_down:3>sword_air_air:0": [
+14,
+4
+],
+"sword_down:3>sword_air_downfwd:0": [
+14,
+4
+],
+"sword_down:3>sword_air_upfwd:0": [
+14,
+4
+],
+"sword_down:3>sword_cleave_charge:0": [
+4,
+6
+],
+"sword_down:3>sword_cleave_charge_run:0": [
+9,
+11
+],
+"sword_down:3>sword_cleave_hit:0": [
+6,
+11
+],
+"sword_down:3>sword_cleave_hit_air:0": [
+9,
+11
+],
+"sword_down:3>sword_cleave_hit_run:0": [
+8,
+6
+],
+"sword_down:3>sword_cleave_hit_run_r10:0": [
+7,
+11
+],
+"sword_down:3>sword_down:4": [
+9,
+8
+],
+"sword_down:3>sword_down_down:0": [
+3,
+12
+],
+"sword_down:3>sword_hit1:0": [
+14,
+14
+],
+"sword_down:3>sword_hit1_heavy:0": [
+14,
+14
+],
+"sword_down:3>sword_hit1_quick:0": [
+14,
+14
+],
+"sword_down:3>sword_hit1_run:0": [
+-1,
+8
+],
+"sword_down:3>sword_hit1_upfwd:0": [
+14,
+14
+],
+"sword_down:3>sword_hit2:0": [
+14,
+5
+],
+"sword_down:3>sword_hit2_run:0": [
+-4,
+5
+],
+"sword_down:3>sword_hit2_upfwd:0": [
+14,
+5
+],
+"sword_down:3>sword_hit3:0": [
+14,
+14
+],
+"sword_down:3>sword_hit3_run:0": [
+-1,
+8
+],
+"sword_down:3>sword_reap:0": [
+10,
+14
+],
+"sword_down:3>sword_reap_air:0": [
+6,
+2
+],
+"sword_down:3>sword_reap_run:0": [
+9,
+6
+],
+"sword_down:3>sword_spin:0": [
+11,
+11
+],
+"sword_down:3>sword_spin_air:0": [
+6,
+4
+],
+"sword_down:3>sword_spin_run:0": [
+10,
+7
+],
+"sword_down:3>sword_spin_run_r10:0": [
+7,
+7
+],
+"sword_down:3>sword_up:0": [
+13,
+13
+],
+"sword_down:3>sword_up_air:0": [
+4,
+9
+],
+"sword_down:4>sword_air:0": [
+14,
+-11
+],
+"sword_down:4>sword_air_air:0": [
+5,
+-3
+],
+"sword_down:4>sword_air_downfwd:0": [
+5,
+-3
+],
+"sword_down:4>sword_air_upfwd:0": [
+5,
+-3
+],
+"sword_down:4>sword_cleave_charge:0": [
+-7,
+-9
+],
+"sword_down:4>sword_cleave_charge_run:0": [
+-1,
+-7
+],
+"sword_down:4>sword_cleave_hit_run:0": [
+-1,
+-6
+],
+"sword_down:4>sword_cleave_hit_run_r10:0": [
+-1,
+-6
+],
+"sword_down:4>sword_down_down:0": [
+-5,
+2
+],
+"sword_down:4>sword_hit1:0": [
+14,
+-5
+],
+"sword_down:4>sword_hit1_heavy:0": [
+9,
+-3
+],
+"sword_down:4>sword_hit1_quick:0": [
+9,
+-3
+],
+"sword_down:4>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_down:4>sword_hit1_upfwd:0": [
+14,
+-5
+],
+"sword_down:4>sword_hit2:0": [
+8,
+-3
+],
+"sword_down:4>sword_hit2_run:0": [
+-14,
+-8
+],
+"sword_down:4>sword_hit2_upfwd:0": [
+8,
+-3
+],
+"sword_down:4>sword_hit3:0": [
+9,
+-4
+],
+"sword_down:4>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_down:4>sword_reap_run:0": [
+-1,
+-6
+],
+"sword_down:4>sword_spin:0": [
+0,
+-6
+],
+"sword_down:4>sword_spin_run:0": [
+0,
+-9
+],
+"sword_down:4>sword_spin_run_r10:0": [
+-1,
+-5
+],
+"sword_down:4>sword_up:0": [
+2,
+-5
+],
+"sword_down:4>sword_up_air:0": [
+-6,
+-2
+],
+"sword_down:5>sword_air:0": [
+12,
+-4
+],
+"sword_down:5>sword_air_air:0": [
+6,
+-6
+],
+"sword_down:5>sword_air_downfwd:0": [
+6,
+-6
+],
+"sword_down:5>sword_air_upfwd:0": [
+6,
+-6
+],
+"sword_down:5>sword_cleave_charge:0": [
+-6,
+-8
+],
+"sword_down:5>sword_cleave_charge_run:0": [
+-1,
+-6
+],
+"sword_down:5>sword_cleave_hit_air:0": [
+-1,
+-5
+],
+"sword_down:5>sword_cleave_hit_run:0": [
+0,
+-6
+],
+"sword_down:5>sword_cleave_hit_run_r10:0": [
+0,
+-6
+],
+"sword_down:5>sword_down_down:0": [
+-5,
+-1
+],
+"sword_down:5>sword_hit1:0": [
+12,
+2
+],
+"sword_down:5>sword_hit1_heavy:0": [
+9,
+0
+],
+"sword_down:5>sword_hit1_quick:0": [
+9,
+0
+],
+"sword_down:5>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_down:5>sword_hit1_upfwd:0": [
+12,
+2
+],
+"sword_down:5>sword_hit2:0": [
+9,
+-4
+],
+"sword_down:5>sword_hit2_run:0": [
+-14,
+-7
+],
+"sword_down:5>sword_hit2_upfwd:0": [
+9,
+-4
+],
+"sword_down:5>sword_hit3:0": [
+11,
+0
+],
+"sword_down:5>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_down:5>sword_reap_run:0": [
+0,
+-6
+],
+"sword_down:5>sword_spin_run:0": [
+0,
+-7
+],
+"sword_down:5>sword_spin_run_r10:0": [
+0,
+-5
+],
+"sword_down:6>sword_air:0": [
+14,
+-3
+],
+"sword_down:6>sword_air_air:0": [
+6,
+-7
+],
+"sword_down:6>sword_air_downfwd:0": [
+6,
+-7
+],
+"sword_down:6>sword_air_upfwd:0": [
+6,
+-7
+],
+"sword_down:6>sword_cleave_charge:0": [
+-4,
+-7
+],
+"sword_down:6>sword_cleave_hit_air:0": [
+1,
+-5
+],
+"sword_down:6>sword_cleave_hit_run:0": [
+1,
+-5
+],
+"sword_down:6>sword_down_down:0": [
+-6,
+-1
+],
+"sword_down:6>sword_hit1:0": [
+14,
+3
+],
+"sword_down:6>sword_hit1_heavy:0": [
+11,
+3
+],
+"sword_down:6>sword_hit1_quick:0": [
+11,
+3
+],
+"sword_down:6>sword_hit1_run:0": [
+-13,
+-1
+],
+"sword_down:6>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_down:6>sword_hit2:0": [
+11,
+-2
+],
+"sword_down:6>sword_hit2_run:0": [
+-13,
+-5
+],
+"sword_down:6>sword_hit2_upfwd:0": [
+11,
+-2
+],
+"sword_down:6>sword_hit3:0": [
+11,
+3
+],
+"sword_down:6>sword_hit3_run:0": [
+-13,
+-1
+],
+"sword_down_down:3>sword_air:0": [
+14,
+13
+],
+"sword_down_down:3>sword_air_air:0": [
+14,
+4
+],
+"sword_down_down:3>sword_air_downfwd:0": [
+14,
+4
+],
+"sword_down_down:3>sword_air_upfwd:0": [
+14,
+4
+],
+"sword_down_down:3>sword_cleave_charge:0": [
+4,
+6
+],
+"sword_down_down:3>sword_cleave_charge_run:0": [
+9,
+11
+],
+"sword_down_down:3>sword_cleave_hit:0": [
+6,
+11
+],
+"sword_down_down:3>sword_cleave_hit_air:0": [
+9,
+11
+],
+"sword_down_down:3>sword_cleave_hit_run:0": [
+8,
+6
+],
+"sword_down_down:3>sword_cleave_hit_run_r10:0": [
+7,
+11
+],
+"sword_down_down:3>sword_down:0": [
+3,
+12
+],
+"sword_down_down:3>sword_down_down:4": [
+9,
+8
+],
+"sword_down_down:3>sword_hit1:0": [
+14,
+14
+],
+"sword_down_down:3>sword_hit1_heavy:0": [
+14,
+14
+],
+"sword_down_down:3>sword_hit1_quick:0": [
+14,
+14
+],
+"sword_down_down:3>sword_hit1_run:0": [
+-1,
+8
+],
+"sword_down_down:3>sword_hit1_upfwd:0": [
+14,
+14
+],
+"sword_down_down:3>sword_hit2:0": [
+14,
+5
+],
+"sword_down_down:3>sword_hit2_run:0": [
+-4,
+5
+],
+"sword_down_down:3>sword_hit2_upfwd:0": [
+14,
+5
+],
+"sword_down_down:3>sword_hit3:0": [
+14,
+14
+],
+"sword_down_down:3>sword_hit3_run:0": [
+-1,
+8
+],
+"sword_down_down:3>sword_reap:0": [
+10,
+14
+],
+"sword_down_down:3>sword_reap_air:0": [
+6,
+2
+],
+"sword_down_down:3>sword_reap_run:0": [
+9,
+6
+],
+"sword_down_down:3>sword_spin:0": [
+11,
+11
+],
+"sword_down_down:3>sword_spin_air:0": [
+6,
+4
+],
+"sword_down_down:3>sword_spin_run:0": [
+10,
+7
+],
+"sword_down_down:3>sword_spin_run_r10:0": [
+7,
+7
+],
+"sword_down_down:3>sword_up:0": [
+13,
+13
+],
+"sword_down_down:3>sword_up_air:0": [
+4,
+9
+],
+"sword_down_down:4>sword_air:0": [
+14,
+-11
+],
+"sword_down_down:4>sword_air_air:0": [
+5,
+-3
+],
+"sword_down_down:4>sword_air_downfwd:0": [
+5,
+-3
+],
+"sword_down_down:4>sword_air_upfwd:0": [
+5,
+-3
+],
+"sword_down_down:4>sword_cleave_charge:0": [
+-7,
+-9
+],
+"sword_down_down:4>sword_cleave_charge_run:0": [
+-1,
+-7
+],
+"sword_down_down:4>sword_cleave_hit_run:0": [
+-1,
+-6
+],
+"sword_down_down:4>sword_cleave_hit_run_r10:0": [
+-1,
+-6
+],
+"sword_down_down:4>sword_down:0": [
+-5,
+2
+],
+"sword_down_down:4>sword_hit1:0": [
+14,
+-5
+],
+"sword_down_down:4>sword_hit1_heavy:0": [
+9,
+-3
+],
+"sword_down_down:4>sword_hit1_quick:0": [
+9,
+-3
+],
+"sword_down_down:4>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_down_down:4>sword_hit1_upfwd:0": [
+14,
+-5
+],
+"sword_down_down:4>sword_hit2:0": [
+8,
+-3
+],
+"sword_down_down:4>sword_hit2_run:0": [
+-14,
+-8
+],
+"sword_down_down:4>sword_hit2_upfwd:0": [
+8,
+-3
+],
+"sword_down_down:4>sword_hit3:0": [
+9,
+-4
+],
+"sword_down_down:4>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_down_down:4>sword_reap_run:0": [
+-1,
+-6
+],
+"sword_down_down:4>sword_spin:0": [
+0,
+-6
+],
+"sword_down_down:4>sword_spin_run:0": [
+0,
+-9
+],
+"sword_down_down:4>sword_spin_run_r10:0": [
+-1,
+-5
+],
+"sword_down_down:4>sword_up:0": [
+2,
+-5
+],
+"sword_down_down:4>sword_up_air:0": [
+-6,
+-2
+],
+"sword_down_down:5>sword_air:0": [
+12,
+-4
+],
+"sword_down_down:5>sword_air_air:0": [
+6,
+-6
+],
+"sword_down_down:5>sword_air_downfwd:0": [
+6,
+-6
+],
+"sword_down_down:5>sword_air_upfwd:0": [
+6,
+-6
+],
+"sword_down_down:5>sword_cleave_charge:0": [
+-6,
+-8
+],
+"sword_down_down:5>sword_cleave_charge_run:0": [
+-1,
+-6
+],
+"sword_down_down:5>sword_cleave_hit_air:0": [
+-1,
+-5
+],
+"sword_down_down:5>sword_cleave_hit_run:0": [
+0,
+-6
+],
+"sword_down_down:5>sword_cleave_hit_run_r10:0": [
+0,
+-6
+],
+"sword_down_down:5>sword_down:0": [
+-5,
+-1
+],
+"sword_down_down:5>sword_hit1:0": [
+12,
+2
+],
+"sword_down_down:5>sword_hit1_heavy:0": [
+9,
+0
+],
+"sword_down_down:5>sword_hit1_quick:0": [
+9,
+0
+],
+"sword_down_down:5>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_down_down:5>sword_hit1_upfwd:0": [
+12,
+2
+],
+"sword_down_down:5>sword_hit2:0": [
+9,
+-4
+],
+"sword_down_down:5>sword_hit2_run:0": [
+-14,
+-7
+],
+"sword_down_down:5>sword_hit2_upfwd:0": [
+9,
+-4
+],
+"sword_down_down:5>sword_hit3:0": [
+11,
+0
+],
+"sword_down_down:5>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_down_down:5>sword_reap_run:0": [
+0,
+-6
+],
+"sword_down_down:5>sword_spin_run:0": [
+0,
+-7
+],
+"sword_down_down:5>sword_spin_run_r10:0": [
+0,
+-5
+],
+"sword_down_down:6>sword_air:0": [
+14,
+-3
+],
+"sword_down_down:6>sword_air_air:0": [
+6,
+-7
+],
+"sword_down_down:6>sword_air_downfwd:0": [
+6,
+-7
+],
+"sword_down_down:6>sword_air_upfwd:0": [
+6,
+-7
+],
+"sword_down_down:6>sword_cleave_charge:0": [
+-4,
+-7
+],
+"sword_down_down:6>sword_cleave_hit_air:0": [
+1,
+-5
+],
+"sword_down_down:6>sword_cleave_hit_run:0": [
+1,
+-5
+],
+"sword_down_down:6>sword_down:0": [
+-6,
+-1
+],
+"sword_down_down:6>sword_hit1:0": [
+14,
+3
+],
+"sword_down_down:6>sword_hit1_heavy:0": [
+11,
+3
+],
+"sword_down_down:6>sword_hit1_quick:0": [
+11,
+3
+],
+"sword_down_down:6>sword_hit1_run:0": [
+-13,
+-1
+],
+"sword_down_down:6>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_down_down:6>sword_hit2:0": [
+11,
+-2
+],
+"sword_down_down:6>sword_hit2_run:0": [
+-13,
+-5
+],
+"sword_down_down:6>sword_hit2_upfwd:0": [
+11,
+-2
+],
+"sword_down_down:6>sword_hit3:0": [
+11,
+3
+],
+"sword_down_down:6>sword_hit3_run:0": [
+-13,
+-1
+],
+"sword_hit1:4>sword_air:0": [
+-4,
+-6
+],
+"sword_hit1:4>sword_air_air:0": [
+-13,
+-2
+],
+"sword_hit1:4>sword_air_downfwd:0": [
+-13,
+-2
+],
+"sword_hit1:4>sword_air_upfwd:0": [
+-13,
+-2
+],
+"sword_hit1:4>sword_cleave_charge:0": [
+-14,
+-11
+],
+"sword_hit1:4>sword_cleave_charge_run:0": [
+-14,
+-12
+],
+"sword_hit1:4>sword_cleave_hit:0": [
+-14,
+1
+],
+"sword_hit1:4>sword_cleave_hit_air:0": [
+-14,
+-4
+],
+"sword_hit1:4>sword_cleave_hit_run:0": [
+-14,
+-14
+],
+"sword_hit1:4>sword_cleave_hit_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1:4>sword_down:0": [
+-14,
+-2
+],
+"sword_hit1:4>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit1:4>sword_hit1_heavy:0": [
+-11,
+-3
+],
+"sword_hit1:4>sword_hit1_quick:0": [
+-11,
+-3
+],
+"sword_hit1:4>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1:4>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1:4>sword_hit3:0": [
+-13,
+7
+],
+"sword_hit1:4>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1:4>sword_reap:0": [
+-14,
+-7
+],
+"sword_hit1:4>sword_reap_air:0": [
+-14,
+-14
+],
+"sword_hit1:4>sword_reap_run:0": [
+-14,
+-12
+],
+"sword_hit1:4>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1:4>sword_spin_air:0": [
+-14,
+-3
+],
+"sword_hit1:4>sword_spin_run:0": [
+-14,
+-13
+],
+"sword_hit1:4>sword_spin_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1:4>sword_up:0": [
+-14,
+0
+],
+"sword_hit1:4>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1:5>sword_air:0": [
+-1,
+-6
+],
+"sword_hit1:5>sword_air_air:0": [
+-9,
+-10
+],
+"sword_hit1:5>sword_air_downfwd:0": [
+-9,
+-10
+],
+"sword_hit1:5>sword_air_upfwd:0": [
+-9,
+-10
+],
+"sword_hit1:5>sword_cleave_charge:0": [
+-14,
+-9
+],
+"sword_hit1:5>sword_cleave_charge_run:0": [
+-14,
+-4
+],
+"sword_hit1:5>sword_cleave_hit:0": [
+-14,
+-7
+],
+"sword_hit1:5>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit1:5>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit1:5>sword_cleave_hit_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1:5>sword_down:0": [
+-14,
+-1
+],
+"sword_hit1:5>sword_down_down:0": [
+-14,
+-1
+],
+"sword_hit1:5>sword_hit1:6": [
+-7,
+1
+],
+"sword_hit1:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1:5>sword_hit2:0": [
+-10,
+3
+],
+"sword_hit1:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1:5>sword_hit2_upfwd:0": [
+-10,
+3
+],
+"sword_hit1:5>sword_hit3:0": [
+-9,
+5
+],
+"sword_hit1:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1:5>sword_reap:0": [
+-14,
+0
+],
+"sword_hit1:5>sword_reap_air:0": [
+-14,
+-6
+],
+"sword_hit1:5>sword_reap_run:0": [
+-14,
+-5
+],
+"sword_hit1:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1:5>sword_spin_air:0": [
+-14,
+-13
+],
+"sword_hit1:5>sword_spin_run:0": [
+-14,
+-5
+],
+"sword_hit1:5>sword_spin_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1:5>sword_up:0": [
+-13,
+0
+],
+"sword_hit1:5>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1:6>sword_air:0": [
+6,
+-6
+],
+"sword_hit1:6>sword_air_air:0": [
+-3,
+-8
+],
+"sword_hit1:6>sword_air_downfwd:0": [
+-3,
+-8
+],
+"sword_hit1:6>sword_air_upfwd:0": [
+-3,
+-8
+],
+"sword_hit1:6>sword_cleave_charge:0": [
+-14,
+-5
+],
+"sword_hit1:6>sword_cleave_charge_run:0": [
+-10,
+-1
+],
+"sword_hit1:6>sword_cleave_hit:0": [
+-13,
+0
+],
+"sword_hit1:6>sword_cleave_hit_air:0": [
+-10,
+-6
+],
+"sword_hit1:6>sword_cleave_hit_run:0": [
+-12,
+-3
+],
+"sword_hit1:6>sword_cleave_hit_run_r10:0": [
+-10,
+-2
+],
+"sword_hit1:6>sword_down:0": [
+-14,
+-4
+],
+"sword_hit1:6>sword_down_down:0": [
+-14,
+-4
+],
+"sword_hit1:6>sword_hit1:7": [
+-6,
+0
+],
+"sword_hit1:6>sword_hit1_run:0": [
+-14,
+-10
+],
+"sword_hit1:6>sword_hit1_upfwd:0": [
+6,
+0
+],
+"sword_hit1:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1:6>sword_hit3_run:0": [
+-14,
+-10
+],
+"sword_hit1:6>sword_reap:0": [
+-10,
+4
+],
+"sword_hit1:6>sword_reap_air:0": [
+-10,
+-6
+],
+"sword_hit1:6>sword_reap_run:0": [
+-10,
+-1
+],
+"sword_hit1:6>sword_spin:0": [
+-8,
+-1
+],
+"sword_hit1:6>sword_spin_air:0": [
+-11,
+-7
+],
+"sword_hit1:6>sword_spin_run:0": [
+-9,
+-2
+],
+"sword_hit1:6>sword_spin_run_r10:0": [
+-9,
+-2
+],
+"sword_hit1:6>sword_up:0": [
+-6,
+0
+],
+"sword_hit1:6>sword_up_air:0": [
+-14,
+0
+],
+"sword_hit1:7>sword_air:0": [
+14,
+-11
+],
+"sword_hit1:7>sword_air_air:0": [
+3,
+-6
+],
+"sword_hit1:7>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_hit1:7>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_hit1:7>sword_cleave_charge:0": [
+-9,
+-2
+],
+"sword_hit1:7>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_hit1:7>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_hit1:7>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_hit1:7>sword_cleave_hit_run_r10:0": [
+-5,
+-1
+],
+"sword_hit1:7>sword_down:0": [
+-10,
+-2
+],
+"sword_hit1:7>sword_down_down:0": [
+-10,
+-2
+],
+"sword_hit1:7>sword_hit1_heavy:0": [
+11,
+-4
+],
+"sword_hit1:7>sword_hit1_quick:0": [
+11,
+-4
+],
+"sword_hit1:7>sword_hit1_run:0": [
+-14,
+-8
+],
+"sword_hit1:7>sword_hit1_upfwd:0": [
+14,
+-5
+],
+"sword_hit1:7>sword_hit2:0": [
+7,
+-1
+],
+"sword_hit1:7>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_hit1:7>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_hit1:7>sword_hit3:0": [
+8,
+0
+],
+"sword_hit1:7>sword_hit3_run:0": [
+-14,
+-8
+],
+"sword_hit1:7>sword_reap:0": [
+-2,
+5
+],
+"sword_hit1:7>sword_reap_air:0": [
+-5,
+0
+],
+"sword_hit1:7>sword_spin_air:0": [
+-4,
+-10
+],
+"sword_hit1:7>sword_up_air:0": [
+-7,
+2
+],
+"sword_hit1_heavy:5>sword_air:0": [
+-4,
+-6
+],
+"sword_hit1_heavy:5>sword_air_air:0": [
+-13,
+-2
+],
+"sword_hit1_heavy:5>sword_air_downfwd:0": [
+-13,
+-2
+],
+"sword_hit1_heavy:5>sword_air_upfwd:0": [
+-13,
+-2
+],
+"sword_hit1_heavy:5>sword_cleave_charge:0": [
+-14,
+-11
+],
+"sword_hit1_heavy:5>sword_cleave_charge_run:0": [
+-14,
+-12
+],
+"sword_hit1_heavy:5>sword_cleave_hit:0": [
+-14,
+1
+],
+"sword_hit1_heavy:5>sword_cleave_hit_air:0": [
+-14,
+-4
+],
+"sword_hit1_heavy:5>sword_cleave_hit_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:5>sword_cleave_hit_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_heavy:5>sword_down:0": [
+-14,
+-2
+],
+"sword_hit1_heavy:5>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit1_heavy:5>sword_hit1_quick:0": [
+-11,
+-3
+],
+"sword_hit1_heavy:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:5>sword_hit3:0": [
+-13,
+7
+],
+"sword_hit1_heavy:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:5>sword_reap:0": [
+-14,
+-7
+],
+"sword_hit1_heavy:5>sword_reap_air:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:5>sword_reap_run:0": [
+-14,
+-12
+],
+"sword_hit1_heavy:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_heavy:5>sword_spin_air:0": [
+-14,
+-3
+],
+"sword_hit1_heavy:5>sword_spin_run:0": [
+-14,
+-13
+],
+"sword_hit1_heavy:5>sword_spin_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_heavy:5>sword_up:0": [
+-14,
+0
+],
+"sword_hit1_heavy:5>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:6>sword_air:0": [
+-1,
+-6
+],
+"sword_hit1_heavy:6>sword_air_air:0": [
+-9,
+-10
+],
+"sword_hit1_heavy:6>sword_air_downfwd:0": [
+-9,
+-10
+],
+"sword_hit1_heavy:6>sword_air_upfwd:0": [
+-9,
+-10
+],
+"sword_hit1_heavy:6>sword_cleave_charge:0": [
+-14,
+-9
+],
+"sword_hit1_heavy:6>sword_cleave_charge_run:0": [
+-14,
+-4
+],
+"sword_hit1_heavy:6>sword_cleave_hit:0": [
+-14,
+-7
+],
+"sword_hit1_heavy:6>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit1_heavy:6>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit1_heavy:6>sword_cleave_hit_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:6>sword_down:0": [
+-14,
+-1
+],
+"sword_hit1_heavy:6>sword_down_down:0": [
+-14,
+-1
+],
+"sword_hit1_heavy:6>sword_hit1_heavy:7": [
+-7,
+1
+],
+"sword_hit1_heavy:6>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:6>sword_hit2:0": [
+-10,
+3
+],
+"sword_hit1_heavy:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:6>sword_hit2_upfwd:0": [
+-10,
+3
+],
+"sword_hit1_heavy:6>sword_hit3:0": [
+-9,
+5
+],
+"sword_hit1_heavy:6>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:6>sword_reap:0": [
+-14,
+0
+],
+"sword_hit1_heavy:6>sword_reap_air:0": [
+-14,
+-6
+],
+"sword_hit1_heavy:6>sword_reap_run:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:6>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_heavy:6>sword_spin_air:0": [
+-14,
+-13
+],
+"sword_hit1_heavy:6>sword_spin_run:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:6>sword_spin_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:6>sword_up:0": [
+-13,
+0
+],
+"sword_hit1_heavy:6>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:7>sword_air:0": [
+6,
+-6
+],
+"sword_hit1_heavy:7>sword_air_air:0": [
+-3,
+-8
+],
+"sword_hit1_heavy:7>sword_air_downfwd:0": [
+-3,
+-8
+],
+"sword_hit1_heavy:7>sword_air_upfwd:0": [
+-3,
+-8
+],
+"sword_hit1_heavy:7>sword_cleave_charge:0": [
+-14,
+-5
+],
+"sword_hit1_heavy:7>sword_cleave_charge_run:0": [
+-10,
+-1
+],
+"sword_hit1_heavy:7>sword_cleave_hit:0": [
+-13,
+0
+],
+"sword_hit1_heavy:7>sword_cleave_hit_air:0": [
+-10,
+-6
+],
+"sword_hit1_heavy:7>sword_cleave_hit_run:0": [
+-12,
+-3
+],
+"sword_hit1_heavy:7>sword_cleave_hit_run_r10:0": [
+-10,
+-2
+],
+"sword_hit1_heavy:7>sword_down:0": [
+-14,
+-4
+],
+"sword_hit1_heavy:7>sword_down_down:0": [
+-14,
+-4
+],
+"sword_hit1_heavy:7>sword_hit1:0": [
+6,
+0
+],
+"sword_hit1_heavy:7>sword_hit1_heavy:8": [
+-6,
+0
+],
+"sword_hit1_heavy:7>sword_hit1_run:0": [
+-14,
+-10
+],
+"sword_hit1_heavy:7>sword_hit1_upfwd:0": [
+6,
+0
+],
+"sword_hit1_heavy:7>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_heavy:7>sword_hit3_run:0": [
+-14,
+-10
+],
+"sword_hit1_heavy:7>sword_reap:0": [
+-10,
+4
+],
+"sword_hit1_heavy:7>sword_reap_air:0": [
+-10,
+-6
+],
+"sword_hit1_heavy:7>sword_reap_run:0": [
+-10,
+-1
+],
+"sword_hit1_heavy:7>sword_spin:0": [
+-8,
+-1
+],
+"sword_hit1_heavy:7>sword_spin_air:0": [
+-11,
+-7
+],
+"sword_hit1_heavy:7>sword_spin_run:0": [
+-9,
+-2
+],
+"sword_hit1_heavy:7>sword_spin_run_r10:0": [
+-9,
+-2
+],
+"sword_hit1_heavy:7>sword_up:0": [
+-6,
+0
+],
+"sword_hit1_heavy:7>sword_up_air:0": [
+-14,
+0
+],
+"sword_hit1_heavy:8>sword_air:0": [
+13,
+-11
+],
+"sword_hit1_heavy:8>sword_air_air:0": [
+3,
+-6
+],
+"sword_hit1_heavy:8>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_hit1_heavy:8>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_hit1_heavy:8>sword_cleave_charge:0": [
+-9,
+-2
+],
+"sword_hit1_heavy:8>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_hit1_heavy:8>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_hit1_heavy:8>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_hit1_heavy:8>sword_cleave_hit_run_r10:0": [
+-5,
+-1
+],
+"sword_hit1_heavy:8>sword_down:0": [
+-11,
+-1
+],
+"sword_hit1_heavy:8>sword_down_down:0": [
+-11,
+-1
+],
+"sword_hit1_heavy:8>sword_hit1:0": [
+13,
+-5
+],
+"sword_hit1_heavy:8>sword_hit1_quick:0": [
+11,
+-4
+],
+"sword_hit1_heavy:8>sword_hit1_run:0": [
+-14,
+-8
+],
+"sword_hit1_heavy:8>sword_hit1_upfwd:0": [
+13,
+-5
+],
+"sword_hit1_heavy:8>sword_hit2:0": [
+7,
+-1
+],
+"sword_hit1_heavy:8>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_hit1_heavy:8>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_hit1_heavy:8>sword_hit3:0": [
+8,
+1
+],
+"sword_hit1_heavy:8>sword_hit3_run:0": [
+-14,
+-8
+],
+"sword_hit1_heavy:8>sword_reap:0": [
+-3,
+5
+],
+"sword_hit1_heavy:8>sword_reap_air:0": [
+-5,
+0
+],
+"sword_hit1_heavy:8>sword_spin_air:0": [
+-4,
+-10
+],
+"sword_hit1_heavy:8>sword_up_air:0": [
+-8,
+2
+],
+"sword_hit1_quick:4>sword_air:0": [
+-4,
+-6
+],
+"sword_hit1_quick:4>sword_air_air:0": [
+-13,
+-2
+],
+"sword_hit1_quick:4>sword_air_downfwd:0": [
+-13,
+-2
+],
+"sword_hit1_quick:4>sword_air_upfwd:0": [
+-13,
+-2
+],
+"sword_hit1_quick:4>sword_cleave_charge:0": [
+-14,
+-11
+],
+"sword_hit1_quick:4>sword_cleave_charge_run:0": [
+-14,
+-12
+],
+"sword_hit1_quick:4>sword_cleave_hit:0": [
+-14,
+1
+],
+"sword_hit1_quick:4>sword_cleave_hit_air:0": [
+-14,
+-4
+],
+"sword_hit1_quick:4>sword_cleave_hit_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:4>sword_cleave_hit_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_quick:4>sword_down:0": [
+-14,
+-2
+],
+"sword_hit1_quick:4>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit1_quick:4>sword_hit1_heavy:0": [
+-11,
+-3
+],
+"sword_hit1_quick:4>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:4>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:4>sword_hit3:0": [
+-13,
+7
+],
+"sword_hit1_quick:4>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:4>sword_reap:0": [
+-14,
+-7
+],
+"sword_hit1_quick:4>sword_reap_air:0": [
+-14,
+-14
+],
+"sword_hit1_quick:4>sword_reap_run:0": [
+-14,
+-12
+],
+"sword_hit1_quick:4>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_quick:4>sword_spin_air:0": [
+-14,
+-3
+],
+"sword_hit1_quick:4>sword_spin_run:0": [
+-14,
+-13
+],
+"sword_hit1_quick:4>sword_spin_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_quick:4>sword_up:0": [
+-14,
+0
+],
+"sword_hit1_quick:4>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_quick:5>sword_air:0": [
+-1,
+-6
+],
+"sword_hit1_quick:5>sword_air_air:0": [
+-9,
+-10
+],
+"sword_hit1_quick:5>sword_air_downfwd:0": [
+-9,
+-10
+],
+"sword_hit1_quick:5>sword_air_upfwd:0": [
+-9,
+-10
+],
+"sword_hit1_quick:5>sword_cleave_charge:0": [
+-14,
+-9
+],
+"sword_hit1_quick:5>sword_cleave_charge_run:0": [
+-14,
+-4
+],
+"sword_hit1_quick:5>sword_cleave_hit:0": [
+-14,
+-7
+],
+"sword_hit1_quick:5>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit1_quick:5>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit1_quick:5>sword_cleave_hit_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_quick:5>sword_down:0": [
+-14,
+-1
+],
+"sword_hit1_quick:5>sword_down_down:0": [
+-14,
+-1
+],
+"sword_hit1_quick:5>sword_hit1_quick:6": [
+-7,
+1
+],
+"sword_hit1_quick:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:5>sword_hit2:0": [
+-10,
+3
+],
+"sword_hit1_quick:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:5>sword_hit2_upfwd:0": [
+-10,
+3
+],
+"sword_hit1_quick:5>sword_hit3:0": [
+-9,
+5
+],
+"sword_hit1_quick:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:5>sword_reap:0": [
+-14,
+0
+],
+"sword_hit1_quick:5>sword_reap_air:0": [
+-14,
+-6
+],
+"sword_hit1_quick:5>sword_reap_run:0": [
+-14,
+-5
+],
+"sword_hit1_quick:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_quick:5>sword_spin_air:0": [
+-14,
+-13
+],
+"sword_hit1_quick:5>sword_spin_run:0": [
+-14,
+-5
+],
+"sword_hit1_quick:5>sword_spin_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_quick:5>sword_up:0": [
+-13,
+0
+],
+"sword_hit1_quick:5>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_quick:6>sword_air:0": [
+6,
+-6
+],
+"sword_hit1_quick:6>sword_air_air:0": [
+-3,
+-8
+],
+"sword_hit1_quick:6>sword_air_downfwd:0": [
+-3,
+-8
+],
+"sword_hit1_quick:6>sword_air_upfwd:0": [
+-3,
+-8
+],
+"sword_hit1_quick:6>sword_cleave_charge:0": [
+-14,
+-5
+],
+"sword_hit1_quick:6>sword_cleave_charge_run:0": [
+-10,
+-1
+],
+"sword_hit1_quick:6>sword_cleave_hit:0": [
+-13,
+0
+],
+"sword_hit1_quick:6>sword_cleave_hit_air:0": [
+-10,
+-6
+],
+"sword_hit1_quick:6>sword_cleave_hit_run:0": [
+-12,
+-3
+],
+"sword_hit1_quick:6>sword_cleave_hit_run_r10:0": [
+-10,
+-2
+],
+"sword_hit1_quick:6>sword_down:0": [
+-14,
+-4
+],
+"sword_hit1_quick:6>sword_down_down:0": [
+-14,
+-4
+],
+"sword_hit1_quick:6>sword_hit1:0": [
+6,
+0
+],
+"sword_hit1_quick:6>sword_hit1_quick:7": [
+-6,
+0
+],
+"sword_hit1_quick:6>sword_hit1_run:0": [
+-14,
+-10
+],
+"sword_hit1_quick:6>sword_hit1_upfwd:0": [
+6,
+0
+],
+"sword_hit1_quick:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_quick:6>sword_hit3_run:0": [
+-14,
+-10
+],
+"sword_hit1_quick:6>sword_reap:0": [
+-10,
+4
+],
+"sword_hit1_quick:6>sword_reap_air:0": [
+-10,
+-6
+],
+"sword_hit1_quick:6>sword_reap_run:0": [
+-10,
+-1
+],
+"sword_hit1_quick:6>sword_spin:0": [
+-8,
+-1
+],
+"sword_hit1_quick:6>sword_spin_air:0": [
+-11,
+-7
+],
+"sword_hit1_quick:6>sword_spin_run:0": [
+-9,
+-2
+],
+"sword_hit1_quick:6>sword_spin_run_r10:0": [
+-9,
+-2
+],
+"sword_hit1_quick:6>sword_up:0": [
+-6,
+0
+],
+"sword_hit1_quick:6>sword_up_air:0": [
+-14,
+0
+],
+"sword_hit1_quick:7>sword_air:0": [
+13,
+-11
+],
+"sword_hit1_quick:7>sword_air_air:0": [
+3,
+-6
+],
+"sword_hit1_quick:7>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_hit1_quick:7>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_hit1_quick:7>sword_cleave_charge:0": [
+-9,
+-2
+],
+"sword_hit1_quick:7>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_hit1_quick:7>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_hit1_quick:7>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_hit1_quick:7>sword_cleave_hit_run_r10:0": [
+-5,
+-1
+],
+"sword_hit1_quick:7>sword_down:0": [
+-11,
+-1
+],
+"sword_hit1_quick:7>sword_down_down:0": [
+-11,
+-1
+],
+"sword_hit1_quick:7>sword_hit1:0": [
+13,
+-5
+],
+"sword_hit1_quick:7>sword_hit1_heavy:0": [
+11,
+-4
+],
+"sword_hit1_quick:7>sword_hit1_run:0": [
+-14,
+-8
+],
+"sword_hit1_quick:7>sword_hit1_upfwd:0": [
+13,
+-5
+],
+"sword_hit1_quick:7>sword_hit2:0": [
+7,
+-1
+],
+"sword_hit1_quick:7>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_hit1_quick:7>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_hit1_quick:7>sword_hit3:0": [
+8,
+1
+],
+"sword_hit1_quick:7>sword_hit3_run:0": [
+-14,
+-8
+],
+"sword_hit1_quick:7>sword_reap:0": [
+-3,
+5
+],
+"sword_hit1_quick:7>sword_reap_air:0": [
+-5,
+0
+],
+"sword_hit1_quick:7>sword_spin_air:0": [
+-4,
+-10
+],
+"sword_hit1_quick:7>sword_up_air:0": [
+-8,
+2
+],
+"sword_hit1_run:4>sword_air:0": [
+14,
+3
+],
+"sword_hit1_run:4>sword_air_air:0": [
+14,
+0
+],
+"sword_hit1_run:4>sword_air_downfwd:0": [
+14,
+0
+],
+"sword_hit1_run:4>sword_air_upfwd:0": [
+14,
+0
+],
+"sword_hit1_run:4>sword_cleave_charge:0": [
+13,
+-1
+],
+"sword_hit1_run:4>sword_cleave_charge_run:0": [
+14,
+4
+],
+"sword_hit1_run:4>sword_cleave_hit:0": [
+14,
+1
+],
+"sword_hit1_run:4>sword_cleave_hit_air:0": [
+14,
+-2
+],
+"sword_hit1_run:4>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit1_run:4>sword_cleave_hit_run_r10:0": [
+14,
+1
+],
+"sword_hit1_run:4>sword_down:0": [
+13,
+-2
+],
+"sword_hit1_run:4>sword_down_down:0": [
+13,
+-2
+],
+"sword_hit1_run:4>sword_hit1:0": [
+14,
+9
+],
+"sword_hit1_run:4>sword_hit1_heavy:0": [
+14,
+10
+],
+"sword_hit1_run:4>sword_hit1_quick:0": [
+14,
+10
+],
+"sword_hit1_run:4>sword_hit1_run:5": [
+-5,
+2
+],
+"sword_hit1_run:4>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_hit1_run:4>sword_hit2:0": [
+14,
+14
+],
+"sword_hit1_run:4>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit1_run:4>sword_hit3:0": [
+14,
+14
+],
+"sword_hit1_run:4>sword_reap:0": [
+14,
+5
+],
+"sword_hit1_run:4>sword_reap_air:0": [
+14,
+-3
+],
+"sword_hit1_run:4>sword_reap_run:0": [
+14,
+4
+],
+"sword_hit1_run:4>sword_spin:0": [
+14,
+0
+],
+"sword_hit1_run:4>sword_spin_air:0": [
+14,
+-1
+],
+"sword_hit1_run:4>sword_spin_run:0": [
+14,
+3
+],
+"sword_hit1_run:4>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit1_run:4>sword_up:0": [
+14,
+1
+],
+"sword_hit1_run:4>sword_up_air:0": [
+12,
+5
+],
+"sword_hit1_run:5>sword_air:0": [
+14,
+-1
+],
+"sword_hit1_run:5>sword_air_air:0": [
+14,
+-2
+],
+"sword_hit1_run:5>sword_air_downfwd:0": [
+14,
+-2
+],
+"sword_hit1_run:5>sword_air_upfwd:0": [
+14,
+-2
+],
+"sword_hit1_run:5>sword_cleave_charge:0": [
+14,
+-1
+],
+"sword_hit1_run:5>sword_cleave_charge_run:0": [
+14,
+2
+],
+"sword_hit1_run:5>sword_cleave_hit:0": [
+14,
+2
+],
+"sword_hit1_run:5>sword_cleave_hit_air:0": [
+14,
+-1
+],
+"sword_hit1_run:5>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit1_run:5>sword_cleave_hit_run_r10:0": [
+14,
+2
+],
+"sword_hit1_run:5>sword_down:0": [
+12,
+4
+],
+"sword_hit1_run:5>sword_down_down:0": [
+12,
+4
+],
+"sword_hit1_run:5>sword_hit1:0": [
+14,
+5
+],
+"sword_hit1_run:5>sword_hit1_heavy:0": [
+14,
+4
+],
+"sword_hit1_run:5>sword_hit1_quick:0": [
+14,
+4
+],
+"sword_hit1_run:5>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_hit1_run:5>sword_hit2:0": [
+14,
+14
+],
+"sword_hit1_run:5>sword_hit2_run:0": [
+6,
+0
+],
+"sword_hit1_run:5>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit1_run:5>sword_hit3:0": [
+14,
+14
+],
+"sword_hit1_run:5>sword_hit3_run:0": [
+10,
+1
+],
+"sword_hit1_run:5>sword_reap:0": [
+14,
+8
+],
+"sword_hit1_run:5>sword_reap_air:0": [
+14,
+0
+],
+"sword_hit1_run:5>sword_reap_run:0": [
+14,
+2
+],
+"sword_hit1_run:5>sword_spin:0": [
+14,
+10
+],
+"sword_hit1_run:5>sword_spin_air:0": [
+14,
+2
+],
+"sword_hit1_run:5>sword_spin_run:0": [
+14,
+7
+],
+"sword_hit1_run:5>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit1_run:5>sword_up:0": [
+14,
+13
+],
+"sword_hit1_run:5>sword_up_air:0": [
+14,
+5
+],
+"sword_hit1_run:6>sword_air:0": [
+14,
+-5
+],
+"sword_hit1_run:6>sword_air_air:0": [
+14,
+-3
+],
+"sword_hit1_run:6>sword_air_downfwd:0": [
+14,
+-3
+],
+"sword_hit1_run:6>sword_air_upfwd:0": [
+14,
+-3
+],
+"sword_hit1_run:6>sword_cleave_charge:0": [
+14,
+-1
+],
+"sword_hit1_run:6>sword_cleave_charge_run:0": [
+14,
+2
+],
+"sword_hit1_run:6>sword_cleave_hit:0": [
+14,
+0
+],
+"sword_hit1_run:6>sword_cleave_hit_air:0": [
+14,
+-3
+],
+"sword_hit1_run:6>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit1_run:6>sword_cleave_hit_run_r10:0": [
+14,
+2
+],
+"sword_hit1_run:6>sword_down:0": [
+13,
+2
+],
+"sword_hit1_run:6>sword_down_down:0": [
+13,
+2
+],
+"sword_hit1_run:6>sword_hit1:0": [
+14,
+1
+],
+"sword_hit1_run:6>sword_hit1_heavy:0": [
+14,
+0
+],
+"sword_hit1_run:6>sword_hit1_quick:0": [
+14,
+0
+],
+"sword_hit1_run:6>sword_hit1_upfwd:0": [
+14,
+1
+],
+"sword_hit1_run:6>sword_hit2:0": [
+14,
+14
+],
+"sword_hit1_run:6>sword_hit2_run:0": [
+6,
+0
+],
+"sword_hit1_run:6>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit1_run:6>sword_hit3:0": [
+14,
+14
+],
+"sword_hit1_run:6>sword_hit3_run:0": [
+10,
+0
+],
+"sword_hit1_run:6>sword_reap:0": [
+14,
+13
+],
+"sword_hit1_run:6>sword_reap_air:0": [
+14,
+-3
+],
+"sword_hit1_run:6>sword_reap_run:0": [
+14,
+3
+],
+"sword_hit1_run:6>sword_spin:0": [
+14,
+8
+],
+"sword_hit1_run:6>sword_spin_air:0": [
+14,
+1
+],
+"sword_hit1_run:6>sword_spin_run:0": [
+14,
+4
+],
+"sword_hit1_run:6>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit1_run:6>sword_up:0": [
+14,
+14
+],
+"sword_hit1_run:6>sword_up_air:0": [
+14,
+3
+],
+"sword_hit1_run:7>sword_air:0": [
+14,
+4
+],
+"sword_hit1_run:7>sword_air_air:0": [
+14,
+2
+],
+"sword_hit1_run:7>sword_air_downfwd:0": [
+14,
+2
+],
+"sword_hit1_run:7>sword_air_upfwd:0": [
+14,
+2
+],
+"sword_hit1_run:7>sword_cleave_charge:0": [
+14,
+0
+],
+"sword_hit1_run:7>sword_cleave_charge_run:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_cleave_hit:0": [
+14,
+-1
+],
+"sword_hit1_run:7>sword_cleave_hit_air:0": [
+14,
+-3
+],
+"sword_hit1_run:7>sword_cleave_hit_run:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_cleave_hit_run_r10:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_down:0": [
+12,
+-1
+],
+"sword_hit1_run:7>sword_down_down:0": [
+12,
+-1
+],
+"sword_hit1_run:7>sword_hit1:0": [
+14,
+10
+],
+"sword_hit1_run:7>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_hit1_run:7>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_hit1_run:7>sword_hit1_upfwd:0": [
+14,
+10
+],
+"sword_hit1_run:7>sword_hit2:0": [
+14,
+14
+],
+"sword_hit1_run:7>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit1_run:7>sword_hit3:0": [
+14,
+14
+],
+"sword_hit1_run:7>sword_hit3_run:0": [
+6,
+0
+],
+"sword_hit1_run:7>sword_reap:0": [
+14,
+9
+],
+"sword_hit1_run:7>sword_reap_air:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_reap_run:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_spin:0": [
+14,
+3
+],
+"sword_hit1_run:7>sword_spin_air:0": [
+14,
+0
+],
+"sword_hit1_run:7>sword_spin_run:0": [
+14,
+1
+],
+"sword_hit1_run:7>sword_spin_run_r10:0": [
+14,
+4
+],
+"sword_hit1_run:7>sword_up:0": [
+14,
+6
+],
+"sword_hit1_run:7>sword_up_air:0": [
+13,
+3
+],
+"sword_hit1_upfwd:4>sword_air:0": [
+-4,
+-6
+],
+"sword_hit1_upfwd:4>sword_air_air:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:4>sword_air_downfwd:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:4>sword_air_upfwd:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:4>sword_cleave_charge:0": [
+-14,
+-11
+],
+"sword_hit1_upfwd:4>sword_cleave_charge_run:0": [
+-14,
+-12
+],
+"sword_hit1_upfwd:4>sword_cleave_hit:0": [
+-14,
+1
+],
+"sword_hit1_upfwd:4>sword_cleave_hit_air:0": [
+-14,
+-4
+],
+"sword_hit1_upfwd:4>sword_cleave_hit_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:4>sword_cleave_hit_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_upfwd:4>sword_down:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:4>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:4>sword_hit1_heavy:0": [
+-11,
+-3
+],
+"sword_hit1_upfwd:4>sword_hit1_quick:0": [
+-11,
+-3
+],
+"sword_hit1_upfwd:4>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:4>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:4>sword_hit3:0": [
+-12,
+6
+],
+"sword_hit1_upfwd:4>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:4>sword_reap:0": [
+-14,
+-7
+],
+"sword_hit1_upfwd:4>sword_reap_air:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:4>sword_reap_run:0": [
+-14,
+-12
+],
+"sword_hit1_upfwd:4>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_upfwd:4>sword_spin_air:0": [
+-14,
+-3
+],
+"sword_hit1_upfwd:4>sword_spin_run:0": [
+-14,
+-13
+],
+"sword_hit1_upfwd:4>sword_spin_run_r10:0": [
+-14,
+-13
+],
+"sword_hit1_upfwd:4>sword_up:0": [
+-14,
+0
+],
+"sword_hit1_upfwd:4>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:5>sword_air:0": [
+-1,
+-5
+],
+"sword_hit1_upfwd:5>sword_air_air:0": [
+-9,
+-10
+],
+"sword_hit1_upfwd:5>sword_air_downfwd:0": [
+-9,
+-10
+],
+"sword_hit1_upfwd:5>sword_air_upfwd:0": [
+-9,
+-10
+],
+"sword_hit1_upfwd:5>sword_cleave_charge:0": [
+-14,
+-9
+],
+"sword_hit1_upfwd:5>sword_cleave_charge_run:0": [
+-14,
+-4
+],
+"sword_hit1_upfwd:5>sword_cleave_hit:0": [
+-14,
+-7
+],
+"sword_hit1_upfwd:5>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit1_upfwd:5>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit1_upfwd:5>sword_cleave_hit_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:5>sword_down:0": [
+-14,
+-1
+],
+"sword_hit1_upfwd:5>sword_down_down:0": [
+-14,
+-1
+],
+"sword_hit1_upfwd:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:5>sword_hit1_upfwd:6": [
+-7,
+1
+],
+"sword_hit1_upfwd:5>sword_hit2:0": [
+-7,
+-5
+],
+"sword_hit1_upfwd:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:5>sword_hit2_upfwd:0": [
+-7,
+-5
+],
+"sword_hit1_upfwd:5>sword_hit3:0": [
+-8,
+4
+],
+"sword_hit1_upfwd:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:5>sword_reap:0": [
+-14,
+0
+],
+"sword_hit1_upfwd:5>sword_reap_air:0": [
+-14,
+-6
+],
+"sword_hit1_upfwd:5>sword_reap_run:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit1_upfwd:5>sword_spin_air:0": [
+-14,
+-13
+],
+"sword_hit1_upfwd:5>sword_spin_run:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:5>sword_spin_run_r10:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:5>sword_up:0": [
+-13,
+0
+],
+"sword_hit1_upfwd:5>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:6>sword_air:0": [
+6,
+-6
+],
+"sword_hit1_upfwd:6>sword_air_air:0": [
+-2,
+-9
+],
+"sword_hit1_upfwd:6>sword_air_downfwd:0": [
+-2,
+-9
+],
+"sword_hit1_upfwd:6>sword_air_upfwd:0": [
+-2,
+-9
+],
+"sword_hit1_upfwd:6>sword_cleave_charge:0": [
+-14,
+-3
+],
+"sword_hit1_upfwd:6>sword_cleave_charge_run:0": [
+-10,
+-1
+],
+"sword_hit1_upfwd:6>sword_cleave_hit:0": [
+-12,
+0
+],
+"sword_hit1_upfwd:6>sword_cleave_hit_air:0": [
+-9,
+-7
+],
+"sword_hit1_upfwd:6>sword_cleave_hit_run:0": [
+-11,
+-4
+],
+"sword_hit1_upfwd:6>sword_cleave_hit_run_r10:0": [
+-10,
+-2
+],
+"sword_hit1_upfwd:6>sword_down:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:6>sword_down_down:0": [
+-14,
+-5
+],
+"sword_hit1_upfwd:6>sword_hit1:0": [
+6,
+0
+],
+"sword_hit1_upfwd:6>sword_hit1_run:0": [
+-14,
+-9
+],
+"sword_hit1_upfwd:6>sword_hit1_upfwd:7": [
+-6,
+0
+],
+"sword_hit1_upfwd:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit1_upfwd:6>sword_hit3_run:0": [
+-14,
+-9
+],
+"sword_hit1_upfwd:6>sword_reap:0": [
+-9,
+3
+],
+"sword_hit1_upfwd:6>sword_reap_air:0": [
+-9,
+-7
+],
+"sword_hit1_upfwd:6>sword_reap_run:0": [
+-10,
+-1
+],
+"sword_hit1_upfwd:6>sword_spin:0": [
+-8,
+-2
+],
+"sword_hit1_upfwd:6>sword_spin_air:0": [
+-11,
+-7
+],
+"sword_hit1_upfwd:6>sword_spin_run:0": [
+-9,
+-2
+],
+"sword_hit1_upfwd:6>sword_spin_run_r10:0": [
+-9,
+-2
+],
+"sword_hit1_upfwd:6>sword_up:0": [
+-6,
+0
+],
+"sword_hit1_upfwd:6>sword_up_air:0": [
+-14,
+-2
+],
+"sword_hit1_upfwd:7>sword_air:0": [
+14,
+-11
+],
+"sword_hit1_upfwd:7>sword_air_air:0": [
+3,
+-6
+],
+"sword_hit1_upfwd:7>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_hit1_upfwd:7>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_hit1_upfwd:7>sword_cleave_charge:0": [
+-9,
+-2
+],
+"sword_hit1_upfwd:7>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_hit1_upfwd:7>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_hit1_upfwd:7>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_hit1_upfwd:7>sword_cleave_hit_run_r10:0": [
+-5,
+-1
+],
+"sword_hit1_upfwd:7>sword_down:0": [
+-10,
+-2
+],
+"sword_hit1_upfwd:7>sword_down_down:0": [
+-10,
+-2
+],
+"sword_hit1_upfwd:7>sword_hit1:0": [
+14,
+-5
+],
+"sword_hit1_upfwd:7>sword_hit1_heavy:0": [
+11,
+-4
+],
+"sword_hit1_upfwd:7>sword_hit1_quick:0": [
+11,
+-4
+],
+"sword_hit1_upfwd:7>sword_hit1_run:0": [
+-14,
+-8
+],
+"sword_hit1_upfwd:7>sword_hit2:0": [
+7,
+-1
+],
+"sword_hit1_upfwd:7>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_hit1_upfwd:7>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_hit1_upfwd:7>sword_hit3:0": [
+8,
+0
+],
+"sword_hit1_upfwd:7>sword_hit3_run:0": [
+-14,
+-8
+],
+"sword_hit1_upfwd:7>sword_reap:0": [
+-2,
+5
+],
+"sword_hit1_upfwd:7>sword_reap_air:0": [
+-5,
+0
+],
+"sword_hit1_upfwd:7>sword_spin_air:0": [
+-4,
+-10
+],
+"sword_hit1_upfwd:7>sword_up_air:0": [
+-7,
+2
+],
+"sword_hit2:5>sword_air_air:0": [
+-13,
+-6
+],
+"sword_hit2:5>sword_air_downfwd:0": [
+-13,
+-6
+],
+"sword_hit2:5>sword_air_upfwd:0": [
+-13,
+-6
+],
+"sword_hit2:5>sword_cleave_charge:0": [
+-14,
+-10
+],
+"sword_hit2:5>sword_cleave_charge_run:0": [
+-14,
+-1
+],
+"sword_hit2:5>sword_cleave_hit:0": [
+-14,
+-3
+],
+"sword_hit2:5>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit2:5>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit2:5>sword_cleave_hit_run_r10:0": [
+-14,
+-3
+],
+"sword_hit2:5>sword_down:0": [
+-14,
+-2
+],
+"sword_hit2:5>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit2:5>sword_hit1_heavy:0": [
+-7,
+5
+],
+"sword_hit2:5>sword_hit1_quick:0": [
+-7,
+5
+],
+"sword_hit2:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit2:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2:5>sword_hit2_upfwd:0": [
+-7,
+0
+],
+"sword_hit2:5>sword_hit3:0": [
+-6,
+3
+],
+"sword_hit2:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit2:5>sword_reap:0": [
+-14,
+3
+],
+"sword_hit2:5>sword_reap_air:0": [
+-14,
+-5
+],
+"sword_hit2:5>sword_reap_run:0": [
+-14,
+-1
+],
+"sword_hit2:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit2:5>sword_spin_air:0": [
+-14,
+-11
+],
+"sword_hit2:5>sword_spin_run:0": [
+-14,
+-2
+],
+"sword_hit2:5>sword_spin_run_r10:0": [
+-14,
+-3
+],
+"sword_hit2:5>sword_up:0": [
+-14,
+1
+],
+"sword_hit2:5>sword_up_air:0": [
+-14,
+-7
+],
+"sword_hit2:6>sword_air_air:0": [
+-9,
+-5
+],
+"sword_hit2:6>sword_air_downfwd:0": [
+-9,
+-5
+],
+"sword_hit2:6>sword_air_upfwd:0": [
+-9,
+-5
+],
+"sword_hit2:6>sword_cleave_charge:0": [
+-14,
+-6
+],
+"sword_hit2:6>sword_cleave_charge_run:0": [
+-14,
+2
+],
+"sword_hit2:6>sword_cleave_hit:0": [
+-14,
+-2
+],
+"sword_hit2:6>sword_cleave_hit_air:0": [
+-14,
+-5
+],
+"sword_hit2:6>sword_cleave_hit_run:0": [
+-14,
+1
+],
+"sword_hit2:6>sword_cleave_hit_run_r10:0": [
+-14,
+1
+],
+"sword_hit2:6>sword_down:0": [
+-14,
+-5
+],
+"sword_hit2:6>sword_down_down:0": [
+-14,
+-5
+],
+"sword_hit2:6>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit2:6>sword_hit2:7": [
+-7,
+1
+],
+"sword_hit2:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2:6>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit2:6>sword_reap:0": [
+-14,
+5
+],
+"sword_hit2:6>sword_reap_air:0": [
+-14,
+-4
+],
+"sword_hit2:6>sword_reap_run:0": [
+-14,
+2
+],
+"sword_hit2:6>sword_spin:0": [
+-14,
+0
+],
+"sword_hit2:6>sword_spin_air:0": [
+-14,
+-8
+],
+"sword_hit2:6>sword_spin_run:0": [
+-14,
+-1
+],
+"sword_hit2:6>sword_spin_run_r10:0": [
+-14,
+2
+],
+"sword_hit2:6>sword_up:0": [
+-11,
+2
+],
+"sword_hit2:6>sword_up_air:0": [
+-14,
+-4
+],
+"sword_hit2:7>sword_air:0": [
+8,
+-6
+],
+"sword_hit2:7>sword_air_air:0": [
+-1,
+-6
+],
+"sword_hit2:7>sword_air_downfwd:0": [
+-1,
+-6
+],
+"sword_hit2:7>sword_air_upfwd:0": [
+-1,
+-6
+],
+"sword_hit2:7>sword_cleave_charge:0": [
+-13,
+-1
+],
+"sword_hit2:7>sword_cleave_charge_run:0": [
+-9,
+-1
+],
+"sword_hit2:7>sword_cleave_hit:0": [
+-10,
+0
+],
+"sword_hit2:7>sword_cleave_hit_air:0": [
+-9,
+-7
+],
+"sword_hit2:7>sword_cleave_hit_run:0": [
+-11,
+-1
+],
+"sword_hit2:7>sword_cleave_hit_run_r10:0": [
+-9,
+-1
+],
+"sword_hit2:7>sword_down:0": [
+-14,
+-2
+],
+"sword_hit2:7>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit2:7>sword_hit1:0": [
+8,
+0
+],
+"sword_hit2:7>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_hit2:7>sword_hit1_upfwd:0": [
+8,
+0
+],
+"sword_hit2:7>sword_hit2:8": [
+-8,
+0
+],
+"sword_hit2:7>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2:7>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_hit2:7>sword_reap:0": [
+-9,
+1
+],
+"sword_hit2:7>sword_reap_air:0": [
+-9,
+-7
+],
+"sword_hit2:7>sword_reap_run:0": [
+-9,
+0
+],
+"sword_hit2:7>sword_spin:0": [
+-6,
+-1
+],
+"sword_hit2:7>sword_spin_air:0": [
+-10,
+-9
+],
+"sword_hit2:7>sword_spin_run:0": [
+-8,
+-1
+],
+"sword_hit2:7>sword_spin_run_r10:0": [
+-9,
+0
+],
+"sword_hit2:7>sword_up_air:0": [
+-13,
+-2
+],
+"sword_hit2:8>sword_air:0": [
+14,
+-6
+],
+"sword_hit2:8>sword_air_air:0": [
+5,
+-9
+],
+"sword_hit2:8>sword_air_downfwd:0": [
+5,
+-9
+],
+"sword_hit2:8>sword_air_upfwd:0": [
+5,
+-9
+],
+"sword_hit2:8>sword_cleave_charge:0": [
+-5,
+-5
+],
+"sword_hit2:8>sword_cleave_hit_air:0": [
+-2,
+-10
+],
+"sword_hit2:8>sword_down:0": [
+-8,
+-3
+],
+"sword_hit2:8>sword_down_down:0": [
+-8,
+-3
+],
+"sword_hit2:8>sword_hit1:0": [
+14,
+0
+],
+"sword_hit2:8>sword_hit1_heavy:0": [
+12,
+-1
+],
+"sword_hit2:8>sword_hit1_quick:0": [
+12,
+-1
+],
+"sword_hit2:8>sword_hit1_run:0": [
+-11,
+-2
+],
+"sword_hit2:8>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_hit2:8>sword_hit2_run:0": [
+-13,
+-2
+],
+"sword_hit2:8>sword_hit2_upfwd:0": [
+9,
+0
+],
+"sword_hit2:8>sword_hit3:0": [
+10,
+1
+],
+"sword_hit2:8>sword_hit3_run:0": [
+-11,
+-2
+],
+"sword_hit2:8>sword_spin_air:0": [
+-2,
+-7
+],
+"sword_hit2:8>sword_up_air:0": [
+-5,
+2
+],
+"sword_hit2_run:5>sword_air:0": [
+14,
+0
+],
+"sword_hit2_run:5>sword_air_air:0": [
+14,
+-6
+],
+"sword_hit2_run:5>sword_air_downfwd:0": [
+14,
+-6
+],
+"sword_hit2_run:5>sword_air_upfwd:0": [
+14,
+-6
+],
+"sword_hit2_run:5>sword_cleave_charge:0": [
+12,
+-1
+],
+"sword_hit2_run:5>sword_cleave_charge_run:0": [
+14,
+3
+],
+"sword_hit2_run:5>sword_cleave_hit:0": [
+14,
+1
+],
+"sword_hit2_run:5>sword_cleave_hit_air:0": [
+14,
+-2
+],
+"sword_hit2_run:5>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit2_run:5>sword_cleave_hit_run_r10:0": [
+14,
+3
+],
+"sword_hit2_run:5>sword_down:0": [
+9,
+3
+],
+"sword_hit2_run:5>sword_down_down:0": [
+9,
+3
+],
+"sword_hit2_run:5>sword_hit1:0": [
+14,
+5
+],
+"sword_hit2_run:5>sword_hit1_heavy:0": [
+14,
+4
+],
+"sword_hit2_run:5>sword_hit1_quick:0": [
+14,
+4
+],
+"sword_hit2_run:5>sword_hit1_run:0": [
+6,
+0
+],
+"sword_hit2_run:5>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_hit2_run:5>sword_hit2:0": [
+14,
+14
+],
+"sword_hit2_run:5>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit2_run:5>sword_hit3:0": [
+14,
+14
+],
+"sword_hit2_run:5>sword_hit3_run:0": [
+6,
+0
+],
+"sword_hit2_run:5>sword_reap:0": [
+14,
+4
+],
+"sword_hit2_run:5>sword_reap_air:0": [
+14,
+0
+],
+"sword_hit2_run:5>sword_reap_run:0": [
+14,
+4
+],
+"sword_hit2_run:5>sword_spin:0": [
+14,
+2
+],
+"sword_hit2_run:5>sword_spin_air:0": [
+14,
+2
+],
+"sword_hit2_run:5>sword_spin_run:0": [
+14,
+0
+],
+"sword_hit2_run:5>sword_spin_run_r10:0": [
+14,
+7
+],
+"sword_hit2_run:5>sword_up:0": [
+14,
+13
+],
+"sword_hit2_run:5>sword_up_air:0": [
+13,
+5
+],
+"sword_hit2_run:6>sword_air:0": [
+14,
+5
+],
+"sword_hit2_run:6>sword_air_air:0": [
+14,
+-3
+],
+"sword_hit2_run:6>sword_air_downfwd:0": [
+14,
+-3
+],
+"sword_hit2_run:6>sword_air_upfwd:0": [
+14,
+-3
+],
+"sword_hit2_run:6>sword_cleave_charge:0": [
+12,
+-1
+],
+"sword_hit2_run:6>sword_cleave_charge_run:0": [
+14,
+0
+],
+"sword_hit2_run:6>sword_cleave_hit:0": [
+14,
+0
+],
+"sword_hit2_run:6>sword_cleave_hit_air:0": [
+14,
+-3
+],
+"sword_hit2_run:6>sword_cleave_hit_run:0": [
+14,
+0
+],
+"sword_hit2_run:6>sword_cleave_hit_run_r10:0": [
+14,
+1
+],
+"sword_hit2_run:6>sword_down:0": [
+11,
+2
+],
+"sword_hit2_run:6>sword_down_down:0": [
+11,
+2
+],
+"sword_hit2_run:6>sword_hit1:0": [
+14,
+11
+],
+"sword_hit2_run:6>sword_hit1_heavy:0": [
+14,
+2
+],
+"sword_hit2_run:6>sword_hit1_quick:0": [
+14,
+2
+],
+"sword_hit2_run:6>sword_hit1_run:0": [
+8,
+0
+],
+"sword_hit2_run:6>sword_hit1_upfwd:0": [
+14,
+11
+],
+"sword_hit2_run:6>sword_hit2:0": [
+14,
+14
+],
+"sword_hit2_run:6>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit2_run:6>sword_hit3:0": [
+14,
+14
+],
+"sword_hit2_run:6>sword_hit3_run:0": [
+8,
+0
+],
+"sword_hit2_run:6>sword_reap:0": [
+14,
+10
+],
+"sword_hit2_run:6>sword_reap_air:0": [
+14,
+-3
+],
+"sword_hit2_run:6>sword_reap_run:0": [
+14,
+2
+],
+"sword_hit2_run:6>sword_spin:0": [
+14,
+7
+],
+"sword_hit2_run:6>sword_spin_air:0": [
+14,
+0
+],
+"sword_hit2_run:6>sword_spin_run:0": [
+14,
+3
+],
+"sword_hit2_run:6>sword_spin_run_r10:0": [
+14,
+0
+],
+"sword_hit2_run:6>sword_up:0": [
+14,
+11
+],
+"sword_hit2_run:6>sword_up_air:0": [
+12,
+3
+],
+"sword_hit2_run:7>sword_air:0": [
+14,
+3
+],
+"sword_hit2_run:7>sword_air_air:0": [
+14,
+0
+],
+"sword_hit2_run:7>sword_air_downfwd:0": [
+14,
+0
+],
+"sword_hit2_run:7>sword_air_upfwd:0": [
+14,
+0
+],
+"sword_hit2_run:7>sword_cleave_charge:0": [
+13,
+0
+],
+"sword_hit2_run:7>sword_cleave_charge_run:0": [
+14,
+1
+],
+"sword_hit2_run:7>sword_cleave_hit:0": [
+13,
+-1
+],
+"sword_hit2_run:7>sword_cleave_hit_air:0": [
+14,
+-4
+],
+"sword_hit2_run:7>sword_cleave_hit_run:0": [
+14,
+1
+],
+"sword_hit2_run:7>sword_cleave_hit_run_r10:0": [
+14,
+0
+],
+"sword_hit2_run:7>sword_down:0": [
+10,
+-1
+],
+"sword_hit2_run:7>sword_down_down:0": [
+10,
+-1
+],
+"sword_hit2_run:7>sword_hit1:0": [
+14,
+9
+],
+"sword_hit2_run:7>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_hit2_run:7>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_hit2_run:7>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_hit2_run:7>sword_hit2:0": [
+14,
+14
+],
+"sword_hit2_run:7>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit2_run:7>sword_hit3:0": [
+14,
+14
+],
+"sword_hit2_run:7>sword_reap:0": [
+14,
+8
+],
+"sword_hit2_run:7>sword_reap_air:0": [
+14,
+-6
+],
+"sword_hit2_run:7>sword_reap_run:0": [
+14,
+1
+],
+"sword_hit2_run:7>sword_spin:0": [
+14,
+2
+],
+"sword_hit2_run:7>sword_spin_air:0": [
+14,
+-1
+],
+"sword_hit2_run:7>sword_spin_run:0": [
+14,
+1
+],
+"sword_hit2_run:7>sword_spin_run_r10:0": [
+14,
+2
+],
+"sword_hit2_run:7>sword_up:0": [
+14,
+4
+],
+"sword_hit2_run:7>sword_up_air:0": [
+11,
+3
+],
+"sword_hit2_run:8>sword_air:0": [
+14,
+3
+],
+"sword_hit2_run:8>sword_air_air:0": [
+14,
+-1
+],
+"sword_hit2_run:8>sword_air_downfwd:0": [
+14,
+-1
+],
+"sword_hit2_run:8>sword_air_upfwd:0": [
+14,
+-1
+],
+"sword_hit2_run:8>sword_cleave_charge:0": [
+10,
+-1
+],
+"sword_hit2_run:8>sword_cleave_charge_run:0": [
+14,
+1
+],
+"sword_hit2_run:8>sword_cleave_hit:0": [
+12,
+-1
+],
+"sword_hit2_run:8>sword_cleave_hit_air:0": [
+13,
+-4
+],
+"sword_hit2_run:8>sword_cleave_hit_run:0": [
+13,
+-1
+],
+"sword_hit2_run:8>sword_cleave_hit_run_r10:0": [
+14,
+0
+],
+"sword_hit2_run:8>sword_down:0": [
+6,
+1
+],
+"sword_hit2_run:8>sword_down_down:0": [
+6,
+1
+],
+"sword_hit2_run:8>sword_hit1:0": [
+14,
+9
+],
+"sword_hit2_run:8>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_hit2_run:8>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_hit2_run:8>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_hit2_run:8>sword_hit2:0": [
+14,
+13
+],
+"sword_hit2_run:8>sword_hit2_upfwd:0": [
+14,
+13
+],
+"sword_hit2_run:8>sword_hit3:0": [
+14,
+10
+],
+"sword_hit2_run:8>sword_reap:0": [
+14,
+5
+],
+"sword_hit2_run:8>sword_reap_air:0": [
+14,
+-1
+],
+"sword_hit2_run:8>sword_reap_run:0": [
+14,
+1
+],
+"sword_hit2_run:8>sword_spin:0": [
+14,
+-1
+],
+"sword_hit2_run:8>sword_spin_air:0": [
+12,
+1
+],
+"sword_hit2_run:8>sword_spin_run:0": [
+14,
+0
+],
+"sword_hit2_run:8>sword_spin_run_r10:0": [
+14,
+2
+],
+"sword_hit2_run:8>sword_up:0": [
+14,
+4
+],
+"sword_hit2_run:8>sword_up_air:0": [
+10,
+4
+],
+"sword_hit2_upfwd:5>sword_air_air:0": [
+-13,
+-6
+],
+"sword_hit2_upfwd:5>sword_air_downfwd:0": [
+-13,
+-6
+],
+"sword_hit2_upfwd:5>sword_air_upfwd:0": [
+-13,
+-6
+],
+"sword_hit2_upfwd:5>sword_cleave_charge:0": [
+-14,
+-10
+],
+"sword_hit2_upfwd:5>sword_cleave_charge_run:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:5>sword_cleave_hit:0": [
+-14,
+-3
+],
+"sword_hit2_upfwd:5>sword_cleave_hit_air:0": [
+-14,
+-6
+],
+"sword_hit2_upfwd:5>sword_cleave_hit_run:0": [
+-14,
+-6
+],
+"sword_hit2_upfwd:5>sword_cleave_hit_run_r10:0": [
+-14,
+-3
+],
+"sword_hit2_upfwd:5>sword_down:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:5>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:5>sword_hit1_heavy:0": [
+-7,
+5
+],
+"sword_hit2_upfwd:5>sword_hit1_quick:0": [
+-7,
+5
+],
+"sword_hit2_upfwd:5>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:5>sword_hit2:0": [
+-7,
+0
+],
+"sword_hit2_upfwd:5>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:5>sword_hit3:0": [
+-6,
+3
+],
+"sword_hit2_upfwd:5>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:5>sword_reap:0": [
+-14,
+3
+],
+"sword_hit2_upfwd:5>sword_reap_air:0": [
+-14,
+-5
+],
+"sword_hit2_upfwd:5>sword_reap_run:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:5>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:5>sword_spin_air:0": [
+-14,
+-11
+],
+"sword_hit2_upfwd:5>sword_spin_run:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:5>sword_spin_run_r10:0": [
+-14,
+-3
+],
+"sword_hit2_upfwd:5>sword_up:0": [
+-14,
+1
+],
+"sword_hit2_upfwd:5>sword_up_air:0": [
+-14,
+-7
+],
+"sword_hit2_upfwd:6>sword_air_air:0": [
+-9,
+-5
+],
+"sword_hit2_upfwd:6>sword_air_downfwd:0": [
+-9,
+-5
+],
+"sword_hit2_upfwd:6>sword_air_upfwd:0": [
+-9,
+-5
+],
+"sword_hit2_upfwd:6>sword_cleave_charge:0": [
+-14,
+-6
+],
+"sword_hit2_upfwd:6>sword_cleave_charge_run:0": [
+-14,
+2
+],
+"sword_hit2_upfwd:6>sword_cleave_hit:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:6>sword_cleave_hit_air:0": [
+-14,
+-5
+],
+"sword_hit2_upfwd:6>sword_cleave_hit_run:0": [
+-14,
+1
+],
+"sword_hit2_upfwd:6>sword_cleave_hit_run_r10:0": [
+-14,
+1
+],
+"sword_hit2_upfwd:6>sword_down:0": [
+-14,
+-5
+],
+"sword_hit2_upfwd:6>sword_down_down:0": [
+-14,
+-5
+],
+"sword_hit2_upfwd:6>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:6>sword_hit2_upfwd:7": [
+-7,
+1
+],
+"sword_hit2_upfwd:6>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:6>sword_reap:0": [
+-14,
+5
+],
+"sword_hit2_upfwd:6>sword_reap_air:0": [
+-14,
+-4
+],
+"sword_hit2_upfwd:6>sword_reap_run:0": [
+-14,
+2
+],
+"sword_hit2_upfwd:6>sword_spin:0": [
+-14,
+0
+],
+"sword_hit2_upfwd:6>sword_spin_air:0": [
+-14,
+-8
+],
+"sword_hit2_upfwd:6>sword_spin_run:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:6>sword_spin_run_r10:0": [
+-14,
+2
+],
+"sword_hit2_upfwd:6>sword_up:0": [
+-11,
+2
+],
+"sword_hit2_upfwd:6>sword_up_air:0": [
+-14,
+-4
+],
+"sword_hit2_upfwd:7>sword_air:0": [
+8,
+-6
+],
+"sword_hit2_upfwd:7>sword_air_air:0": [
+-1,
+-6
+],
+"sword_hit2_upfwd:7>sword_air_downfwd:0": [
+-1,
+-6
+],
+"sword_hit2_upfwd:7>sword_air_upfwd:0": [
+-1,
+-6
+],
+"sword_hit2_upfwd:7>sword_cleave_charge:0": [
+-13,
+-1
+],
+"sword_hit2_upfwd:7>sword_cleave_charge_run:0": [
+-9,
+-1
+],
+"sword_hit2_upfwd:7>sword_cleave_hit:0": [
+-10,
+0
+],
+"sword_hit2_upfwd:7>sword_cleave_hit_air:0": [
+-9,
+-7
+],
+"sword_hit2_upfwd:7>sword_cleave_hit_run:0": [
+-11,
+-1
+],
+"sword_hit2_upfwd:7>sword_cleave_hit_run_r10:0": [
+-9,
+-1
+],
+"sword_hit2_upfwd:7>sword_down:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:7>sword_down_down:0": [
+-14,
+-2
+],
+"sword_hit2_upfwd:7>sword_hit1:0": [
+8,
+0
+],
+"sword_hit2_upfwd:7>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:7>sword_hit1_upfwd:0": [
+8,
+0
+],
+"sword_hit2_upfwd:7>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit2_upfwd:7>sword_hit2_upfwd:8": [
+-8,
+0
+],
+"sword_hit2_upfwd:7>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_hit2_upfwd:7>sword_reap:0": [
+-9,
+1
+],
+"sword_hit2_upfwd:7>sword_reap_air:0": [
+-9,
+-7
+],
+"sword_hit2_upfwd:7>sword_reap_run:0": [
+-9,
+0
+],
+"sword_hit2_upfwd:7>sword_spin:0": [
+-6,
+-1
+],
+"sword_hit2_upfwd:7>sword_spin_air:0": [
+-10,
+-9
+],
+"sword_hit2_upfwd:7>sword_spin_run:0": [
+-8,
+-1
+],
+"sword_hit2_upfwd:7>sword_spin_run_r10:0": [
+-9,
+0
+],
+"sword_hit2_upfwd:7>sword_up_air:0": [
+-13,
+-2
+],
+"sword_hit2_upfwd:8>sword_air:0": [
+14,
+-6
+],
+"sword_hit2_upfwd:8>sword_air_air:0": [
+5,
+-9
+],
+"sword_hit2_upfwd:8>sword_air_downfwd:0": [
+5,
+-9
+],
+"sword_hit2_upfwd:8>sword_air_upfwd:0": [
+5,
+-9
+],
+"sword_hit2_upfwd:8>sword_cleave_charge:0": [
+-5,
+-5
+],
+"sword_hit2_upfwd:8>sword_cleave_hit_air:0": [
+-2,
+-10
+],
+"sword_hit2_upfwd:8>sword_down:0": [
+-8,
+-3
+],
+"sword_hit2_upfwd:8>sword_down_down:0": [
+-8,
+-3
+],
+"sword_hit2_upfwd:8>sword_hit1:0": [
+14,
+0
+],
+"sword_hit2_upfwd:8>sword_hit1_heavy:0": [
+12,
+-1
+],
+"sword_hit2_upfwd:8>sword_hit1_quick:0": [
+12,
+-1
+],
+"sword_hit2_upfwd:8>sword_hit1_run:0": [
+-11,
+-2
+],
+"sword_hit2_upfwd:8>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_hit2_upfwd:8>sword_hit2:0": [
+9,
+0
+],
+"sword_hit2_upfwd:8>sword_hit2_run:0": [
+-13,
+-2
+],
+"sword_hit2_upfwd:8>sword_hit3:0": [
+10,
+1
+],
+"sword_hit2_upfwd:8>sword_hit3_run:0": [
+-11,
+-2
+],
+"sword_hit2_upfwd:8>sword_spin_air:0": [
+-2,
+-7
+],
+"sword_hit2_upfwd:8>sword_up_air:0": [
+-5,
+2
+],
+"sword_hit3:6>sword_air:0": [
+-7,
+-1
+],
+"sword_hit3:6>sword_air_air:0": [
+-14,
+-6
+],
+"sword_hit3:6>sword_air_downfwd:0": [
+-14,
+-6
+],
+"sword_hit3:6>sword_air_upfwd:0": [
+-14,
+-6
+],
+"sword_hit3:6>sword_cleave_charge:0": [
+-14,
+-11
+],
+"sword_hit3:6>sword_cleave_charge_run:0": [
+-14,
+-8
+],
+"sword_hit3:6>sword_cleave_hit:0": [
+-14,
+-11
+],
+"sword_hit3:6>sword_cleave_hit_air:0": [
+-14,
+-5
+],
+"sword_hit3:6>sword_cleave_hit_run:0": [
+-14,
+-7
+],
+"sword_hit3:6>sword_cleave_hit_run_r10:0": [
+-14,
+-7
+],
+"sword_hit3:6>sword_down:0": [
+-14,
+-1
+],
+"sword_hit3:6>sword_down_down:0": [
+-14,
+-1
+],
+"sword_hit3:6>sword_hit1:0": [
+-7,
+5
+],
+"sword_hit3:6>sword_hit1_heavy:0": [
+-9,
+5
+],
+"sword_hit3:6>sword_hit1_quick:0": [
+-9,
+5
+],
+"sword_hit3:6>sword_hit1_run:0": [
+-14,
+-14
+],
+"sword_hit3:6>sword_hit1_upfwd:0": [
+-7,
+5
+],
+"sword_hit3:6>sword_hit2:0": [
+-9,
+0
+],
+"sword_hit3:6>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit3:6>sword_hit2_upfwd:0": [
+-9,
+0
+],
+"sword_hit3:6>sword_hit3:7": [
+-9,
+2
+],
+"sword_hit3:6>sword_hit3_run:0": [
+-14,
+-14
+],
+"sword_hit3:6>sword_reap:0": [
+-14,
+2
+],
+"sword_hit3:6>sword_reap_air:0": [
+-14,
+-5
+],
+"sword_hit3:6>sword_reap_run:0": [
+-14,
+-8
+],
+"sword_hit3:6>sword_spin:0": [
+-14,
+-1
+],
+"sword_hit3:6>sword_spin_air:0": [
+-14,
+-14
+],
+"sword_hit3:6>sword_spin_run:0": [
+-14,
+-9
+],
+"sword_hit3:6>sword_spin_run_r10:0": [
+-14,
+-5
+],
+"sword_hit3:6>sword_up:0": [
+-14,
+1
+],
+"sword_hit3:6>sword_up_air:0": [
+-14,
+-7
+],
+"sword_hit3:7>sword_air:0": [
+2,
+-5
+],
+"sword_hit3:7>sword_air_air:0": [
+-7,
+-8
+],
+"sword_hit3:7>sword_air_downfwd:0": [
+-7,
+-8
+],
+"sword_hit3:7>sword_air_upfwd:0": [
+-7,
+-8
+],
+"sword_hit3:7>sword_cleave_charge:0": [
+-14,
+-5
+],
+"sword_hit3:7>sword_cleave_charge_run:0": [
+-13,
+0
+],
+"sword_hit3:7>sword_cleave_hit:0": [
+-14,
+-1
+],
+"sword_hit3:7>sword_cleave_hit_air:0": [
+-14,
+-5
+],
+"sword_hit3:7>sword_cleave_hit_run:0": [
+-14,
+-1
+],
+"sword_hit3:7>sword_cleave_hit_run_r10:0": [
+-14,
+-1
+],
+"sword_hit3:7>sword_down:0": [
+-14,
+1
+],
+"sword_hit3:7>sword_down_down:0": [
+-14,
+1
+],
+"sword_hit3:7>sword_hit1_run:0": [
+-14,
+-13
+],
+"sword_hit3:7>sword_hit2_run:0": [
+-14,
+-14
+],
+"sword_hit3:7>sword_hit3:8": [
+-12,
+0
+],
+"sword_hit3:7>sword_hit3_run:0": [
+-14,
+-13
+],
+"sword_hit3:7>sword_reap:0": [
+-13,
+3
+],
+"sword_hit3:7>sword_reap_air:0": [
+-14,
+-4
+],
+"sword_hit3:7>sword_reap_run:0": [
+-14,
+0
+],
+"sword_hit3:7>sword_spin:0": [
+-12,
+-1
+],
+"sword_hit3:7>sword_spin_air:0": [
+-14,
+-8
+],
+"sword_hit3:7>sword_spin_run:0": [
+-13,
+-1
+],
+"sword_hit3:7>sword_spin_run_r10:0": [
+-13,
+0
+],
+"sword_hit3:7>sword_up:0": [
+-10,
+0
+],
+"sword_hit3:7>sword_up_air:0": [
+-14,
+-5
+],
+"sword_hit3:8>sword_air:0": [
+14,
+-6
+],
+"sword_hit3:8>sword_air_air:0": [
+4,
+-6
+],
+"sword_hit3:8>sword_air_downfwd:0": [
+4,
+-6
+],
+"sword_hit3:8>sword_air_upfwd:0": [
+4,
+-6
+],
+"sword_hit3:8>sword_cleave_charge:0": [
+-8,
+-1
+],
+"sword_hit3:8>sword_cleave_hit:0": [
+-5,
+0
+],
+"sword_hit3:8>sword_cleave_hit_air:0": [
+-4,
+-8
+],
+"sword_hit3:8>sword_down:0": [
+-10,
+-2
+],
+"sword_hit3:8>sword_down_down:0": [
+-10,
+-2
+],
+"sword_hit3:8>sword_hit1:0": [
+14,
+0
+],
+"sword_hit3:8>sword_hit1_heavy:0": [
+7,
+2
+],
+"sword_hit3:8>sword_hit1_quick:0": [
+7,
+2
+],
+"sword_hit3:8>sword_hit1_run:0": [
+-14,
+-4
+],
+"sword_hit3:8>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_hit3:8>sword_hit2:0": [
+7,
+0
+],
+"sword_hit3:8>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_hit3:8>sword_hit2_upfwd:0": [
+7,
+0
+],
+"sword_hit3:8>sword_hit3_run:0": [
+-14,
+-4
+],
+"sword_hit3:8>sword_reap:0": [
+-2,
+6
+],
+"sword_hit3:8>sword_spin_air:0": [
+-3,
+-8
+],
+"sword_hit3:8>sword_up_air:0": [
+-8,
+4
+],
+"sword_hit3:9>sword_air:0": [
+14,
+-6
+],
+"sword_hit3:9>sword_air_air:0": [
+5,
+-5
+],
+"sword_hit3:9>sword_air_downfwd:0": [
+5,
+-5
+],
+"sword_hit3:9>sword_air_upfwd:0": [
+5,
+-5
+],
+"sword_hit3:9>sword_cleave_charge:0": [
+-6,
+-1
+],
+"sword_hit3:9>sword_down:0": [
+-8,
+-2
+],
+"sword_hit3:9>sword_down_down:0": [
+-8,
+-2
+],
+"sword_hit3:9>sword_hit1:0": [
+14,
+0
+],
+"sword_hit3:9>sword_hit1_heavy:0": [
+12,
+0
+],
+"sword_hit3:9>sword_hit1_quick:0": [
+12,
+0
+],
+"sword_hit3:9>sword_hit1_run:0": [
+-11,
+-1
+],
+"sword_hit3:9>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_hit3:9>sword_hit2:0": [
+9,
+0
+],
+"sword_hit3:9>sword_hit2_run:0": [
+-14,
+-2
+],
+"sword_hit3:9>sword_hit2_upfwd:0": [
+9,
+0
+],
+"sword_hit3:9>sword_hit3_run:0": [
+-11,
+-1
+],
+"sword_hit3:9>sword_reap_air:0": [
+-2,
+-6
+],
+"sword_hit3:9>sword_up_air:0": [
+-5,
+3
+],
+"sword_hit3_run:6>sword_air:0": [
+14,
+3
+],
+"sword_hit3_run:6>sword_air_air:0": [
+14,
+0
+],
+"sword_hit3_run:6>sword_air_downfwd:0": [
+14,
+0
+],
+"sword_hit3_run:6>sword_air_upfwd:0": [
+14,
+0
+],
+"sword_hit3_run:6>sword_cleave_charge:0": [
+13,
+-1
+],
+"sword_hit3_run:6>sword_cleave_charge_run:0": [
+14,
+4
+],
+"sword_hit3_run:6>sword_cleave_hit:0": [
+14,
+1
+],
+"sword_hit3_run:6>sword_cleave_hit_air:0": [
+14,
+-2
+],
+"sword_hit3_run:6>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit3_run:6>sword_cleave_hit_run_r10:0": [
+14,
+1
+],
+"sword_hit3_run:6>sword_down:0": [
+13,
+-2
+],
+"sword_hit3_run:6>sword_down_down:0": [
+13,
+-2
+],
+"sword_hit3_run:6>sword_hit1:0": [
+14,
+9
+],
+"sword_hit3_run:6>sword_hit1_heavy:0": [
+14,
+10
+],
+"sword_hit3_run:6>sword_hit1_quick:0": [
+14,
+10
+],
+"sword_hit3_run:6>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_hit3_run:6>sword_hit2:0": [
+14,
+14
+],
+"sword_hit3_run:6>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit3_run:6>sword_hit3:0": [
+14,
+14
+],
+"sword_hit3_run:6>sword_hit3_run:7": [
+-5,
+2
+],
+"sword_hit3_run:6>sword_reap:0": [
+14,
+5
+],
+"sword_hit3_run:6>sword_reap_air:0": [
+14,
+-3
+],
+"sword_hit3_run:6>sword_reap_run:0": [
+14,
+4
+],
+"sword_hit3_run:6>sword_spin:0": [
+14,
+0
+],
+"sword_hit3_run:6>sword_spin_air:0": [
+14,
+-1
+],
+"sword_hit3_run:6>sword_spin_run:0": [
+14,
+3
+],
+"sword_hit3_run:6>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit3_run:6>sword_up:0": [
+14,
+1
+],
+"sword_hit3_run:6>sword_up_air:0": [
+12,
+5
+],
+"sword_hit3_run:7>sword_air:0": [
+14,
+-1
+],
+"sword_hit3_run:7>sword_air_air:0": [
+14,
+-2
+],
+"sword_hit3_run:7>sword_air_downfwd:0": [
+14,
+-2
+],
+"sword_hit3_run:7>sword_air_upfwd:0": [
+14,
+-2
+],
+"sword_hit3_run:7>sword_cleave_charge:0": [
+14,
+-1
+],
+"sword_hit3_run:7>sword_cleave_charge_run:0": [
+14,
+2
+],
+"sword_hit3_run:7>sword_cleave_hit:0": [
+14,
+2
+],
+"sword_hit3_run:7>sword_cleave_hit_air:0": [
+14,
+-1
+],
+"sword_hit3_run:7>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit3_run:7>sword_cleave_hit_run_r10:0": [
+14,
+2
+],
+"sword_hit3_run:7>sword_down:0": [
+12,
+4
+],
+"sword_hit3_run:7>sword_down_down:0": [
+12,
+4
+],
+"sword_hit3_run:7>sword_hit1:0": [
+14,
+5
+],
+"sword_hit3_run:7>sword_hit1_heavy:0": [
+14,
+4
+],
+"sword_hit3_run:7>sword_hit1_quick:0": [
+14,
+4
+],
+"sword_hit3_run:7>sword_hit1_run:0": [
+10,
+1
+],
+"sword_hit3_run:7>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_hit3_run:7>sword_hit2:0": [
+14,
+14
+],
+"sword_hit3_run:7>sword_hit2_run:0": [
+6,
+0
+],
+"sword_hit3_run:7>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit3_run:7>sword_hit3:0": [
+14,
+14
+],
+"sword_hit3_run:7>sword_reap:0": [
+14,
+8
+],
+"sword_hit3_run:7>sword_reap_air:0": [
+14,
+0
+],
+"sword_hit3_run:7>sword_reap_run:0": [
+14,
+2
+],
+"sword_hit3_run:7>sword_spin:0": [
+14,
+10
+],
+"sword_hit3_run:7>sword_spin_air:0": [
+14,
+2
+],
+"sword_hit3_run:7>sword_spin_run:0": [
+14,
+7
+],
+"sword_hit3_run:7>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit3_run:7>sword_up:0": [
+14,
+13
+],
+"sword_hit3_run:7>sword_up_air:0": [
+14,
+5
+],
+"sword_hit3_run:8>sword_air:0": [
+14,
+-5
+],
+"sword_hit3_run:8>sword_air_air:0": [
+14,
+-3
+],
+"sword_hit3_run:8>sword_air_downfwd:0": [
+14,
+-3
+],
+"sword_hit3_run:8>sword_air_upfwd:0": [
+14,
+-3
+],
+"sword_hit3_run:8>sword_cleave_charge:0": [
+14,
+-1
+],
+"sword_hit3_run:8>sword_cleave_charge_run:0": [
+14,
+2
+],
+"sword_hit3_run:8>sword_cleave_hit:0": [
+14,
+0
+],
+"sword_hit3_run:8>sword_cleave_hit_air:0": [
+14,
+-3
+],
+"sword_hit3_run:8>sword_cleave_hit_run:0": [
+14,
+-1
+],
+"sword_hit3_run:8>sword_cleave_hit_run_r10:0": [
+14,
+2
+],
+"sword_hit3_run:8>sword_down:0": [
+13,
+2
+],
+"sword_hit3_run:8>sword_down_down:0": [
+13,
+2
+],
+"sword_hit3_run:8>sword_hit1:0": [
+14,
+1
+],
+"sword_hit3_run:8>sword_hit1_heavy:0": [
+14,
+0
+],
+"sword_hit3_run:8>sword_hit1_quick:0": [
+14,
+0
+],
+"sword_hit3_run:8>sword_hit1_run:0": [
+10,
+0
+],
+"sword_hit3_run:8>sword_hit1_upfwd:0": [
+14,
+1
+],
+"sword_hit3_run:8>sword_hit2:0": [
+14,
+14
+],
+"sword_hit3_run:8>sword_hit2_run:0": [
+6,
+0
+],
+"sword_hit3_run:8>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit3_run:8>sword_hit3:0": [
+14,
+14
+],
+"sword_hit3_run:8>sword_reap:0": [
+14,
+13
+],
+"sword_hit3_run:8>sword_reap_air:0": [
+14,
+-3
+],
+"sword_hit3_run:8>sword_reap_run:0": [
+14,
+3
+],
+"sword_hit3_run:8>sword_spin:0": [
+14,
+8
+],
+"sword_hit3_run:8>sword_spin_air:0": [
+14,
+1
+],
+"sword_hit3_run:8>sword_spin_run:0": [
+14,
+4
+],
+"sword_hit3_run:8>sword_spin_run_r10:0": [
+14,
+3
+],
+"sword_hit3_run:8>sword_up:0": [
+14,
+14
+],
+"sword_hit3_run:8>sword_up_air:0": [
+14,
+3
+],
+"sword_hit3_run:9>sword_air:0": [
+14,
+4
+],
+"sword_hit3_run:9>sword_air_air:0": [
+14,
+2
+],
+"sword_hit3_run:9>sword_air_downfwd:0": [
+14,
+2
+],
+"sword_hit3_run:9>sword_air_upfwd:0": [
+14,
+2
+],
+"sword_hit3_run:9>sword_cleave_charge:0": [
+14,
+0
+],
+"sword_hit3_run:9>sword_cleave_charge_run:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_cleave_hit:0": [
+14,
+-1
+],
+"sword_hit3_run:9>sword_cleave_hit_air:0": [
+14,
+-3
+],
+"sword_hit3_run:9>sword_cleave_hit_run:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_cleave_hit_run_r10:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_down:0": [
+12,
+-1
+],
+"sword_hit3_run:9>sword_down_down:0": [
+12,
+-1
+],
+"sword_hit3_run:9>sword_hit1:0": [
+14,
+10
+],
+"sword_hit3_run:9>sword_hit1_heavy:0": [
+14,
+8
+],
+"sword_hit3_run:9>sword_hit1_quick:0": [
+14,
+8
+],
+"sword_hit3_run:9>sword_hit1_run:0": [
+6,
+0
+],
+"sword_hit3_run:9>sword_hit1_upfwd:0": [
+14,
+10
+],
+"sword_hit3_run:9>sword_hit2:0": [
+14,
+14
+],
+"sword_hit3_run:9>sword_hit2_upfwd:0": [
+14,
+14
+],
+"sword_hit3_run:9>sword_hit3:0": [
+14,
+14
+],
+"sword_hit3_run:9>sword_reap:0": [
+14,
+9
+],
+"sword_hit3_run:9>sword_reap_air:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_reap_run:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_spin:0": [
+14,
+3
+],
+"sword_hit3_run:9>sword_spin_air:0": [
+14,
+0
+],
+"sword_hit3_run:9>sword_spin_run:0": [
+14,
+1
+],
+"sword_hit3_run:9>sword_spin_run_r10:0": [
+14,
+4
+],
+"sword_hit3_run:9>sword_up:0": [
+14,
+6
+],
+"sword_hit3_run:9>sword_up_air:0": [
+13,
+3
+],
+"sword_reap:5>sword_air:0": [
+14,
+-4
+],
+"sword_reap:5>sword_air_air:0": [
+10,
+-9
+],
+"sword_reap:5>sword_air_downfwd:0": [
+10,
+-9
+],
+"sword_reap:5>sword_air_upfwd:0": [
+10,
+-9
+],
+"sword_reap:5>sword_cleave_charge:0": [
+1,
+-6
+],
+"sword_reap:5>sword_cleave_hit_air:0": [
+4,
+-5
+],
+"sword_reap:5>sword_cleave_hit_run_r10:0": [
+5,
+-3
+],
+"sword_reap:5>sword_hit1:0": [
+14,
+2
+],
+"sword_reap:5>sword_hit1_heavy:0": [
+14,
+3
+],
+"sword_reap:5>sword_hit1_quick:0": [
+14,
+3
+],
+"sword_reap:5>sword_hit1_run:0": [
+-9,
+-2
+],
+"sword_reap:5>sword_hit1_upfwd:0": [
+14,
+2
+],
+"sword_reap:5>sword_hit2:0": [
+14,
+-2
+],
+"sword_reap:5>sword_hit2_run:0": [
+-10,
+-3
+],
+"sword_reap:5>sword_hit2_upfwd:0": [
+14,
+-2
+],
+"sword_reap:5>sword_hit3:0": [
+14,
+1
+],
+"sword_reap:5>sword_hit3_run:0": [
+-9,
+-2
+],
+"sword_reap:5>sword_spin:0": [
+5,
+-1
+],
+"sword_reap:5>sword_spin_run_r10:0": [
+5,
+-3
+],
+"sword_reap:5>sword_up:0": [
+6,
+0
+],
+"sword_reap:6>sword_air:0": [
+14,
+-5
+],
+"sword_reap:6>sword_air_air:0": [
+12,
+-9
+],
+"sword_reap:6>sword_air_downfwd:0": [
+12,
+-9
+],
+"sword_reap:6>sword_air_upfwd:0": [
+12,
+-9
+],
+"sword_reap:6>sword_cleave_charge:0": [
+1,
+-7
+],
+"sword_reap:6>sword_cleave_charge_run:0": [
+5,
+-1
+],
+"sword_reap:6>sword_cleave_hit_air:0": [
+4,
+-6
+],
+"sword_reap:6>sword_cleave_hit_run:0": [
+7,
+-8
+],
+"sword_reap:6>sword_cleave_hit_run_r10:0": [
+6,
+-3
+],
+"sword_reap:6>sword_hit1:0": [
+14,
+1
+],
+"sword_reap:6>sword_hit1_heavy:0": [
+14,
+0
+],
+"sword_reap:6>sword_hit1_quick:0": [
+14,
+0
+],
+"sword_reap:6>sword_hit1_run:0": [
+-8,
+-2
+],
+"sword_reap:6>sword_hit1_upfwd:0": [
+14,
+1
+],
+"sword_reap:6>sword_hit2:0": [
+14,
+-3
+],
+"sword_reap:6>sword_hit2_run:0": [
+-10,
+-1
+],
+"sword_reap:6>sword_hit2_upfwd:0": [
+14,
+-3
+],
+"sword_reap:6>sword_hit3:0": [
+14,
+0
+],
+"sword_reap:6>sword_hit3_run:0": [
+-8,
+-2
+],
+"sword_reap:6>sword_reap_run:0": [
+5,
+-1
+],
+"sword_reap:6>sword_spin:0": [
+6,
+-2
+],
+"sword_reap:6>sword_spin_run:0": [
+5,
+-2
+],
+"sword_reap:6>sword_spin_run_r10:0": [
+6,
+-2
+],
+"sword_reap:6>sword_up:0": [
+8,
+0
+],
+"sword_reap:7>sword_air:0": [
+14,
+-6
+],
+"sword_reap:7>sword_air_air:0": [
+11,
+-8
+],
+"sword_reap:7>sword_air_downfwd:0": [
+11,
+-8
+],
+"sword_reap:7>sword_air_upfwd:0": [
+11,
+-8
+],
+"sword_reap:7>sword_cleave_charge:0": [
+0,
+-6
+],
+"sword_reap:7>sword_cleave_hit_air:0": [
+4,
+-7
+],
+"sword_reap:7>sword_cleave_hit_run:0": [
+5,
+0
+],
+"sword_reap:7>sword_cleave_hit_run_r10:0": [
+6,
+0
+],
+"sword_reap:7>sword_hit1:0": [
+14,
+0
+],
+"sword_reap:7>sword_hit1_heavy:0": [
+14,
+1
+],
+"sword_reap:7>sword_hit1_quick:0": [
+14,
+1
+],
+"sword_reap:7>sword_hit1_run:0": [
+-8,
+-3
+],
+"sword_reap:7>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_reap:7>sword_hit2:0": [
+14,
+-2
+],
+"sword_reap:7>sword_hit2_run:0": [
+-10,
+-3
+],
+"sword_reap:7>sword_hit2_upfwd:0": [
+14,
+-2
+],
+"sword_reap:7>sword_hit3:0": [
+14,
+0
+],
+"sword_reap:7>sword_hit3_run:0": [
+-8,
+-3
+],
+"sword_reap:7>sword_reap_air:0": [
+2,
+-5
+],
+"sword_reap:7>sword_reap_run:0": [
+6,
+1
+],
+"sword_reap:7>sword_spin:0": [
+6,
+-1
+],
+"sword_reap:7>sword_spin_run:0": [
+6,
+0
+],
+"sword_reap:7>sword_spin_run_r10:0": [
+6,
+1
+],
+"sword_reap:7>sword_up:0": [
+8,
+0
+],
+"sword_reap:8>sword_air:0": [
+14,
+-7
+],
+"sword_reap:8>sword_air_air:0": [
+10,
+-5
+],
+"sword_reap:8>sword_air_downfwd:0": [
+10,
+-5
+],
+"sword_reap:8>sword_air_upfwd:0": [
+10,
+-5
+],
+"sword_reap:8>sword_cleave_hit_run_r10:0": [
+6,
+1
+],
+"sword_reap:8>sword_hit1:0": [
+14,
+-1
+],
+"sword_reap:8>sword_hit1_heavy:0": [
+14,
+1
+],
+"sword_reap:8>sword_hit1_quick:0": [
+14,
+1
+],
+"sword_reap:8>sword_hit1_run:0": [
+-6,
+-1
+],
+"sword_reap:8>sword_hit1_upfwd:0": [
+14,
+-1
+],
+"sword_reap:8>sword_hit2:0": [
+14,
+-1
+],
+"sword_reap:8>sword_hit2_run:0": [
+-9,
+0
+],
+"sword_reap:8>sword_hit2_upfwd:0": [
+14,
+-1
+],
+"sword_reap:8>sword_hit3:0": [
+14,
+0
+],
+"sword_reap:8>sword_hit3_run:0": [
+-6,
+-1
+],
+"sword_reap:8>sword_reap_run:0": [
+6,
+2
+],
+"sword_reap:8>sword_spin:0": [
+6,
+-1
+],
+"sword_reap:8>sword_spin_run:0": [
+5,
+-1
+],
+"sword_reap:8>sword_spin_run_r10:0": [
+6,
+2
+],
+"sword_reap:8>sword_up:0": [
+7,
+0
+],
+"sword_reap_air:5>sword_air:0": [
+14,
+2
+],
+"sword_reap_air:5>sword_air_air:0": [
+6,
+-3
+],
+"sword_reap_air:5>sword_air_downfwd:0": [
+6,
+-3
+],
+"sword_reap_air:5>sword_air_upfwd:0": [
+6,
+-3
+],
+"sword_reap_air:5>sword_cleave_charge:0": [
+-5,
+0
+],
+"sword_reap_air:5>sword_down:0": [
+-8,
+3
+],
+"sword_reap_air:5>sword_down_down:0": [
+-8,
+3
+],
+"sword_reap_air:5>sword_hit1:0": [
+14,
+8
+],
+"sword_reap_air:5>sword_hit1_heavy:0": [
+12,
+8
+],
+"sword_reap_air:5>sword_hit1_quick:0": [
+12,
+8
+],
+"sword_reap_air:5>sword_hit1_run:0": [
+-13,
+4
+],
+"sword_reap_air:5>sword_hit1_upfwd:0": [
+14,
+8
+],
+"sword_reap_air:5>sword_hit2:0": [
+10,
+2
+],
+"sword_reap_air:5>sword_hit2_run:0": [
+-14,
+4
+],
+"sword_reap_air:5>sword_hit2_upfwd:0": [
+10,
+2
+],
+"sword_reap_air:5>sword_hit3:0": [
+12,
+4
+],
+"sword_reap_air:5>sword_hit3_run:0": [
+-13,
+4
+],
+"sword_reap_air:5>sword_reap:0": [
+0,
+9
+],
+"sword_reap_air:5>sword_up_air:0": [
+-3,
+5
+],
+"sword_reap_air:6>sword_air:0": [
+14,
+1
+],
+"sword_reap_air:6>sword_air_air:0": [
+6,
+-2
+],
+"sword_reap_air:6>sword_air_downfwd:0": [
+6,
+-2
+],
+"sword_reap_air:6>sword_air_upfwd:0": [
+6,
+-2
+],
+"sword_reap_air:6>sword_cleave_charge:0": [
+-5,
+-1
+],
+"sword_reap_air:6>sword_down:0": [
+-7,
+3
+],
+"sword_reap_air:6>sword_down_down:0": [
+-7,
+3
+],
+"sword_reap_air:6>sword_hit1:0": [
+14,
+7
+],
+"sword_reap_air:6>sword_hit1_heavy:0": [
+11,
+7
+],
+"sword_reap_air:6>sword_hit1_quick:0": [
+11,
+7
+],
+"sword_reap_air:6>sword_hit1_run:0": [
+-14,
+3
+],
+"sword_reap_air:6>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_reap_air:6>sword_hit2:0": [
+12,
+2
+],
+"sword_reap_air:6>sword_hit2_run:0": [
+-14,
+3
+],
+"sword_reap_air:6>sword_hit2_upfwd:0": [
+12,
+2
+],
+"sword_reap_air:6>sword_hit3:0": [
+12,
+5
+],
+"sword_reap_air:6>sword_hit3_run:0": [
+-14,
+3
+],
+"sword_reap_air:6>sword_reap:0": [
+-2,
+10
+],
+"sword_reap_air:7>sword_air:0": [
+12,
+-1
+],
+"sword_reap_air:7>sword_air_air:0": [
+7,
+0
+],
+"sword_reap_air:7>sword_air_downfwd:0": [
+7,
+0
+],
+"sword_reap_air:7>sword_air_upfwd:0": [
+7,
+0
+],
+"sword_reap_air:7>sword_cleave_charge:0": [
+-5,
+-4
+],
+"sword_reap_air:7>sword_cleave_charge_run:0": [
+-1,
+5
+],
+"sword_reap_air:7>sword_down:0": [
+-7,
+3
+],
+"sword_reap_air:7>sword_down_down:0": [
+-7,
+3
+],
+"sword_reap_air:7>sword_hit1:0": [
+12,
+5
+],
+"sword_reap_air:7>sword_hit1_heavy:0": [
+11,
+4
+],
+"sword_reap_air:7>sword_hit1_quick:0": [
+11,
+4
+],
+"sword_reap_air:7>sword_hit1_run:0": [
+-13,
+1
+],
+"sword_reap_air:7>sword_hit1_upfwd:0": [
+12,
+5
+],
+"sword_reap_air:7>sword_hit2:0": [
+11,
+1
+],
+"sword_reap_air:7>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_reap_air:7>sword_hit2_upfwd:0": [
+11,
+1
+],
+"sword_reap_air:7>sword_hit3:0": [
+12,
+3
+],
+"sword_reap_air:7>sword_hit3_run:0": [
+-13,
+1
+],
+"sword_reap_air:7>sword_reap:0": [
+0,
+7
+],
+"sword_reap_air:7>sword_reap_run:0": [
+0,
+5
+],
+"sword_reap_air:7>sword_up:0": [
+3,
+11
+],
+"sword_reap_air:8>sword_air:0": [
+14,
+1
+],
+"sword_reap_air:8>sword_air_air:0": [
+7,
+-2
+],
+"sword_reap_air:8>sword_air_downfwd:0": [
+7,
+-2
+],
+"sword_reap_air:8>sword_air_upfwd:0": [
+7,
+-2
+],
+"sword_reap_air:8>sword_cleave_charge:0": [
+-6,
+-10
+],
+"sword_reap_air:8>sword_cleave_charge_run:0": [
+0,
+9
+],
+"sword_reap_air:8>sword_cleave_hit_run:0": [
+0,
+7
+],
+"sword_reap_air:8>sword_cleave_hit_run_r10:0": [
+0,
+9
+],
+"sword_reap_air:8>sword_down:0": [
+-5,
+1
+],
+"sword_reap_air:8>sword_down_down:0": [
+-5,
+1
+],
+"sword_reap_air:8>sword_hit1:0": [
+10,
+-1
+],
+"sword_reap_air:8>sword_hit1_heavy:0": [
+9,
+-3
+],
+"sword_reap_air:8>sword_hit1_quick:0": [
+9,
+-3
+],
+"sword_reap_air:8>sword_hit1_run:0": [
+-10,
+6
+],
+"sword_reap_air:8>sword_hit1_upfwd:0": [
+10,
+-1
+],
+"sword_reap_air:8>sword_hit2:0": [
+10,
+-3
+],
+"sword_reap_air:8>sword_hit2_run:0": [
+-13,
+6
+],
+"sword_reap_air:8>sword_hit2_upfwd:0": [
+10,
+-3
+],
+"sword_reap_air:8>sword_hit3:0": [
+11,
+-2
+],
+"sword_reap_air:8>sword_hit3_run:0": [
+-10,
+6
+],
+"sword_reap_air:8>sword_reap_run:0": [
+0,
+9
+],
+"sword_reap_air:8>sword_spin_run_r10:0": [
+-1,
+9
+],
+"sword_reap_air:8>sword_up:0": [
+4,
+10
+],
+"sword_reap_run:11>sword_air:0": [
+14,
+-2
+],
+"sword_reap_run:11>sword_air_air:0": [
+5,
+-6
+],
+"sword_reap_run:11>sword_air_downfwd:0": [
+5,
+-6
+],
+"sword_reap_run:11>sword_air_upfwd:0": [
+5,
+-6
+],
+"sword_reap_run:11>sword_hit1:0": [
+14,
+4
+],
+"sword_reap_run:11>sword_hit1_heavy:0": [
+11,
+5
+],
+"sword_reap_run:11>sword_hit1_quick:0": [
+11,
+5
+],
+"sword_reap_run:11>sword_hit1_run:0": [
+-10,
+-2
+],
+"sword_reap_run:11>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_reap_run:11>sword_hit2:0": [
+10,
+-2
+],
+"sword_reap_run:11>sword_hit2_run:0": [
+-13,
+-1
+],
+"sword_reap_run:11>sword_hit2_upfwd:0": [
+10,
+-2
+],
+"sword_reap_run:11>sword_hit3:0": [
+11,
+5
+],
+"sword_reap_run:11>sword_hit3_run:0": [
+-10,
+-2
+],
+"sword_reap_run:11>sword_reap:0": [
+3,
+5
+],
+"sword_reap_run:12>sword_air:0": [
+14,
+-2
+],
+"sword_reap_run:12>sword_air_air:0": [
+9,
+-4
+],
+"sword_reap_run:12>sword_air_downfwd:0": [
+9,
+-4
+],
+"sword_reap_run:12>sword_air_upfwd:0": [
+9,
+-4
+],
+"sword_reap_run:12>sword_hit1:0": [
+14,
+4
+],
+"sword_reap_run:12>sword_hit1_heavy:0": [
+12,
+5
+],
+"sword_reap_run:12>sword_hit1_quick:0": [
+12,
+5
+],
+"sword_reap_run:12>sword_hit1_run:0": [
+-10,
+0
+],
+"sword_reap_run:12>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_reap_run:12>sword_hit2:0": [
+10,
+1
+],
+"sword_reap_run:12>sword_hit2_run:0": [
+-13,
+1
+],
+"sword_reap_run:12>sword_hit2_upfwd:0": [
+10,
+1
+],
+"sword_reap_run:12>sword_hit3:0": [
+12,
+3
+],
+"sword_reap_run:12>sword_hit3_run:0": [
+-10,
+0
+],
+"sword_reap_run:12>sword_reap:0": [
+2,
+6
+],
+"sword_reap_run:12>sword_up:0": [
+7,
+2
+],
+"sword_reap_run:12>sword_up_air:0": [
+-4,
+5
+],
+"sword_reap_run:13>sword_air:0": [
+14,
+0
+],
+"sword_reap_run:13>sword_air_air:0": [
+7,
+-2
+],
+"sword_reap_run:13>sword_air_downfwd:0": [
+7,
+-2
+],
+"sword_reap_run:13>sword_air_upfwd:0": [
+7,
+-2
+],
+"sword_reap_run:13>sword_cleave_charge:0": [
+-6,
+0
+],
+"sword_reap_run:13>sword_cleave_hit:0": [
+-2,
+5
+],
+"sword_reap_run:13>sword_down:0": [
+-6,
+3
+],
+"sword_reap_run:13>sword_down_down:0": [
+-6,
+3
+],
+"sword_reap_run:13>sword_hit1:0": [
+14,
+6
+],
+"sword_reap_run:13>sword_hit1_heavy:0": [
+14,
+6
+],
+"sword_reap_run:13>sword_hit1_quick:0": [
+14,
+6
+],
+"sword_reap_run:13>sword_hit1_run:0": [
+-10,
+2
+],
+"sword_reap_run:13>sword_hit1_upfwd:0": [
+14,
+6
+],
+"sword_reap_run:13>sword_hit2:0": [
+14,
+3
+],
+"sword_reap_run:13>sword_hit2_run:0": [
+-13,
+2
+],
+"sword_reap_run:13>sword_hit2_upfwd:0": [
+14,
+3
+],
+"sword_reap_run:13>sword_hit3:0": [
+14,
+5
+],
+"sword_reap_run:13>sword_hit3_run:0": [
+-10,
+2
+],
+"sword_reap_run:13>sword_reap:0": [
+2,
+8
+],
+"sword_reap_run:13>sword_up:0": [
+4,
+5
+],
+"sword_reap_run:13>sword_up_air:0": [
+-4,
+5
+],
+"sword_reap_run:14>sword_air:0": [
+14,
+0
+],
+"sword_reap_run:14>sword_air_air:0": [
+7,
+-4
+],
+"sword_reap_run:14>sword_air_downfwd:0": [
+7,
+-4
+],
+"sword_reap_run:14>sword_air_upfwd:0": [
+7,
+-4
+],
+"sword_reap_run:14>sword_cleave_charge:0": [
+-5,
+0
+],
+"sword_reap_run:14>sword_cleave_hit:0": [
+-1,
+5
+],
+"sword_reap_run:14>sword_cleave_hit_air:0": [
+5,
+0
+],
+"sword_reap_run:14>sword_down:0": [
+-6,
+1
+],
+"sword_reap_run:14>sword_down_down:0": [
+-6,
+1
+],
+"sword_reap_run:14>sword_hit1:0": [
+14,
+6
+],
+"sword_reap_run:14>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_reap_run:14>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_reap_run:14>sword_hit1_run:0": [
+-9,
+0
+],
+"sword_reap_run:14>sword_hit1_upfwd:0": [
+14,
+6
+],
+"sword_reap_run:14>sword_hit2:0": [
+14,
+1
+],
+"sword_reap_run:14>sword_hit2_run:0": [
+-12,
+0
+],
+"sword_reap_run:14>sword_hit2_upfwd:0": [
+14,
+1
+],
+"sword_reap_run:14>sword_hit3:0": [
+11,
+12
+],
+"sword_reap_run:14>sword_hit3_run:0": [
+-9,
+0
+],
+"sword_reap_run:14>sword_reap:0": [
+3,
+8
+],
+"sword_reap_run:14>sword_up:0": [
+5,
+3
+],
+"sword_reap_run:14>sword_up_air:0": [
+-3,
+5
+],
+"sword_spin:4>sword_air:0": [
+14,
+1
+],
+"sword_spin:4>sword_air_air:0": [
+10,
+-3
+],
+"sword_spin:4>sword_air_downfwd:0": [
+10,
+-3
+],
+"sword_spin:4>sword_air_upfwd:0": [
+10,
+-3
+],
+"sword_spin:4>sword_hit1:0": [
+14,
+7
+],
+"sword_spin:4>sword_hit1_heavy:0": [
+14,
+-3
+],
+"sword_spin:4>sword_hit1_quick:0": [
+14,
+-3
+],
+"sword_spin:4>sword_hit1_run:0": [
+-6,
+0
+],
+"sword_spin:4>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_spin:4>sword_hit2:0": [
+14,
+2
+],
+"sword_spin:4>sword_hit2_run:0": [
+-8,
+1
+],
+"sword_spin:4>sword_hit2_upfwd:0": [
+14,
+2
+],
+"sword_spin:4>sword_hit3:0": [
+14,
+5
+],
+"sword_spin:4>sword_hit3_run:0": [
+-6,
+0
+],
+"sword_spin:4>sword_reap:0": [
+3,
+7
+],
+"sword_spin:4>sword_spin_air:0": [
+5,
+2
+],
+"sword_spin:4>sword_spin_run:0": [
+5,
+-1
+],
+"sword_spin:4>sword_spin_run_r10:0": [
+8,
+2
+],
+"sword_spin:4>sword_up:0": [
+8,
+1
+],
+"sword_spin:5>sword_air:0": [
+13,
+-4
+],
+"sword_spin:5>sword_air_air:0": [
+9,
+-6
+],
+"sword_spin:5>sword_air_downfwd:0": [
+9,
+-6
+],
+"sword_spin:5>sword_air_upfwd:0": [
+9,
+-6
+],
+"sword_spin:5>sword_hit1:0": [
+13,
+2
+],
+"sword_spin:5>sword_hit1_heavy:0": [
+12,
+4
+],
+"sword_spin:5>sword_hit1_quick:0": [
+12,
+4
+],
+"sword_spin:5>sword_hit1_run:0": [
+-8,
+-6
+],
+"sword_spin:5>sword_hit1_upfwd:0": [
+13,
+2
+],
+"sword_spin:5>sword_hit2:0": [
+13,
+1
+],
+"sword_spin:5>sword_hit2_run:0": [
+-10,
+-1
+],
+"sword_spin:5>sword_hit2_upfwd:0": [
+13,
+1
+],
+"sword_spin:5>sword_hit3:0": [
+14,
+1
+],
+"sword_spin:5>sword_hit3_run:0": [
+-8,
+-6
+],
+"sword_spin:5>sword_up:0": [
+7,
+0
+],
+"sword_spin:5>sword_up_air:0": [
+-1,
+5
+],
+"sword_spin:6>sword_air:0": [
+14,
+-6
+],
+"sword_spin:6>sword_air_air:0": [
+10,
+-9
+],
+"sword_spin:6>sword_air_downfwd:0": [
+10,
+-9
+],
+"sword_spin:6>sword_air_upfwd:0": [
+10,
+-9
+],
+"sword_spin:6>sword_cleave_hit_air:0": [
+2,
+-7
+],
+"sword_spin:6>sword_hit1:0": [
+14,
+0
+],
+"sword_spin:6>sword_hit1_heavy:0": [
+14,
+1
+],
+"sword_spin:6>sword_hit1_quick:0": [
+14,
+1
+],
+"sword_spin:6>sword_hit1_run:0": [
+-6,
+0
+],
+"sword_spin:6>sword_hit1_upfwd:0": [
+14,
+0
+],
+"sword_spin:6>sword_hit2:0": [
+14,
+0
+],
+"sword_spin:6>sword_hit2_run:0": [
+-8,
+0
+],
+"sword_spin:6>sword_hit2_upfwd:0": [
+14,
+0
+],
+"sword_spin:6>sword_hit3:0": [
+14,
+0
+],
+"sword_spin:6>sword_hit3_run:0": [
+-6,
+0
+],
+"sword_spin:6>sword_reap:0": [
+4,
+5
+],
+"sword_spin:6>sword_spin_run:0": [
+6,
+1
+],
+"sword_spin:6>sword_spin_run_r10:0": [
+5,
+2
+],
+"sword_spin:6>sword_up:0": [
+7,
+0
+],
+"sword_spin:7>sword_air:0": [
+14,
+-9
+],
+"sword_spin:7>sword_air_air:0": [
+11,
+-4
+],
+"sword_spin:7>sword_air_downfwd:0": [
+11,
+-4
+],
+"sword_spin:7>sword_air_upfwd:0": [
+11,
+-4
+],
+"sword_spin:7>sword_hit1:0": [
+14,
+-3
+],
+"sword_spin:7>sword_hit1_heavy:0": [
+14,
+2
+],
+"sword_spin:7>sword_hit1_quick:0": [
+14,
+2
+],
+"sword_spin:7>sword_hit1_run:0": [
+-6,
+-1
+],
+"sword_spin:7>sword_hit1_upfwd:0": [
+14,
+-3
+],
+"sword_spin:7>sword_hit2:0": [
+14,
+1
+],
+"sword_spin:7>sword_hit2_run:0": [
+-9,
+-2
+],
+"sword_spin:7>sword_hit2_upfwd:0": [
+14,
+1
+],
+"sword_spin:7>sword_hit3:0": [
+14,
+4
+],
+"sword_spin:7>sword_hit3_run:0": [
+-6,
+-1
+],
+"sword_spin:7>sword_reap:0": [
+3,
+6
+],
+"sword_spin:7>sword_spin_run:0": [
+5,
+-1
+],
+"sword_spin:7>sword_spin_run_r10:0": [
+5,
+0
+],
+"sword_spin:7>sword_up:0": [
+8,
+0
+],
+"sword_spin_air:4>sword_air:0": [
+14,
+9
+],
+"sword_spin_air:4>sword_air_air:0": [
+8,
+4
+],
+"sword_spin_air:4>sword_air_downfwd:0": [
+8,
+4
+],
+"sword_spin_air:4>sword_air_upfwd:0": [
+8,
+4
+],
+"sword_spin_air:4>sword_cleave_charge:0": [
+-2,
+5
+],
+"sword_spin_air:4>sword_cleave_charge_run:0": [
+4,
+10
+],
+"sword_spin_air:4>sword_cleave_hit_air:0": [
+0,
+5
+],
+"sword_spin_air:4>sword_cleave_hit_run:0": [
+2,
+6
+],
+"sword_spin_air:4>sword_cleave_hit_run_r10:0": [
+2,
+8
+],
+"sword_spin_air:4>sword_down:0": [
+-5,
+9
+],
+"sword_spin_air:4>sword_down_down:0": [
+-5,
+9
+],
+"sword_spin_air:4>sword_hit1:0": [
+14,
+14
+],
+"sword_spin_air:4>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_spin_air:4>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_spin_air:4>sword_hit1_run:0": [
+-8,
+1
+],
+"sword_spin_air:4>sword_hit1_upfwd:0": [
+14,
+14
+],
+"sword_spin_air:4>sword_hit2:0": [
+12,
+7
+],
+"sword_spin_air:4>sword_hit2_run:0": [
+-10,
+2
+],
+"sword_spin_air:4>sword_hit2_upfwd:0": [
+12,
+7
+],
+"sword_spin_air:4>sword_hit3:0": [
+14,
+10
+],
+"sword_spin_air:4>sword_hit3_run:0": [
+-8,
+1
+],
+"sword_spin_air:4>sword_reap:0": [
+4,
+14
+],
+"sword_spin_air:4>sword_reap_air:0": [
+1,
+8
+],
+"sword_spin_air:4>sword_reap_run:0": [
+3,
+9
+],
+"sword_spin_air:4>sword_spin:0": [
+5,
+11
+],
+"sword_spin_air:4>sword_spin_run:0": [
+5,
+3
+],
+"sword_spin_air:4>sword_spin_run_r10:0": [
+2,
+9
+],
+"sword_spin_air:4>sword_up:0": [
+6,
+11
+],
+"sword_spin_air:4>sword_up_air:0": [
+-2,
+11
+],
+"sword_spin_air:5>sword_air:0": [
+14,
+10
+],
+"sword_spin_air:5>sword_air_air:0": [
+9,
+5
+],
+"sword_spin_air:5>sword_air_downfwd:0": [
+9,
+5
+],
+"sword_spin_air:5>sword_air_upfwd:0": [
+9,
+5
+],
+"sword_spin_air:5>sword_cleave_charge_run:0": [
+4,
+8
+],
+"sword_spin_air:5>sword_cleave_hit:0": [
+0,
+11
+],
+"sword_spin_air:5>sword_cleave_hit_run_r10:0": [
+3,
+8
+],
+"sword_spin_air:5>sword_down:0": [
+-4,
+10
+],
+"sword_spin_air:5>sword_down_down:0": [
+-4,
+10
+],
+"sword_spin_air:5>sword_hit1:0": [
+14,
+14
+],
+"sword_spin_air:5>sword_hit1_heavy:0": [
+11,
+5
+],
+"sword_spin_air:5>sword_hit1_quick:0": [
+11,
+5
+],
+"sword_spin_air:5>sword_hit1_run:0": [
+-10,
+1
+],
+"sword_spin_air:5>sword_hit1_upfwd:0": [
+14,
+14
+],
+"sword_spin_air:5>sword_hit2:0": [
+12,
+9
+],
+"sword_spin_air:5>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_spin_air:5>sword_hit2_upfwd:0": [
+12,
+9
+],
+"sword_spin_air:5>sword_hit3:0": [
+14,
+13
+],
+"sword_spin_air:5>sword_hit3_run:0": [
+-10,
+1
+],
+"sword_spin_air:5>sword_reap:0": [
+2,
+13
+],
+"sword_spin_air:5>sword_reap_air:0": [
+-2,
+7
+],
+"sword_spin_air:5>sword_reap_run:0": [
+4,
+9
+],
+"sword_spin_air:5>sword_spin:0": [
+4,
+7
+],
+"sword_spin_air:5>sword_spin_run:0": [
+4,
+7
+],
+"sword_spin_air:5>sword_spin_run_r10:0": [
+4,
+8
+],
+"sword_spin_air:5>sword_up:0": [
+7,
+11
+],
+"sword_spin_air:5>sword_up_air:0": [
+-3,
+10
+],
+"sword_spin_air:6>sword_air:0": [
+14,
+8
+],
+"sword_spin_air:6>sword_air_air:0": [
+8,
+4
+],
+"sword_spin_air:6>sword_air_downfwd:0": [
+8,
+4
+],
+"sword_spin_air:6>sword_air_upfwd:0": [
+8,
+4
+],
+"sword_spin_air:6>sword_cleave_charge_run:0": [
+1,
+9
+],
+"sword_spin_air:6>sword_cleave_hit:0": [
+0,
+9
+],
+"sword_spin_air:6>sword_cleave_hit_run_r10:0": [
+-1,
+10
+],
+"sword_spin_air:6>sword_down:0": [
+-4,
+8
+],
+"sword_spin_air:6>sword_down_down:0": [
+-4,
+8
+],
+"sword_spin_air:6>sword_hit1:0": [
+14,
+14
+],
+"sword_spin_air:6>sword_hit1_heavy:0": [
+11,
+4
+],
+"sword_spin_air:6>sword_hit1_quick:0": [
+11,
+4
+],
+"sword_spin_air:6>sword_hit1_run:0": [
+-10,
+0
+],
+"sword_spin_air:6>sword_hit1_upfwd:0": [
+14,
+14
+],
+"sword_spin_air:6>sword_hit2:0": [
+11,
+3
+],
+"sword_spin_air:6>sword_hit2_run:0": [
+-14,
+10
+],
+"sword_spin_air:6>sword_hit2_upfwd:0": [
+11,
+3
+],
+"sword_spin_air:6>sword_hit3:0": [
+12,
+4
+],
+"sword_spin_air:6>sword_hit3_run:0": [
+-10,
+0
+],
+"sword_spin_air:6>sword_reap:0": [
+2,
+10
+],
+"sword_spin_air:6>sword_reap_run:0": [
+1,
+9
+],
+"sword_spin_air:6>sword_spin:0": [
+4,
+5
+],
+"sword_spin_air:6>sword_spin_run_r10:0": [
+-1,
+9
+],
+"sword_spin_air:6>sword_up:0": [
+5,
+9
+],
+"sword_spin_air:6>sword_up_air:0": [
+-4,
+8
+],
+"sword_spin_air:7>sword_air:0": [
+14,
+3
+],
+"sword_spin_air:7>sword_air_air:0": [
+6,
+-1
+],
+"sword_spin_air:7>sword_air_downfwd:0": [
+6,
+-1
+],
+"sword_spin_air:7>sword_air_upfwd:0": [
+6,
+-1
+],
+"sword_spin_air:7>sword_cleave_charge:0": [
+-6,
+-8
+],
+"sword_spin_air:7>sword_cleave_charge_run:0": [
+0,
+7
+],
+"sword_spin_air:7>sword_cleave_hit_run:0": [
+2,
+9
+],
+"sword_spin_air:7>sword_cleave_hit_run_r10:0": [
+1,
+10
+],
+"sword_spin_air:7>sword_down:0": [
+-5,
+3
+],
+"sword_spin_air:7>sword_down_down:0": [
+-5,
+3
+],
+"sword_spin_air:7>sword_hit1:0": [
+14,
+9
+],
+"sword_spin_air:7>sword_hit1_heavy:0": [
+9,
+0
+],
+"sword_spin_air:7>sword_hit1_quick:0": [
+9,
+0
+],
+"sword_spin_air:7>sword_hit1_run:0": [
+-10,
+7
+],
+"sword_spin_air:7>sword_hit1_upfwd:0": [
+14,
+9
+],
+"sword_spin_air:7>sword_hit2:0": [
+10,
+-1
+],
+"sword_spin_air:7>sword_hit2_run:0": [
+-14,
+7
+],
+"sword_spin_air:7>sword_hit2_upfwd:0": [
+10,
+-1
+],
+"sword_spin_air:7>sword_hit3:0": [
+11,
+0
+],
+"sword_spin_air:7>sword_hit3_run:0": [
+-10,
+7
+],
+"sword_spin_air:7>sword_reap:0": [
+1,
+7
+],
+"sword_spin_air:7>sword_reap_run:0": [
+1,
+5
+],
+"sword_spin_air:7>sword_spin_run:0": [
+2,
+8
+],
+"sword_spin_air:7>sword_up:0": [
+4,
+11
+],
+"sword_spin_air:7>sword_up_air:0": [
+-2,
+5
+],
+"sword_spin_run:10>sword_air:0": [
+12,
+-2
+],
+"sword_spin_run:10>sword_air_air:0": [
+4,
+-6
+],
+"sword_spin_run:10>sword_air_downfwd:0": [
+4,
+-6
+],
+"sword_spin_run:10>sword_air_upfwd:0": [
+4,
+-6
+],
+"sword_spin_run:10>sword_cleave_charge:0": [
+-5,
+-4
+],
+"sword_spin_run:10>sword_down:0": [
+-9,
+2
+],
+"sword_spin_run:10>sword_down_down:0": [
+-9,
+2
+],
+"sword_spin_run:10>sword_hit1:0": [
+12,
+4
+],
+"sword_spin_run:10>sword_hit1_heavy:0": [
+11,
+3
+],
+"sword_spin_run:10>sword_hit1_quick:0": [
+11,
+3
+],
+"sword_spin_run:10>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_spin_run:10>sword_hit1_upfwd:0": [
+12,
+4
+],
+"sword_spin_run:10>sword_hit2:0": [
+9,
+0
+],
+"sword_spin_run:10>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_spin_run:10>sword_hit2_upfwd:0": [
+9,
+0
+],
+"sword_spin_run:10>sword_hit3:0": [
+11,
+3
+],
+"sword_spin_run:10>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_spin_run:10>sword_up_air:0": [
+-6,
+4
+],
+"sword_spin_run:11>sword_air:0": [
+14,
+-1
+],
+"sword_spin_run:11>sword_air_air:0": [
+4,
+-5
+],
+"sword_spin_run:11>sword_air_downfwd:0": [
+4,
+-5
+],
+"sword_spin_run:11>sword_air_upfwd:0": [
+4,
+-5
+],
+"sword_spin_run:11>sword_cleave_charge:0": [
+-8,
+3
+],
+"sword_spin_run:11>sword_cleave_hit_air:0": [
+-2,
+-7
+],
+"sword_spin_run:11>sword_down:0": [
+-10,
+2
+],
+"sword_spin_run:11>sword_down_down:0": [
+-10,
+2
+],
+"sword_spin_run:11>sword_hit1:0": [
+14,
+5
+],
+"sword_spin_run:11>sword_hit1_heavy:0": [
+14,
+5
+],
+"sword_spin_run:11>sword_hit1_quick:0": [
+14,
+5
+],
+"sword_spin_run:11>sword_hit1_run:0": [
+-12,
+2
+],
+"sword_spin_run:11>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_spin_run:11>sword_hit2:0": [
+9,
+1
+],
+"sword_spin_run:11>sword_hit2_run:0": [
+-14,
+1
+],
+"sword_spin_run:11>sword_hit2_upfwd:0": [
+9,
+1
+],
+"sword_spin_run:11>sword_hit3:0": [
+11,
+2
+],
+"sword_spin_run:11>sword_hit3_run:0": [
+-12,
+2
+],
+"sword_spin_run:11>sword_reap:0": [
+0,
+7
+],
+"sword_spin_run:11>sword_up:0": [
+1,
+5
+],
+"sword_spin_run:11>sword_up_air:0": [
+-6,
+5
+],
+"sword_spin_run:12>sword_air:0": [
+14,
+2
+],
+"sword_spin_run:12>sword_air_air:0": [
+5,
+-2
+],
+"sword_spin_run:12>sword_air_downfwd:0": [
+5,
+-2
+],
+"sword_spin_run:12>sword_air_upfwd:0": [
+5,
+-2
+],
+"sword_spin_run:12>sword_cleave_charge:0": [
+-7,
+0
+],
+"sword_spin_run:12>sword_down:0": [
+-7,
+2
+],
+"sword_spin_run:12>sword_down_down:0": [
+-7,
+2
+],
+"sword_spin_run:12>sword_hit1:0": [
+14,
+8
+],
+"sword_spin_run:12>sword_hit1_heavy:0": [
+11,
+6
+],
+"sword_spin_run:12>sword_hit1_quick:0": [
+11,
+6
+],
+"sword_spin_run:12>sword_hit1_run:0": [
+-11,
+2
+],
+"sword_spin_run:12>sword_hit1_upfwd:0": [
+14,
+8
+],
+"sword_spin_run:12>sword_hit2:0": [
+9,
+3
+],
+"sword_spin_run:12>sword_hit2_run:0": [
+-14,
+2
+],
+"sword_spin_run:12>sword_hit2_upfwd:0": [
+9,
+3
+],
+"sword_spin_run:12>sword_hit3:0": [
+10,
+5
+],
+"sword_spin_run:12>sword_hit3_run:0": [
+-11,
+2
+],
+"sword_spin_run:12>sword_reap:0": [
+0,
+8
+],
+"sword_spin_run:12>sword_spin_air:0": [
+-5,
+3
+],
+"sword_spin_run:12>sword_up_air:0": [
+-6,
+6
+],
+"sword_spin_run:13>sword_air:0": [
+14,
+1
+],
+"sword_spin_run:13>sword_air_air:0": [
+6,
+-4
+],
+"sword_spin_run:13>sword_air_downfwd:0": [
+6,
+-4
+],
+"sword_spin_run:13>sword_air_upfwd:0": [
+6,
+-4
+],
+"sword_spin_run:13>sword_cleave_charge:0": [
+-7,
+0
+],
+"sword_spin_run:13>sword_down:0": [
+-6,
+2
+],
+"sword_spin_run:13>sword_down_down:0": [
+-6,
+2
+],
+"sword_spin_run:13>sword_hit1:0": [
+14,
+7
+],
+"sword_spin_run:13>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_spin_run:13>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_spin_run:13>sword_hit1_run:0": [
+-12,
+2
+],
+"sword_spin_run:13>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_spin_run:13>sword_hit2:0": [
+13,
+2
+],
+"sword_spin_run:13>sword_hit2_run:0": [
+-14,
+2
+],
+"sword_spin_run:13>sword_hit2_upfwd:0": [
+13,
+2
+],
+"sword_spin_run:13>sword_hit3:0": [
+11,
+4
+],
+"sword_spin_run:13>sword_hit3_run:0": [
+-12,
+2
+],
+"sword_spin_run:13>sword_reap:0": [
+0,
+7
+],
+"sword_spin_run:13>sword_up_air:0": [
+-6,
+6
+],
+"sword_spin_run_r10:10>sword_air:0": [
+14,
+1
+],
+"sword_spin_run_r10:10>sword_air_air:0": [
+7,
+-2
+],
+"sword_spin_run_r10:10>sword_air_downfwd:0": [
+7,
+-2
+],
+"sword_spin_run_r10:10>sword_air_upfwd:0": [
+7,
+-2
+],
+"sword_spin_run_r10:10>sword_cleave_charge:0": [
+-6,
+1
+],
+"sword_spin_run_r10:10>sword_cleave_hit:0": [
+-2,
+5
+],
+"sword_spin_run_r10:10>sword_down:0": [
+-6,
+3
+],
+"sword_spin_run_r10:10>sword_down_down:0": [
+-6,
+3
+],
+"sword_spin_run_r10:10>sword_hit1:0": [
+14,
+7
+],
+"sword_spin_run_r10:10>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_spin_run_r10:10>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_spin_run_r10:10>sword_hit1_run:0": [
+-10,
+3
+],
+"sword_spin_run_r10:10>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_spin_run_r10:10>sword_hit2:0": [
+14,
+4
+],
+"sword_spin_run_r10:10>sword_hit2_run:0": [
+-13,
+2
+],
+"sword_spin_run_r10:10>sword_hit2_upfwd:0": [
+14,
+4
+],
+"sword_spin_run_r10:10>sword_hit3:0": [
+10,
+10
+],
+"sword_spin_run_r10:10>sword_hit3_run:0": [
+-10,
+3
+],
+"sword_spin_run_r10:10>sword_reap:0": [
+2,
+8
+],
+"sword_spin_run_r10:10>sword_up:0": [
+4,
+5
+],
+"sword_spin_run_r10:10>sword_up_air:0": [
+-4,
+5
+],
+"sword_spin_run_r10:11>sword_air:0": [
+14,
+1
+],
+"sword_spin_run_r10:11>sword_air_air:0": [
+7,
+-4
+],
+"sword_spin_run_r10:11>sword_air_downfwd:0": [
+7,
+-4
+],
+"sword_spin_run_r10:11>sword_air_upfwd:0": [
+7,
+-4
+],
+"sword_spin_run_r10:11>sword_cleave_charge:0": [
+-5,
+0
+],
+"sword_spin_run_r10:11>sword_cleave_hit_air:0": [
+5,
+0
+],
+"sword_spin_run_r10:11>sword_down:0": [
+-6,
+0
+],
+"sword_spin_run_r10:11>sword_down_down:0": [
+-6,
+0
+],
+"sword_spin_run_r10:11>sword_hit1:0": [
+14,
+7
+],
+"sword_spin_run_r10:11>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_spin_run_r10:11>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_spin_run_r10:11>sword_hit1_run:0": [
+-9,
+0
+],
+"sword_spin_run_r10:11>sword_hit1_upfwd:0": [
+14,
+7
+],
+"sword_spin_run_r10:11>sword_hit2:0": [
+14,
+1
+],
+"sword_spin_run_r10:11>sword_hit2_run:0": [
+-12,
+0
+],
+"sword_spin_run_r10:11>sword_hit2_upfwd:0": [
+14,
+1
+],
+"sword_spin_run_r10:11>sword_hit3:0": [
+11,
+12
+],
+"sword_spin_run_r10:11>sword_hit3_run:0": [
+-9,
+0
+],
+"sword_spin_run_r10:11>sword_reap:0": [
+3,
+7
+],
+"sword_spin_run_r10:11>sword_spin_air:0": [
+2,
+-6
+],
+"sword_spin_run_r10:11>sword_up:0": [
+5,
+2
+],
+"sword_spin_run_r10:11>sword_up_air:0": [
+-3,
+5
+],
+"sword_spin_run_r10:8>sword_air:0": [
+13,
+0
+],
+"sword_spin_run_r10:8>sword_air_air:0": [
+4,
+-6
+],
+"sword_spin_run_r10:8>sword_air_downfwd:0": [
+4,
+-6
+],
+"sword_spin_run_r10:8>sword_air_upfwd:0": [
+4,
+-6
+],
+"sword_spin_run_r10:8>sword_down:0": [
+-7,
+0
+],
+"sword_spin_run_r10:8>sword_down_down:0": [
+-7,
+0
+],
+"sword_spin_run_r10:8>sword_hit1:0": [
+13,
+6
+],
+"sword_spin_run_r10:8>sword_hit1_heavy:0": [
+11,
+4
+],
+"sword_spin_run_r10:8>sword_hit1_quick:0": [
+11,
+4
+],
+"sword_spin_run_r10:8>sword_hit1_run:0": [
+-11,
+-2
+],
+"sword_spin_run_r10:8>sword_hit1_upfwd:0": [
+13,
+6
+],
+"sword_spin_run_r10:8>sword_hit2:0": [
+9,
+-2
+],
+"sword_spin_run_r10:8>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_spin_run_r10:8>sword_hit2_upfwd:0": [
+9,
+-2
+],
+"sword_spin_run_r10:8>sword_hit3:0": [
+11,
+2
+],
+"sword_spin_run_r10:8>sword_hit3_run:0": [
+-11,
+-2
+],
+"sword_spin_run_r10:8>sword_reap:0": [
+2,
+6
+],
+"sword_spin_run_r10:9>sword_air:0": [
+14,
+-2
+],
+"sword_spin_run_r10:9>sword_air_air:0": [
+6,
+-5
+],
+"sword_spin_run_r10:9>sword_air_downfwd:0": [
+6,
+-5
+],
+"sword_spin_run_r10:9>sword_air_upfwd:0": [
+6,
+-5
+],
+"sword_spin_run_r10:9>sword_hit1:0": [
+14,
+4
+],
+"sword_spin_run_r10:9>sword_hit1_heavy:0": [
+13,
+5
+],
+"sword_spin_run_r10:9>sword_hit1_quick:0": [
+13,
+5
+],
+"sword_spin_run_r10:9>sword_hit1_run:0": [
+-11,
+0
+],
+"sword_spin_run_r10:9>sword_hit1_upfwd:0": [
+14,
+4
+],
+"sword_spin_run_r10:9>sword_hit2:0": [
+9,
+0
+],
+"sword_spin_run_r10:9>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_spin_run_r10:9>sword_hit2_upfwd:0": [
+9,
+0
+],
+"sword_spin_run_r10:9>sword_hit3:0": [
+10,
+6
+],
+"sword_spin_run_r10:9>sword_hit3_run:0": [
+-11,
+0
+],
+"sword_spin_run_r10:9>sword_reap:0": [
+2,
+7
+],
+"sword_spin_run_r10:9>sword_up_air:0": [
+-4,
+6
+],
+"sword_up:3>sword_air:0": [
+13,
+-6
+],
+"sword_up:3>sword_air_air:0": [
+2,
+-5
+],
+"sword_up:3>sword_air_downfwd:0": [
+2,
+-5
+],
+"sword_up:3>sword_air_upfwd:0": [
+2,
+-5
+],
+"sword_up:3>sword_cleave_charge:0": [
+-9,
+0
+],
+"sword_up:3>sword_cleave_hit:0": [
+-6,
+0
+],
+"sword_up:3>sword_cleave_hit_air:0": [
+-5,
+-7
+],
+"sword_up:3>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_up:3>sword_cleave_hit_run_r10:0": [
+-6,
+3
+],
+"sword_up:3>sword_down:0": [
+-10,
+0
+],
+"sword_up:3>sword_down_down:0": [
+-10,
+0
+],
+"sword_up:3>sword_hit1:0": [
+13,
+0
+],
+"sword_up:3>sword_hit1_heavy:0": [
+9,
+2
+],
+"sword_up:3>sword_hit1_quick:0": [
+9,
+2
+],
+"sword_up:3>sword_hit1_run:0": [
+-14,
+0
+],
+"sword_up:3>sword_hit1_upfwd:0": [
+13,
+0
+],
+"sword_up:3>sword_hit2:0": [
+6,
+-3
+],
+"sword_up:3>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_up:3>sword_hit2_upfwd:0": [
+6,
+-3
+],
+"sword_up:3>sword_hit3:0": [
+8,
+1
+],
+"sword_up:3>sword_hit3_run:0": [
+-14,
+0
+],
+"sword_up:3>sword_reap:0": [
+-3,
+8
+],
+"sword_up:3>sword_spin_air:0": [
+-4,
+-5
+],
+"sword_up:3>sword_spin_run_r10:0": [
+-5,
+5
+],
+"sword_up:3>sword_up_air:0": [
+-8,
+4
+],
+"sword_up:4>sword_air:0": [
+11,
+-4
+],
+"sword_up:4>sword_air_air:0": [
+3,
+-5
+],
+"sword_up:4>sword_air_downfwd:0": [
+3,
+-5
+],
+"sword_up:4>sword_air_upfwd:0": [
+3,
+-5
+],
+"sword_up:4>sword_cleave_charge:0": [
+-11,
+0
+],
+"sword_up:4>sword_cleave_hit:0": [
+-6,
+0
+],
+"sword_up:4>sword_cleave_hit_air:0": [
+-5,
+-4
+],
+"sword_up:4>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_up:4>sword_cleave_hit_run_r10:0": [
+-7,
+-1
+],
+"sword_up:4>sword_down:0": [
+-10,
+-1
+],
+"sword_up:4>sword_down_down:0": [
+-10,
+-1
+],
+"sword_up:4>sword_hit1:0": [
+11,
+2
+],
+"sword_up:4>sword_hit1_run:0": [
+-14,
+1
+],
+"sword_up:4>sword_hit1_upfwd:0": [
+11,
+2
+],
+"sword_up:4>sword_hit2:0": [
+7,
+0
+],
+"sword_up:4>sword_hit2_run:0": [
+-14,
+0
+],
+"sword_up:4>sword_hit2_upfwd:0": [
+7,
+0
+],
+"sword_up:4>sword_hit3_run:0": [
+-14,
+1
+],
+"sword_up:4>sword_reap_run:0": [
+-5,
+-1
+],
+"sword_up:4>sword_spin_air:0": [
+-5,
+-8
+],
+"sword_up:4>sword_spin_run_r10:0": [
+-7,
+-1
+],
+"sword_up:4>sword_up_air:0": [
+-11,
+-2
+],
+"sword_up:5>sword_air:0": [
+12,
+-6
+],
+"sword_up:5>sword_air_air:0": [
+3,
+-7
+],
+"sword_up:5>sword_air_downfwd:0": [
+3,
+-7
+],
+"sword_up:5>sword_air_upfwd:0": [
+3,
+-7
+],
+"sword_up:5>sword_cleave_charge:0": [
+-10,
+-1
+],
+"sword_up:5>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_up:5>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_up:5>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_up:5>sword_cleave_hit_run_r10:0": [
+-5,
+0
+],
+"sword_up:5>sword_down:0": [
+-10,
+-3
+],
+"sword_up:5>sword_down_down:0": [
+-10,
+-3
+],
+"sword_up:5>sword_hit1:0": [
+12,
+0
+],
+"sword_up:5>sword_hit1_heavy:0": [
+8,
+2
+],
+"sword_up:5>sword_hit1_quick:0": [
+8,
+2
+],
+"sword_up:5>sword_hit1_run:0": [
+-14,
+-1
+],
+"sword_up:5>sword_hit1_upfwd:0": [
+12,
+0
+],
+"sword_up:5>sword_hit2:0": [
+7,
+-1
+],
+"sword_up:5>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_up:5>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_up:5>sword_hit3:0": [
+8,
+1
+],
+"sword_up:5>sword_hit3_run:0": [
+-14,
+-1
+],
+"sword_up:5>sword_reap_air:0": [
+-5,
+-7
+],
+"sword_up:5>sword_reap_run:0": [
+-5,
+-1
+],
+"sword_up:5>sword_spin_air:0": [
+-5,
+-8
+],
+"sword_up:5>sword_up_air:0": [
+-8,
+4
+],
+"sword_up:6>sword_air:0": [
+13,
+-10
+],
+"sword_up:6>sword_air_air:0": [
+3,
+-6
+],
+"sword_up:6>sword_air_downfwd:0": [
+3,
+-6
+],
+"sword_up:6>sword_air_upfwd:0": [
+3,
+-6
+],
+"sword_up:6>sword_cleave_charge:0": [
+-10,
+-1
+],
+"sword_up:6>sword_cleave_hit:0": [
+-5,
+-1
+],
+"sword_up:6>sword_cleave_hit_air:0": [
+-5,
+-8
+],
+"sword_up:6>sword_cleave_hit_run:0": [
+-6,
+-1
+],
+"sword_up:6>sword_cleave_hit_run_r10:0": [
+-5,
+-1
+],
+"sword_up:6>sword_down:0": [
+-11,
+-1
+],
+"sword_up:6>sword_down_down:0": [
+-11,
+-1
+],
+"sword_up:6>sword_hit1:0": [
+13,
+-4
+],
+"sword_up:6>sword_hit1_heavy:0": [
+11,
+-4
+],
+"sword_up:6>sword_hit1_quick:0": [
+11,
+-4
+],
+"sword_up:6>sword_hit1_run:0": [
+-14,
+-6
+],
+"sword_up:6>sword_hit1_upfwd:0": [
+13,
+-4
+],
+"sword_up:6>sword_hit2:0": [
+7,
+-1
+],
+"sword_up:6>sword_hit2_run:0": [
+-14,
+-1
+],
+"sword_up:6>sword_hit2_upfwd:0": [
+7,
+-1
+],
+"sword_up:6>sword_hit3:0": [
+7,
+1
+],
+"sword_up:6>sword_hit3_run:0": [
+-14,
+-6
+],
+"sword_up:6>sword_reap_run:0": [
+-5,
+-1
+],
+"sword_up:6>sword_spin_air:0": [
+-4,
+-9
+],
+"sword_up:6>sword_up_air:0": [
+-8,
+3
+],
+"sword_up_air:3>sword_air:0": [
+14,
+-3
+],
+"sword_up_air:3>sword_air_air:0": [
+10,
+-3
+],
+"sword_up_air:3>sword_air_downfwd:0": [
+10,
+-3
+],
+"sword_up_air:3>sword_air_upfwd:0": [
+10,
+-3
+],
+"sword_up_air:3>sword_hit1:0": [
+14,
+3
+],
+"sword_up_air:3>sword_hit1_heavy:0": [
+13,
+4
+],
+"sword_up_air:3>sword_hit1_quick:0": [
+13,
+4
+],
+"sword_up_air:3>sword_hit1_run:0": [
+-10,
+5
+],
+"sword_up_air:3>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_up_air:3>sword_hit2:0": [
+13,
+1
+],
+"sword_up_air:3>sword_hit2_run:0": [
+-10,
+-4
+],
+"sword_up_air:3>sword_hit2_upfwd:0": [
+13,
+1
+],
+"sword_up_air:3>sword_hit3:0": [
+14,
+3
+],
+"sword_up_air:3>sword_hit3_run:0": [
+-10,
+5
+],
+"sword_up_air:3>sword_reap:0": [
+4,
+6
+],
+"sword_up_air:3>sword_spin:0": [
+6,
+4
+],
+"sword_up_air:3>sword_spin_run:0": [
+5,
+3
+],
+"sword_up_air:3>sword_up:0": [
+7,
+3
+],
+"sword_up_air:4>sword_air:0": [
+14,
+-3
+],
+"sword_up_air:4>sword_air_air:0": [
+10,
+-3
+],
+"sword_up_air:4>sword_air_downfwd:0": [
+10,
+-3
+],
+"sword_up_air:4>sword_air_upfwd:0": [
+10,
+-3
+],
+"sword_up_air:4>sword_hit1:0": [
+14,
+3
+],
+"sword_up_air:4>sword_hit1_heavy:0": [
+12,
+3
+],
+"sword_up_air:4>sword_hit1_quick:0": [
+12,
+3
+],
+"sword_up_air:4>sword_hit1_run:0": [
+-10,
+5
+],
+"sword_up_air:4>sword_hit1_upfwd:0": [
+14,
+3
+],
+"sword_up_air:4>sword_hit2:0": [
+13,
+1
+],
+"sword_up_air:4>sword_hit2_run:0": [
+-10,
+-4
+],
+"sword_up_air:4>sword_hit2_upfwd:0": [
+13,
+1
+],
+"sword_up_air:4>sword_hit3:0": [
+14,
+3
+],
+"sword_up_air:4>sword_hit3_run:0": [
+-10,
+5
+],
+"sword_up_air:4>sword_reap:0": [
+4,
+6
+],
+"sword_up_air:4>sword_spin:0": [
+6,
+4
+],
+"sword_up_air:4>sword_spin_run:0": [
+5,
+3
+],
+"sword_up_air:4>sword_up:0": [
+7,
+3
+],
+"sword_up_air:5>sword_air:0": [
+14,
+-1
+],
+"sword_up_air:5>sword_air_air:0": [
+10,
+-3
+],
+"sword_up_air:5>sword_air_downfwd:0": [
+10,
+-3
+],
+"sword_up_air:5>sword_air_upfwd:0": [
+10,
+-3
+],
+"sword_up_air:5>sword_cleave_hit:0": [
+1,
+5
+],
+"sword_up_air:5>sword_cleave_hit_run:0": [
+2,
+5
+],
+"sword_up_air:5>sword_cleave_hit_run_r10:0": [
+2,
+5
+],
+"sword_up_air:5>sword_hit1:0": [
+14,
+5
+],
+"sword_up_air:5>sword_hit1_heavy:0": [
+14,
+7
+],
+"sword_up_air:5>sword_hit1_quick:0": [
+14,
+7
+],
+"sword_up_air:5>sword_hit1_run:0": [
+-10,
+7
+],
+"sword_up_air:5>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_up_air:5>sword_hit2:0": [
+13,
+0
+],
+"sword_up_air:5>sword_hit2_run:0": [
+-13,
+8
+],
+"sword_up_air:5>sword_hit2_upfwd:0": [
+13,
+0
+],
+"sword_up_air:5>sword_hit3:0": [
+14,
+3
+],
+"sword_up_air:5>sword_hit3_run:0": [
+-10,
+7
+],
+"sword_up_air:5>sword_reap:0": [
+4,
+8
+],
+"sword_up_air:5>sword_reap_air:0": [
+2,
+5
+],
+"sword_up_air:5>sword_spin:0": [
+5,
+4
+],
+"sword_up_air:5>sword_spin_run:0": [
+5,
+3
+],
+"sword_up_air:5>sword_up:0": [
+7,
+3
+],
+"sword_up_air:6>sword_air:0": [
+14,
+-1
+],
+"sword_up_air:6>sword_air_air:0": [
+8,
+-2
+],
+"sword_up_air:6>sword_air_downfwd:0": [
+8,
+-2
+],
+"sword_up_air:6>sword_air_upfwd:0": [
+8,
+-2
+],
+"sword_up_air:6>sword_cleave_charge:0": [
+-2,
+5
+],
+"sword_up_air:6>sword_cleave_charge_run:0": [
+2,
+6
+],
+"sword_up_air:6>sword_cleave_hit_run:0": [
+1,
+5
+],
+"sword_up_air:6>sword_cleave_hit_run_r10:0": [
+1,
+6
+],
+"sword_up_air:6>sword_hit1:0": [
+14,
+5
+],
+"sword_up_air:6>sword_hit1_heavy:0": [
+14,
+6
+],
+"sword_up_air:6>sword_hit1_quick:0": [
+14,
+6
+],
+"sword_up_air:6>sword_hit1_run:0": [
+-10,
+1
+],
+"sword_up_air:6>sword_hit1_upfwd:0": [
+14,
+5
+],
+"sword_up_air:6>sword_hit2:0": [
+12,
+-1
+],
+"sword_up_air:6>sword_hit2_run:0": [
+-11,
+0
+],
+"sword_up_air:6>sword_hit2_upfwd:0": [
+12,
+-1
+],
+"sword_up_air:6>sword_hit3:0": [
+14,
+3
+],
+"sword_up_air:6>sword_hit3_run:0": [
+-10,
+1
+],
+"sword_up_air:6>sword_reap:0": [
+3,
+5
+],
+"sword_up_air:6>sword_reap_run:0": [
+2,
+6
+],
+"sword_up_air:6>sword_spin:0": [
+5,
+2
+],
+"sword_up_air:6>sword_spin_run:0": [
+3,
+5
+],
+"sword_up_air:6>sword_spin_run_r10:0": [
+2,
+7
+],
+"sword_up_air:6>sword_up:0": [
+7,
+3
+]
+},
+"min": 5
+}

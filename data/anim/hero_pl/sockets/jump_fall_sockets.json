@@ -1,0 +1,152 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "jump_fall",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "jump_fall": {
+   "dir": "",
+   "mask": "masks/jump_fall.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      27,
+      58
+     ],
+     "foot_r": [
+      36,
+      59
+     ],
+     "head": [
+      34,
+      17
+     ],
+     "back": [
+      22,
+      29
+     ],
+     "hand": [
+      36,
+      36
+     ],
+     "hand_back": [
+      28,
+      57
+     ],
+     "boots_px": 43,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      36,
+      23
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      32,
+      59
+     ],
+     "foot_r": [
+      32,
+      59
+     ],
+     "head": [
+      35,
+      16
+     ],
+     "back": [
+      30,
+      29
+     ],
+     "hand": [
+      34,
+      34
+     ],
+     "hand_back": [
+      32,
+      58
+     ],
+     "boots_px": 25,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      36,
+      22
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      35,
+      59
+     ],
+     "foot_r": [
+      35,
+      59
+     ],
+     "head": [
+      34,
+      14
+     ],
+     "back": [
+      30,
+      27
+     ],
+     "hand": [
+      36,
+      58
+     ],
+     "hand_back": [
+      34,
+      32
+     ],
+     "boots_px": 20,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      36,
+      20
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      30,
+      59
+     ],
+     "foot_r": [
+      30,
+      59
+     ],
+     "head": [
+      33,
+      15
+     ],
+     "back": [
+      30,
+      28
+     ],
+     "hand": [
+      36,
+      34
+     ],
+     "hand_back": [
+      30,
+      58
+     ],
+     "boots_px": 24,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      36,
+      21
+     ]
+    }
+   ]
+  }
+ }
+}

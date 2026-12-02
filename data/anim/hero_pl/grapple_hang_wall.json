@@ -1,0 +1,89 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "hug_0",
+   "src": "takes/r12_hug_d/warm/f06.png",
+   "hold": 10,
+   "shift": [
+    -6,
+    10
+   ]
+  },
+  {
+   "name": "hug_1",
+   "src": "takes/r12_hug_d/warm/f07.png",
+   "hold": 10,
+   "shift": [
+    -6,
+    10
+   ]
+  },
+  {
+   "name": "hug_2",
+   "src": "takes/r12_hug_d/warm/f08.png",
+   "hold": 10,
+   "shift": [
+    -6,
+    10
+   ]
+  },
+  {
+   "name": "hug_3",
+   "src": "takes/r12_hug_d/warm/f07.png",
+   "hold": 10,
+   "shift": [
+    -6,
+    10
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  10,
+  10,
+  10,
+  10
+ ],
+ "ticks": 40,
+ "clip": "grapple_hang_wall",
+ "feet_x": [
+  15.0,
+  14.0,
+  14.0,
+  14.0
+ ],
+ "front_foot_x": [
+  33.5,
+  33.5,
+  33.5,
+  33.5
+ ],
+ "grip": [
+  [
+   -5,
+   -24
+  ],
+  [
+   -6,
+   -24
+  ],
+  [
+   -6,
+   -23
+  ],
+  [
+   -6,
+   -24
+  ]
+ ],
+ "wall": "front",
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

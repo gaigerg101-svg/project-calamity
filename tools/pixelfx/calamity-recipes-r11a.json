@@ -1,0 +1,4 @@
+{
+ "_about": "Run 11 lane A: the sword parry catch flash (lead b2 note: ONE short flash on the blade, <= 16 px, no crossed edges, no ring). tools/fx_import.py --recipe parry_flash_r11",
+ "parry_flash_r11": {"effect": "calamity/parry-flash", "opts": {"height": 8, "scale": 0.28, "ring": 0, "edges": 0, "nsparks": 8, "spark": 0.16}, "angles": [0], "angle_opt": "angle", "snap": "ichor,white", "ramp": "ichor", "kind": "spark", "max": 24, "pad": 1, "fps": 30, "tail_min": 2}
+}

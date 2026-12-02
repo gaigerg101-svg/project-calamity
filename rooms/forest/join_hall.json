@@ -1,0 +1,146 @@
+{
+ "_about": "Run 29 W: the showcase route's join (ShowcaseRoute): the climb out of the Forest after the Sapheart, the trees thinning to the dusk with Cairnspire's lights ahead (Run 28's painted threshold band), then the Hall's gate (the Processional). Take 3 (the fresh critic, 2.5): the climb's root ledges + the props dulled (j0 = s3's r29 art), l3 moved so its end never shows (\"a pale band at a hard vertical line\"), the dusk band's edge a dark silhouette, the loam thinning over the road and the road's earth darkened toward the forest (tools/r29/w_join29.py, w_props29.py).",
+ "floor_y": 320,
+ "land_drop_px": 0,
+ "exit_pad_px": 24,
+ "top": -40,
+ "bottom": 360,
+ "art_y0": -360,
+ "exit": "hall",
+ "chunks": [
+  {
+   "id": "j0",
+   "path": "res://rooms/forest/chunks/j0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "j1",
+   "path": "res://rooms/forest/chunks/j1.tscn",
+   "x0": 640,
+   "x1": 1920
+  }
+ ],
+ "climb": [
+  [
+   148,
+   266
+  ],
+  [
+   148,
+   212
+  ],
+  [
+   148,
+   158
+  ],
+  [
+   148,
+   104
+  ],
+  [
+   148,
+   40
+  ]
+ ],
+ "climb_x": [
+  0,
+  380
+ ],
+ "start_x": 48,
+ "stream_ahead": 2,
+ "grade": [
+  [
+   300,
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   900,
+   1.06,
+   0.88,
+   0.78
+  ]
+ ],
+ "grade_snow": [
+  [
+   300,
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   1000,
+   0.93,
+   0.97,
+   1.04
+  ],
+  [
+   1750,
+   0.89,
+   0.94,
+   1.07
+  ]
+ ],
+ "layers": [
+  {
+   "id": "p0",
+   "path": "res://art/arenas/forest/p0.png",
+   "scroll": 0.0,
+   "emit": false,
+   "x": 0
+  },
+  {
+   "id": "gwf",
+   "path": "res://art/arenas/forest/gwf.png",
+   "scroll": 0.12,
+   "emit": false,
+   "x": -499
+  },
+  {
+   "id": "l3",
+   "path": "res://art/arenas/forest/l3.png",
+   "scroll": 0.5,
+   "emit": false,
+   "x": -1440
+  },
+  {
+   "id": "l5",
+   "path": "res://art/arenas/forest/l5.png",
+   "scroll": 0.85,
+   "emit": false,
+   "x": -3536
+  },
+  {
+   "id": "vb",
+   "path": "res://art/arenas/forest/join29_vb.png",
+   "scroll": 0.4155844155844156,
+   "emit": false,
+   "x": 532
+  },
+  {
+   "id": "vb_emit",
+   "path": "res://art/arenas/forest/join29_vb_emit.png",
+   "scroll": 0.4155844155844156,
+   "emit": true,
+   "x": 532
+  }
+ ],
+ "top_zones": [
+  {
+   "x0": 0,
+   "x1": 640,
+   "top": -170
+  }
+ ],
+ "layers_t43": [
+  {
+   "id": "t43_mid",
+   "path": "res://art/arenas/forest/t43_mid.png",
+   "scroll": 0.7,
+   "emit": false,
+   "x": 0
+  }
+ ]
+}

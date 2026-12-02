@@ -1,0 +1,64 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/d0_play.png" id="2_play"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/deep/glowcap.png" id="3_cap"]
+[ext_resource type="Script" path="res://game/world/forest/glow_pool.gd" id="4_pool"]
+[ext_resource type="Script" path="res://game/fx/ground_fog.gd" id="5_fog"]
+[ext_resource type="Script" path="res://game/world/forest/prop_shadow.gd" id="32_shadow"]
+
+[ext_resource type="Script" path="res://game/world/forest/floor_rim.gd" id="40_rim"]
+[ext_resource type="PackedScene" path="res://rooms/forest/look/d0_look.tscn" id="99_alook"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[node name="D0" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+greybox = false
+top = -360.0
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1
+
+[node name="Cap1" type="Sprite2D" parent="."]
+z_index = -8
+texture = ExtResource("3_cap")
+centered = false
+flip_h = true
+position = Vector2(268, 253)
+texture_filter = 1
+
+[node name="HollowFog" type="Node2D" parent="."]
+script = ExtResource("5_fog")
+x_from = 0.0
+x_to = 640.0
+floor_y = 320.0
+band_h = 24.0
+fog_color = Color(0.31, 0.48, 0.46, 1)
+alphas = Vector3(0.16, 0.26, 0.36)
+
+[node name="Pool1" type="Node2D" parent="."]
+script = ExtResource("4_pool")
+position = Vector2(324, 320)
+
+[node name="ALook" parent="." instance=ExtResource("99_alook")]
+
+[node name="CapShadow" type="Node2D" parent="."]
+script = ExtResource("32_shadow")
+position = Vector2(324, 320)
+width = 120.0
+
+; Run 35 M item 5: the glowcap lights the moss on the floor's lip so the walk line reads (FloorRim: a solid 2 px rim, brightest near the cap)
+[node name="FloorRim" type="Node2D" parent="."]
+script = ExtResource("40_rim")
+x0 = 0.0
+x1 = 620.0
+y = 320.0
+source_x = 268.0
+

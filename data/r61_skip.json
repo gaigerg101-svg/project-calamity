@@ -1,0 +1,23 @@
+{
+ "_about": "Run 61 F (N9, GG 1 Dec: 'a button in the base game when you press esape that allow sthe user to go to next room is experincing a bug soo it will just open the next room no matter what'; STORY > R61 MENU): Esc > SKIP ROOM. The route's JUMP TO beats (data/test/jumps.json) in the order a player meets them. Inside a place the next room is the next beat ahead of him; a boss arena's next room is the beat after its boss (the result 'skipped', no Kill / Spare); 'END' is the route's end (R59Route.end: the corridor's END OF CHAPTER 1). Never the Hall, the finale or an ending. 'boss' names the GameState.boss_results id. 'needs': a scope function that must answer true for the beat to be on the route ('final_boss' = R59Scope.final_boss, 'eye' = the Warden's Eye's row when the R57 Wasteland boss is OFF). 'gives': the powers a skipped boss's death gives (['gives_route'] too with lane B's R61 ROUTE ON). The yard and the story steps have their own seams (tutorial58.r61_skip, Story.next). Lane D's Snow cut and lane B's route may change rooms: edit this list.",
+ "route": [
+  {"beat": "forest_edge"}, {"beat": "forest_wake"}, {"beat": "forest_shrine"}, {"beat": "forest_bloom"}, {"beat": "forest_climb"}, {"beat": "forest_pit"}, {"beat": "forest_calm"},
+  {"beat": "deep_start"}, {"beat": "deep_mid"}, {"beat": "deep_canopy"}, {"beat": "deep_end"},
+  {"beat": "sapheart", "boss": "forest", "gives": ["double_jump"], "gives_route": ["grapple"]},
+  {"beat": "climb_out"},
+  {"beat": "snow_s1"}, {"beat": "snow_crown"}, {"beat": "snow_s2"}, {"beat": "snow_shrine"}, {"beat": "snow_gorge"},
+  {"beat": "snow_s3"}, {"beat": "snow_falls_top"},
+  {"beat": "snow_s4"}, {"beat": "snow_s5"}, {"beat": "snow_yard"},
+  {"beat": "snow_s6"},
+  {"beat": "snow_boss49", "boss": "rimefang"},
+  {"beat": "snow_ribgate"},
+  {"beat": "wasteland_w1"}, {"beat": "wasteland_sump"}, {"beat": "wasteland_lamp"}, {"beat": "wasteland_w2"}, {"beat": "wasteland_crater"}, {"beat": "wasteland_nest"},
+  {"beat": "wasteland_w3"}, {"beat": "wasteland_swing"}, {"beat": "wasteland_longswing"}, {"beat": "wasteland_quarry"}, {"beat": "wasteland_bellows"}, {"beat": "wasteland_w4"},
+  {"beat": "wasteland_rise"}, {"beat": "wasteland_approach"},
+  {"beat": "wasteland_eye", "boss": "eye", "needs": "eye"},
+  {"beat": "wasteland_r57", "boss": "machine", "needs": "r57"},
+  {"beat": "cairnspire", "needs": "final_boss"},
+  {"beat": "cairnspire_r59", "boss": "r59_boss", "needs": "final_boss"},
+  {"beat": "END"}
+ ]
+}

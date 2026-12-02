@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/fx/light_shaft.gd" id="1_shaft"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="2_mover"]
+
+[node name="ALook" type="Node2D"]
+
+[node name="Shaft1" type="Node2D" parent="."]
+position = Vector2(160, -40)
+script = ExtResource("1_shaft")
+dir = Vector2(0.25, 1)
+half_w = 4.0
+spread = 0.2
+length_px = 360.0
+ray_color = Color(0.667, 0.702, 0.58, 1)
+alphas = Vector3(0.05, 0.08, 0.12)
+seed_n = 2.0
+
+[node name="Shaft2" type="Node2D" parent="."]
+position = Vector2(520, -40)
+script = ExtResource("1_shaft")
+dir = Vector2(0.25, 1)
+half_w = 5.0
+spread = 0.2
+length_px = 360.0
+ray_color = Color(0.667, 0.702, 0.58, 1)
+alphas = Vector3(0.05, 0.08, 0.12)
+seed_n = 4.0
+
+[node name="Shaft3" type="Node2D" parent="."]
+position = Vector2(820, -40)
+script = ExtResource("1_shaft")
+dir = Vector2(0.25, 1)
+half_w = 4.0
+spread = 0.2
+length_px = 360.0
+ray_color = Color(0.667, 0.702, 0.58, 1)
+alphas = Vector3(0.05, 0.08, 0.12)
+seed_n = 6.0
+
+[node name="Crows" type="Node2D" parent="."]
+script = ExtResource("2_mover")
+kind = "birds"
+count = 4
+area = Rect2(40, -30, 880, 40)
+color = Color(0.1, 0.08, 0.12, 1)
+color2 = Color(0.16, 0.13, 0.2, 1)
+speed = 0.35
+seed_n = 31

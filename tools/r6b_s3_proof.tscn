@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/r6b_s3_proof.gd" id="1"]
+
+[node name="R6bS3Proof" type="Node"]
+script = ExtResource("1")

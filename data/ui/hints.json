@@ -1,0 +1,433 @@
+{
+ "_about": "Run 34 lane U (GG, class playtest 18 Nov: 'too many words on screen'; key hints floated in the air). THE hint table: every on-screen hint a player meets lives here, one place. Numbers (hints.max_words 3, hints.plant_px 56) are in data/config.json. Rules (tests/r34_u_hints_test.gd reads this file): a cap or card is <= max_words words (a word = a token with a letter; numbers, key glyphs and {action} slots are not words); a cap is a drawn key plate with its glyphs from the InputMap and stands on the floor ('stand': plant = planted on the floor ahead of him when it shows; thing = on the floor beside the thing it teaches (the Mawroot); lip = on the floor at the gap's lip). Read by OpeningKeyPrompt / StoryKeyPrompt / FootCaps / KitMoment / GapCap / the Mawroot, WeaponMoment / BigMoment (cards), the HUD keys card (keys), the Esc menu (esc). F2 FEEL > R34 SHORT HINTS ON = this table and the floor; OFF = Run 33's strings and the head-height plate.",
+ "caps": {
+  "move": {
+   "keys": [
+    "move_left",
+    "move_right"
+   ],
+   "words": "MOVE",
+   "stand": "plant",
+   "arrows": true
+  },
+  "drift": {
+   "keys": [
+    "move_left",
+    "move_right"
+   ],
+   "words": "MOVE",
+   "stand": "plant",
+   "arrows": true
+  },
+  "jump": {
+   "keys": [
+    "jump"
+   ],
+   "words": "JUMP",
+   "stand": "plant"
+  },
+  "hold_jump": {
+   "keys": [
+    "jump"
+   ],
+   "words": "HOLD JUMP",
+   "stand": "plant"
+  },
+  "combo": {
+   "keys": [
+    "attack_a"
+   ],
+   "words": "COMBO",
+   "stand": "plant"
+  },
+  "air_attack": {
+   "keys": [
+    "jump",
+    "attack_a"
+   ],
+   "words": "AIR ATTACK",
+   "stand": "plant"
+  },
+  "attack": {
+   "keys": [
+    "attack_a"
+   ],
+   "words": "ATTACK",
+   "stand": "plant"
+  },
+  "parry": {
+   "keys": [
+    "parry"
+   ],
+   "words": "PARRY",
+   "stand": "thing"
+  },
+  "duel": {
+   "keys": [
+    "parry"
+   ],
+   "words": "PARRY",
+   "stand": "plant"
+  },
+  "dash": {
+   "keys": [
+    "dash"
+   ],
+   "words": "DASH",
+   "stand": "lip"
+  },
+  "flare": {
+   "keys": [
+    "jump"
+   ],
+   "words": "FLARE",
+   "stand": "plant"
+  },
+  "grapple": {
+   "keys": [
+    "grapple"
+   ],
+   "words": "GRAPPLE",
+   "stand": "plant"
+  },
+  "drop": {
+   "keys": [
+    "move_down"
+   ],
+   "words": "DROP",
+   "stand": "plant"
+  },
+  "grimoire": {
+   "keys": [
+    "skills"
+   ],
+   "words": "GRIMOIRE",
+   "stand": "plant"
+  },
+  "double_jump": {
+   "keys": [
+    "jump",
+    "jump"
+   ],
+   "words": "JUMP TWICE",
+   "stand": "plant"
+  },
+  "pick": {
+   "keys": [
+    "weapon_1",
+    "weapon_2",
+    "weapon_3"
+   ],
+   "words": "CHOOSE",
+   "stand": "weapon"
+  },
+  "shrine": {
+   "keys": [
+    "interact"
+   ],
+   "words": "TOUCH",
+   "stand": "thing"
+  },
+  "r56_jump_up": {
+   "keys": [
+    "jump"
+   ],
+   "words": "JUMP UP",
+   "stand": "thing",
+   "_r56": "Run 56 T: the yard's first lesson (the crates), planted at the first crate"
+  },
+  "r56_jump_gap": {
+   "keys": [
+    "jump"
+   ],
+   "words": "JUMP ACROSS",
+   "stand": "lip",
+   "_r56": "Run 56 T: the ditches (today the gap had no cap), planted at the first lip"
+  },
+  "r56_wait_go": {
+   "keys": [
+    "jump"
+   ],
+   "words": "WAIT, GO",
+   "stand": "lip",
+   "_r56": "Run 56 T: the swinging dummies (today no cap): its words brighten on the safe moment"
+  },
+  "r56_air_attack": {
+   "keys": [
+    "jump",
+    "attack_a"
+   ],
+   "words": "AIR ATTACK",
+   "stand": "thing",
+   "seq": true,
+   "_r56": "Run 56 T (both baseline readers): the two keys in order (jump, then attack), not side by side"
+  },
+  "r56_look": {
+   "keys": [
+    "interact"
+   ],
+   "words": "LOOK",
+   "stand": "thing",
+   "_r56": "Run 56 T: home's third lesson, over the thing (the window, the portrait)"
+  },
+  "r56_touch": {
+   "keys": [
+    "interact"
+   ],
+   "words": "TOUCH",
+   "stand": "thing",
+   "_r56": "Run 56 T: the shrine's cap as he arrives (today only after he walked past it)"
+  }
+ },
+ "keys": {
+  "attack": "ATTACK",
+  "special": "SPECIAL",
+  "jump": "JUMP",
+  "dash": "DASH",
+  "parry": "PARRY",
+  "grapple": "GRAPPLE",
+  "skills": "SKILLS",
+  "weapon": "WEAPON",
+  "pause": "PAUSE",
+  "heal": "HEAL"
+ },
+ "cards": {
+  "weapon_grapple": "GRAPPLE {grapple}",
+  "weapon_arcanum": "ARCANUM {weapon_2}",
+  "weapon_sagitta": "SAGITTA {weapon_3}",
+  "anchor_greaves": "ANCHOR GREAVES: SLAM",
+  "storm_choker": "STORM CHOKER: THUNDER",
+  "well_stone_1": "WELL STONE: +20 MANA",
+  "well_stone_2": "WELL STONE 2: +20 MANA",
+  "well_stone_3": "WELL STONE 3: +20 MANA",
+  "whisper_rapier": "WHISPER RAPIER",
+  "in_grimoire": "{item}: {skills}",
+  "right_click": "{item}"
+ },
+ "tab": {
+  "title": "GRIMOIRE",
+  "upgrade": "UPGRADE",
+  "close": "CLOSE",
+  "buy": "BUY",
+  "unarmed": {
+   "name": "ATTACK",
+   "text": "PUNCH, PUNCH, KICK",
+   "icon": "res://assets/ui/icons/tab/fist.png"
+  },
+  "weapons": {
+   "ferrum": {
+    "name": "SWORD",
+    "text": "HOLD TO KEEP SWINGING",
+    "icon": "res://assets/ui/icons/ferrum.png"
+   },
+   "arcanum": {
+    "name": "MAGIC",
+    "text": "HOLD TO KEEP CASTING",
+    "icon": "res://assets/ui/icons/arcanum.png"
+   },
+   "sagitta": {
+    "name": "BOW",
+    "text": "HOLD TO KEEP SHOOTING",
+    "icon": "res://assets/ui/icons/sagitta.png"
+   },
+   "umbra": {
+    "name": "DAGGERS",
+    "text": "HOLD TO KEEP SLASHING",
+    "icon": "res://assets/ui/icons/ferrum.png"
+   }
+  },
+  "special": {
+   "text": "COSTS {cost} MANA"
+  },
+  "powers": [
+   {
+    "id": "jump",
+    "kit": "",
+    "name": "JUMP",
+    "keys": [
+     "jump"
+    ],
+    "text": "HOLD FOR A HIGHER JUMP",
+    "icon": "res://assets/ui/icons/tab/jump.png"
+   },
+   {
+    "id": "parry",
+    "kit": "parry",
+    "name": "PARRY",
+    "keys": [
+     "parry"
+    ],
+    "text": "PARRY GOLD, DODGE RED",
+    "icon": "res://assets/ui/icons/tab/parry.png"
+   },
+   {
+    "id": "dash",
+    "kit": "dash",
+    "name": "DASH",
+    "keys": [
+     "dash"
+    ],
+    "text": "CROSS GAPS, DODGE HITS",
+    "icon": "res://assets/ui/icons/tab/dash.png"
+   },
+   {
+    "id": "dash2",
+    "kit": "dash2",
+    "name": "DASH TWICE",
+    "keys": [
+     "dash"
+    ],
+    "text": "TWO DASHES IN A ROW",
+    "icon": "res://assets/ui/icons/r35/dash2.png"
+   },
+   {
+    "id": "double_jump",
+    "kit": "double_jump",
+    "name": "DOUBLE JUMP",
+    "keys": [
+     "jump",
+     "jump"
+    ],
+    "text": "JUMP AGAIN IN THE AIR",
+    "icon": "res://assets/ui/icons/tab/double_jump.png"
+   },
+   {
+    "id": "float",
+    "kit": "float",
+    "name": "FLOAT",
+    "keys": [
+     "jump"
+    ],
+    "text": "HOLD JUMP IN THE AIR",
+    "icon": "res://assets/ui/icons/tab/float.png"
+   },
+   {
+    "id": "grapple",
+    "kit": "grapple",
+    "name": "GRAPPLE",
+    "keys": [
+     "grapple"
+    ],
+    "text": "HOOK RINGS AND LEDGES",
+    "icon": "res://assets/ui/icons/tab/grapple.png"
+   },
+   {
+    "id": "wings",
+    "kit": "wings",
+    "name": "WINGS",
+    "keys": [
+     "jump"
+    ],
+    "text": "HOLD JUMP TO FLY",
+    "icon": "res://assets/ui/icons/seraph_wings.png",
+    "needs_item": "seraph_wings"
+   }
+  ],
+  "upgrade_text": {
+   "tier": "DAMAGE AND REACH",
+   "special": "NEW RIGHT CLICK MOVE"
+  }
+ },
+ "esc": {
+  "resume": "keep playing",
+  "settings": "sound, screen, keys",
+  "cheats": "test tools",
+  "lab": "back to the lab",
+  "restart": "last shrine",
+  "quit": "close the game",
+  "shake": "camera shake, 0 = off",
+  "auto_charge_fire": "charged special fires itself",
+  "controls": "rebind keys",
+  "more": "more options",
+  "window_scale": "whole-number sizes only",
+  "vsync": "sync to screen",
+  "hitstop": "hit freeze",
+  "hold_repeat": "hold to keep attacking",
+  "reset_controls": "default keys",
+  "back": "go back",
+  "controls_hint": "enter, then press a key",
+  "test_mode": "try every move",
+  "god": "no damage",
+  "infinite_mana": "endless mana",
+  "no_cooldowns": "dash, grapple ready",
+  "free_mode": "every power open",
+  "showcase_chain": "the showcase route",
+  "showcase_skip": "next showcase step",
+  "showcase": "everything, restarts room",
+  "ichor": "Ichor to spend",
+  "hero_body": "hero body, new or old",
+  "rmb_alt": "next special (F7)",
+  "dash_mode": "dash kind (F8)",
+  "accessory1": "accessory 1 (F10)",
+  "accessory2": "accessory 2",
+  "test_tier": "weapon tier 1-8",
+  "test_dummy": "spawn a dummy",
+  "finale_1": "the Hall fight",
+  "finale_2": "the Cloister fight",
+  "finale_3": "the Fall fight",
+  "finale_opening": "the opening fall",
+  "finale_lab": "back to the lab",
+  "damage_x": "hit damage x1, x3, x10",
+  "finale_run": "BEGIN, no title",
+  "finale_gallery_1": "Hall attacks, god mode",
+  "finale_gallery_2": "Cloister attacks, god mode",
+  "finale_gallery_3": "Fall attacks, god mode",
+  "footer_main": "UP/DOWN PICK   ENTER OK   ESC BACK",
+  "footer_page": "UP/DOWN PICK   LEFT/RIGHT CHANGE   ESC BACK",
+  "footer_main_pad": "D-PAD PICK   A OK   B BACK",
+  "footer_page_pad": "D-PAD PICK   LEFT/RIGHT CHANGE   B BACK",
+  "bind_wait": "PRESS A KEY, ESC CANCELS"
+ },
+ "unlocks": {
+  "_about": "Run 34 U item 4: every power BEGIN gives, from the awakening to the Sapheart, as one beat: a stop of <= unlock.stop_max_ticks (config; he is held, nothing else is), its name and key on a floor cap (caps.<cap>), a safe spot to try it within 10 s, and the place soon after that needs it. docs/goal34/UNLOCKS.md is this table written out; tests/r34_u_unlock_test.gd reads it (no empty cell, stop within the limit, a cap that exists).",
+  "weapon": {
+   "given": "the awakening's pick (Story.pick)",
+   "cap": "attack",
+   "stop_ticks": 0,
+   "stop_why": "the pick is its own long moment",
+   "try": "the fall's last seconds, then the Forest's first screen: nothing to hit, nothing hits back",
+   "needs": "the first Mawroot at x 900 of the Forest (about 25 s on)"
+  },
+  "parry": {
+   "given": "the first Mawroot's first gold tell (x 900)",
+   "cap": "parry",
+   "stop_ticks": 0,
+   "stop_why": "the world stops for him: the gold tell is held (the lesson hold)",
+   "try": "that same held tell, then the second, slow, safe one",
+   "needs": "the pair a Logroller and a Mawroot, 400 px on"
+  },
+  "ichor": {
+   "given": "the first kill's Ichor drop",
+   "cap": "",
+   "stop_ticks": 0,
+   "stop_why": "the counter appearing is the card",
+   "try": "picking it up costs nothing",
+   "needs": "the shrine, 500 px on"
+  },
+  "tab": {
+   "given": "the shrine at x 1400, touched with Ichor",
+   "cap": "grimoire",
+   "stop_ticks": 54,
+   "stop_why": "",
+   "try": "the Tab opens at once and pauses the world, the cursor on the one thing to buy",
+   "needs": "the pair 500 px on is easier with the tier"
+  },
+  "dash": {
+   "given": "the climb's crossing (2180, 40), after Desire's line",
+   "cap": "dash",
+   "stop_ticks": 54,
+   "stop_why": "",
+   "try": "from the giant's top to the secret burl, 300 px, a fall is only a drop to the floor",
+   "needs": "the pit in screen 4 (190 px, no enemy), then the Crow pairs, then the Deep's 120 px gap"
+  },
+  "double_jump": {
+   "given": "the Sapheart's after-moment, with Desire's gift line",
+   "cap": "double_jump",
+   "stop_ticks": 54,
+   "stop_why": "",
+   "try": "the climb out (ledges 28-58 px apart: a second jump fixes any bad first one)",
+   "needs": "GAP: no place in the climb out needs it; the Hall's rose-window fight is the first (see UNLOCKS.md, fill proposed)",
+   "gap": true
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  64,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "anticipate",
+   "src": "takes/r12_dashslash_a/warm/f01.png",
+   "hold": 4,
+   "shift": [
+    3,
+    0
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/r12_dashslash_a/warm/f05.png",
+   "hold": 2,
+   "shift": [
+    3,
+    3
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/r12_dashslash_a/warm/f07.png",
+   "hold": 6,
+   "shift": [
+    3,
+    3
+   ]
+  },
+  {
+   "name": "recover",
+   "src": "takes/r12_dashrec_a/warm/f02.png",
+   "hold": 10,
+   "shift": [
+    3,
+    3
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  4,
+  2,
+  6,
+  10
+ ],
+ "ticks": 22,
+ "clip": "dash_slash",
+ "feet_x": [
+  47.0,
+  44.5,
+  44.5,
+  65.5
+ ],
+ "front_foot_x": [
+  76.5,
+  76.5,
+  76.5,
+  65.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 50,
+   "y": 27,
+   "angle": 157.5,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 96,
+   "y": 31,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 94,
+   "y": 31,
+   "angle": 11.25,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 88,
+   "y": 29,
+   "angle": 33.75,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 12 B: the redone dash slash; the sword layer draws the blade (r12_clips.add_sword)"
+ },
+ "about": "Run 13 lane B: tools/pixellab/r13_polish.py (speed smear on the contact drawing, 96 px cell)"
+}

@@ -1,0 +1,248 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "drawings": [
+  {
+   "name": "contact_a",
+   "src": "r25/guard_run/ba_f0.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  },
+  {
+   "name": "pass_a",
+   "src": "r25/guard_run/ba_f1.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  },
+  {
+   "name": "contact_b",
+   "src": "r25/guard_run/ba_f2.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -15
+   ]
+  },
+  {
+   "name": "pass_b",
+   "src": "r25/guard_run/ba_f3.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  },
+  {
+   "name": "contact_a_2",
+   "src": "r25/guard_run/ba_f0.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  },
+  {
+   "name": "pass_a_2",
+   "src": "r25/guard_run/ba_f1.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  },
+  {
+   "name": "contact_b_2",
+   "src": "r25/guard_run/ba_f2.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -15
+   ]
+  },
+  {
+   "name": "pass_b_2",
+   "src": "r25/guard_run/ba_f3.png",
+   "hold": 5,
+   "shift": [
+    -33,
+    -16
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "ticks": 40,
+ "clip": "bow_parry_run",
+ "feet_x": [
+  44.0,
+  23.0,
+  13.0,
+  30.0,
+  44.0,
+  23.0,
+  13.0,
+  30.0
+ ],
+ "front_foot_x": [
+  44.0,
+  23.0,
+  37.0,
+  30.0,
+  44.0,
+  23.0,
+  37.0,
+  30.0
+ ],
+ "bow": [
+  {
+   "lock": true,
+   "frame": 0,
+   "name": "contact_a",
+   "x": 50,
+   "y": 41,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    33,
+    36
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 1,
+   "name": "pass_a",
+   "x": 49,
+   "y": 40,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    35
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 2,
+   "name": "contact_b",
+   "x": 49,
+   "y": 42,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    37
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 3,
+   "name": "pass_b",
+   "x": 49,
+   "y": 40,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    35
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 4,
+   "name": "contact_a_2",
+   "x": 50,
+   "y": 41,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    33,
+    36
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 5,
+   "name": "pass_a_2",
+   "x": 49,
+   "y": 40,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    35
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 6,
+   "name": "contact_b_2",
+   "x": 49,
+   "y": 42,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    37
+   ]
+  },
+  {
+   "lock": true,
+   "frame": 7,
+   "name": "pass_b_2",
+   "x": 49,
+   "y": 40,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 0,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    32,
+    35
+   ]
+  }
+ ],
+ "about": "Run 25 A (A4): the bow socket per running drawing = the standing guard snap row (bow_parry drawing 2) moved with the fist (the front-most pixel)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "first_latch",
+ "kind": "stinger",
+ "label": "FIRST GRAPPLE LATCH",
+ "desc": "once ever: freeze 4 on the latch",
+ "cooldown": 300,
+ "later": "none",
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 4
+  },
+  {
+   "op": "wait",
+   "f": 4
+  }
+ ]
+}

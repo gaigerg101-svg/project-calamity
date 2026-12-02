@@ -1,0 +1,268 @@
+{
+ "frames": [
+  {
+   "filename": "dust_land a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 1",
+   "frame": {
+    "x": 22,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 2",
+   "frame": {
+    "x": 44,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 3",
+   "frame": {
+    "x": 66,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 4",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 5",
+   "frame": {
+    "x": 110,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 6",
+   "frame": {
+    "x": 132,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 7",
+   "frame": {
+    "x": 154,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 8",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dust_land a000 9",
+   "frame": {
+    "x": 198,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 10
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 10
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "dust_land.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 220,
+   "h": 10
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dust-puff",
+   "name": "Dust puff",
+   "fps": 30,
+   "loop": false,
+   "frames": 10,
+   "frameSize": [
+    22,
+    10
+   ],
+   "pivot": [
+    11,
+    8
+   ],
+   "columns": 10,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white",
+   "options": {
+    "kind": "land"
+   }
+  }
+ }
+}

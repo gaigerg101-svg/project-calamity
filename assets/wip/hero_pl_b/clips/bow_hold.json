@@ -1,0 +1,52 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  7,
+  7
+ ],
+ "ticks": 14,
+ "loop": true,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "bow_hold_fwd.png",
+  "upfwd": "bow_hold_upfwd.png",
+  "up": "bow_hold_up.png",
+  "downfwd": "bow_hold_downfwd.png",
+  "down": "bow_hold_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "bow_hold",
+ "names": {
+  "fwd": [
+   "bow_fwd_v2/f05",
+   "bow_fwd_v2/f06"
+  ],
+  "upfwd": [
+   "bow_upfwd_v3/f04",
+   "bow_upfwd_v3/f05"
+  ],
+  "up": [
+   "bow_up_v5/f05",
+   "bow_up_v5/f06"
+  ],
+  "downfwd": [
+   "bow_downfwd/f05",
+   "bow_downfwd/f06"
+  ],
+  "down": [
+   "bow_down_v3/f05",
+   "bow_down_v3/f06"
+  ]
+ },
+ "note": "Sagitta bow, held full draw (loop, a small strain between two drawings): the charge hold of sagitta_charge and the aim hold of the heavy shot. weapon_baked",
+ "weapon_baked": true
+}

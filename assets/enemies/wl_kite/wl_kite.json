@@ -1,0 +1,49 @@
+{
+ "cell": [
+  64,
+  66
+ ],
+ "anchor": [
+  34,
+  25
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 6,
+   "fps": 10,
+   "loop": true
+  },
+  "tell": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "strike": {
+   "row": 3,
+   "frames": 4,
+   "fps": 30,
+   "loop": false
+  },
+  "hurt": {
+   "row": 4,
+   "frames": 4,
+   "fps": 14,
+   "loop": false
+  },
+  "death": {
+   "row": 5,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 43 lane E: wl_kite (the Flare Kite): rig-driven skeleton (tools/r43e/m_kite.py -> PixelLab animate_with_skeleton_v3), packed by tools/r43e/p_kite.py"
+}

@@ -1,0 +1,26 @@
+{
+ "png": "stump_r61.png",
+ "cell": [
+  108,
+  80
+ ],
+ "anchor": [
+  37,
+  78
+ ],
+ "clips": {
+  "bite_strike": {
+   "row": 0,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    3
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61b.py (a part drawn in context by PixelLab on the kind's own drawings); replaces this clip by name only with WORLD > R61 SNOW ON"
+}

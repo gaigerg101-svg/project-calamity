@@ -1,0 +1,26 @@
+{
+ "id": "kit_slow",
+ "kind": "scene",
+ "label": "KIT: SLOW MOTION",
+ "desc": "time at 0.35 for 24 ticks (the tick rate drops with it), then back",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "vignette",
+   "f": 40
+  },
+  {
+   "op": "slow",
+   "scale": 0.35,
+   "f": 24
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "wait",
+   "f": 16
+  }
+ ]
+}

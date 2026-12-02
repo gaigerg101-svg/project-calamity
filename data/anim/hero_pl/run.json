@@ -1,0 +1,117 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "run_0",
+   "src": "takes/run_v2/raw/f01.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_1",
+   "src": "takes/run_v2/raw/f02.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_2",
+   "src": "takes/run_v2/raw/f03.png",
+   "hold": 3,
+   "shift": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "run_3",
+   "src": "takes/run_v2/raw/f04.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_4",
+   "src": "takes/run_v2/raw/f05.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_5",
+   "src": "takes/run_v2/raw/f06.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_6",
+   "src": "takes/run_v2/raw/f07.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "run_7",
+   "src": "takes/run_v2/raw/f08.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  3,
+  2,
+  3,
+  2,
+  3,
+  2,
+  3,
+  2
+ ],
+ "ticks": 20,
+ "clip": "run",
+ "feet_x": [
+  32.0,
+  22.5,
+  15.5,
+  44.5,
+  36.0,
+  26.5,
+  18.0,
+  42.0
+ ],
+ "front_foot_x": [
+  32.0,
+  22.5,
+  45.0,
+  44.5,
+  36.0,
+  26.5,
+  41.0,
+  42.0
+ ]
+}

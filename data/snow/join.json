@@ -1,0 +1,165 @@
+{
+ "_about": "Run 37 W: written by rooms/snow/_build/build_snow.py (the layout lives there). World px, y down, walk line y 320 on the flat pieces.",
+ "id": "join",
+ "top": 0,
+ "bottom": 360,
+ "floor_y": 320,
+ "start_x": 100,
+ "start_y": 320,
+ "exit_pad_px": 24,
+ "chunks": [
+  {
+   "id": "join_0",
+   "path": "res://rooms/snow/chunks/join_0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "join_1",
+   "path": "res://rooms/snow/chunks/join_1.tscn",
+   "x0": 640,
+   "x1": 1280
+  }
+ ],
+ "next": "pass_end",
+ "subs": [
+  {
+   "id": "j",
+   "x0": 0,
+   "x1": 1280
+  }
+ ],
+ "gusts": [],
+ "shelters": [],
+ "drifts": [
+  [
+   300,
+   420
+  ]
+ ],
+ "checkpoints": [
+  {
+   "id": "cp_j_0",
+   "x": 100,
+   "y": 320
+  }
+ ],
+ "beats": [
+  {
+   "id": "j_a",
+   "sub": "j",
+   "x0": 0,
+   "x1": 640,
+   "ask": "the pass beyond: the last snow, the rib arching over"
+  },
+  {
+   "id": "j_b",
+   "sub": "j",
+   "x0": 640,
+   "x1": 1280,
+   "ask": "the Rib Gate: snow thins to ash, the Fortress far off"
+  }
+ ],
+ "lights": [],
+ "bands": [
+  {
+   "sub": "join",
+   "x0": 0,
+   "json": "res://art/arenas/snow/join/layers.json"
+  }
+ ],
+ "slots": [
+  {
+   "id": "SL6",
+   "sub": "j",
+   "x": 640,
+   "y": 320
+  }
+ ],
+ "joins": {},
+ "pits": [],
+ "plats": [],
+ "room_w": 1280,
+ "route": [
+  {
+   "op": "walk",
+   "x": 520
+  },
+  {
+   "op": "jump",
+   "x": 534,
+   "tx": 594,
+   "ty": 296,
+   "dj": 0,
+   "dash": 0
+  },
+  {
+   "op": "walk",
+   "x": 860
+  },
+  {
+   "op": "drop",
+   "x": 884,
+   "ty": 320
+  },
+  {
+   "op": "walk",
+   "x": 1280
+  },
+  {
+   "op": "goto",
+   "x": 1250
+  }
+ ],
+ "ground": [
+  [
+   [
+    0,
+    320
+   ],
+   [
+    560,
+    320
+   ],
+   [
+    560,
+    296
+   ],
+   [
+    860,
+    296
+   ],
+   [
+    860,
+    320
+   ],
+   [
+    900,
+    320
+   ],
+   [
+    1280,
+    320
+   ]
+  ]
+ ],
+ "ribbons": [],
+ "items": [
+  {
+   "k": "slot",
+   "x": 640.0,
+   "y": 320.0,
+   "id": "SL6"
+  },
+  {
+   "k": "pole",
+   "x": 260.0,
+   "y": 320.0
+  },
+  {
+   "k": "pole",
+   "x": 1000.0,
+   "y": 320.0
+  }
+ ]
+}

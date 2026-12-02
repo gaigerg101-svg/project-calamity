@@ -1,0 +1,118 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "flail_0",
+   "src": "takes/r13_flail_a/warm/f00.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_1",
+   "src": "takes/r13_flail_a/warm/f01.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_2",
+   "src": "takes/r13_flail_a/warm/f02.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_3",
+   "src": "takes/r13_flail_a/warm/f03.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_4",
+   "src": "takes/r13_flail_a/warm/f04.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_5",
+   "src": "takes/r13_flail_a/warm/f05.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_6",
+   "src": "takes/r13_flail_a/warm/f06.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flail_7",
+   "src": "takes/r13_flail_a/warm/f07.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "ticks": 32,
+ "clip": "push_flail_loop",
+ "feet_x": [
+  35.5,
+  36.5,
+  24.0,
+  24.0,
+  42.5,
+  37.5,
+  37.5,
+  46.5
+ ],
+ "front_foot_x": [
+  35.5,
+  36.5,
+  49.0,
+  48.5,
+  42.5,
+  37.5,
+  37.5,
+  46.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

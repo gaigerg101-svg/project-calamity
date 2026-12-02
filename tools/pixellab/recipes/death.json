@@ -1,0 +1,57 @@
+{
+ "clip": "death",
+ "drawings": [
+  {
+   "name": "death_0",
+   "src": "takes/De_death/raw/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "death_1",
+   "src": "takes/De_death/raw/f03.png",
+   "hold": 3
+  },
+  {
+   "name": "death_2",
+   "src": "takes/De_death/raw/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "death_3",
+   "src": "takes/De_death/raw/f05.png",
+   "hold": 3,
+   "erase": [
+    [
+     30,
+     25,
+     48,
+     43
+    ]
+   ]
+  },
+  {
+   "name": "death_4",
+   "src": "takes/De_death/raw/f06.png",
+   "hold": 4
+  },
+  {
+   "name": "death_5",
+   "src": "takes/De_death/raw/f07.png",
+   "hold": 6
+  },
+  {
+   "name": "death_6",
+   "src": "takes/De_death/raw/f08.png",
+   "hold": 8
+  }
+ ],
+ "canvas": [
+  96,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 48,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto"
+}

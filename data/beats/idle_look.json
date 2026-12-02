@@ -1,0 +1,29 @@
+{
+ "id": "idle_look",
+ "kind": "scene",
+ "label": "IDLE LOOK",
+ "desc": "stand still 20 s: the camera drifts to the horizon; any input brings it back",
+ "cooldown": 1800,
+ "soft": true,
+ "steps": [
+  {
+   "op": "pan",
+   "target": "hero",
+   "f": 240,
+   "dy": -70
+  },
+  {
+   "op": "wait",
+   "f": 1200
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 40
+  },
+  {
+   "op": "wait",
+   "f": 40
+  }
+ ]
+}

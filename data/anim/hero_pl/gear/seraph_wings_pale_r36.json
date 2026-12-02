@@ -1,0 +1,102 @@
+{
+ "about": "Run 36 K (tools/r36/k_wings.py): Seraph Wings redrawn big: 10 flap drawings with a 130 degree stroke, 2 wide glide drawings, fold, sweep; the near wing's root pixel is `root` in every cell, pinned to the back socket",
+ "png": "res://assets/gear_r36/seraph_wings_pale_r36.png",
+ "cell": [
+  104,
+  128
+ ],
+ "root": [
+  84,
+  62
+ ],
+ "socket_offset": [
+  -3,
+  10
+ ],
+ "poses": [
+  "top",
+  "d1",
+  "d2",
+  "d3",
+  "d4",
+  "low",
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "glideA",
+  "glideB",
+  "fold",
+  "sweep"
+ ],
+ "cells": {
+  "rise": 0,
+  "spread": 10,
+  "land": 6,
+  "dash": 13,
+  "fold": 12,
+  "glide": 10
+ },
+ "bob": [
+  0,
+  -1,
+  -2,
+  -2,
+  -2,
+  -1,
+  0,
+  1,
+  1,
+  0
+ ],
+ "anims": {
+  "flap": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "holds": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": true
+  },
+  "glide": {
+   "frames": [
+    10,
+    11
+   ],
+   "holds": [
+    24,
+    24
+   ],
+   "loop": true
+  },
+  "fold": {
+   "frames": [
+    12
+   ],
+   "holds": [
+    1
+   ],
+   "loop": true
+  }
+ },
+ "tip_travel_px": 116.2
+}

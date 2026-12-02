@@ -1,0 +1,393 @@
+{
+ "skill_burst_blood": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   48
+  ],
+  "fps": 20,
+  "pivot": [
+   12,
+   46
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/skill_burst_blood/skill_burst_blood.png",
+  "json": "res://assets/approved/fx/skill_burst_blood/skill_burst_blood.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_burst_blood/skill_burst_blood.tres"
+ },
+ "skill_burst_fire": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   52
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   45
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/skill_burst_fire/skill_burst_fire.png",
+  "json": "res://assets/approved/fx/skill_burst_fire/skill_burst_fire.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_burst_fire/skill_burst_fire.tres"
+ },
+ "skill_burst_frost": {
+  "pixelfx_id": "ice/ice-spikes",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   88,
+   58
+  ],
+  "fps": 10,
+  "pivot": [
+   8,
+   51
+  ],
+  "frames": 27,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/skill_burst_frost/skill_burst_frost.png",
+  "json": "res://assets/approved/fx/skill_burst_frost/skill_burst_frost.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_burst_frost/skill_burst_frost.tres"
+ },
+ "skill_burst_storm": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "soul_ink",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/skill_burst_storm/skill_burst_storm.png",
+  "json": "res://assets/approved/fx/skill_burst_storm/skill_burst_storm.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_burst_storm/skill_burst_storm.tres"
+ },
+ "skill_burst_void": {
+  "pixelfx_id": "shadow/shadow-flames",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   46,
+   92
+  ],
+  "fps": 15,
+  "pivot": [
+   23,
+   87
+  ],
+  "frames": 36,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_burst_void/skill_burst_void.png",
+  "json": "res://assets/approved/fx/skill_burst_void/skill_burst_void.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_burst_void/skill_burst_void.tres"
+ },
+ "skill_vortex_a": {
+  "pixelfx_id": "calamity/skill-vortex",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   66
+  ],
+  "fps": 10,
+  "pivot": [
+   45,
+   59
+  ],
+  "frames": 20,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_a/skill_vortex_a.png",
+  "json": "res://assets/approved/fx/skill_vortex_a/skill_vortex_a.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_a/skill_vortex_a.tres"
+ },
+ "skill_vortex_air": {
+  "pixelfx_id": "calamity/skill-spiral",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   70,
+   44
+  ],
+  "fps": 10,
+  "pivot": [
+   35,
+   21
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air/skill_vortex_air.png",
+  "json": "res://assets/approved/fx/skill_vortex_air/skill_vortex_air.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air/skill_vortex_air.tres"
+ },
+ "skill_vortex_air_blood": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   48
+  ],
+  "fps": 10,
+  "pivot": [
+   59,
+   23
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air_blood/skill_vortex_air_blood.png",
+  "json": "res://assets/approved/fx/skill_vortex_air_blood/skill_vortex_air_blood.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air_blood/skill_vortex_air_blood.tres"
+ },
+ "skill_vortex_air_fire": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   52
+  ],
+  "fps": 10,
+  "pivot": [
+   46,
+   26
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air_fire/skill_vortex_air_fire.png",
+  "json": "res://assets/approved/fx/skill_vortex_air_fire/skill_vortex_air_fire.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air_fire/skill_vortex_air_fire.tres"
+ },
+ "skill_vortex_air_frost": {
+  "pixelfx_id": "ice/ice-crystal",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   64
+  ],
+  "fps": 10,
+  "pivot": [
+   24,
+   31
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air_frost/skill_vortex_air_frost.png",
+  "json": "res://assets/approved/fx/skill_vortex_air_frost/skill_vortex_air_frost.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air_frost/skill_vortex_air_frost.tres"
+ },
+ "skill_vortex_air_storm": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "soul_ink",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 10,
+  "pivot": [
+   54,
+   40
+  ],
+  "frames": 6,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air_storm/skill_vortex_air_storm.png",
+  "json": "res://assets/approved/fx/skill_vortex_air_storm/skill_vortex_air_storm.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air_storm/skill_vortex_air_storm.tres"
+ },
+ "skill_vortex_air_void": {
+  "pixelfx_id": "arcane/portal",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   116,
+   104
+  ],
+  "fps": 6,
+  "pivot": [
+   57,
+   52
+  ],
+  "frames": 14,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_air_void/skill_vortex_air_void.png",
+  "json": "res://assets/approved/fx/skill_vortex_air_void/skill_vortex_air_void.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_air_void/skill_vortex_air_void.tres"
+ },
+ "skill_vortex_blood": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   48
+  ],
+  "fps": 10,
+  "pivot": [
+   59,
+   45
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_blood/skill_vortex_blood.png",
+  "json": "res://assets/approved/fx/skill_vortex_blood/skill_vortex_blood.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_blood/skill_vortex_blood.tres"
+ },
+ "skill_vortex_fire": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   52
+  ],
+  "fps": 10,
+  "pivot": [
+   46,
+   50
+  ],
+  "frames": 8,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_fire/skill_vortex_fire.png",
+  "json": "res://assets/approved/fx/skill_vortex_fire/skill_vortex_fire.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_fire/skill_vortex_fire.tres"
+ },
+ "skill_vortex_frost": {
+  "pixelfx_id": "ice/ice-crystal",
+  "palette_ramp": "soul_ink",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   48,
+   64
+  ],
+  "fps": 10,
+  "pivot": [
+   24,
+   61
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_frost/skill_vortex_frost.png",
+  "json": "res://assets/approved/fx/skill_vortex_frost/skill_vortex_frost.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_frost/skill_vortex_frost.tres"
+ },
+ "skill_vortex_storm": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "soul_ink",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 10,
+  "pivot": [
+   54,
+   79
+  ],
+  "frames": 6,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_storm/skill_vortex_storm.png",
+  "json": "res://assets/approved/fx/skill_vortex_storm/skill_vortex_storm.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_storm/skill_vortex_storm.tres"
+ },
+ "skill_vortex_void": {
+  "pixelfx_id": "arcane/portal",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   116,
+   104
+  ],
+  "fps": 6,
+  "pivot": [
+   57,
+   102
+  ],
+  "frames": 14,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/skill_vortex_void/skill_vortex_void.png",
+  "json": "res://assets/approved/fx/skill_vortex_void/skill_vortex_void.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/skill_vortex_void/skill_vortex_void.tres"
+ }
+}

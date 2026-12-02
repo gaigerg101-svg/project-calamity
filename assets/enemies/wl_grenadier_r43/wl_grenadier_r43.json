@@ -1,0 +1,43 @@
+{
+ "cell": [
+  62,
+  50
+ ],
+ "anchor": [
+  31,
+  47
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 7,
+   "fps": 9,
+   "loop": true
+  },
+  "spit": {
+   "row": 2,
+   "frames": 9,
+   "fps": 12,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 6,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 7,
+   "fps": 10,
+   "loop": false
+  }
+ },
+ "_about": "Run 43 lane E: wl_grenadier_r43: a PixelLab drawing, clips by animate_with_skeleton_v3 (tools/r43e/p_soldiers.py); Run 44 E: the idle redone (tools/r44e/m_idle44.py, p_gren44.py). Behind F2 BOSSES > R43 DRAWN SOLDIERS"
+}

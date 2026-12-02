@@ -1,0 +1,49 @@
+{
+ "cell": [
+  160,
+  160
+ ],
+ "n": 7,
+ "anchor": [
+  87,
+  152
+ ],
+ "left": 0,
+ "right": 159,
+ "sequence": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1
+ ],
+ "holds": [
+  6,
+  5,
+  6,
+  5,
+  6,
+  5,
+  6,
+  5,
+  6,
+  5,
+  6,
+  5
+ ],
+ "pins": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "source": "tools/r47/build_lying.py",
+ "note": "the same poses as desire_lying.png 0..3 (copied), one model breath drawing between each pair; sequence = indices into this strip, holds in ticks (66 in all, as the old cycle)"
+}

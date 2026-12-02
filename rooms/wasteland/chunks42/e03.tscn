@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/wasteland/wasteland_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/wasteland/eye42/play_03.png" id="2_play"]
+
+[node name="E03" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 320.0
+bottom = 520.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 268.0, 40.0, 258.0, 140.0, 248.0, 240.0, 246.0, 320.0, 246.0, 320.0, 520.0, 0.0, 520.0)])
+platforms = Array[Rect2]([])
+walls = Array[Rect2]([])
+items = Array[Dictionary]([])
+greybox = false
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+texture_filter = 1

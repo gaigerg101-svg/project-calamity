@@ -1,0 +1,61 @@
+{
+ "png": "thrall_lancer_r55.png",
+ "cell": [
+  54,
+  51
+ ],
+ "anchor": [
+  18,
+  50
+ ],
+ "clips": {
+  "lunge_tell_r55": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    4,
+    4,
+    5,
+    5,
+    11,
+    4
+   ],
+   "raw": true,
+   "loop_from": 5
+  },
+  "lunge_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    6
+   ],
+   "raw": true
+  },
+  "lunge_recover_r55": {
+   "row": 2,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    8,
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    9
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/lancer55.py (the lunge on its own rig); loaded only while R55Scope.enemy_anim()"
+}

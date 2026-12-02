@@ -1,0 +1,53 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://art/stills/forest/back.png" id="1_back"]
+[ext_resource type="Texture2D" path="res://art/stills/forest/front.png" id="2_front"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="3_mover"]
+
+[node name="Still_forest" type="Node2D"]
+metadata/still_id = "forest"
+
+[node name="Back" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+z_index = -20
+
+[node name="back" type="Sprite2D" parent="Back"]
+texture_filter = 1
+texture = ExtResource("1_back")
+centered = false
+
+[node name="Mover1" type="Node2D" parent="Back"]
+script = ExtResource("3_mover")
+kind = "drips"
+count = 10
+area = Rect2(60, 120, 520, 200)
+color = Color(0.7098, 0.7059, 0.8157, 1)
+color2 = Color(0.4627, 0.4235, 0.5961, 1)
+speed = 0.5
+seed_n = 29
+
+[node name="Mover2" type="Node2D" parent="Back"]
+script = ExtResource("3_mover")
+kind = "leaves"
+count = 8
+area = Rect2(0, 40, 640, 260)
+color = Color(0.2314, 0.1333, 0.1216, 1)
+color2 = Color(0.4196, 0.2588, 0.1882, 1)
+speed = 0.25
+seed_n = 30
+
+[node name="Front" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1, 1)
+z_index = -10
+
+[node name="front" type="Sprite2D" parent="Front"]
+texture_filter = 1
+texture = ExtResource("2_front")
+centered = false
+position = Vector2(0, 272)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(400, 180)

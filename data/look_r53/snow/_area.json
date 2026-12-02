@@ -1,0 +1,43 @@
+{
+  "_about": "Run 53 lane V (F2 WORLD > R53 LOOK): the Snow's defaults; a room's data/look_r53/snow/<id>.json wins key by key. haze: each painted band moves toward `colour` by [k_top, k_base] (far most); grade: the room's PostGrade (shadow ink, the corner vignette, saturation / contrast / tint). Numbers: docs/goal53/ANSWERS.md 2 (V), measured in docs/goal53/ITER_V.md. flakes: the near-camera layer (parallax > 1, in front of the play layer), none inside the mountain.",
+  "haze": {
+    "colour": "5f6890",
+    "base_from": 0.45,
+    "steps": 24,
+    "far": [
+      0.2,
+      0.5
+    ],
+    "mid": [
+      0.1,
+      0.34
+    ]
+  },
+  "grade": {
+    "shadow_amt": 0.18,
+    "vig_1": 0.05,
+    "vig_2": 0.1,
+    "sat": 1.04,
+    "contrast": 1.08,
+    "tint": [
+      0.98,
+      1.0,
+      1.03
+    ]
+  },
+  "flakes": {
+    "n": 14,
+    "size": 3,
+    "colour": "9096b4",
+    "parallax": 1.35,
+    "fall": 1.1,
+    "wind": 3.4,
+    "z": 26
+  },
+  "rim": {
+    "colour": "d6c2bc",
+    "top": 0.3,
+    "side": 0.0,
+    "key_x": -1
+  }
+}

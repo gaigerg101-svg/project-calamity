@@ -1,0 +1,72 @@
+{
+ "id": "ichor_thrall",
+ "name": "Ichor Thrall",
+ "family": "human",
+ "_note": "Run 15 lane D: the small enemy that TEACHES PARRY (opening fall + landing room). The Hollow Acolyte's drawings re-dyed wine (tools/r15d/make_thrall.py). One verb, no guard, no riposte: it shuffles in and swings its censer. The wind-up is its BODY: the arm draws the censer back over swing frames 0-5 (a long 26-tick tell, longer than the 15 minimum, because it teaches), the censer glints gold (parryable). A parry knocks it to its knees for 100 ticks and it takes x3: one sword string kills it. Mashing works too but costs a hit: it swings every 90 ticks.",
+ "hp": 8,
+ "poise": 3,
+ "stagger_f": 60,
+ "speed_px_s": 26,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "weight": "medium",
+ "aura": "#7a3f48",
+ "verb": "shuffles in and swings its censer: the arm draws back slowly, the censer glints gold",
+ "answer": "parry (F) the gold swing: it drops to its knees and takes x3; then finish it",
+ "body": [
+  16,
+  40
+ ],
+ "hurtbox": [
+  -9,
+  -42,
+  18,
+  42
+ ],
+ "engage_px": 34,
+ "parry_stagger_f": 100,
+ "parried_dmg_mult": 3.0,
+ "cooldown_f": 90,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "swing": {
+   "tell_f": 26,
+   "active_f": 8,
+   "recover_f": 34,
+   "damage": 1,
+   "tell": "gold",
+   "rect": [
+    4,
+    -32,
+    30,
+    24
+   ],
+   "knock": [
+    180,
+    -110
+   ],
+   "tell_at": [
+    -10,
+    -18
+   ],
+   "clip_tell": "swing",
+   "clip_attack": "swing",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "",
+  "block": "",
+  "stagger": ""
+ },
+ "nature_fx": [{"on": "attack", "fx": "en22_thrall", "at": [18, 0]}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en25_thrall", "at": [0, 0], "flip": true}]
+}

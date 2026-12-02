@@ -1,0 +1,5 @@
+m5x7 by Daniel Linssen (managore). Source page: https://managore.itch.io/m5x7 (licence on the page: Creative Commons Zero v1.0).
+This copy: the m5x7 Rust crate 1.0.0 (https://crates.io/crates/m5x7, CC0), file src/m5x7.ttf, fetched 10 Nov 2026 (Run 10 lane D).
+Credit (appreciated, not required): "m5x7 by Daniel Linssen".
+Why: m6x11 was drawn at size 11, which is NOT its native size (16), so its glyphs were resampled (the critic could not tell "3"
+from "S"). m5x7 at its native size 16 has 7 px capitals: the 7-8 px text GG asked for, with 1 game pixel per font pixel.

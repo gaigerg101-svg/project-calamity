@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="FALLS_1" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 320.0, 640.0, 320.0, 640.0, 420.0, 0.0, 420.0)])
+walls = Array[Rect2]([Rect2(260.0, -1400.0, 20.0, 12.0), Rect2(304.0, -1500.0, 20.0, 12.0)])
+platforms = Array[Rect2]([Rect2(0.0, -60.0, 640.0, 8.0), Rect2(0.0, -440.0, 640.0, 8.0), Rect2(0.0, -820.0, 640.0, 8.0), Rect2(0.0, -1200.0, 640.0, 8.0), Rect2(0.0, -1580.0, 640.0, 8.0), Rect2(40.0, -1060.0, 160.0, 8.0), Rect2(240.0, -1120.0, 160.0, 8.0)])
+ice_walls = Array[Rect2]([Rect2(36.0, -60.0, 60.0, 330.0), Rect2(200.0, -1580.0, 60.0, 330.0), Rect2(324.0, -1580.0, 60.0, 330.0)])
+items = Array[Dictionary]([{"k": "icicle", "x": 22.0, "y": -52.0, "len": 26}, {"k": "crumble", "x": 140.0, "y": -360.0, "w": 64}, {"k": "crumble", "x": 300.0, "y": -420.0, "w": 64}, {"k": "icicle", "x": 140.0, "y": -432.0, "len": 20}, {"k": "ring", "x": 260.0, "y": -560.0}, {"k": "ring", "x": 40.0, "y": -690.0}, {"k": "icicle", "x": 270.0, "y": -1388.0, "len": 22}, {"k": "icicle", "x": 314.0, "y": -1488.0, "len": 22}])
+greybox = true

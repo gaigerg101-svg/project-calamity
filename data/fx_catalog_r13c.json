@@ -1,0 +1,71 @@
+{
+ "beat_aura_burst": {
+  "pixelfx_id": "arcane/mana-burst",
+  "palette_ramp": "soul_ink",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   166,
+   130
+  ],
+  "fps": 30,
+  "pivot": [
+   87,
+   119
+  ],
+  "frames": 52,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/beat_aura_burst/beat_aura_burst.png",
+  "json": "res://assets/approved/fx/beat_aura_burst/beat_aura_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/beat_aura_burst/beat_aura_burst.tres"
+ },
+ "beat_implosion": {
+  "pixelfx_id": "explosions/implosion",
+  "palette_ramp": "bone",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   168,
+   168
+  ],
+  "fps": 30,
+  "pivot": [
+   87,
+   87
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/beat_implosion/beat_implosion.png",
+  "json": "res://assets/approved/fx/beat_implosion/beat_implosion.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/beat_implosion/beat_implosion.tres"
+ },
+ "beat_rings": {
+  "pixelfx_id": "calamity/sp-spin-ring",
+  "palette_ramp": "tell_parry",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   26
+  ],
+  "fps": 30,
+  "pivot": [
+   62,
+   14
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/beat_rings/beat_rings.png",
+  "json": "res://assets/approved/fx/beat_rings/beat_rings.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/beat_rings/beat_rings.tres"
+ }
+}

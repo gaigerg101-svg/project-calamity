@@ -1,0 +1,52 @@
+{
+ "clip": "bow_parry",
+ "canvas": [
+  96,
+  80
+ ],
+ "baseline": 75,
+ "pivot_x": 44,
+ "align": "take",
+ "take_ref": "r12/keys/warm/bow_guard_costume.png",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "raise_a",
+   "src": "takes/r12_bowguard_a/warm/f01.png",
+   "hold": 1
+  },
+  {
+   "name": "raise_b",
+   "src": "takes/r12_bowguard_a/warm/f01.png",
+   "hold": 1
+  },
+  {
+   "name": "snap",
+   "src": "takes/r12_bowsnap_a/warm/f02.png",
+   "hold": 1
+  },
+  {
+   "name": "recoil",
+   "src": "takes/r12_bowsnap_a/warm/f07.png",
+   "hold": 1
+  },
+  {
+   "name": "riposte_ready",
+   "src": "takes/r12_bowsnap_a/warm/f03.png",
+   "hold": 1
+  },
+  {
+   "name": "lower_a",
+   "src": "takes/r12_bowguard_a/warm/f01.png",
+   "hold": 1
+  },
+  {
+   "name": "lower_b",
+   "src": "takes/r12_bowguard_a/warm/f01.png",
+   "hold": 1
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

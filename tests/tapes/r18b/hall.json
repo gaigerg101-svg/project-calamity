@@ -1,0 +1,31 @@
+{
+ "name": "r18b_hall",
+ "length": 720,
+ "preset": "crisp",
+ "finale_checkpoint": 1,
+ "holds": {
+  "move_right": [
+   [
+    2,
+    30
+   ]
+  ],
+  "jump": [
+   [
+    200,
+    214
+   ],
+   [
+    400,
+    414
+   ]
+  ],
+  "dash": [
+   [
+    300,
+    304
+   ]
+  ]
+ },
+ "mouse": 1
+}

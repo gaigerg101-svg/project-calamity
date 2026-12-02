@@ -1,0 +1,22 @@
+{
+ "_note": "Run 63 A: this place has no place lights; only the hero's light (char).",
+ "char": {
+  "ambient": "38c8ff",
+  "ambient_k": 0.9,
+  "fill": 0.92,
+  "key": "3aa8e0",
+  "key_k": 0.24,
+  "rim": "8ae8ff",
+  "rim_k": 1.0,
+  "shade": 0.28,
+  "shade2": 0.14,
+  "scenes": {
+   "forest_boss.tscn": {
+    "ambient": "b0d090",
+    "ambient_k": 0.5,
+    "rim": "c8e090",
+    "key": "b8d070"
+   }
+  }
+ }
+}

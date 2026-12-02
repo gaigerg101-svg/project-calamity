@@ -1,0 +1,39 @@
+{
+ "name": "r18b_fall_eye",
+ "length": 200,
+ "preset": "crisp",
+ "finale_checkpoint": 3,
+ "holds": {
+  "jump": [
+   [
+    8,
+    18
+   ],
+   [
+    34,
+    44
+   ],
+   [
+    118,
+    130
+   ]
+  ],
+  "attack_a": [
+   [
+    66,
+    68
+   ],
+   [
+    114,
+    116
+   ]
+  ],
+  "move_right": [
+   [
+    2,
+    40
+   ]
+  ]
+ },
+ "mouse": 1
+}

@@ -1,0 +1,4 @@
+{
+ "_about": "Run 10 C1 (lane C): the look of each Beam (game/combat/beam.gd). look = the 40 px segment sheet, piece20 / piece10 = the exact-tail pieces, head = the muzzle flare, tail = the flare where a wall stops it. The bow laser's look is a rule 5 pick (proofs/r10/c/laser_pick.png): swap a / b / c here.",
+ "bow_laser": {"look": "bow_laser_a", "piece20": "bow_laser_a_20", "piece10": "bow_laser_a_10", "head": "bow_laser_head", "tail": "bow_laser_end", "who": "lane C proposal, lead to pick, GG to confirm"}
+}

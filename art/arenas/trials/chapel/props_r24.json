@@ -1,0 +1,449 @@
+{
+ "room": "chapel",
+ "made_by": "tools/r25/c_props_r24.py (the Run 24 placements, for F2 WORLD > R25 ROOM PROPS OFF)",
+ "room_w": 1520,
+ "floor_y": 320,
+ "plates": {
+  "far": 960,
+  "mid": 1180
+ },
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "rules": {
+  "altar": "the altar stands on the floor before the way on, clear of every ledge (the room's last thing before the door)",
+  "candle_stand": "a candle stand stands on the floor beside the altar or between two ledges, never under one (its flames are a light source)",
+  "door": "a door stands on the floor at the room's end (structure: not counted as a prop)",
+  "pews": "pews stand on the floor only, in the open nave between ledges: never under a ledge, never on one",
+  "platform": "a ledge is the room's geometry, drawn on its collision (structure: not counted, may repeat)",
+  "statue": "a statue stands on its own plinth on the floor, in the open between two ledges, one per screen",
+  "window": "a window is part of the wall plate (far): its glass is a light source for shafts"
+ },
+ "checks": "tools/r25/c_props_check.py: grounded (<= 1 px gap), no undeclared overlap, one piece never twice within 320 px, <= 6 props on any screen, nothing in the fighters' lane (the floor to 96 px above it) brighter than the calm band allows",
+ "items": [
+  {
+   "id": "window_1",
+   "piece": "pl_lancet",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    42,
+    30,
+    96,
+    220
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 250
+   },
+   "light": {
+    "x": 92,
+    "y": 108,
+    "colour": "#465574",
+    "box": [
+     63,
+     46,
+     74,
+     159
+    ],
+    "px": 1168,
+    "kind": "window",
+    "at": [
+     92,
+     108
+    ]
+   }
+  },
+  {
+   "id": "window_2",
+   "piece": "pl_glass_c",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    354,
+    30,
+    112,
+    220
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 250
+   },
+   "light": {
+    "x": 409,
+    "y": 160,
+    "colour": "#744933",
+    "box": [
+     382,
+     42,
+     56,
+     192
+    ],
+    "px": 1645,
+    "kind": "window",
+    "at": [
+     409,
+     160
+    ]
+   }
+  },
+  {
+   "id": "window_3",
+   "piece": "pl_lancet",
+   "class": "structure",
+   "rule": "window",
+   "layer": "far",
+   "rect": [
+    666,
+    30,
+    96,
+    220
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 250
+   },
+   "light": {
+    "x": 716,
+    "y": 108,
+    "colour": "#465574",
+    "box": [
+     687,
+     46,
+     74,
+     159
+    ],
+    "px": 1168,
+    "kind": "window",
+    "at": [
+     716,
+     108
+    ]
+   }
+  },
+  {
+   "id": "candle_stand_1",
+   "piece": "pl_candelabra",
+   "class": "light",
+   "rule": "candle_stand",
+   "layer": "mid",
+   "rect": [
+    121,
+    181,
+    58,
+    141
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 322
+   },
+   "light": {
+    "x": 150,
+    "y": 203,
+    "colour": "#a58983",
+    "box": [
+     128,
+     184,
+     44,
+     27
+    ],
+    "px": 128,
+    "kind": "candelabrum",
+    "at": [
+     150,
+     203
+    ]
+   }
+  },
+  {
+   "id": "statue_1",
+   "piece": "pl_statue",
+   "class": "prop",
+   "rule": "statue",
+   "layer": "mid",
+   "rect": [
+    419,
+    152,
+    43,
+    170
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 322
+   }
+  },
+  {
+   "id": "candle_stand_2",
+   "piece": "pl_candelabra",
+   "class": "light",
+   "rule": "candle_stand",
+   "layer": "mid",
+   "rect": [
+    701,
+    181,
+    58,
+    141
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 322
+   },
+   "light": {
+    "x": 730,
+    "y": 203,
+    "colour": "#a58983",
+    "box": [
+     708,
+     184,
+     44,
+     27
+    ],
+    "px": 128,
+    "kind": "candelabrum",
+    "at": [
+     730,
+     203
+    ]
+   }
+  },
+  {
+   "id": "statue_2",
+   "piece": "pl_statue",
+   "class": "prop",
+   "rule": "statue",
+   "layer": "mid",
+   "rect": [
+    999,
+    152,
+    43,
+    170
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 322
+   }
+  },
+  {
+   "id": "platform_1",
+   "piece": "ledge:tribune",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    200,
+    251,
+    102,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 262
+   }
+  },
+  {
+   "id": "platform_2",
+   "piece": "ledge:tribune",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    430,
+    204,
+    102,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 214
+   }
+  },
+  {
+   "id": "platform_3",
+   "piece": "ledge:tribune",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    700,
+    251,
+    102,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 262
+   }
+  },
+  {
+   "id": "platform_4",
+   "piece": "ledge:tribune",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    960,
+    204,
+    102,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 214
+   }
+  },
+  {
+   "id": "platform_5",
+   "piece": "ledge:tribune",
+   "class": "structure",
+   "rule": "platform",
+   "layer": "play",
+   "rect": [
+    1220,
+    251,
+    102,
+    32
+   ],
+   "surface": {
+    "kind": "wall",
+    "y": 262
+   }
+  },
+  {
+   "id": "pews_1",
+   "piece": "pl24_chpews_0",
+   "class": "prop",
+   "rule": "pews",
+   "layer": "play",
+   "rect": [
+    285,
+    260,
+    91,
+    62
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "pews_2",
+   "piece": "pl24_chpews_0",
+   "class": "prop",
+   "rule": "pews",
+   "layer": "play",
+   "rect": [
+    565,
+    260,
+    91,
+    62
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "pews_3",
+   "piece": "pl24_chpews_1",
+   "class": "prop",
+   "rule": "pews",
+   "layer": "play",
+   "rect": [
+    855,
+    260,
+    90,
+    62
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  },
+  {
+   "id": "altar_1",
+   "piece": "pl24_chaltar_0",
+   "class": "light",
+   "rule": "altar",
+   "layer": "play",
+   "rect": [
+    1259,
+    274,
+    62,
+    48
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "x": 1307,
+    "y": 281,
+    "colour": "#a98a6f",
+    "box": [
+     1302,
+     277,
+     9,
+     7
+    ],
+    "px": 9,
+    "kind": "candle",
+    "at": [
+     1307,
+     281
+    ]
+   }
+  },
+  {
+   "id": "door_1",
+   "piece": "pl19_double_door_1",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    1454,
+    200,
+    60,
+    120
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   },
+   "light": {
+    "kind": "door",
+    "x": 1484,
+    "y": 280,
+    "at": [
+     1484,
+     280
+    ],
+    "colour": "#e8b070",
+    "box": [
+     1469,
+     230,
+     30,
+     90
+    ],
+    "px": 0
+   }
+  },
+  {
+   "id": "door_2",
+   "piece": "pl19_arch_bay_3_entry",
+   "class": "structure",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    0,
+    250,
+    56,
+    70
+   ],
+   "surface": {
+    "kind": "floor",
+    "y": 320
+   }
+  }
+ ],
+ "pictures": "<layer>_r24.png"
+}

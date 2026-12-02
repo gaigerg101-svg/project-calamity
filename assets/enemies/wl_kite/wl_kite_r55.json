@@ -1,0 +1,86 @@
+{
+ "png": "wl_kite_r55.png",
+ "cell": [
+  50,
+  51
+ ],
+ "anchor": [
+  29,
+  19
+ ],
+ "clips": {
+  "flare_tell_r55": {
+   "row": 0,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    5,
+    5,
+    11,
+    7
+   ],
+   "raw": true,
+   "loop_from": 4
+  },
+  "flare_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    2
+   ],
+   "raw": true
+  },
+  "flare_recover_r55": {
+   "row": 2,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "raw": true
+  },
+  "hurt_r55": {
+   "row": 3,
+   "frames": 5,
+   "fps": 12,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    6,
+    6,
+    6
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "death_r55": {
+   "row": 4,
+   "frames": 4,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    6,
+    6,
+    8
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/kite55.py (method ii: the rig on its drawing: sail, bar, lantern on its hook, the ribbon in two; hurt / death ONE drawn pose each, batches 51 / 52); loaded by EnemyArt only while R55Scope.enemy_anim(). The flare now has a recovery: the lantern's swing dies away"
+}

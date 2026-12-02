@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/wasteland/wasteland_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/wasteland/c3_play.png" id="2_play"]
+
+[node name="C3" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+gaps = Array[Vector2]([])
+platforms = Array[Rect2]([])
+walls = Array[Rect2]([Rect2(45, 274, 12, 46), Rect2(57, 271, 18, 49), Rect2(78, 256, 26, 64), Rect2(104, 247, 64, 73), Rect2(168, 244, 45, 76), Rect2(449, 299, 31, 21), Rect2(488, 301, 28, 19)])
+vents = Array[Rect2]([])
+slopes = Array[Vector4]([])
+enemies = Array[Dictionary]([{"scene": "res://game/enemies/wasteland/trooper.tscn", "x": 330.0}, {"scene": "res://game/enemies/wasteland/grenadier.tscn", "x": 580.0}])
+greybox = false
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+texture_filter = 1

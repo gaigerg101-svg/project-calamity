@@ -1,0 +1,48 @@
+{
+  "_about": "Run 51 lane T (F2 SNOW BOSS > R51 STRINGS): laid over the den table AFTER rimefang_r50.json and rimefang_r50_moves.json (RimefangR46.r50_data, bit 16). Arrays REPLACE: every `links` array here is restated in full. The chain system is Run 46/49's (chain_len, link_gap_f, chain_gap_f, each move's links, R49Selector's chain branch); this file tunes it and adds the r51_string block read by the # R51 hunks. Never a tell: every tell, mark and flight cap is Run 50's (docs/goal51/ITER_T.md has every value old and new side by side).",
+  "_chain_len": "was [[2, 2], [2, 3], [2, 3]] (attacks in a chain): P1 as today (one link), P2 up to 3 attacks (two links), P3 3-4 attacks (up to three links): a string grows by one per phase (RESEARCH.md s.1, Death's Gambit)",
+  "chain_len": [[2, 2], [2, 3], [3, 4]],
+  "_chain_gap_f": "was [60, 50, 40] (the breath between strings): P1 as today; shorter by phase (Empress of Light 0.75 s -> 0.33 s, tells unchanged). It is also part of the punish window after a string (r51_string.window_min_f)",
+  "chain_gap_f": [60, 40, 28],
+  "_r50_hp_mult": "BALANCE DECISION 1 (00:08, person bot, real damage): with the strings ON, Run 50's x1.75 (260 -> 455) won 3/15 = 20 % on seeds 1-15 (OFF 6/15 = 40 %), x1.5 2/15, x1.25 6/15 = 40 %: the strings are the fight's new danger, so his health comes down (a lever the brief allows; never a tell): x1.25 (260 -> 325). Rejected: a bot that backs out of the claws' reach under the string cue (1/15 at x1.5: it stops hitting him). Checked on seeds 1-60 ON vs OFF in docs/goal51/ITER_T.md",
+  "r50_hp_mult": 1.25,
+  "r51_string": {
+    "_about": "hand_f = the ticks a LINKED move (not the chain's last) keeps of its recovery before the next link's tell (its end pose is skipped, RESEARCH.md s.1: 'the end pose can be skipped when a combo follows'); 0 = Run 50's link_gap_f [18, 15, 14] (P1 as today). The landing of a flight still plays in full (Recover keeps land_f + 2). think_f = PLAN's pause between two links (Run 50: 6). The recovery drawing keeps its own pace (only its first part shows: never fast-forwarded). cue = the string's SECOND READ: from the linked move's strike end to the next link's tell his body shows its own _red twin (the cracks stay crimson; pose snarl_red, never the panting pose), and on to into_tell_f ticks into that tell his eye blazes (an eye_px cross with a streak_px streak trailing back) and two crimson embers rise off his back every ember_f ticks: a string, not a single move, is coming. The chain's last move pants with the cracks dark (the punish window, readable by his pose). window_min_f = the shortest punish window after a string (the last move's recovery + the breath), >= one full hero combo + the run to him (RESEARCH.md s.3).",
+    "hand_f": [0, 6, 4],
+    "think_f": [6, 1, 1],
+    "window_min_f": [84, 72, 66],
+    "_link_run_max_f": "a link starts where he is: at most this many ticks of running into its band (R49Selector._percepts, link mode), else it is out of the pool and the chain ends (its window opens). Run 50: no cap (a link could open with a 39-60 tick run back into a pounce's band: a rest, not a string). P1 as today",
+    "link_run_max_f": [9999, 20, 20],
+    "_skip_kinds": "the kinds whose end pose a string skips: the rakes (a melee combo's end pose, DS3). Not the flights (pounce, dive, ball: the landing squash is drawn, 16 ticks), not the roar and the slam (their recovery brings him down from a rear: cut, roar d54 -> idle popped 67-71 px in the lane check at 23:08), not the tail sweep (its spin ends facing away and turns at its recovery's end)",
+    "skip_kinds": ["claws", "charge", "wallswipe", "hop"],
+    "_link_from_phase": "BALANCE DECISION 2 (00:31): the claws are a string's FIRST move only in P1-P2 and may be a link from P3 (a string grows by one a phase). Decision 1's 60 fights: the claws were the top sink (105 of 218 hits) and as a LINK they hit 8-12 times in 14-19 (P1-P2) against 1-3 in 5-11 as the string's first move (the cue keeps him out at 100-200 px, where the claws' spot lands right after a landing). After a move that is no attack (the anti-hug's back leap) the claws follow as before. The claws' tell [36, 28] is unchanged; the lead (00:16): a lever on the link itself, not more health",
+    "link_from_phase": {"claw_string": 3},
+    "_ride_hitstop_f": "the ride's clock (Q's audit 00:50): while RIDDEN his hit-stop draws on this many ticks a ride, then the 120-tick ride runs in real time to its throw. Run 50: every hit froze him again, so a hero hitting every few ticks held the ride (x2 damage) until he stopped or the phase broke; the hero's damage on the ride was 31 % (OFF) to 45-49 % (strings ON)",
+    "ride_hitstop_f": 24,
+    "_overlap_from_phase": "from this phase a link inside a string does not wait for the last move's lances and crests (Run 50: PLAN waits up to 120 ticks for every hazard to be gone, 'never two challenges at once'); a new string still waits (the breather). P3 only: the lances -> charge rake link is a lance rain during a chase",
+    "overlap_from_phase": 3,
+    "_start_close": "a move that crosses the distance itself stops running away from a hero who keeps following it: after start_close_f ticks of POSITION with the hero nearer than its band (and at least start_close_min_px away) its tell starts where he is. Run 50: the move ran for 60 ticks, was dropped and a closer picked (main, 4 person fights: charge rake 5, flame pounce 4, ground slam 3, ball 2 dropped picks). The tell, its mark and its flight cap are the move's own",
+    "start_close_kinds": ["charge", "pounce"],
+    "start_close_f": 30,
+    "_start_close_min_px": "was 60 (23:33): a pounce begun 60-90 px from him lands almost as its tell ends (the dodge window shrinks with the distance though the tell is whole; the lead 23:50). 110 = the line pounce's own band minimum (~2 bodies): a jump attack never starts closer than any pounce could",
+    "start_close_min_px": 110,
+    "_claw_floor": "the claws' clearer read (Run 50: the person bot's top HP sink, 56 % dodged; Run 50 LEARNED 5: marks must cover the whole hit): the floor under the whole string's reach (box_reach + lunge_px x swipes: 164 px with 3 swipes; the claw lines show only the first box) is marked from the first tell tick, pulsing, solid with hot caps 12 ticks before the first swipe. The tell is the claws' own [36, 28]",
+    "claw_floor": true,
+    "cue": {"into_tell_f": 10, "eye_px": 5, "streak_px": 9, "ember_f": 2}
+  },
+  "_r51_links": "every links array a string changes, restated in full (Run 50's arrays + the new links), applied by R46Selector to the rows that EXIST in the table it is given (the shaft has no flame pounce; the charge rake, tail sweep and wall swipe exist only with R50 NEW ATTACKS ON), keeping only link targets that exist. Not under 'moves': a partial row there would CREATE a move with no tell (Q's flip check 01:02: r46_f_stub_test, r50_n_charge_test)",
+  "r51_links": {
+    "line_pounce": ["claw_string", "ice_lances", "flame_pounce", "chain_dive", "tail_sweep"],
+    "flame_pounce": ["claw_string", "ice_lances", "bounce_ball", "tail_sweep"],
+    "ice_lances": ["line_pounce", "wall_launch", "flame_pounce", "charge_rake"],
+    "charge_rake": ["claw_string", "tail_sweep", "wall_swipe"]
+  },
+  "_r51_rows": "fields laid on rows that EXIST (R46Selector.r51_links_over), never creating a row. bounce_ball apex 92 -> 66: its vertical speed at a bounce was 4 x 92 / hop_f [46, 40, 36] = 8.0 / 9.2 / 10.2 px a tick (Run 50 named it, not capped); now 5.7 / 6.6 / 7.3 (<= 7.5 in every phase, the brief's leftover). Its bottom at the apex is still 81-92 px up (he walks under it: ~48 px tall); near a bounce the low part widens from ~+-20 to ~+-29 px, inside its 100 px footprint. The hops' tempo (hop_f), speed and tell are unchanged",
+  "r51_rows": {
+    "bounce_ball": {"apex": 66}
+  },
+  "_links_was": "line_pounce was [claw_string, ice_lances, flame_pounce, chain_dive] (rimefang_r49.json): + tail_sweep (pounce -> tail sweep: he lands where you were, you are close, the ring comes; the tail sweep weighs 0 in P1); flame_pounce was [claw_string, ice_lances, bounce_ball]: + tail_sweep; ice_lances was [line_pounce, wall_launch, flame_pounce]: + charge_rake (P3: the rain still falling while he charges); charge_rake was [claw_string, tail_sweep] (rimefang_r50_moves.json): + wall_swipe",
+  "moves": {
+    "back_leap": {"_strike_f": "was 16: the anti-hug hop (no damage) flew up to 11.3 px a tick at take-off (hop_px 120, apex 34: |(120, 4 x 34)| / 16); the cap for leaps that are not attacks is 10 (Run 50): 181 / 10 -> 19 ticks", "strike_f": 19}
+  }
+}

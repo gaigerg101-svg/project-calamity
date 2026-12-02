@@ -1,0 +1,135 @@
+{
+ "room": "home",
+ "made_by": "tools/r27/w_home_c.py (Run 27 lane W, take C)",
+ "room_w": 640,
+ "floor_y": 320,
+ "plates": {},
+ "sky": false,
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - (plate_w - 640) / (room_w - 640)), L = the camera's left edge",
+ "items": [
+  {
+   "id": "cot_1",
+   "piece": "pro:cot",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    58,
+    280,
+    116,
+    40
+   ]
+  },
+  {
+   "id": "hearth_1",
+   "piece": "pro:hearth",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    196,
+    186,
+    82,
+    134
+   ]
+  },
+  {
+   "id": "ladder_1",
+   "piece": "pro:ladder",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    278,
+    160,
+    34,
+    160
+   ]
+  },
+  {
+   "id": "cupboard_1",
+   "piece": "pro:cupboard",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    322,
+    217,
+    62,
+    103
+   ]
+  },
+  {
+   "id": "table_1",
+   "piece": "pro:table",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    394,
+    274,
+    64,
+    46
+   ]
+  },
+  {
+   "id": "lamp_1",
+   "piece": "pro:lamp",
+   "class": "prop",
+   "rule": "lamp",
+   "layer": "play",
+   "rect": [
+    405,
+    243,
+    14,
+    33
+   ]
+  },
+  {
+   "id": "barrel_1",
+   "piece": "pro:barrel",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    482,
+    278,
+    38,
+    42
+   ]
+  },
+  {
+   "id": "door_1",
+   "piece": "pro:door",
+   "class": "prop",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    548,
+    222,
+    48,
+    98
+   ]
+  },
+  {
+   "id": "window_1",
+   "piece": "pro:window",
+   "class": "prop",
+   "rule": "window",
+   "layer": "play",
+   "rect": [
+    96,
+    210,
+    66,
+    50
+   ]
+  }
+ ],
+ "lamp": {
+  "at": [
+   412,
+   262
+  ],
+  "note": "take C: the generator's orange disc rebuilt as a smooth wash on the plaster, cut by the table top"
+ }
+}

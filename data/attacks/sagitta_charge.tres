@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"sagitta_charge"
+source = "Night 02 A4: the charged special. Hold the right button: the runner waits on the last charge frame; a release fires `small` (held less than a full charge) or `big` (a full charge)."
+type = &"sagitta"
+input_kind = &"special"
+situation = &"ground"
+startup_f = 26
+active_f = 1
+recovery_f = 3
+dash_cancel_from_f = 0
+damage = 0
+impact_tier = &"special"
+move_mode = &"free"
+sprite_anim = &"bow_draw"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"shoot"
+grip_mode = &"bow"
+fx_id = &""
+fx_socket = &"bow_string"
+fx_spawn_f = 0
+fx_event_ids = PackedStringArray("sagitta_full_draw")
+fx_event_sockets = PackedStringArray("bow_string")
+fx_event_frames = PackedInt32Array(25)
+fx_event_angles = PackedFloat32Array(0.0)
+impact_fx_id = &"hit_impact_sagitta"
+projectile_socket = &"bow_string"
+hold_f = 25
+hold_min_f = 8
+hold_quick_id = &"sagitta_plasma"
+hold_full_id = &"sagitta_laser"
+hit_recipe = &"bow_plasma_charged"
+repeat = false
+layer = &"full"
+dirs = 1
+plant = true

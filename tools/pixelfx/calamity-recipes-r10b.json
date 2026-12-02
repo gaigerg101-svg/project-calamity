@@ -1,0 +1,101 @@
+{
+ "_about": "Run 10 lane B recipes (tools/fx_r10b_build.py writes data/fx_catalog_r6b.json rows). Effects picked by eye: data/fx_picks.json.",
+ "parry_nova": {
+  "effect": "ice/frost-nova",
+  "opts": {
+   "reach": 52
+  },
+  "angles": [
+   0
+  ],
+  "snap": "mercy,white",
+  "ramp": "mercy",
+  "kind": "charged",
+  "max": 300,
+  "pad": 1,
+  "fps": 30,
+  "once": true,
+  "_note": "REJECTED by the lead (10 Nov): the crystal wall buried him. Kept only as a record; not in any catalog.",
+  "skip": 0.42,
+  "speed": 2.5,
+  "last": 22,
+  "crop": [
+   62,
+   60,
+   62,
+   6
+  ]
+ },
+ "acc_storm_clap": {
+  "effect": "lightning/chain-lightning",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "soul_ink,white",
+  "ramp": "soul_ink",
+  "kind": "charged",
+  "max": 300,
+  "pad": 1,
+  "fps": 30,
+  "once": true,
+  "speed": 1.5,
+  "crop": [
+   2,
+   58,
+   120,
+   4
+  ],
+  "_note": "Run 10 B6: pick 17 (Storm Choker thunderclap = lightning/chain-lightning, soul_ink) from his hand forward, cropped to the charged budget"
+ },
+ "acc_lantern_stomp": {
+  "effect": "moves/earth-stomp",
+  "opts": {},
+  "angles": [
+   0
+  ],
+  "snap": "hunger,white",
+  "ramp": "hunger",
+  "kind": "charged",
+  "max": 300,
+  "pad": 1,
+  "fps": 30,
+  "once": true,
+  "speed": 2.0,
+  "skip": 0.0,
+  "crop": [
+   16,
+   40,
+   104,
+   6
+  ],
+  "_note": "Run 10 B6: pick 18 (Grave Lantern slam = moves/earth-stomp, hunger) stone spikes ahead of him, cropped to the charged budget",
+  "last": 34
+ },
+ "acc_lantern_spike": {
+  "effect": "nature/earth-spike",
+  "opts": {
+   "height": 24
+  },
+  "angles": [
+   0
+  ],
+  "snap": "hunger,white",
+  "ramp": "hunger",
+  "kind": "charged",
+  "max": 300,
+  "pad": 1,
+  "fps": 30,
+  "once": true,
+  "speed": 2.0,
+  "last": 30,
+  "crop": [
+   30,
+   36,
+   30,
+   6
+  ],
+  "_note": "Run 10 B6: pick 18's own spike (moves/earth-stomp is a stone spike, nature/earth-spike) small, spawned at both sides of his feet inside the Grave Lantern's 64 px shock",
+  "despeckle": true
+ }
+}

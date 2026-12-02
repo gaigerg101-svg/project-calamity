@@ -1,0 +1,246 @@
+extends Node
+## Run 62 R (THE TRAILER): a bot-played take's logger. tools/record.ps1 -Bot launches tools/r62r/take.tscn, which makes B's walkthrough driver
+## BY PATH (tools/bots/walkthrough.gd, --nogod: real stakes, DAMAGE x1) and this node, both siblings of the scenes (not the walk's --probe hook:
+## TestTools reads a --probe= value as a tick count). It never presses a key. It turns RECORD clean on (no test overlay, toast, mark, reticle or cursor), prints "RECORD_START <drawn frame>" on its
+## first tick (record.ps1 cuts the Movie Maker frames from there), one "R62R <drawn frame> <event> ..." line per event (the hero hurt or healed,
+## a hit landed, a parry, a boss move, a phase, a boss's end, a scene or walk context change, his place every 30 frames), and quits the game
+## after --r62r_take=<s> seconds (or --r62r_after_end=<s> after a boss's end). trailer/build/cut.py reads these lines to pick clean windows.
+##   --r62r_boss_hp=<n>   the boss in the scene starts at <n> HP (the closing take: the fight's last stretch, real hits, a real end)
+##   --r62r_seed=<n>      the Cairnspire boss's RNG seed (a Movie Maker take is deterministic: another seed = another take)
+##   --r62r_nowalk        no walk bot (tools/r62r/take.gd skips it): the take is the JUMP TO beat (--jump=) and the keys below
+##   --r62r_keys=<s>:<KEY>;...  (';' or ',')   real key events (Input.parse_input_event), each held 6 frames, <s> seconds after the take's start (M, RIGHT, ...)
+##   --r62r_beaten=<id>;...      GameState.boss_results[<id>] = killed before the take (the map's "bosses behind him": forest, rimefang, machine)
+##   --r62r_parry_gold    tap the parry key (F, a real key event) when the Cairnspire boss's gold shot is within 30 px of him (the walk bot
+##                        never parries it; a person would): one tap a shot
+##   --r62r_xp=<n> --r62r_hero_hp=<n>   the measured arrival (Cairnspire: xp 142 = level 7, 7 HP; docs/goal60/ANSWERS_B.md); levels as in a person's game
+
+var walk: Node = null
+var take_f: int = 0  ## the take's length in physics frames (0 = until the walk ends)
+var after_end_f: int = -1
+var boss_hp: int = -1
+var _f: int = 0
+var _started: bool = false
+var _end_at: int = -1
+var _scene_id: int = 0
+var _ctx: String = ""
+var _hero_hp: int = -999
+var _boss: Node = null
+var _boss_hp_seen: int = -999
+var _boss_set: bool = false
+var _boss_ended: bool = false
+var xp: int = -1
+var hero_hp: int = -1
+var _hero_set: bool = false
+var nowalk: bool = false
+var parry_gold: bool = false
+var _parried_ids: Dictionary = {}
+var beaten: PackedStringArray = PackedStringArray()
+var keys: Array[Array] = []  ## [frame, Key]
+var _release: Dictionary = {}  ## Key -> frame
+var nohud: bool = false  ## R64TR: --r64tr_nohud hides the hero HUD, the HOLD chip, tips, waves and foe bars every tick (the boss bar and name card stay)
+var finale_ok: bool = false  ## R64TR: --r64tr_finale_ok lifts the finale guard for THIS take only (GG's plan v3.1: desire_3)
+var nobossbar: bool = false  ## R64TR: --r64tr_nobossbar also hides every boss bar (Desire is never named)
+var parry_px: float = 30.0  ## R64TR: --r64tr_parry_px=<n> (the gold parry tap distance; today's pace needs another)
+var god: bool = false  ## R64TR: --r64tr_god (a take with no bot: he is never hurt, so no hurt-blink)
+
+
+func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
+	process_physics_priority = 100  # after the walk's own tick
+	for a: String in OS.get_cmdline_user_args():
+		if a.begins_with("--r62r_seed="):
+			R59Arena.seed = int(a.trim_prefix("--r62r_seed="))  # the Cairnspire boss's RNG for this take (another take = another seed)
+		elif a == "--r62r_nowalk":
+			nowalk = true
+		elif a == "--r62r_parry_gold":
+			parry_gold = true
+		elif a == "--r64tr_nohud":
+			nohud = true
+		elif a == "--r64tr_finale_ok":
+			finale_ok = true
+		elif a == "--r64tr_nobossbar":
+			nobossbar = true
+		elif a.begins_with("--r64tr_parry_px="):
+			parry_px = float(a.trim_prefix("--r64tr_parry_px="))
+		elif a == "--r64tr_god":
+			god = true
+		elif a.begins_with("--r62r_keys="):
+			for kv: String in a.trim_prefix("--r62r_keys=").replace(";", ",").split(",", false):
+				var parts: PackedStringArray = kv.split(":")
+				var k: Key = OS.find_keycode_from_string(parts[1])
+				keys.append([int(float(parts[0]) * 60.0), k])
+		elif a.begins_with("--r62r_beaten="):
+			beaten = a.trim_prefix("--r62r_beaten=").replace(";", ",").split(",", false)
+
+
+func _physics_process(_d: float) -> void:
+	if walk == null:
+		var w: Node = self if nowalk else get_tree().root.get_node_or_null(^"Walkthrough")
+		var cs: Node = get_tree().current_scene
+		if w == null or cs == null or cs.name == &"TakeLauncher" or (nowalk and (JumpTo.log.is_empty() or cs.get_instance_id() == JumpTo.from_scene)):
+			return
+		attach(w)
+	tick(get_tree().current_scene)
+	for kf: Array in keys:
+		if int(kf[0]) == _f:
+			_key(kf[1] as Key, true)
+			_release[kf[1]] = _f + 6
+			_log("key %s" % OS.get_keycode_string(kf[1] as Key))
+	for k: Variant in _release.keys():
+		if int(_release[k]) == _f:
+			_key(k as Key, false)
+			_release.erase(k)
+
+
+func _key(k: Key, down: bool) -> void:
+	var e: InputEventKey = InputEventKey.new()
+	e.keycode = k
+	e.physical_keycode = k
+	e.pressed = down
+	Input.parse_input_event(e)
+
+
+func attach(w: Node) -> void:
+	walk = w
+	for a: String in OS.get_cmdline_user_args():
+		if a.begins_with("--r62r_take="):
+			take_f = int(float(a.trim_prefix("--r62r_take=")) * 60.0)
+		elif a.begins_with("--r62r_after_end="):
+			after_end_f = int(float(a.trim_prefix("--r62r_after_end=")) * 60.0)
+		elif a.begins_with("--r62r_boss_hp="):
+			boss_hp = int(a.trim_prefix("--r62r_boss_hp="))
+		elif a.begins_with("--r62r_xp="):
+			xp = int(a.trim_prefix("--r62r_xp="))
+		elif a.begins_with("--r62r_hero_hp="):
+			hero_hp = int(a.trim_prefix("--r62r_hero_hp="))
+	if xp >= 0:
+		F2Tunables.set_value(Loadout.F2_LEVELS, true)
+		Loadout.xp = xp
+	for id: String in beaten:
+		GameState.boss_results[StringName(id)] = &"killed"  # after the jump (a JUMP TO resets the story's memory)
+	if god:
+		F2Tunables.set_value(CheatsPage.GOD, true)
+	RecordMode.launched = true
+	RecordMode.state = &"clean"
+	Events.hero_hurt.connect(func(_p: Vector2, d: int) -> void: _log("hero_hurt %d" % d))
+	Events.hero_died.connect(func(_p: Vector2) -> void: _log("hero_died"))
+	Events.hit_landed.connect(_on_hit)
+	Events.parried.connect(func(v: Node, _h: HitInfo, perfect: bool) -> void: _log("parry %s %s" % [_name(v), "perfect" if perfect else "plain"]))
+	Events.boss_move_started.connect(func(b: Node, id: StringName) -> void: _log("boss_move %s %s" % [_name(b), String(id)]))
+	Events.boss_phase.connect(func(b: Node, p: int) -> void: _log("boss_phase %s %d" % [_name(b), p]))
+	Events.boss_defeated.connect(_on_boss_end)
+	Events.boss_intro.connect(func(b: Node, n: String) -> void: _log("boss_intro %s %s" % [_name(b), n.replace(" ", "_")]))
+	Events.enemy_died.connect(func(e: Node2D, _p: Vector2, _i: int) -> void: _log("enemy_died %s" % _name(e)))
+	Events.step_granted.connect(func(k: StringName) -> void: _log("granted %s" % String(k)))
+
+
+func _name(n: Node) -> String:
+	return String(n.name) if n != null and is_instance_valid(n) else "?"
+
+
+func _log(s: String) -> void:
+	print("R62R %d %s" % [Engine.get_frames_drawn(), s])
+
+
+func _on_hit(attacker: Node, victim: Node, _p: Vector2, dmg: int) -> void:
+	var who: String = "hero" if attacker != null and is_instance_valid(attacker) and attacker.is_in_group(&"hero") else _name(attacker)
+	_log("hit %s %s %d" % [who, _name(victim), dmg])
+
+
+func _on_boss_end(b: Node, result: StringName) -> void:
+	_log("boss_end %s %s" % [_name(b), String(result)])
+	if after_end_f >= 0 and not _boss_ended:
+		_boss_ended = true
+		_end_at = _f + after_end_f
+
+
+func tick(scene: Node) -> void:
+	if walk == null:
+		return
+	if not _started:
+		_started = true
+		print("RECORD_START %d" % Engine.get_frames_drawn())
+		if take_f > 0:
+			_end_at = take_f
+	_f += 1
+	if nohud:
+		_scrub_hud()
+	if not finale_ok and scene != null and scene.scene_file_path.begins_with("res://rooms/finale/"):
+		print("R62R STOP: Desire's finale is never filmed (%s)" % scene.scene_file_path)  # the Hall's gate: a take ends before it
+		print("RECORD_END %d" % Engine.get_frames_drawn())
+		walk.get_tree().quit()
+		return
+	if scene != null and scene.get_instance_id() != _scene_id:
+		_scene_id = scene.get_instance_id()
+		_log("scene %s %s" % [String(scene.name), scene.scene_file_path])
+		_boss = null
+		_boss_set = false
+	var c: Variant = walk.get(&"ctx") if walk != self else null
+	if c != null and String(c) != _ctx:
+		_ctx = String(c)
+		_log("ctx %s" % _ctx)
+	var h: Node2D = walk.get_tree().get_first_node_in_group(&"hero") as Node2D
+	if h != null and hero_hp > 0 and not _hero_set:
+		_hero_set = true
+		h.set(&"max_hp", hero_hp)
+		h.set(&"hp", hero_hp)
+		_log("hero_set level=%d max_hp=%d" % [Loadout.level(), hero_hp])
+	if h != null:
+		var hp: Variant = h.get(&"hp")
+		if hp != null and int(hp) != _hero_hp:
+			_log("hero_hp %d" % int(hp))
+			_hero_hp = int(hp)
+		if _f % 30 == 0:
+			_log("pos %d %d" % [int(h.global_position.x), int(h.global_position.y)])
+	_boss_tick(scene)
+	if _end_at >= 0 and _f >= _end_at:
+		print("RECORD_END %d" % Engine.get_frames_drawn())
+		walk.get_tree().quit()
+
+
+func _boss_tick(scene: Node) -> void:
+	if _boss == null or not is_instance_valid(_boss):
+		_boss = null
+		var b: Variant = scene.get(&"boss") if scene != null else null
+		if b is Node and is_instance_valid(b as Node):
+			_boss = b as Node
+			_log("boss_found %s" % _name(_boss))
+		if _boss == null:
+			return
+	var hl: Health = _boss.get(&"health") as Health if _boss.get(&"health") is Health else null
+	var st: Variant = _boss.get(&"started")
+	if boss_hp > 0 and not _boss_set and hl != null and (st == null or bool(st)):
+		_boss_set = true
+		hl.hp = mini(boss_hp, hl.max_hp)
+		_log("boss_hp_set %d of %d" % [hl.hp, hl.max_hp])
+	if parry_gold:
+		var sd: Variant = _boss.get(&"_seed")
+		var h: Node2D = walk.get_tree().get_first_node_in_group(&"hero") as Node2D
+		if sd is Node2D and is_instance_valid(sd as Node2D) and h != null and not _parried_ids.has((sd as Node2D).get_instance_id()):
+			var d: float = ((sd as Node2D).global_position - (h.global_position + Vector2(0.0, -24.0))).length()
+			if d < parry_px:
+				_parried_ids[(sd as Node2D).get_instance_id()] = true
+				_key(KEY_F, true)
+				_release[KEY_F] = _f + 6
+				_log("parry_tap gold %.0f px" % d)
+	if hl != null and hl.hp != _boss_hp_seen:
+		_boss_hp_seen = hl.hp
+		_log("boss_hp %d" % hl.hp)
+
+
+## R64TR: no HUD in a trailer take (GG 2 Dec: "No HUD"): the hero HUD layer, the HOLD chip, the finale HUD, tips, waves and the 2 px foe bars.
+func _scrub_hud() -> void:
+	var tree: SceneTree = get_tree()
+	var m: Node = tree.root.get_node_or_null(NodePath(SkipHold.MARK_NAME))
+	if m is CanvasLayer:
+		(m as CanvasLayer).visible = false
+	for n: Node in tree.root.find_children("*", "", true, false):
+		if n is HeroHud:
+			(n as CanvasLayer).visible = false
+		elif n is CanvasLayer and String(n.name).begins_with("R63Tally"):
+			(n as CanvasLayer).visible = false
+			(n as CanvasLayer).offset = Vector2(0.0, -2000.0)  # its own _process shows it again: moved off the picture
+		elif nobossbar and n is BossBar:
+			(n as CanvasItem).visible = false
+		elif n is FinaleHud or n is R63Tips or n is R63Waves or n is R63EnemyBar:
+			(n as CanvasItem).visible = false

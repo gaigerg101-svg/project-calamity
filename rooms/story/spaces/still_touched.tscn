@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://art/stills/touched/back.png" id="1_back"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="3_mover"]
+
+[node name="Still_touched" type="Node2D"]
+metadata/still_id = "touched"
+
+[node name="Back" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+z_index = -20
+
+[node name="back" type="Sprite2D" parent="Back"]
+texture_filter = 1
+texture = ExtResource("1_back")
+centered = false
+
+[node name="Snow" type="Node2D" parent="Back"]
+script = ExtResource("3_mover")
+kind = "leaves"
+count = 26
+area = Rect2(0, 0, 640, 360)
+color = Color(0.7451, 0.7451, 0.8392, 1)
+color2 = Color(0.6, 0.6, 0.72, 1)
+speed = 0.22
+seed_n = 47
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(320, 180)

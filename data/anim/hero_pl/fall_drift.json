@@ -1,0 +1,58 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "tilt",
+   "src": "takes/r13_drift_a/warm/f01.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "sweep",
+   "src": "takes/r13_drift_a/warm/f02.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "lean",
+   "src": "takes/r13_drift_a/warm/f03.png",
+   "hold": 4,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  4
+ ],
+ "ticks": 8,
+ "clip": "fall_drift",
+ "feet_x": [
+  32.0,
+  32.0,
+  39.5
+ ],
+ "front_foot_x": [
+  32.0,
+  32.0,
+  39.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

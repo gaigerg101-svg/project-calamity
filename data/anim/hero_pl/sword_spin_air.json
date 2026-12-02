@@ -1,0 +1,131 @@
+{
+ "clip": "sword_spin_air",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  4,
+  5
+ ],
+ "ticks": 22,
+ "drawings": [
+  {
+   "name": "air_0",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t1.png",
+   "hold": 2
+  },
+  {
+   "name": "air_1",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t2.png",
+   "hold": 2
+  },
+  {
+   "name": "air_2",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t3.png",
+   "hold": 2
+  },
+  {
+   "name": "air_3",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t4.png",
+   "hold": 2
+  },
+  {
+   "name": "air_4",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t5.png",
+   "hold": 2
+  },
+  {
+   "name": "air_5",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t6.png",
+   "hold": 3
+  },
+  {
+   "name": "air_6",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t7.png",
+   "hold": 4
+  },
+  {
+   "name": "air_7",
+   "src": "assets/wip/hero_pixellab/r10/specials/spin_air_t8.png",
+   "hold": 5
+  }
+ ],
+ "plant": false,
+ "note": "Run 10 A: the air version of sword_spin (tools/pixellab/pops/special_version.py), same holds",
+ "release": 1,
+ "sword": [
+  {
+   "frame": 0,
+   "x": 30,
+   "y": 30,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 1,
+   "x": 26,
+   "y": 19,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 2,
+   "x": 39,
+   "y": 26,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 19,
+   "y": 17,
+   "angle": 180.0,
+   "front": false
+  },
+  {
+   "frame": 4,
+   "x": 35,
+   "y": 18,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 50,
+   "y": 18,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 35,
+   "y": 34,
+   "angle": 22.5,
+   "front": true
+  },
+  {
+   "frame": 7,
+   "x": 35,
+   "y": 31,
+   "angle": 22.5,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

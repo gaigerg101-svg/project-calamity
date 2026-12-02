@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/r15/c_aura.gd" id="1_r15c"]
+
+[node name="R15CAura" type="Node"]
+process_mode = 3
+script = ExtResource("1_r15c")

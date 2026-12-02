@@ -1,0 +1,95 @@
+{
+ "clip": "magic_cast_l_down_air",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 15,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/air_down/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/air_down/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "takes/air_down/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "takes/air_down/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d4",
+   "src": "takes/air_down/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "d5",
+   "src": "takes/air_down/f08.png",
+   "hold": 2
+  },
+  {
+   "name": "d6",
+   "src": "takes/air_down/f08.png",
+   "hold": 3
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   42,
+   46
+  ],
+  [
+   35,
+   46
+  ],
+  [
+   49,
+   40
+  ],
+  [
+   49,
+   40
+  ],
+  [
+   49,
+   40
+  ],
+  [
+   47,
+   39
+  ],
+  [
+   47,
+   39
+  ]
+ ],
+ "release": 2,
+ "dir": "downfwd",
+ "plant": false,
+ "note": "in the air, down (the same drawings as down-forward) (left hand: the right-hand drawings)"
+}

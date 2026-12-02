@@ -1,0 +1,77 @@
+{
+ "id": "corvin28",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "_about": "Run 56 lane A: corvin28 with its standing clips rebuilt on rigid parts (tools/r56a/idle56.py); every other clip as corvin28",
+ "_holds": "a deliberate still pose: a grieving man breathing (holds over 12 ticks on purpose)",
+ "clips": {
+  "sit": {
+   "row": 0,
+   "frames": 6,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    12,
+    10,
+    12,
+    10,
+    12,
+    10
+   ]
+  },
+  "breathe": {
+   "row": 0,
+   "frames": 6,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    12,
+    10,
+    12,
+    10,
+    12,
+    10
+   ]
+  },
+  "idle": {
+   "row": 1,
+   "frames": 6,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    12,
+    10,
+    12,
+    10,
+    12,
+    10
+   ]
+  },
+  "talk": {
+   "row": 2,
+   "frames": 2,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    10,
+    8
+   ]
+  },
+  "sit_talk": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    10,
+    8
+   ]
+  }
+ }
+}

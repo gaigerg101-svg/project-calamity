@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"unarmed_punch_2"
+source = "Run 28 lane F: the empty-handed kit (before the awakening and whenever the weapon has no mana for its attack; HeroCombat.unarmed_now). Drawings: rig-driven skeleton, tools/r28/f_unarmed_poses.py -> PixelLab. Cross: the rear fist, contact on tick 4, chain from tick 7."
+type = &"unarmed"
+input_kind = &"attack"
+situation = &"ground"
+next_id = &"unarmed_kick"
+startup_f = 4
+active_f = 3
+recovery_f = 8
+cancel_from_f = 7
+dash_cancel_from_f = 7
+damage = 2
+hitstop_tier = 2
+impact_tier = &"medium"
+knockback_px_s = Vector2(140, -30)
+hit_rects = Array[Rect2]([Rect2(4, -46, 26, 18), Rect2(4, -46, 26, 18), Rect2(4, -46, 26, 18)])
+move_mode = &"free"
+sprite_anim = &"unarmed_punch_2"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5)
+swing_kind = &"none"
+grip_mode = &"none"
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"dagger_hit"
+body_clip = &"unarmed_punch_2"
+body_holds = PackedInt32Array(2, 2, 2, 3, 3, 3)
+dirs = 1
+plant = false

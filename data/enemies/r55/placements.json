@@ -1,0 +1,30 @@
+{
+ "_about": "Run 55 lane N: where the new enemy types stand in the world (R55Overlay.apply -> R55Spawn.apply, only with F2 WORLD > R55 NEW ENEMIES ON; never the showcase route, never the finale). {\"<area>/<room id>\": [{kind, x, y, wake}]}. An entry only after the lead's look and a real-damage balance run of the room ON beside OFF (ANSWERS 7).",
+ "snow/trail": [
+  {
+   "kind": "fencer_r54",
+   "x": 7790,
+   "y": -40,
+   "wake": 240,
+   "_why": "the flat 7617-7910 at the foot of the steps (S2), after the stump's gold bite; own cost 0.40 a meeting, S2 ON 1.80 beside OFF 2.20 (lead approved 01:09)"
+  }
+ ],
+ "snow/ridge": [
+  {
+   "kind": "cantor_r55",
+   "x": 900,
+   "y": 300,
+   "wake": 320,
+   "_why": "the ridge S4 flat, alone, before the plat stairs: the slow gold mote crosses 600 px of open floor at him; own cost 0.40 a meeting, S4 OFF 0.00 / ON 0.40 (lead approved 02:31)"
+  }
+ ],
+ "wasteland/place44": [
+  {
+   "kind": "sapper_r55",
+   "x": 3600,
+   "y": 320,
+   "wake": 300,
+   "_why": "W2a 'the wire rows', 270 px before the room's trooper: the floor and the chest threatened together; own cost 0.00, W1c+W2a OFF 0.40 / ON 0.20 (lead approved 02:31)"
+  }
+ ]
+}

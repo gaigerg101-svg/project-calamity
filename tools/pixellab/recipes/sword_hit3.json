@@ -1,0 +1,74 @@
+{
+ "clip": "sword_hit3",
+ "canvas": [
+  96,
+  72
+ ],
+ "baseline": 66,
+ "pivot_x": 32,
+ "align": "rear",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "windup_a",
+   "src": "takes/r7_h3_a/raw/f00.png",
+   "hold": 4
+  },
+  {
+   "name": "windup_b",
+   "src": "takes/r7_h3_a/raw/f01.png",
+   "hold": 4
+  },
+  {
+   "name": "smear",
+   "src": "takes/r7_h3_a/raw/f02.png",
+   "hold": 1,
+   "erase_white": 0,
+   "white_min": 200,
+   "erase": [
+    [
+     0,
+     0,
+     95,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/r7_h3_a/raw/f04.png",
+   "hold": 1
+  },
+  {
+   "name": "contact_b",
+   "src": "takes/r7_h3_a/raw/f05.png",
+   "hold": 1
+  },
+  {
+   "name": "contact_c",
+   "src": "takes/r7_h3_a/raw/f06.png",
+   "hold": 1
+  },
+  {
+   "name": "follow",
+   "src": "takes/r7_h3_a/raw/f07.png",
+   "hold": 4
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/r7_h3_rec/raw/f02.png",
+   "hold": 4
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/r7_h3_rec/raw/f03.png",
+   "hold": 4
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/r7_h3_rec/raw/f04.png",
+   "hold": 6
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "_about": "Run 63 R (L1, GG 1 Dec ~22:00): the scrolling credits card after END OF CHAPTER 1 and from the title's CREDITS (USE FOR GRADING) (rooms/showcase/r60_credits.gd). It opens with the thank-you to the AME 294 class, Studio Havoc, the two makers and what each did (GG's own words, his to edit here), THIS STORY IS UNFINISHED, then every licence credit. Run 64 R (P7, GG 2 Dec 07:56: \"remove that i built 80% ... make our name a differnt color\"): no share line; a section with \"tone\": \"maker\" draws its title (the maker's name) in the opal cyan R60Credits.MAKER (R61Menu.SKIP_EDGE, the title's CREDITS teal; never gold), its lines (the role) in the cream of every line; tests/r64r_credits_test.gd. tests/r60_f_credits_test.gd fails if any bold name of CREDITS.md or any credit-asking row of docs/LICENSES.md is missing; tests/r63r_credits_test.gd pins the opening order. The old names hook hook_r60_credits_names stays empty and unused. UI words only.",
+ "secs": 40,
+ "hook_names": "hook_r60_credits_names",
+ "sections": [
+  {
+   "title": "THANK YOU TO OUR AME 294 CLASS",
+   "lines": [
+    "AME 294  GAMES AND AI  FALL 2026"
+   ]
+  },
+  {
+   "title": "A GAME BY STUDIO HAVOC",
+   "lines": []
+  },
+  {
+   "title": "GAIGE GERACI",
+   "tone": "maker",
+   "lines": [
+    "DESIGN, BUILD, ART DIRECTION, SOUND"
+   ]
+  },
+  {
+   "title": "ALEX KATSNELSON",
+   "tone": "maker",
+   "lines": [
+    "STORY, CHARACTERS, WORLD"
+   ]
+  },
+  {
+   "title": "THIS STORY IS UNFINISHED",
+   "lines": []
+  },
+  {
+   "title": "PROJECT CALAMITY",
+   "lines": [
+    "DEMO 3",
+    "A STUDENT PROJECT FOR ASU AME 294"
+   ]
+  },
+  {
+   "title": "ENGINE AND CODE",
+   "lines": [
+    "Godot Engine 4.7.2  MIT licence",
+    "Godot Engine contributors, Juan Linietsky, Ariel Manzur",
+    "pixelfx  MIT  Patch and Hugo Duprez",
+    "with Sprite Fusion pixel art VFX (Hugo Duprez, MIT)",
+    "and Hollow Crown (rehan-remade, MIT)",
+    "Godot-Menus-Template  MIT  Marek Belski (Maaack)",
+    "Input Helper  MIT  Nathan Hoad",
+    "godot-state-machine  MIT  CodingQuests",
+    "godot-statecharts  MIT  Jan Thoma (derkork)",
+    "bread-adventure  Apache-2.0  Wheafun Studio",
+    "AI routines: game-ai-kit  Apache-2.0  Adalberto Pereira",
+    "Animated 2D Fog  MIT  Tennisson (after Gonkee)",
+    "Shaders (CC0): sanlor, Leo Volcano, Stixxy, thatisuday,",
+    "mrsir8433",
+    "Universal Transition Shader  OldDewS",
+    "gdUnit4  MIT  Mike Schulze",
+    "Code and tools written with Claude Code (Anthropic)"
+   ]
+  },
+  {
+   "title": "FONTS",
+   "lines": [
+    "Alkhemikal  CC BY 4.0  jeti",
+    "Alagard  Hewett Tsoi (Pix3M)",
+    "m5x7 (CC0) and m6x11  Daniel Linssen (managore)",
+    "Not Jam Blackletter 13  CC0  Not Jam"
+   ]
+  },
+  {
+   "title": "MUSIC AND SOUND",
+   "lines": [
+    "Music by Gaige Geraci, made with Suno",
+    "Pixel Combat  CC BY 4.0  Helton Yan (with Beto Bezerra)",
+    "Old-School Shonen SFX, Weather Elements, Surreal Drones",
+    "Helton Yan  CC BY 4.0",
+    "creativecommons.org/licenses/by/4.0",
+    "files trimmed, faded, mixed to mono, resampled, normalised",
+    "Sound effects generated with ElevenLabs (elevenlabs.io)",
+    "New sound effects made with PixelLab",
+    "Impact Sounds and RPG Audio  CC0  Kenney (kenney.nl)"
+   ]
+  },
+  {
+   "title": "ART",
+   "lines": [
+    "Drawings generated with PixelLab, picked and placed by hand",
+    "Concept art made with ChatGPT Images and Gemini",
+    "Pixel Art Lantern Pack  CC0  Karsiori",
+    "Pixel Art Crosshairs  Aspecs",
+    "SBS Noise Texture Pack  CC0  Screaming Brain Studios",
+    "Dark Dungeon tiles  Raou",
+    "Gothic Items  Karnation Karnage",
+    "Kenney Input Prompts  CC0  Kenney"
+   ]
+  },
+  {
+   "title": "WITH THANKS",
+   "lines": [
+    "Quaternius, Kay Lousberg (KayKit), Shyr,",
+    "Mixamo (Adobe), Kevin Iglesias, Polyy.ai",
+    "and every open-source author above"
+   ]
+  }
+ ]
+}

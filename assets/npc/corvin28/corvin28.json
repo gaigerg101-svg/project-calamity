@@ -1,0 +1,65 @@
+{
+ "id": "corvin28",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "_about": "Run 28 O: Corvin redrawn at the hero's scale (SCALE.md: standing 51 px, seated 36 px), PixelLab create_image_pro with the hero as the scale ref (docs/goal28/pixellab_log_o.md #6, #8). Breath and talk frames are whole-pixel shifts of the upper body (no new drawing).",
+ "_holds": "a deliberate still pose: a grieving man breathing (holds over 12 ticks on purpose)",
+ "clips": {
+  "sit": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    28,
+    22
+   ]
+  },
+  "breathe": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    28,
+    22
+   ]
+  },
+  "idle": {
+   "row": 1,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    40,
+    32
+   ]
+  },
+  "talk": {
+   "row": 2,
+   "frames": 2,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    10,
+    8
+   ]
+  },
+  "sit_talk": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": true,
+   "holds": [
+    10,
+    8
+   ]
+  }
+ }
+}

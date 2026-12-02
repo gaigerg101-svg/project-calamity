@@ -1,0 +1,36 @@
+{
+ "id": "whip_to_objective",
+ "kind": "scene",
+ "label": "WHIP TO THE OBJECTIVE",
+ "desc": "a quick pan to a door that opened, and back (no event in the game yet)",
+ "cooldown": 900,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "pan",
+   "target": "objective",
+   "f": 24,
+   "dy": -30
+  },
+  {
+   "op": "wait",
+   "f": 54
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 18
+  },
+  {
+   "op": "wait",
+   "f": 18
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

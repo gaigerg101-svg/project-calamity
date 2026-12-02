@@ -1,0 +1,61 @@
+{
+ "cell": [
+  88,
+  74
+ ],
+ "anchor": [
+  42,
+  70
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 6,
+   "fps": 9,
+   "loop": true
+  },
+  "hurt": {
+   "row": 2,
+   "frames": 7,
+   "fps": 14,
+   "loop": false
+  },
+  "death": {
+   "row": 3,
+   "frames": 8,
+   "fps": 12,
+   "loop": false
+  },
+  "lunge": {
+   "row": 4,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "coil": {
+   "row": 5,
+   "frames": 5,
+   "fps": 8,
+   "loop": false
+  },
+  "rise_coil": {
+   "row": 6,
+   "frames": 4,
+   "fps": 6,
+   "loop": false
+  },
+  "rise": {
+   "row": 7,
+   "frames": 4,
+   "fps": 10,
+   "loop": true
+  }
+ },
+ "_about": "Run 43 lane E: wl_trooper_r43: a PixelLab drawing, clips by animate_with_skeleton_v3 (tools/r43e/p_soldiers.py). Behind F2 BOSSES > R43 DRAWN SOLDIERS"
+}

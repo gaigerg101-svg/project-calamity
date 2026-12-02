@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"arcanum_rune_pillar_pl"
+next_id = &""
+alt_of = &"arcanum_beam_charge"
+source = "Run 07 lane B (B2, tools/r7b_special_attacks.py): Rune Pillar: he kneels and slams the palm down, a rune circle blooms under the cursor (up to 220 px away, 80 ahead without a mouse) and the pillar erupts on tick 19 for 8 ticks, throwing bodies up. 36 ticks"
+type = &"arcanum"
+input_kind = &"up_attack"
+situation = &"any"
+startup_f = 18
+active_f = 8
+recovery_f = 10
+dash_cancel_from_f = 26
+damage = 5
+hitstop_tier = 2
+impact_tier = &"special"
+knockback_px_s = Vector2(30, -330)
+hit_rects = Array[Rect2]([Rect2(62, -150, 36, 156), Rect2(59.5, -150, 41, 156), Rect2(57, -150, 46, 156), Rect2(54.5, -150, 51, 156), Rect2(52, -150, 56, 156), Rect2(49.5, -150, 61, 156), Rect2(47, -150, 66, 156), Rect2(44.5, -150, 71, 156)])
+push_px = 0
+radial = false
+move_mode = &"free"
+sprite_anim = &"magic_pillar"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"cast"
+grip_mode = &"none"
+fx_id = &"alt_rune_pillar"
+fx_socket = &"chest"
+fx_spawn_f = 2
+fx_event_ids = PackedStringArray("arcanum_palm_rune")
+fx_event_sockets = PackedStringArray("ward")
+fx_event_frames = PackedInt32Array(0)
+fx_event_angles = PackedFloat32Array(0.0)
+impact_fx_id = &"hit_impact_arcanum"
+mana_cost = 0
+fizzle_id = &"arcanum_fizzle"
+sfx = &"sfx_swing_heavy_01"
+sfx_f = 8
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"arcanum_sigil_burst"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 2,
+"sound": &"alt_rune_circle"
+}, {
+"db": 0.0,
+"frame": 18,
+"sound": &"alt_rune_pillar"
+}])
+"db": 0.0,
+"frame": 7,
+"sound": &"whoosh_arcanum_burst"
+}, {
+"db": 0.0,
+"frame": 8,
+"sound": &"hit_arcanum_burst"
+}])
+cancel_from_f = -1
+fx_offset = Vector2(72, 26)
+fx_offset_note = "the sheet's pivot sits on the chest; the offset puts it where the move was drawn"
+body_clip = &"magic_pillar"
+body_holds = PackedInt32Array(3, 3, 4, 6, 6, 5, 9)
+layer = &"full"
+plant = false
+cancel_all = false

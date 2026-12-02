@@ -1,0 +1,510 @@
+{
+ "_about": "Run 10 lane C: the bow laser candidates (rule 5 pick, proofs/r10/c/laser_pick.png) and their flares. tools/fx_import.py --recipe <id> --catalog data/fx_catalog_r10c.json Lead pick (23:50): A LANCE; B and C dropped from the game (their stills stay in proofs/r10/c).",
+ "bow_laser_a": {
+  "effect": "calamity/bow-laser",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "length": 40,
+   "width": 3.6,
+   "style": "lance",
+   "period": 20
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C1: bow laser candidate A (lance), a seamless 40 px segment at the 17 bow aims (the bow layer's 11.25 degree steps, rounded)"
+ },
+ "bow_laser_a_20": {
+  "effect": "calamity/bow-laser",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "length": 20,
+   "width": 3.6,
+   "style": "lance",
+   "period": 20
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C1: bow laser candidate A (lance), a seamless 20 px segment at the 17 bow aims (the bow layer's 11.25 degree steps, rounded)"
+ },
+ "bow_laser_a_10": {
+  "effect": "calamity/bow-laser",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "length": 10,
+   "width": 3.6,
+   "style": "lance",
+   "period": 20
+  },
+  "angles": [
+   90,
+   79,
+   68,
+   56,
+   45,
+   34,
+   23,
+   11,
+   0,
+   -11,
+   -23,
+   -34,
+   -45,
+   -56,
+   -68,
+   -79,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "arc_aimed",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C1: bow laser candidate A (lance), a seamless 10 px segment at the 17 bow aims (the bow layer's 11.25 degree steps, rounded)"
+ },
+ "bow_laser_head": {
+  "effect": "calamity/bow-laser",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "style": "muzzle",
+   "width": 3.6,
+   "length": 40,
+   "period": 20
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "spark",
+  "max": 24,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C1 (lead: the muzzle orb <= 10 px, in front of the bow, never over his hand or face): a 9 px disc, laid 8 px ahead of the string"
+ },
+ "bow_laser_end": {
+  "effect": "calamity/arcane-ray-flare",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#0c3f4c",
+    "#14808a",
+    "#14808a",
+    "#2ed0be",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "end": 1
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C1: the bow laser's end flare where a wall stops it (arcane-ray-flare in the bow ramp)"
+ },
+ "sp_spin_whirl": {
+  "effect": "calamity/sp-spin-whirl",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Spin Slash, pick 23 water/whirlpool, fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js)"
+ },
+ "sp_cleave_wave": {
+  "effect": "calamity/sp-cleave-wave",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "boss",
+  "max": 208,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Charged Cleave, pick 24 water/wave-crash, fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js)"
+ },
+ "sp_reap_drain": {
+  "effect": "calamity/sp-reap-drain",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "soul": [
+    "#4e1030",
+    "#9a1d3c",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Reaper, pick 25 shadow/soul-drain, fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js)"
+ },
+ "sp_rune_pillar": {
+  "effect": "calamity/sp-rune-pillar",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff"
+   ],
+   "shafts": 4
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Rune Pillar, pick 26 holy/holy-pillar, fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js); lead b3: violet, narrower, 4 shafts"
+ },
+ "sp_starfall": {
+  "effect": "calamity/sp-starfall",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Starfall, pick 27 weather/shooting-stars (its meteors), fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js)"
+ },
+ "sp_void_eclipse": {
+  "effect": "calamity/sp-void-eclipse",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "pearl": [
+    "#2e2273",
+    "#5b47c9",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Void Orb, pick 28 shadow/eclipse, fitted to the move (tools/pixelfx/src/fx/calamity/_fit.js)"
+ },
+ "sp_reap_a": {
+  "effect": "calamity/sp-reap-a",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "soul": [
+    "#4e1030",
+    "#9a1d3c",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Reaper candidate A: shadow/soul-drain, larger, souls into the blade tip (lead: the first look read as a target reticle)"
+ },
+ "sp_reap_b": {
+  "effect": "calamity/sp-reap-b",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Reaper candidate B: melee/scythe-reap, the dark crescent (lead: the first look read as a target reticle)"
+ },
+ "sp_reap_c": {
+  "effect": "calamity/sp-reap-c",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2: Reaper candidate C: calamity/path-blood, a blood crescent torn off the blade (lead: the first look read as a target reticle)"
+ },
+ "sp_spin_ring": {
+  "effect": "calamity/sp-spin-ring",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "_note": "Run 10 C2 (lead b3): Spin Slash = one low ring at his feet with a racing highlight and a gap where he stands",
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "sp_cleave_tell": {
+  "effect": "calamity/sp-cleave-tell",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "_note": "Run 10 C2 (lead b3): the Charged Cleave's hold tell, a ground glow growing under the blade",
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1
+ },
+ "sp_pillar_column": {
+  "effect": "calamity/sp-pillar-column",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 1,
+  "_note": "Run 10 C2 (lead b4): Rune Pillar = one solid banded violet column on a rune ring (the fan of wires is gone)"
+ }
+}

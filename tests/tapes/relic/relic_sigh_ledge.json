@@ -1,0 +1,31 @@
+{
+ "name": "relic_sigh_ledge",
+ "relics": [
+  "sigh"
+ ],
+ "length": 150,
+ "preset": "crisp",
+ "spawn": [
+  4180,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "jump": [
+   [
+    10,
+    34
+   ],
+   [
+    36,
+    70
+   ]
+  ],
+  "move_right": [
+   [
+    42,
+    150
+   ]
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "schema": "rig-1",
+ "page_of": "upper_wpn.json",
+ "page": 4,
+ "cell": [
+  104,
+  96
+ ],
+ "anchor": [
+  45,
+  85
+ ],
+ "atlas_cols": 19,
+ "exempt": "pixel-ok: weapon colour-class data mask (R = class x 16 + 8), read by hero_weapon_tier.gdshader, never drawn as it is"
+}

@@ -1,0 +1,29 @@
+{
+ "_about": "Run 56 T final round: home + a town control from the novice walk on head 3.",
+ "stills": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/walk_t_finhome2_01ca27c8//stills",
+ "lessons": [
+  {
+   "id": "H1",
+   "place": "home",
+   "input": "move: A / D or the arrows"
+  },
+  {
+   "id": "H2",
+   "place": "home",
+   "input": "jump: SPACE"
+  },
+  {
+   "id": "H3",
+   "place": "home",
+   "input": "look: Q at the thing"
+  }
+ ],
+ "controls": [
+  {
+   "id": "C2_town",
+   "enter": "story:town",
+   "plus": 600,
+   "what": "the town walk, no cap"
+  }
+ ]
+}

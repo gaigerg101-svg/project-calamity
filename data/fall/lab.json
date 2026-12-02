@@ -1,0 +1,23 @@
+{
+ "_about": "The fall test room's debris (rooms/finale/fall_lab.gd). Whole px per tick only: 2 = 120 px/s. gap_px = pixels of scroll between two pieces. Bands are by ratio: 1 = the top of the fall, 0 = the ground.",
+ "scroll_px_f": 2,
+ "first_px": 0,
+ "retire_top_px": 104,
+ "bands": [
+  {
+   "to": 0.0,
+   "gap_px": [
+    112,
+    176
+   ],
+   "table": {
+    "slab": 4,
+    "block": 2,
+    "arch": 2,
+    "glass": 1
+   }
+  }
+ ],
+ "scroll_x10": 16,
+ "_r14": "Run 14 (GG: too many platforms, a bit slower): every gap x1.6 = 37.5% fewer pieces; scroll_x10 = tenths of a pixel per tick (16 = 1.6 px, 20% slower than 2), stepped in whole pixels on the fixed pattern 1,2,1,2,2. F2 FALL: FALL SCROLL %, DEBRIS GAP %."
+}

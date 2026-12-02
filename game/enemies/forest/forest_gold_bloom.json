@@ -1,0 +1,38 @@
+{
+ "id": "forest_gold_bloom",
+ "name": "Gold Bloom",
+ "family": "amalgam",
+ "_note": "Run 45 lane M, item 5 (GG 22 Nov: 'the parry should be an enemy that shoots a slow projectile'): the Forest's PARRY teacher, a re-used Lantern Bloom. Rooted. In range its bulb rises and goes GOLD for the 42-tick tell (the whole tell gold from tick 14), a slow gold seed (GoldSeed, >= 100 ticks over the way, <= 1.9 px a tick) leaves on the last tick and crawls at him. The first gold tell a hero sees grants the parry (Kit.unlock) and shows the PARRY key cap; a perfect parry sends the seed back and it kills the Bloom (5 hp); a miss costs one hit. It stands only while F2 WORLD > R45 REAL ATTACKS is ON (OFF = Run 44: the Mawroot teaches the parry).",
+ "hp": 5,
+ "poise": 1,
+ "stagger_f": 30,
+ "speed_px_s": 0,
+ "contact_dmg": 0,
+ "ichor_drop": 2,
+ "ichor_burst": true,
+ "weight": "light",
+ "aura": "#c9a02a",
+ "verb": "its bulb rises and burns gold, then a slow gold seed drifts at you",
+ "answer": "parry (F) as the gold seed reaches you: it flies back and kills the bloom; or step aside (it is slow) and cut the bloom (5 hp)",
+ "body": [16, 48],
+ "hurtbox": [-9, -50, 18, 50],
+ "range_px": 270,
+ "min_px": 90,
+ "gold_from_f": 14,
+ "seed_flight_f": 110,
+ "parried_dmg": 5,
+ "teach_parry": true,
+ "cooldown_f": 110,
+ "parry_stagger_f": 60,
+ "statuses": {"burn": 1.0, "bleed": 1.0, "slow": 1.0, "stun": 1.0},
+ "r45m": {
+  "on": true,
+  "attacks": {
+   "seed": {"clip_tell": "seed_tell", "clip_attack": "seed_spit", "clip_recover": "seed_recover"}
+  }
+ },
+ "attacks": {
+  "seed": {"tell_f": 42, "active_f": 4, "recover_f": 40, "damage": 1, "tell": "gold", "rect": [], "tell_at": [0, -46], "clip_tell": "tell", "clip_attack": "attack", "clip_recover": "idle"}
+ },
+ "sounds": {"tell": "", "attack": "", "hurt": "", "die": "", "block": "", "stagger": ""}
+}

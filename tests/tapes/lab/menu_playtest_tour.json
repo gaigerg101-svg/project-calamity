@@ -1,0 +1,14 @@
+{
+  "name": "menu_playtest_tour",
+  "length": 50,
+  "preset": "classic",
+  "holds": {},
+  "menu_events": [
+    [10, "open"],
+    [40, "move_down"], [55, "key:2"], [85, "key:3"], [100, "move_down"], [115, "jump"],
+    [140, "key:4"], [155, "move_down"], [156, "move_down"], [157, "move_down"], [158, "move_down"], [170, "jump"],
+    [195, "key:5"], [225, "key:6"], [240, "move_up"], [250, "move_up"], [262, "jump"],
+    [278, "move_down"], [284, "move_down"], [290, "move_down"], [296, "move_down"], [310, "jump"], [328, "key:J"],
+    [372, "key:R"], [395, "key:Escape"], [410, "key:Escape"]
+  ]
+}

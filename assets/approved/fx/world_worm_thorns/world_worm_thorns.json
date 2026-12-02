@@ -1,0 +1,294 @@
+{
+ "frames": [
+  {
+   "filename": "world_worm_thorns a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 1",
+   "frame": {
+    "x": 194,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 2",
+   "frame": {
+    "x": 388,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 3",
+   "frame": {
+    "x": 582,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 4",
+   "frame": {
+    "x": 776,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 5",
+   "frame": {
+    "x": 970,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 6",
+   "frame": {
+    "x": 1164,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 7",
+   "frame": {
+    "x": 1358,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 8",
+   "frame": {
+    "x": 1552,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "world_worm_thorns a000 9",
+   "frame": {
+    "x": 1746,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 60
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_worm_thorns.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1940,
+   "h": 60
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/thorns",
+   "name": "Thorns",
+   "fps": 10,
+   "loop": false,
+   "frames": 10,
+   "frameSize": [
+    194,
+    60
+   ],
+   "pivot": [
+    9,
+    55
+   ],
+   "columns": 10,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "ichor,hero_leather,bone,white",
+   "options": {
+    "palette": [
+     "#1a1526",
+     "#3b221f",
+     "#6b4230",
+     "#8a4410",
+     "#9c6a42",
+     "#b8a58a",
+     "#d4c4a8",
+     "#f8f2e0"
+    ],
+    "glow": [
+     "#3b221f",
+     "#8a4410",
+     "#e08a14",
+     "#ffc934"
+    ],
+    "soil": [
+     "#1a1526",
+     "#3b221f",
+     "#6b4230",
+     "#8a4410",
+     "#9c6a42",
+     "#b8a58a",
+     "#d4c4a8",
+     "#f8f2e0"
+    ],
+    "count": 5
+   }
+  }
+ }
+}

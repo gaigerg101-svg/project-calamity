@@ -1,0 +1,44 @@
+{
+ "clip": "jump_land",
+ "drawings": [
+  {
+   "name": "touch",
+   "src": "takes/J_land/raw/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "squash_a",
+   "src": "takes/J_land/raw/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "squash_b",
+   "src": "takes/J_land/raw/f04.png",
+   "hold": 3
+  },
+  {
+   "name": "rise_a",
+   "src": "takes/J_land/raw/f06.png",
+   "hold": 3
+  },
+  {
+   "name": "rise_b",
+   "src": "takes/J_land/raw/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "stand",
+   "src": "takes/J_land/raw/f08.png",
+   "hold": 2
+  }
+ ],
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto"
+}

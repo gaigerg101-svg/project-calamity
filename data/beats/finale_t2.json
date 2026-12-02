@@ -1,0 +1,200 @@
+{
+ "id": "finale_t2",
+ "kind": "scene",
+ "label": "FINALE: THE CHASE",
+ "desc": "Run 20 C (GG R2, F2 FINALE > PHASE 2 TO 3: THE CHASE, ON): the last blow lands, the walkway collapses from the left, it bounds away to the right and he runs after it, both leap off the broken end on a downbeat and the view tilts down; the drawn drop takes them into the Fall (game/story/chase_shot.gd). OFF (steps marked unless_f2): C3 of Run 16 E: the hook bites, it hauls him along the deck, the Edge tongue shears, they tip off it in slow motion, the view tilts down the cliff into the fall box",
+ "cooldown": 600,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "mark",
+   "name": "start"
+  },
+  {
+   "op": "letterbox",
+   "px": 32,
+   "in_f": 6
+  },
+  {
+   "op": "closeup",
+   "id": "chase",
+   "f": 700,
+   "hold": true,
+   "if_f2": "r20c_chase",
+   "why": "Run 20 C (GG R2): the drawn chase: the blow lands, the walkway collapses from the left, both run to the right and leap off the end; the beat waits for it; the music rides phase 2 until the leap"
+  },
+  {
+   "op": "freeze",
+   "f": 6,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "hook",
+   "id": "fin_hook_bite",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "cue",
+   "id": "cut",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "wait",
+   "f": 6,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "mark",
+   "name": "hand",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "with_hero": true,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "wait",
+   "f": 24,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "unsmash",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "mark",
+   "name": "drag",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "hook",
+   "id": "fin_line_taut",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "trauma",
+   "profile": "light",
+   "toward": "boss",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "wait",
+   "f": 24,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "hook",
+   "id": "fin_wings_break",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "freeze",
+   "f": 2,
+   "why": "Run 17 C (critic B2, hard fail: the impact frame painted him as a whole-body white silhouette): the same hold, nothing painted",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "mark",
+   "name": "break"
+  },
+  {
+   "op": "trauma",
+   "profile": "quake",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "hook",
+   "id": "fin_ledge_break"
+  },
+  {
+   "op": "wait",
+   "f": 20,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "mark",
+   "name": "drop"
+  },
+  {
+   "op": "mark",
+   "name": "tip"
+  },
+  {
+   "op": "slow",
+   "scale": 0.35,
+   "f": 26,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "wait",
+   "f": 26,
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "hook",
+   "id": "fin_cloud_rush",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "pan",
+   "target": [
+    3056,
+    1140
+   ],
+   "f": 86,
+   "ease": "in"
+  },
+  {
+   "op": "wait",
+   "f": 30,
+   "why": "Run 19 B (the B1 critic: show the edge breaking and the camera tilting down): the world's tilt shows for 30 ticks",
+   "unless_f2": "r20c_chase"
+  },
+  {
+   "op": "closeup",
+   "id": "drop",
+   "f": 130,
+   "why": "Run 19 B: then the drawn drop takes over the tilt (no walkway underside, no void, no panel edge) and ends on the Fall"
+  },
+  {
+   "op": "wait",
+   "f": 56
+  },
+  {
+   "op": "mark",
+   "name": "black"
+  },
+  {
+   "op": "wait",
+   "f": 1
+  },
+  {
+   "op": "snap"
+  },
+  {
+   "op": "cue",
+   "id": "fall_theme"
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 8
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ],
+ "story": true
+}

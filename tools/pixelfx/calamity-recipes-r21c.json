@@ -1,0 +1,227 @@
+{
+ "_about": "Run 21 lane C (GG's APPROVE item 4, GG_WANTS A11/F5: 'hit effects need more polish and variety for sword, magic and bow'): per weapon a second hit look (pixelfx calamity/hit-spark: a streak star and a spray, 'b'), Arcanum a third (calamity/sigil-burst, a small widening rune ring, 'c'), and a big one for the combo's last hit / the charged shot (calamity/crit-hit, 'big'), each in the weapon's ramp (Ferrum crimson-ember, Arcanum violet, Sagitta teal; never gold), a 1 px ink outline (as r20a). python tools/r21/fx_r21c_build.py all --godot. data/fx_picks.json rows r21c_hits_*",
+ "hit_r21_ferrum_b": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0"
+   ],
+   "height": 10,
+   "spark": 0.3,
+   "seed": 11
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_ferrum_big": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 12,
+   "spark": 0.2,
+   "seed": 5
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_arcanum_b": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "height": 10,
+   "spark": 0.3,
+   "seed": 11
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_arcanum_c": {
+  "effect": "calamity/sigil-burst",
+  "opts": {
+   "palette": [
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#d0c8ff",
+    "#f8f2e0"
+   ],
+   "reach": 22,
+   "seed": 4
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_arcanum_big": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 12,
+   "spark": 0.2,
+   "seed": 5
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_sagitta_b": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "height": 10,
+   "spark": 0.3,
+   "seed": 11
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r21_sagitta_big": {
+  "effect": "calamity/crit-hit",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 12,
+   "spark": 0.2,
+   "seed": 5
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 12
+ }
+}

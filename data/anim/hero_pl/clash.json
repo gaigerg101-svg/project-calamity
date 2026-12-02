@@ -1,0 +1,70 @@
+{
+ "cell": [
+  96,
+  64
+ ],
+ "anchor": [
+  48,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "drive",
+   "src": "takes/r13_reel_a/warm/f02.png",
+   "hold": 2,
+   "shift": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/r13_clash_b/warm/f00.png",
+   "hold": 2,
+   "shift": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/r13_clash_b/warm/f00.png",
+   "hold": 10,
+   "shift": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "recoil",
+   "src": "takes/r13_clash_b/warm/f03.png",
+   "hold": 8,
+   "shift": [
+    16,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  10,
+  8
+ ],
+ "ticks": 22,
+ "clip": "clash",
+ "feet_x": [
+  44.0,
+  33.5,
+  33.5,
+  31.5
+ ],
+ "front_foot_x": [
+  44.0,
+  33.5,
+  33.5,
+  44.0
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

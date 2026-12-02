@@ -1,0 +1,50 @@
+{
+ "clip": "double_jump",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "centre",
+ "loop": false,
+ "lift": "auto",
+ "centre_y": 26,
+ "drawings": [
+  {
+   "name": "double_jump_0",
+   "src": "takes/s2_dj_flip_a/raw/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_1",
+   "src": "takes/s2_dj_flip_a/raw/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_2",
+   "src": "takes/s2_dj_flip_a/raw/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_3",
+   "src": "takes/s2_dj_flip_a/raw/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_4",
+   "src": "takes/s2_dj_flip_a/raw/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_5",
+   "src": "takes/s2_dj_flip_a/raw/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "double_jump_6",
+   "src": "takes/s2_dj_flip_a/raw/f08.png",
+   "hold": 3
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "_about": "the Rib Gate: far and mid were equal (55 vs 53); the Rib Gate had no light at all: one travellers' fire before the gate, in the screen's far half; front: the trail's silhouette band (the same snowy boulders and fences: the Rib Gate is the trail's far end)",
+  "haze": {
+    "far": [
+      0.26,
+      0.44
+    ],
+    "mid": [
+      0.08,
+      0.24
+    ]
+  },
+  "lights": [
+    {
+      "kind": "hearth",
+      "x": 734,
+      "y": 293
+    }
+  ],
+  "front": {
+    "path": "res://art/arenas/snow/trail/front_r53.png",
+    "parallax": 1.3,
+    "bottom": 18,
+    "replace_drift": true
+  }
+}

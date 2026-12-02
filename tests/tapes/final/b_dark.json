@@ -1,0 +1,41 @@
+{
+ "preset": "crisp",
+ "name": "b_dark",
+ "scene": "res://rooms/light/pitch_room.tscn",
+ "length": 300,
+ "facing": 1,
+ "holds": {
+  "move_right": [
+   [
+    20,
+    200
+   ]
+  ],
+  "jump": [
+   [
+    90,
+    106
+   ]
+  ],
+  "attack_a": [
+   [
+    170,
+    184
+   ]
+  ]
+ },
+ "fx": [
+  {
+   "id": "parry_flash",
+   "frame": 176,
+   "dx": 16,
+   "dy": -26
+  },
+  {
+   "id": "arcanum_sigil_burst",
+   "frame": 230,
+   "dx": 30,
+   "dy": -20
+  }
+ ]
+}

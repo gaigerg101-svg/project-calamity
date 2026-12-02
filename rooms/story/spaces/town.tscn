@@ -1,0 +1,136 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://game/story/contact_shadow.gd" id="r32_shadow"]
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+[ext_resource type="Script" path="res://game/world/town/town_ambience.gd" id="2_amb"]
+[ext_resource type="Script" path="res://game/fx/ground_fog.gd" id="3_fog"]
+[ext_resource type="Script" path="res://game/fx/window_shafts.gd" id="4_shafts"]
+[ext_resource type="Texture2D" path="res://art/arenas/town/laundry.png" id="5_laundry"]
+[ext_resource type="Shader" path="res://game/fx/shaders/wind_snap.gdshader" id="6_wind"]
+[ext_resource type="Texture2D" path="res://art/arenas/town/lore_chalk.png" id="a31_chalk"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wind"]
+shader = ExtResource("6_wind")
+
+[node name="Town" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "town"
+room_w = 1280
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(640, 320)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(1000, 320)
+
+[node name="SerenSpot" type="Marker2D" parent="."]
+position = Vector2(1180, 320)
+
+[node name="Door" type="Marker2D" parent="."]
+position = Vector2(146, 320)
+
+[node name="Notice" type="Marker2D" parent="."]
+position = Vector2(784, 320)
+
+[node name="Villager1" type="Marker2D" parent="."]
+position = Vector2(300, 320)
+
+[node name="Villager2" type="Marker2D" parent="."]
+position = Vector2(560, 320)
+
+[node name="Villager3" type="Marker2D" parent="."]
+position = Vector2(860, 320)
+
+[node name="RingL" type="Marker2D" parent="."]
+position = Vector2(900, 320)
+
+[node name="RingR" type="Marker2D" parent="."]
+position = Vector2(1260, 320)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(960, 180)
+
+[node name="Ambience" type="Node2D" parent="."]
+z_index = -9
+script = ExtResource("2_amb")
+chimneys = PackedVector2Array(21, 77, 190, 82, 542, 77, 370, 83)
+tree_crown = Rect2(1002, 190, 90, 40)
+
+[node name="GroundFog" type="Node2D" parent="."]
+script = ExtResource("3_fog")
+x_from = -40.0
+x_to = 1320.0
+fog_color = Color(0.408, 0.357, 0.58, 1)
+
+[node name="WindowShafts" type="Node2D" parent="."]
+script = ExtResource("4_shafts")
+windows = PackedVector3Array(75.5, 261, 16)
+
+[node name="Laundry" type="Sprite2D" parent="."]
+z_index = -10
+texture_filter = 1
+material = SubResource("ShaderMaterial_wind")
+position = Vector2(253, 286)
+texture = ExtResource("5_laundry")
+centered = false
+
+[node name="LoreChalk" type="Sprite2D" parent="."]
+z_index = -9
+texture_filter = 1
+texture = ExtResource("a31_chalk")
+centered = false
+position = Vector2(170, 270)
+
+[node name="LoreSpot_town" type="Marker2D" parent="."]
+position = Vector2(184, 320)
+
+[node name="R32Shadow_laundry_l" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(255, 319)
+script = ExtResource("r32_shadow")
+width = 8
+
+[node name="R32Shadow_laundry_r" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(300, 319)
+script = ExtResource("r32_shadow")
+width = 8
+
+[node name="R32Shadow_barrels" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(613, 319)
+script = ExtResource("r32_shadow")
+width = 47
+
+[node name="R32Shadow_logs" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(685, 319)
+script = ExtResource("r32_shadow")
+width = 50
+
+[node name="R32Shadow_board" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(782, 319)
+script = ExtResource("r32_shadow")
+width = 37
+
+[node name="R32Shadow_bench" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(1106, 318)
+script = ExtResource("r32_shadow")
+width = 42
+
+[node name="R32Shadow_trough" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(1173, 317)
+script = ExtResource("r32_shadow")
+width = 46
+
+[node name="R32Shadow_cart" type="Node2D" parent="."]
+z_index = -9
+position = Vector2(1212, 319)
+script = ExtResource("r32_shadow")
+width = 43

@@ -1,0 +1,32 @@
+{
+ "png": "cub_r61.png",
+ "cell": [
+  100,
+  64
+ ],
+ "anchor": [
+  45,
+  60
+ ],
+ "clips": {
+  "pounce_strike_r54": {
+   "row": 0,
+   "frames": 9,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61b.py (a part drawn in context by PixelLab on the kind's own drawings); replaces this clip by name only with WORLD > R61 SNOW ON"
+}

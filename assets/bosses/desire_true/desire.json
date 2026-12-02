@@ -1,0 +1,4595 @@
+{
+ "schema": "boss-1",
+ "boss": "desire",
+ "form": "true",
+ "source": "tools/r16b/true_form.py (true form A, the catch grown)",
+ "cell": [
+  176,
+  168
+ ],
+ "anchor": [
+  73,
+  156
+ ],
+ "faces": "+x",
+ "atlas_cols": 8,
+ "sheet": [
+  1408,
+  1512
+ ],
+ "glow_sheets": [
+  "desire_glow.png"
+ ],
+ "standing_height_px": 135,
+ "frame_names": [
+  "hover_0",
+  "hover_1",
+  "hover_2",
+  "hover_3",
+  "hover_4",
+  "hover_5",
+  "hover_6",
+  "hover_7",
+  "hover_8",
+  "shift_0",
+  "shift_1",
+  "shift_2",
+  "shift_3",
+  "shift_4",
+  "shift_5",
+  "shift_6",
+  "shift_7",
+  "shift_4a",
+  "shift_4b",
+  "reach_1",
+  "reach_2",
+  "reach_3",
+  "reach_4",
+  "reach_5",
+  "amber_1",
+  "amber_2",
+  "amber_3",
+  "amber_4",
+  "amber_5",
+  "amber_6",
+  "shatter_1",
+  "shatter_2",
+  "shatter_3",
+  "shatter_4",
+  "shatter_5",
+  "shatter_6",
+  "dive_0",
+  "dive_1",
+  "dive_2",
+  "dive_3",
+  "land_1",
+  "land_2",
+  "land_3",
+  "land_4",
+  "land_5",
+  "land_6",
+  "land_7",
+  "land_8",
+  "breath_1",
+  "breath_2",
+  "breath_3",
+  "breath_4",
+  "breath_5",
+  "breath_6",
+  "breath_7",
+  "reachup_1",
+  "reachup_2",
+  "reachup_3",
+  "reachup_4",
+  "reachup_5",
+  "reachup_6",
+  "reachup_7",
+  "r18_limp",
+  "r18_tl_hit_1",
+  "r18_tl_hit_2",
+  "r18_tl_hit_3",
+  "r18_tl_br_1",
+  "r18_tl_br_2",
+  "r18_tl_br_3",
+  "r18_tl_up_1",
+  "r18_tl_up_2",
+  "r18_tl_up_3"
+ ],
+ "frames": [
+  {
+   "filename": "hover_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_1",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_2",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_3",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_4",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_5",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_6",
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_7",
+   "frame": {
+    "x": 1232,
+    "y": 0,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "hover_8",
+   "frame": {
+    "x": 0,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_0",
+   "frame": {
+    "x": 176,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_1",
+   "frame": {
+    "x": 352,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_2",
+   "frame": {
+    "x": 528,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_3",
+   "frame": {
+    "x": 704,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_4",
+   "frame": {
+    "x": 880,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_5",
+   "frame": {
+    "x": 1056,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_6",
+   "frame": {
+    "x": 1232,
+    "y": 168,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_7",
+   "frame": {
+    "x": 0,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_4a",
+   "frame": {
+    "x": 176,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shift_4b",
+   "frame": {
+    "x": 352,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reach_1",
+   "frame": {
+    "x": 528,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reach_2",
+   "frame": {
+    "x": 704,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reach_3",
+   "frame": {
+    "x": 880,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reach_4",
+   "frame": {
+    "x": 1056,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reach_5",
+   "frame": {
+    "x": 1232,
+    "y": 336,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_1",
+   "frame": {
+    "x": 0,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_2",
+   "frame": {
+    "x": 176,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_3",
+   "frame": {
+    "x": 352,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_4",
+   "frame": {
+    "x": 528,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_5",
+   "frame": {
+    "x": 704,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "amber_6",
+   "frame": {
+    "x": 880,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_1",
+   "frame": {
+    "x": 1056,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_2",
+   "frame": {
+    "x": 1232,
+    "y": 504,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_3",
+   "frame": {
+    "x": 0,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_4",
+   "frame": {
+    "x": 176,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_5",
+   "frame": {
+    "x": 352,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "shatter_6",
+   "frame": {
+    "x": 528,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "dive_0",
+   "frame": {
+    "x": 704,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "dive_1",
+   "frame": {
+    "x": 880,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "dive_2",
+   "frame": {
+    "x": 1056,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "dive_3",
+   "frame": {
+    "x": 1232,
+    "y": 672,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_1",
+   "frame": {
+    "x": 0,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_2",
+   "frame": {
+    "x": 176,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_3",
+   "frame": {
+    "x": 352,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_4",
+   "frame": {
+    "x": 528,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_5",
+   "frame": {
+    "x": 704,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_6",
+   "frame": {
+    "x": 880,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_7",
+   "frame": {
+    "x": 1056,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "land_8",
+   "frame": {
+    "x": 1232,
+    "y": 840,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_1",
+   "frame": {
+    "x": 0,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_2",
+   "frame": {
+    "x": 176,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_3",
+   "frame": {
+    "x": 352,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_4",
+   "frame": {
+    "x": 528,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_5",
+   "frame": {
+    "x": 704,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_6",
+   "frame": {
+    "x": 880,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "breath_7",
+   "frame": {
+    "x": 1056,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_1",
+   "frame": {
+    "x": 1232,
+    "y": 1008,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_2",
+   "frame": {
+    "x": 0,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_3",
+   "frame": {
+    "x": 176,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_4",
+   "frame": {
+    "x": 352,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_5",
+   "frame": {
+    "x": 528,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_6",
+   "frame": {
+    "x": 704,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "reachup_7",
+   "frame": {
+    "x": 880,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_limp",
+   "frame": {
+    "x": 1056,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_hit_1",
+   "frame": {
+    "x": 1232,
+    "y": 1176,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_hit_2",
+   "frame": {
+    "x": 0,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_hit_3",
+   "frame": {
+    "x": 176,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_br_1",
+   "frame": {
+    "x": 352,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_br_2",
+   "frame": {
+    "x": 528,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_br_3",
+   "frame": {
+    "x": 704,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_up_1",
+   "frame": {
+    "x": 880,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_up_2",
+   "frame": {
+    "x": 1056,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  },
+  {
+   "filename": "r18_tl_up_3",
+   "frame": {
+    "x": 1232,
+    "y": 1344,
+    "w": 176,
+    "h": 168
+   }
+  }
+ ],
+ "animations": {
+  "idle": {
+   "first": 0,
+   "count": 9,
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "loop": true,
+   "ticks": 64,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the hover: 9 drawings, a slow wing beat down and back up (64 ticks), hair and rags streaming up"
+  },
+  "true_hover": {
+   "first": 0,
+   "count": 9,
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "loop": true,
+   "ticks": 64,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the hover"
+  },
+  "true_form_shift": {
+   "first": 9,
+   "count": 10,
+   "tick_to_frame": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    17,
+    17,
+    17,
+    17,
+    18,
+    18,
+    18,
+    18,
+    14,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    15,
+    16,
+    16,
+    16,
+    16
+   ],
+   "loop": false,
+   "ticks": 48,
+   "source": "R16 B true form A (tools/r16b/true_form.py): look C, spent and tumbling in the air, curls, its wings burst open cream, its hair lifts, its arms reach; its legs go red and thin to wisps over two in-betweens: 10 drawings, 48 ticks; play it once, then idle"
+  },
+  "true_reach": {
+   "first": 19,
+   "count": 5,
+   "tick_to_frame": [
+    19,
+    19,
+    19,
+    19,
+    20,
+    20,
+    20,
+    20,
+    21,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "loop": false,
+   "ticks": 22,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the opening's catch hands: both arms out, ending palms up and open"
+  },
+  "true_reach_hold": {
+   "first": 23,
+   "count": 2,
+   "tick_to_frame": [
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "ticks": 12,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the reach held"
+  },
+  "catch": {
+   "first": 19,
+   "count": 5,
+   "tick_to_frame": [
+    19,
+    19,
+    19,
+    19,
+    20,
+    20,
+    20,
+    20,
+    21,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    23,
+    23,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the name the opening plays (30 ticks), over the reach"
+  },
+  "set_amber": {
+   "first": 24,
+   "count": 6,
+   "tick_to_frame": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    26,
+    26,
+    26,
+    26,
+    26,
+    26,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29
+   ],
+   "loop": false,
+   "ticks": 36,
+   "source": "R16 B true form A (tools/r16b/true_form.py): C4, the spare: at the shore the amber climbs it from the bottom, 6 drawings"
+  },
+  "shatter": {
+   "first": 30,
+   "count": 6,
+   "tick_to_frame": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    31,
+    31,
+    31,
+    31,
+    31,
+    32,
+    32,
+    32,
+    32,
+    32,
+    33,
+    33,
+    33,
+    33,
+    33,
+    34,
+    34,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "R16 B true form A (tools/r16b/true_form.py): C4, the kill: it breaks into pale dust, 6 drawings"
+  },
+  "broken": {
+   "first": 0,
+   "count": 9,
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "loop": true,
+   "ticks": 64,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the name the end of the Fall plays for its spent form, over the hover"
+  },
+  "final_pose": {
+   "first": 0,
+   "count": 9,
+   "tick_to_frame": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "loop": true,
+   "ticks": 64,
+   "source": "R16 B true form A (tools/r16b/true_form.py): the name of its last pose (the choice's hold), over the hover: the wing beat loops through the hold"
+  },
+  "true_dive": {
+   "first": 36,
+   "count": 4,
+   "tick_to_frame": [
+    36,
+    36,
+    36,
+    36,
+    37,
+    37,
+    37,
+    37,
+    38,
+    38,
+    38,
+    38,
+    39,
+    39,
+    39,
+    39
+   ],
+   "loop": true,
+   "ticks": 16,
+   "source": "R17 B true form (tools/r17b/true_form_r17.py): C4: its last dive, head first, the wings shuddering in the wind (loop)"
+  },
+  "true_impact": {
+   "first": 39,
+   "count": 5,
+   "tick_to_frame": [
+    39,
+    39,
+    39,
+    39,
+    63,
+    63,
+    63,
+    63,
+    63,
+    64,
+    64,
+    64,
+    64,
+    64,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "R18 B (tools/r18b/true_limp.py): in the AIR (the Build 1 critic / GG: never on its knees on the cloud tops)"
+  },
+  "true_downed": {
+   "first": 62,
+   "count": 4,
+   "tick_to_frame": [
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68
+   ],
+   "loop": true,
+   "ticks": 32,
+   "source": "R18 B (tools/r18b/true_limp.py): in the AIR (the Build 1 critic / GG: never on its knees on the cloud tops)"
+  },
+  "true_spare_reach": {
+   "first": 62,
+   "count": 5,
+   "tick_to_frame": [
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    69,
+    69,
+    69,
+    69,
+    69,
+    69,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    71,
+    71,
+    71,
+    71,
+    71,
+    71,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19,
+    19,
+    19,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "loop": false,
+   "ticks": 50,
+   "source": "R18 B (tools/r18b/true_limp.py): in the AIR (the Build 1 critic / GG: never on its knees on the cloud tops)"
+  },
+  "true_impact_ground": {
+   "first": 40,
+   "count": 8,
+   "tick_to_frame": [
+    40,
+    40,
+    41,
+    41,
+    42,
+    42,
+    42,
+    43,
+    43,
+    43,
+    44,
+    44,
+    44,
+    44,
+    45,
+    45,
+    45,
+    45,
+    46,
+    46,
+    46,
+    46,
+    46,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47,
+    47
+   ],
+   "loop": false,
+   "ticks": 30,
+   "source": "R17 B true form (tools/r17b/true_form_r17.py): C4: the hands hit the ground, the body crumples over them, the wings settle (8 drawings, 30 ticks)"
+  },
+  "true_downed_ground": {
+   "first": 47,
+   "count": 8,
+   "tick_to_frame": [
+    47,
+    47,
+    47,
+    47,
+    48,
+    48,
+    48,
+    48,
+    49,
+    49,
+    49,
+    49,
+    50,
+    50,
+    50,
+    50,
+    51,
+    51,
+    51,
+    51,
+    52,
+    52,
+    52,
+    52,
+    53,
+    53,
+    53,
+    53,
+    54,
+    54,
+    54,
+    54
+   ],
+   "loop": true,
+   "ticks": 32,
+   "source": "R17 B true form (tools/r17b/true_form_r17.py): C4: crumpled on the ground after the impact, heaving (loop, 8 drawings)"
+  },
+  "true_spare_reach_ground": {
+   "first": 47,
+   "count": 12,
+   "tick_to_frame": [
+    47,
+    47,
+    47,
+    55,
+    55,
+    55,
+    56,
+    56,
+    56,
+    57,
+    57,
+    57,
+    58,
+    58,
+    58,
+    59,
+    59,
+    59,
+    60,
+    60,
+    60,
+    61,
+    61,
+    61,
+    19,
+    19,
+    19,
+    21,
+    21,
+    21,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "loop": false,
+   "ticks": 42,
+   "source": "R17 B true form (tools/r17b/true_form_r17.py): C4 the spare: from the crumpled pose it lifts its head and reaches up to him, ending palms up (14 drawings, 42 ticks; then true_reach_hold)"
+  }
+ },
+ "sockets": {
+  "hover_0": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "hover_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    127,
+    112
+   ],
+   "palm": [
+    127,
+    112
+   ],
+   "wrist_r": [
+    119,
+    109
+   ],
+   "hand_l": [
+    117,
+    104
+   ],
+   "head": [
+    107,
+    45
+   ],
+   "halo": [
+    107,
+    37
+   ],
+   "chest": [
+    81,
+    66
+   ],
+   "pelvis": [
+    67,
+    86
+   ],
+   "cradle": [
+    125,
+    84
+   ]
+  },
+  "hover_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    130,
+    109
+   ],
+   "palm": [
+    130,
+    109
+   ],
+   "wrist_r": [
+    122,
+    106
+   ],
+   "hand_l": [
+    120,
+    101
+   ],
+   "head": [
+    107,
+    45
+   ],
+   "halo": [
+    107,
+    37
+   ],
+   "chest": [
+    81,
+    65
+   ],
+   "pelvis": [
+    67,
+    85
+   ],
+   "cradle": [
+    127,
+    83
+   ]
+  },
+  "hover_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    129,
+    107
+   ],
+   "palm": [
+    129,
+    107
+   ],
+   "wrist_r": [
+    121,
+    104
+   ],
+   "hand_l": [
+    119,
+    99
+   ],
+   "head": [
+    93,
+    28
+   ],
+   "halo": [
+    93,
+    20
+   ],
+   "chest": [
+    82,
+    66
+   ],
+   "pelvis": [
+    68,
+    86
+   ],
+   "cradle": [
+    131,
+    82
+   ]
+  },
+  "hover_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    134,
+    103
+   ],
+   "palm": [
+    134,
+    103
+   ],
+   "wrist_r": [
+    126,
+    100
+   ],
+   "hand_l": [
+    124,
+    95
+   ],
+   "head": [
+    141,
+    95
+   ],
+   "halo": [
+    141,
+    87
+   ],
+   "chest": [
+    87,
+    69
+   ],
+   "pelvis": [
+    73,
+    89
+   ],
+   "cradle": [
+    138,
+    81
+   ]
+  },
+  "hover_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    133,
+    100
+   ],
+   "palm": [
+    133,
+    100
+   ],
+   "wrist_r": [
+    125,
+    97
+   ],
+   "hand_l": [
+    123,
+    92
+   ],
+   "head": [
+    103,
+    79
+   ],
+   "halo": [
+    103,
+    71
+   ],
+   "chest": [
+    89,
+    70
+   ],
+   "pelvis": [
+    75,
+    90
+   ],
+   "cradle": [
+    140,
+    79
+   ]
+  },
+  "hover_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    138,
+    97
+   ],
+   "palm": [
+    138,
+    97
+   ],
+   "wrist_r": [
+    130,
+    94
+   ],
+   "hand_l": [
+    128,
+    89
+   ],
+   "head": [
+    110,
+    47
+   ],
+   "halo": [
+    110,
+    39
+   ],
+   "chest": [
+    90,
+    71
+   ],
+   "pelvis": [
+    76,
+    91
+   ],
+   "cradle": [
+    142,
+    77
+   ]
+  },
+  "hover_7": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    134,
+    98
+   ],
+   "palm": [
+    134,
+    98
+   ],
+   "wrist_r": [
+    126,
+    95
+   ],
+   "hand_l": [
+    124,
+    90
+   ],
+   "head": [
+    108,
+    47
+   ],
+   "halo": [
+    108,
+    39
+   ],
+   "chest": [
+    84,
+    70
+   ],
+   "pelvis": [
+    70,
+    90
+   ],
+   "cradle": [
+    142,
+    77
+   ]
+  },
+  "hover_8": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    132,
+    100
+   ],
+   "palm": [
+    132,
+    100
+   ],
+   "wrist_r": [
+    124,
+    97
+   ],
+   "hand_l": [
+    122,
+    92
+   ],
+   "head": [
+    105,
+    80
+   ],
+   "halo": [
+    105,
+    72
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    140,
+    80
+   ]
+  },
+  "shift_0": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    120,
+    106
+   ],
+   "palm": [
+    120,
+    106
+   ],
+   "wrist_r": [
+    112,
+    103
+   ],
+   "hand_l": [
+    110,
+    98
+   ],
+   "head": [
+    105,
+    56
+   ],
+   "halo": [
+    105,
+    48
+   ],
+   "chest": [
+    94,
+    72
+   ],
+   "pelvis": [
+    80,
+    92
+   ],
+   "cradle": [
+    118,
+    46
+   ]
+  },
+  "shift_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    112,
+    114
+   ],
+   "palm": [
+    112,
+    114
+   ],
+   "wrist_r": [
+    104,
+    111
+   ],
+   "hand_l": [
+    102,
+    106
+   ],
+   "head": [
+    103,
+    63
+   ],
+   "halo": [
+    103,
+    55
+   ],
+   "chest": [
+    91,
+    76
+   ],
+   "pelvis": [
+    77,
+    96
+   ],
+   "cradle": [
+    114,
+    54
+   ]
+  },
+  "shift_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    134,
+    119
+   ],
+   "palm": [
+    134,
+    119
+   ],
+   "wrist_r": [
+    126,
+    116
+   ],
+   "hand_l": [
+    124,
+    111
+   ],
+   "head": [
+    110,
+    63
+   ],
+   "halo": [
+    110,
+    55
+   ],
+   "chest": [
+    98,
+    77
+   ],
+   "pelvis": [
+    84,
+    97
+   ],
+   "cradle": [
+    120,
+    49
+   ]
+  },
+  "shift_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    109,
+    131
+   ],
+   "palm": [
+    109,
+    131
+   ],
+   "wrist_r": [
+    101,
+    128
+   ],
+   "hand_l": [
+    99,
+    123
+   ],
+   "head": [
+    105,
+    53
+   ],
+   "halo": [
+    105,
+    45
+   ],
+   "chest": [
+    94,
+    77
+   ],
+   "pelvis": [
+    80,
+    97
+   ],
+   "cradle": [
+    116,
+    37
+   ]
+  },
+  "shift_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    120,
+    117
+   ],
+   "palm": [
+    120,
+    117
+   ],
+   "wrist_r": [
+    112,
+    114
+   ],
+   "hand_l": [
+    110,
+    109
+   ],
+   "head": [
+    96,
+    39
+   ],
+   "halo": [
+    96,
+    31
+   ],
+   "chest": [
+    84,
+    67
+   ],
+   "pelvis": [
+    70,
+    87
+   ],
+   "cradle": [
+    118,
+    30
+   ]
+  },
+  "shift_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    131,
+    108
+   ],
+   "palm": [
+    131,
+    108
+   ],
+   "wrist_r": [
+    123,
+    105
+   ],
+   "hand_l": [
+    121,
+    100
+   ],
+   "head": [
+    60,
+    36
+   ],
+   "halo": [
+    60,
+    28
+   ],
+   "chest": [
+    81,
+    61
+   ],
+   "pelvis": [
+    67,
+    81
+   ],
+   "cradle": [
+    129,
+    80
+   ]
+  },
+  "shift_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    132,
+    102
+   ],
+   "palm": [
+    132,
+    102
+   ],
+   "wrist_r": [
+    124,
+    99
+   ],
+   "hand_l": [
+    122,
+    94
+   ],
+   "head": [
+    62,
+    34
+   ],
+   "halo": [
+    62,
+    26
+   ],
+   "chest": [
+    78,
+    62
+   ],
+   "pelvis": [
+    64,
+    82
+   ],
+   "cradle": [
+    138,
+    78
+   ]
+  },
+  "shift_7": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    131,
+    107
+   ],
+   "palm": [
+    131,
+    107
+   ],
+   "wrist_r": [
+    123,
+    104
+   ],
+   "hand_l": [
+    121,
+    99
+   ],
+   "head": [
+    60,
+    35
+   ],
+   "halo": [
+    60,
+    27
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    129,
+    81
+   ]
+  },
+  "shift_4a": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    120,
+    117
+   ],
+   "palm": [
+    120,
+    117
+   ],
+   "wrist_r": [
+    112,
+    114
+   ],
+   "hand_l": [
+    110,
+    109
+   ],
+   "head": [
+    96,
+    39
+   ],
+   "halo": [
+    96,
+    31
+   ],
+   "chest": [
+    84,
+    67
+   ],
+   "pelvis": [
+    70,
+    87
+   ],
+   "cradle": [
+    118,
+    30
+   ]
+  },
+  "shift_4b": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    120,
+    117
+   ],
+   "palm": [
+    120,
+    117
+   ],
+   "wrist_r": [
+    112,
+    114
+   ],
+   "hand_l": [
+    110,
+    109
+   ],
+   "head": [
+    96,
+    39
+   ],
+   "halo": [
+    96,
+    31
+   ],
+   "chest": [
+    85,
+    66
+   ],
+   "pelvis": [
+    71,
+    86
+   ],
+   "cradle": [
+    118,
+    30
+   ]
+  },
+  "reach_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    128,
+    109
+   ],
+   "palm": [
+    128,
+    109
+   ],
+   "wrist_r": [
+    120,
+    106
+   ],
+   "hand_l": [
+    118,
+    101
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    65
+   ],
+   "pelvis": [
+    67,
+    85
+   ],
+   "cradle": [
+    127,
+    83
+   ]
+  },
+  "reach_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    130,
+    107
+   ],
+   "palm": [
+    130,
+    107
+   ],
+   "wrist_r": [
+    122,
+    104
+   ],
+   "hand_l": [
+    120,
+    99
+   ],
+   "head": [
+    109,
+    47
+   ],
+   "halo": [
+    109,
+    39
+   ],
+   "chest": [
+    81,
+    65
+   ],
+   "pelvis": [
+    67,
+    85
+   ],
+   "cradle": [
+    134,
+    83
+   ]
+  },
+  "reach_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    133,
+    102
+   ],
+   "palm": [
+    133,
+    102
+   ],
+   "wrist_r": [
+    125,
+    99
+   ],
+   "hand_l": [
+    123,
+    94
+   ],
+   "head": [
+    59,
+    31
+   ],
+   "halo": [
+    59,
+    23
+   ],
+   "chest": [
+    80,
+    65
+   ],
+   "pelvis": [
+    66,
+    85
+   ],
+   "cradle": [
+    141,
+    81
+   ]
+  },
+  "reach_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    131,
+    104
+   ],
+   "palm": [
+    131,
+    104
+   ],
+   "wrist_r": [
+    123,
+    101
+   ],
+   "hand_l": [
+    121,
+    96
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    79,
+    66
+   ],
+   "pelvis": [
+    65,
+    86
+   ],
+   "cradle": [
+    140,
+    83
+   ]
+  },
+  "reach_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "amber_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    100
+   ],
+   "palm": [
+    125,
+    100
+   ],
+   "wrist_r": [
+    117,
+    97
+   ],
+   "hand_l": [
+    115,
+    92
+   ],
+   "head": [
+    101,
+    39
+   ],
+   "halo": [
+    101,
+    31
+   ],
+   "chest": [
+    78,
+    66
+   ],
+   "pelvis": [
+    64,
+    86
+   ],
+   "cradle": [
+    140,
+    82
+   ]
+  },
+  "shatter_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    126,
+    113
+   ],
+   "palm": [
+    126,
+    113
+   ],
+   "wrist_r": [
+    118,
+    110
+   ],
+   "hand_l": [
+    116,
+    105
+   ],
+   "head": [
+    92,
+    31
+   ],
+   "halo": [
+    92,
+    23
+   ],
+   "chest": [
+    81,
+    69
+   ],
+   "pelvis": [
+    67,
+    89
+   ],
+   "cradle": [
+    122,
+    85
+   ]
+  },
+  "shatter_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    127,
+    114
+   ],
+   "palm": [
+    127,
+    114
+   ],
+   "wrist_r": [
+    119,
+    111
+   ],
+   "hand_l": [
+    117,
+    106
+   ],
+   "head": [
+    92,
+    32
+   ],
+   "halo": [
+    92,
+    24
+   ],
+   "chest": [
+    80,
+    70
+   ],
+   "pelvis": [
+    66,
+    90
+   ],
+   "cradle": [
+    124,
+    86
+   ]
+  },
+  "shatter_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    128,
+    115
+   ],
+   "palm": [
+    128,
+    115
+   ],
+   "wrist_r": [
+    120,
+    112
+   ],
+   "hand_l": [
+    118,
+    107
+   ],
+   "head": [
+    91,
+    32
+   ],
+   "halo": [
+    91,
+    24
+   ],
+   "chest": [
+    80,
+    71
+   ],
+   "pelvis": [
+    66,
+    91
+   ],
+   "cradle": [
+    125,
+    86
+   ]
+  },
+  "shatter_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    130,
+    115
+   ],
+   "palm": [
+    130,
+    115
+   ],
+   "wrist_r": [
+    122,
+    112
+   ],
+   "hand_l": [
+    120,
+    107
+   ],
+   "head": [
+    94,
+    34
+   ],
+   "halo": [
+    94,
+    26
+   ],
+   "chest": [
+    82,
+    72
+   ],
+   "pelvis": [
+    68,
+    92
+   ],
+   "cradle": [
+    125,
+    87
+   ]
+  },
+  "shatter_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    124,
+    116
+   ],
+   "palm": [
+    124,
+    116
+   ],
+   "wrist_r": [
+    116,
+    113
+   ],
+   "hand_l": [
+    114,
+    108
+   ],
+   "head": [
+    91,
+    35
+   ],
+   "halo": [
+    91,
+    27
+   ],
+   "chest": [
+    79,
+    72
+   ],
+   "pelvis": [
+    65,
+    92
+   ],
+   "cradle": [
+    126,
+    87
+   ]
+  },
+  "shatter_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    116
+   ],
+   "palm": [
+    125,
+    116
+   ],
+   "wrist_r": [
+    117,
+    113
+   ],
+   "hand_l": [
+    115,
+    108
+   ],
+   "head": [
+    91,
+    36
+   ],
+   "halo": [
+    91,
+    28
+   ],
+   "chest": [
+    79,
+    73
+   ],
+   "pelvis": [
+    65,
+    93
+   ],
+   "cradle": [
+    130,
+    92
+   ]
+  },
+  "dive_0": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    68,
+    49
+   ],
+   "halo": [
+    68,
+    41
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "dive_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    62,
+    56
+   ],
+   "halo": [
+    62,
+    48
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "dive_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    65,
+    59
+   ],
+   "halo": [
+    65,
+    51
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "dive_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    67,
+    57
+   ],
+   "halo": [
+    67,
+    49
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    69,
+    60
+   ],
+   "halo": [
+    69,
+    52
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    99,
+    101
+   ],
+   "halo": [
+    99,
+    93
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    87,
+    61
+   ],
+   "halo": [
+    87,
+    53
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    87,
+    66
+   ],
+   "halo": [
+    87,
+    58
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    97,
+    83
+   ],
+   "halo": [
+    97,
+    75
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    84,
+    67
+   ],
+   "halo": [
+    84,
+    59
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_7": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    83,
+    52
+   ],
+   "halo": [
+    83,
+    44
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "land_8": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    71,
+    47
+   ],
+   "halo": [
+    71,
+    39
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    65,
+    49
+   ],
+   "halo": [
+    65,
+    41
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    76,
+    47
+   ],
+   "halo": [
+    76,
+    39
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    87,
+    42
+   ],
+   "halo": [
+    87,
+    34
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    116,
+    56
+   ],
+   "halo": [
+    116,
+    48
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    84,
+    45
+   ],
+   "halo": [
+    84,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    77,
+    45
+   ],
+   "halo": [
+    77,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "breath_7": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    75,
+    45
+   ],
+   "halo": [
+    75,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    82,
+    47
+   ],
+   "halo": [
+    82,
+    39
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    68,
+    45
+   ],
+   "halo": [
+    68,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    86,
+    37
+   ],
+   "halo": [
+    86,
+    29
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_4": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    122,
+    38
+   ],
+   "halo": [
+    122,
+    30
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_5": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    105,
+    30
+   ],
+   "halo": [
+    105,
+    22
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_6": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    87,
+    23
+   ],
+   "halo": [
+    87,
+    15
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "reachup_7": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    93,
+    21
+   ],
+   "halo": [
+    93,
+    13
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_limp": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_hit_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_hit_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_hit_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_br_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_br_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_br_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_up_1": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_up_2": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  },
+  "r18_tl_up_3": {
+   "feet": [
+    73,
+    156
+   ],
+   "hand_r": [
+    125,
+    113
+   ],
+   "palm": [
+    125,
+    113
+   ],
+   "wrist_r": [
+    117,
+    110
+   ],
+   "hand_l": [
+    115,
+    105
+   ],
+   "head": [
+    108,
+    45
+   ],
+   "halo": [
+    108,
+    37
+   ],
+   "chest": [
+    81,
+    68
+   ],
+   "pelvis": [
+    67,
+    88
+   ],
+   "cradle": [
+    122,
+    84
+   ]
+  }
+ }
+}

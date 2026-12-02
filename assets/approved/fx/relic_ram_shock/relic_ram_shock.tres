@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/relic_ram_shock/relic_ram_shock.png" id="1_eopbl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81nag"]
+atlas = ExtResource("1_eopbl")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llt52"]
+atlas = ExtResource("1_eopbl")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7ci2"]
+atlas = ExtResource("1_eopbl")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44c72"]
+atlas = ExtResource("1_eopbl")
+region = Rect2(144, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_81nag")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_llt52")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_q7ci2")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_44c72")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

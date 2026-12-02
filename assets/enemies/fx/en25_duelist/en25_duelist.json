@@ -1,0 +1,247 @@
+{
+ "frames": [
+  {
+   "filename": "en25_duelist_0 a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 1",
+   "frame": {
+    "x": 58,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 2",
+   "frame": {
+    "x": 116,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 3",
+   "frame": {
+    "x": 174,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 4",
+   "frame": {
+    "x": 232,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 5",
+   "frame": {
+    "x": 290,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 6",
+   "frame": {
+    "x": 348,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 7",
+   "frame": {
+    "x": 406,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  },
+  {
+   "filename": "en25_duelist_0 a000 8",
+   "frame": {
+    "x": 464,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 58,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 58,
+    "h": 32
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "en25_duelist.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 522,
+   "h": 32
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/en25-duelist",
+   "name": "Duelist thrust",
+   "fps": 30,
+   "loop": false,
+   "frames": 9,
+   "frameSize": [
+    58,
+    32
+   ],
+   "pivot": [
+    1,
+    30
+   ],
+   "columns": 9,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white",
+   "options": {
+    "v": 0
+   },
+   "source": "calamity/en25-duelist v0 (Run 25 C2, picked by eye on proofs/r25/c/fx_pick_duelist.png)"
+  }
+ }
+}

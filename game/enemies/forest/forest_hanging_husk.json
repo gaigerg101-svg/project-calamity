@@ -1,0 +1,28 @@
+{
+ "id": "forest_hanging_husk",
+ "name": "Hanging Husk",
+ "family": "forest",
+ "_note": "Run 28 lane F, Forest enemy #4 (forest_enemies.md rank 4): the pace-changer. A swollen sac on a root over the path (W gives the hang y: its position is the sac's bottom). When the hero is within 30 px under it, it swells and sways (the tell, 36 ticks; a crimson drip at its tip from tick 24), the root snaps and it FALLS; landing hits a 26 px box for 2 damage. Then it lies burst 60 ticks (x2 damage) and crawls a little as pulp. Bow and magic pop it while it hangs (4 hp).",
+ "hp": 4,
+ "poise": 1,
+ "stagger_f": 30,
+ "speed_px_s": 10,
+ "contact_dmg": 0,
+ "ichor_drop": 1,
+ "ichor_burst": true,
+ "weight": "light",
+ "aura": "#7a3f48",
+ "verb": "drops on you from its root when you walk under it",
+ "answer": "walk out from under it (or dash) when it sways and drips; punish it lying burst (x2); shoot it while it hangs",
+ "body": [20, 28],
+ "hurtbox": [-10, -28, 20, 28],
+ "trigger_px": 30,
+ "drip_from_f": 24,
+ "burst_dmg_mult": 2.0,
+ "cooldown_f": 30,
+ "statuses": {"burn": 1.0, "bleed": 1.0, "slow": 1.0, "stun": 1.0},
+ "attacks": {
+  "drop": {"tell_f": 36, "active_f": 120, "recover_f": 60, "damage": 2, "tell": "red", "rect": [], "land_rect": [-13, -16, 26, 16], "knock": [120, -160], "tell_at": [0, 2], "clip_tell": "tell", "clip_attack": "fall", "clip_recover": "burst"}
+ },
+ "sounds": {"tell": "", "attack": "", "hurt": "", "die": "", "block": "", "stagger": ""}
+}

@@ -1,0 +1,19 @@
+{
+ "_about": "Run 39 W: Run 37's layers with the mid band's wall as strata/slabs and the rib as asymmetric bone (tools/r38w/mountain_r39.py).",
+ "layers": [
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/mountain/far.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": -130
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/mountain/mid_r38.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -324
+  }
+ ]
+}

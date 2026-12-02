@@ -1,0 +1,70 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "impact",
+   "src": "takes/r13_land_a/warm/f00.png",
+   "hold": 45,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "heave",
+   "src": "takes/r13_land_a/warm/f05.png",
+   "hold": 14,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "push",
+   "src": "takes/r13_land_a/warm/f06.png",
+   "hold": 8,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "up",
+   "src": "takes/r13_land_a/warm/f08.png",
+   "hold": 12,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  45,
+  14,
+  8,
+  12
+ ],
+ "ticks": 79,
+ "clip": "hard_land",
+ "feet_x": [
+  26.8,
+  21.0,
+  16.5,
+  20.0
+ ],
+ "front_foot_x": [
+  26.8,
+  45.0,
+  46.0,
+  46.0
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

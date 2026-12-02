@@ -1,0 +1,14 @@
+{
+ "_about": "Run 29 lane F: which R29 PIXELFX sheets ship (read by game/feedback/r29_fx.gd). The lead's fresh critic on the strips (14:15, FIX 2.5/5): the crunch tiers and the empty-handed kit went back to Run 28's spark (worse: a crimson star on his own hit steals the danger colour, a ring with a round core over his front, a dithered cloud over him, cream bars read as rain); the Rot Crow's dive (dotted lines) and the moss drip (a checker puddle, a floating slab) are off. 'crunch' maps a blow's kind to a sheet; a kind not listed keeps Run 28's spark. 'off' lists sheets that never spawn. r29f_kick_land (the air kick's landing, impacts/heavy-landing) is off too: its strip is a dotted ellipse and a dithered cloud over his legs (lane F's own look, 14:22).",
+ "crunch": {},
+ "off": [
+  "r29f_crow_dive",
+  "r29f_drip",
+  "r29f_punch",
+  "r29f_kick_rise",
+  "r29f_hit_light",
+  "r29f_hit_heavy",
+  "r29f_hit_kill",
+  "r29f_kick_land"
+ ]
+}

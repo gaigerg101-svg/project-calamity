@@ -1,0 +1,166 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "hurt_air",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "hurt_air": {
+   "dir": "",
+   "mask": "masks/hurt_air.png",
+   "drawings": [
+    {
+     "i": 0,
+     "head": [
+      12,
+      20
+     ],
+     "back": [
+      12,
+      30
+     ],
+     "hand": [
+      45,
+      53
+     ],
+     "hand_back": [
+      15,
+      34
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      14,
+      23
+     ]
+    },
+    {
+     "i": 1,
+     "head": [
+      11,
+      22
+     ],
+     "back": [
+      10,
+      31
+     ],
+     "hand": [
+      48,
+      52
+     ],
+     "hand_back": [
+      15,
+      35
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      12,
+      22
+     ]
+    },
+    {
+     "i": 2,
+     "head": [
+      13,
+      24
+     ],
+     "back": [
+      9,
+      31
+     ],
+     "hand": [
+      48,
+      48
+     ],
+     "hand_back": [
+      14,
+      36
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      13,
+      26
+     ]
+    },
+    {
+     "i": 3,
+     "head": [
+      14,
+      24
+     ],
+     "back": [
+      9,
+      31
+     ],
+     "hand": [
+      49,
+      46
+     ],
+     "hand_back": [
+      10,
+      37
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      13,
+      26
+     ]
+    },
+    {
+     "i": 4,
+     "head": [
+      15,
+      24
+     ],
+     "back": [
+      10,
+      31
+     ],
+     "hand": [
+      51,
+      42
+     ],
+     "hand_back": [
+      10,
+      37
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      14,
+      26
+     ]
+    },
+    {
+     "i": 5,
+     "head": [
+      17,
+      27
+     ],
+     "back": [
+      10,
+      32
+     ],
+     "hand": [
+      29,
+      38
+     ],
+     "hand_back": [
+      10,
+      38
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      18,
+      27
+     ]
+    }
+   ]
+  }
+ }
+}

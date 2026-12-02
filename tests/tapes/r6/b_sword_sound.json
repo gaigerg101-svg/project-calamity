@@ -1,0 +1,97 @@
+{
+ "preset": "crisp",
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "no_ui": true,
+ "dummy_hp": 99999,
+ "follow": 70,
+ "name": "r6b_sword_sound",
+ "_about": "Run 06 B s3: the Ferrum combo standing (3 hits), running swings, air swings (forward, up, down). Scene: --lab=combat --weapon=ferrum",
+ "spawn": [
+  150,
+  320
+ ],
+ "slot_a": "ferrum",
+ "straw_a_x": 196,
+ "straw_b_x": 470,
+ "length": 560,
+ "mouse": [
+  [
+   0,
+   395,
+   100,
+   -8
+  ],
+  [
+   395,
+   420,
+   0,
+   -110
+  ],
+  [
+   420,
+   445,
+   100,
+   100
+  ],
+  [
+   445,
+   560,
+   100,
+   -8
+  ]
+ ],
+ "holds": {
+  "attack_a": [
+   [
+    30,
+    33
+   ],
+   [
+    62,
+    65
+   ],
+   [
+    98,
+    101
+   ],
+   [
+    250,
+    253
+   ],
+   [
+    282,
+    285
+   ],
+   [
+    314,
+    317
+   ],
+   [
+    385,
+    388
+   ],
+   [
+    404,
+    407
+   ],
+   [
+    426,
+    429
+   ]
+  ],
+  "move_right": [
+   [
+    190,
+    340
+   ]
+  ],
+  "jump": [
+   [
+    360,
+    372
+   ]
+  ]
+ }
+}

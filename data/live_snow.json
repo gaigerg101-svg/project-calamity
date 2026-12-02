@@ -1,0 +1,69 @@
+{
+ "_note": "Run 43 lane L (docs/goal43/ITER_L.md): the Snow's living loops. LivePlace (game/world/life/live_place.gd). kinds = {strip (assets/fx/r43/<strip>/), driver loop|lamp|brazier|vent, at [x, y] = the sprite's anchor on its host (auto) , z (relative to the host), fps, tpf_low / tpf_high, kindle_ticks}. auto = nodes that exist (groups snow_lantern, brazier). scenes = {scene id: [{kind, x, y, phase?}]} (lane L), scenes_a = lane A's rows for NEW props (world px, y = the anchor).",
+ "place": "snow",
+ "kinds": {
+  "lantern_flame": {
+   "strip": "lantern_flame",
+   "driver": "lamp",
+   "at": [
+    0,
+    -34
+   ],
+   "z": 0,
+   "fps": 10,
+   "tpf_low": 8,
+   "tpf_high": 4
+  },
+  "brazier_flame": {
+   "strip": "brazier_flame",
+   "driver": "brazier",
+   "at": [
+    0,
+    -16
+   ],
+   "z": 0,
+   "fps": 12,
+   "kindle_ticks": 24
+  }
+ },
+ "auto": [
+  {
+   "group": "snow_lantern",
+   "kind": "lantern_flame"
+  },
+  {
+   "group": "brazier",
+   "kind": "brazier_flame"
+  }
+ ],
+ "scenes": {},
+ "scenes_a": {},
+ "_note_r44": "Run 44 A (docs/goal44/ITER_A.md): the r44 block is merged over this file when F2 LIFE > R44 LIVING WORLD is ON (LivePlace.merge_r44: kinds key by key, rows appended). brazier_flame = the PixelLab brazier clip br_b (flame only, tools/r44a/recipes/brazier_b.json); hide_host_draw = the brazier stops drawing its own block flame. falls_water / falls_spray = the Frozen Falls' foot: water still running out under the S3 ice wall (552..612, its foot at y 270) onto the mound.",
+ "r44": {
+  "kinds": {
+   "brazier_flame": {
+    "strip": "r44_brazier_b",
+    "at": [
+     0,
+     -16
+    ],
+    "hide_host_draw": true
+   },
+   "falls_water": {
+    "strip": "r44_falls_b",
+    "driver": "loop",
+    "z": -1,
+    "fps": 10
+   }
+  },
+  "scenes_a": {
+   "falls": [
+    {
+     "kind": "falls_water",
+     "x": 582,
+     "y": 320
+    }
+   ]
+  }
+ }
+}

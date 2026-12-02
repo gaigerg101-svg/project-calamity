@@ -1,0 +1,89 @@
+{
+ "_about": "Run 41 E: the exam tuned on S5's trio-2 flat (x 6010-6741, y 130) before A's yard exists. python tools/godot_slot.py -- ... e_room.tscn -- --scene=ridge --sub=s5 --x=6030 --y=130 --end_x=6800 --overlay=res://tools/r38/e_exam_flat.json",
+ "spawns": {
+  "s5_f": {
+   "off": true
+  },
+  "s5_g": {
+   "off": true
+  },
+  "s5_cub2": {
+   "off": true
+  },
+  "s5_a": {
+   "off": true
+  },
+  "s5_b": {
+   "off": true
+  },
+  "s5_c": {
+   "off": true
+  },
+  "s5_d": {
+   "off": true
+  },
+  "s5_e": {
+   "off": true
+  },
+  "s5_ram": {
+   "off": true
+  }
+ },
+ "add": [
+  {
+   "piece": "ridge",
+   "id": "s5_exam",
+   "kind": "exam",
+   "x": 6040,
+   "y": 130
+  }
+ ],
+ "_exam": {
+  "s5_exam": {
+   "trigger_dx": 60,
+   "gap_f": 180,
+   "waves": [
+    [
+     {
+      "kind": "pilgrim",
+      "dx": 330,
+      "face": -1
+     },
+     {
+      "kind": "warden",
+      "dx": 640,
+      "face": -1
+     }
+    ],
+    [
+     {
+      "kind": "cub",
+      "dx": 380,
+      "face": -1
+     },
+     {
+      "kind": "cub",
+      "dx": 470,
+      "face": -1
+     },
+     {
+      "kind": "bell",
+      "dx": 570
+     }
+    ],
+    [
+     {
+      "kind": "ram",
+      "dx": 520,
+      "face": -1
+     },
+     {
+      "kind": "wisp",
+      "dx": 650,
+      "dy": -40
+     }
+    ]
+   ]
+  }
+ }
+}

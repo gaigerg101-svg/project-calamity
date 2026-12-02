@@ -1,0 +1,108 @@
+{
+ "cell": [
+  160,
+  224
+ ],
+ "source": "assets/bosses/rimefang_r46/climb.png",
+ "parts": [
+  {
+   "name": "jaw",
+   "z": 9,
+   "pivot": [
+    108,
+    34
+   ],
+   "parent": "head",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "head",
+   "z": 8,
+   "pivot": [
+    100,
+    46
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "arm",
+   "z": 6,
+   "pivot": [
+    110,
+    60
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hind",
+   "z": 5,
+   "pivot": [
+    104,
+    108
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "fhind",
+   "z": -4,
+   "pivot": [
+    100,
+    126
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "crest",
+   "z": 7,
+   "pivot": [
+    80,
+    60
+   ],
+   "parent": "torso",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "tail",
+   "z": -2,
+   "pivot": [
+    80,
+    140
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "torso",
+   "z": 1,
+   "pivot": [
+    92,
+    110
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "hips",
+   "z": 0,
+   "pivot": [
+    90,
+    120
+   ],
+   "parent": null,
+   "joint": null,
+   "bone": null
+  }
+ ]
+}

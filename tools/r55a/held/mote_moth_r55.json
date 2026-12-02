@@ -1,0 +1,54 @@
+{
+ "png": "mote_moth_r55.png",
+ "cell": [
+  21,
+  18
+ ],
+ "anchor": [
+  11,
+  17
+ ],
+ "clips": {
+  "dart_tell_r55": {
+   "row": 0,
+   "frames": 4,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    2,
+    2,
+    5
+   ],
+   "raw": true,
+   "loop_from": 3
+  },
+  "dart_attack_r55": {
+   "row": 1,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    11,
+    2,
+    9
+   ],
+   "raw": true
+  },
+  "dart_recover_r55": {
+   "row": 2,
+   "frames": 5,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    3,
+    3,
+    3,
+    4
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/retime55.py (its own shipped drawings re-cut into a tell, a strike and a recovery of their own); loaded only while R55Scope.enemy_anim()"
+}

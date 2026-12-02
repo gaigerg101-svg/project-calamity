@@ -1,0 +1,51 @@
+{
+ "id": "area_arrival",
+ "kind": "scene",
+ "label": "ARRIVAL IN A NEW AREA",
+ "desc": "a wide pan across the place first (not wired to a room yet)",
+ "cooldown": 900,
+ "later": "none",
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 24,
+   "in_f": 10
+  },
+  {
+   "op": "pan",
+   "target": "boss",
+   "f": 80,
+   "dy": -40
+  },
+  {
+   "op": "wait",
+   "f": 100
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 50
+  },
+  {
+   "op": "wait",
+   "f": 50
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 8
+  },
+  {
+   "op": "wait",
+   "f": 8
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

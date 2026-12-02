@@ -1,0 +1,11 @@
+{
+ "_about": "Run 28 lane F: the crunch (F2 FEEL > R28 CRUNCH). Read once by game/combat/crunch.gd; the F2 FEEL rows take their defaults from here (a saved F2 value wins). Frames are 60 Hz ticks, both the hitter and the target freeze. Pixels are whole pixels. OFF = Run 27 exactly (Impact tiers, KillStop, Juice, the enemy's own knockback). Kept out of data/tuning/ (that folder is GG's, hook-guarded).",
+ "freeze": {"light": 5, "medium": 5, "finisher": 8, "special": 8, "punch": 4, "kick": 8, "air_kick": 6, "kill": 10, "boss_big": 10, "bolt": 3},
+ "push_px": {"light": 10, "heavy": 24, "kill": 40},
+ "push_ticks": 6,
+ "shake": {"heavy_px": 1, "heavy_f": 4, "kill_px": 2, "kill_f": 6},
+ "squash_px": 1,
+ "spark": "hit_spark",
+ "sounds": ["", "r28_crunch_a", "r28_crunch_b", "r28_crunch_c"],
+ "sound_db": -6.0
+}

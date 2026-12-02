@@ -1,0 +1,77 @@
+{
+ "name": "r6_c0_esc_menu_mouse",
+ "_about": "Run 06 C0 proof tape: the Esc menu driven by mouse commands only (the same code the real mouse reaches now that the menu has a real rect): open, hover, click SETTINGS, click the MASTER slider track, drag it, click the header < BACK, click RESUME.",
+ "preset": "crisp",
+ "length": 60,
+ "menu_events": [
+  [
+   10,
+   "key:Escape"
+  ],
+  [
+   24,
+   "mouse:320,126"
+  ],
+  [
+   40,
+   "mouse:320,152"
+  ],
+  [
+   60,
+   "click:320,152"
+  ],
+  [
+   80,
+   "mouse:333,78"
+  ],
+  [
+   92,
+   "click:333,78"
+  ],
+  [
+   110,
+   "mouse:420,78"
+  ],
+  [
+   118,
+   "down:420,78"
+  ],
+  [
+   124,
+   "mouse:380,78"
+  ],
+  [
+   130,
+   "mouse:300,78"
+  ],
+  [
+   136,
+   "up:300,78"
+  ],
+  [
+   160,
+   "mouse:400,92"
+  ],
+  [
+   170,
+   "click:400,92"
+  ],
+  [
+   200,
+   "mouse:533,54"
+  ],
+  [
+   215,
+   "click:533,54"
+  ],
+  [
+   240,
+   "mouse:320,122"
+  ],
+  [
+   255,
+   "click:320,122"
+  ]
+ ],
+ "holds": {}
+}

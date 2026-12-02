@@ -1,0 +1,45 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "fall_a",
+   "src": "takes/J_fall/raw/f01.png",
+   "hold": 3,
+   "shift": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "fall_b",
+   "src": "takes/J_fall/raw/f02.png",
+   "hold": 4,
+   "shift": [
+    2,
+    -6
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  4
+ ],
+ "ticks": 7,
+ "clip": "jump_fall_old",
+ "feet_x": [
+  32.0,
+  26.0
+ ],
+ "front_foot_x": [
+  32.0,
+  35.5
+ ]
+}

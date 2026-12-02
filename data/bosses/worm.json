@@ -1,0 +1,79 @@
+{
+ "_about": "The Veinwyrm, rebuilt (Run 04B C-s1). Frame data for its moves (60 Hz frames, 0 = the first frame of the move); game/bosses/worm/worm_moves.gd turns each entry into an AttackData for the BossRunner, which is the one frame counter of the fight. startup_f is the TELEGRAPH (a dirt trail runs under the floor, cracks glow where it will break out, or the mouth opens): at least 22 frames here, 15 is the floor (tested). active_f is the part where the worm is out and the blow lands, recovery_f the dive. Every tunable number is also an F2 row (BOSSES > WORM); the values here are the defaults. Two kinds of moves: GROUND moves (root_wave, thorns, vine_whip: dodge them, the body stays under the floor) and WINDOW moves (arch, rear_spit, spore_burst, burst: the body is in the air, each style of play has its reward there).",
+ "name": "THE VEINWYRM",
+ "hp": 300,
+ "segments": 12,
+ "spacing": 10,
+ "ring_segments": [3, 7],
+ "phase2_at": 0.45,
+ "plea_at": 0.15,
+ "hold_kill_s": 0.5,
+ "swats": 3,
+ "lit_f": 150,
+ "crack_f": 180,
+ "rear_h": 140,
+ "rear_h_p2": 118,
+ "pool_s": 8,
+ "cloud_s": 7,
+ "mult": {"plain": 1.0, "pogo": 4.0, "blink": 2.0, "eye_ranged": 3.0, "eye_melee": 1.5, "ride": 2.0, "lit_guard": 0.25, "p2_body": 0.6, "head": 1.25},
+ "gap_f": [34, 70],
+ "gap_f_phase2": [24, 52],
+ "attacks": {
+  "root_wave": {
+   "pixelfx": "nature/root-snare (one coil per step) + nature/quake (the cracks)", "kind": "red", "style": "ground",
+   "startup_f": 40, "active_f": 56, "recovery_f": 30, "damage": 1,
+   "roots": 6, "step_px": 34, "step_f": 8, "mark_f": 24, "root_w": 24, "root_h": 44, "root_active_f": 14, "range_px": [0, 9999]
+  },
+  "thorns": {
+   "pixelfx": "nature/thorns (a row of thorns) + cracks", "kind": "red", "style": "ground",
+   "startup_f": 38, "active_f": 40, "recovery_f": 34, "damage": 1,
+   "mark_f": 38, "width_px": 160, "height_px": 46, "thorn_active_f": 24, "range_px": [0, 9999]
+  },
+  "vine_whip": {
+   "pixelfx": "nature/vine-whip (a vine out of the ground) + cracks", "kind": "red", "style": "ground",
+   "startup_f": 36, "active_f": 60, "recovery_f": 30, "damage": 1,
+   "mark_f": 36, "reach_px": 96, "whip_height_px": 62, "whip_at_f": 14, "whip_active_f": 30, "range_px": [0, 9999]
+  },
+  "arch": {
+   "pixelfx": "nature/quake (the mark) + dust (the burst out of the floor)", "kind": "red", "style": "window",
+   "startup_f": 40, "active_f": 150, "recovery_f": 60, "damage": 1,
+   "peak_px": 118, "gravity": 0.085, "roar_at_apex_f": 44, "range_px": [0, 9999]
+  },
+  "rear_spit": {
+   "pixelfx": "nature/quake (mark) + nature/acid-splash + nature/toxic-puddle", "kind": "red", "style": "window",
+   "startup_f": 40, "active_f": 130, "recovery_f": 40, "damage": 1,
+   "rise_f": 30, "open_at": 70, "spit_at": 110, "flight_f": 46, "range_px": [0, 9999]
+  },
+  "spore_burst": {
+   "pixelfx": "nature/quake (mark) + nature/spore-burst + nature/poison-cloud", "kind": "red", "style": "window",
+   "startup_f": 40, "active_f": 140, "recovery_f": 40, "damage": 1,
+   "rise_f": 30, "open_at": 66, "spit_at": 108, "flight_f": 52, "range_px": [0, 9999]
+  },
+  "burst": {
+   "pixelfx": "nature/quake + nature/earth-spike (the mark), the head breaks out under you", "kind": "red", "style": "window",
+   "startup_f": 36, "active_f": 62, "recovery_f": 26, "damage": 1,
+   "peak_px": 150, "gravity": 0.32, "range_px": [0, 9999]
+  },
+  "tornado": {
+   "pixelfx": "nature/quake (mark) + nature/tornado (gold sand)", "kind": "red", "style": "window",
+   "startup_f": 40, "active_f": 70, "recovery_f": 40, "damage": 1,
+   "spawn_at": 78, "rise_f": 30, "speed_px_f": 0.7, "life_f": 420, "range_px": [0, 9999]
+  },
+  "nudge": {
+   "pixelfx": "a slow shove of the chin (the plea)", "kind": "red", "style": "plea",
+   "startup_f": 60, "active_f": 8, "recovery_f": 42, "damage": 1, "parryable": false,
+   "hit_rects": [[6, -18, 44, 36]], "knockback": [90, -60], "lunge_px": 22, "range_px": [0, 9999]
+  }
+ },
+ "director": [
+  {"id": "root_wave", "w": 3.0, "min": 0, "max": 9999, "phases": [1, 2], "mods": {"far": 1.3, "camp": 1.2}},
+  {"id": "thorns", "w": 2.5, "min": 0, "max": 9999, "phases": [1, 2], "mods": {"camp": 1.7, "near": 1.2}},
+  {"id": "vine_whip", "w": 2.5, "min": 0, "max": 9999, "phases": [1, 2], "mods": {"near": 1.3}},
+  {"id": "arch", "w": 4.0, "min": 0, "max": 9999, "phases": [1, 2], "mods": {"above": 1.2}},
+  {"id": "rear_spit", "w": 2.5, "min": 0, "max": 9999, "phases": [1, 2], "mods": {"camp": 1.5, "far": 1.2}},
+  {"id": "spore_burst", "w": 2.5, "min": 0, "max": 9999, "phases": [2], "mods": {"camp": 1.6, "far": 1.2}},
+  {"id": "burst", "w": 3.0, "min": 0, "max": 9999, "phases": [2], "mods": {"camp": 2.0, "near": 1.3}},
+  {"id": "tornado", "w": 1.5, "min": 0, "max": 9999, "phases": [2], "mods": {"far": 1.3}}
+ ],
+ "plea": {"hold_range_px": 110, "swat_gap_f": 90}
+}

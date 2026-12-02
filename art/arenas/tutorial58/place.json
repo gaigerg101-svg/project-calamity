@@ -1,0 +1,867 @@
+{
+ "_what": "Run 58 lane Y: the tutorial place (Father's old drill terraces in the home valley), read by game/world/r58/tutorial_art/r58_tutorial_art.gd. Written by tools/r58y/place_build.py.",
+ "bands": [
+  {
+   "name": "far",
+   "png": "res://art/arenas/tutorial58/far.png",
+   "rate": 0.04554,
+   "fit": true,
+   "x": 0,
+   "y": 0,
+   "z": -40
+  },
+  {
+   "name": "mid",
+   "png": "res://art/arenas/tutorial58/mid.png",
+   "rate": 0.03438,
+   "fit": true,
+   "x": 0,
+   "y": 100,
+   "z": -30
+  }
+ ],
+ "pave": [
+  "pave_0.png",
+  "pave_1.png",
+  "pave_2.png",
+  "pave_3.png",
+  "pave_4.png",
+  "pave_5.png"
+ ],
+ "face": [
+  "face_0.png",
+  "face_1.png",
+  "face_2.png",
+  "face_3.png"
+ ],
+ "plank": "plank.png",
+ "bracket": "",
+ "post": "scaffold_post.png",
+ "corbel": "corbel.png",
+ "gate": "portcullis.png",
+ "lamp_dark": "lamp_dark.png",
+ "lamp_lit": "lamp_lit.png",
+ "lamp_next": "lamp_next.png",
+ "arch": "arch.png",
+ "pier": "pier.png",
+ "arch_geo": {
+  "w": 103,
+  "h": 112,
+  "open_x": 26,
+  "open_w": 52,
+  "open_top": 3,
+  "jamb_x": 2,
+  "jamb_w": 24
+ },
+ "board": "board.png",
+ "board_face": [
+  6,
+  5,
+  76,
+  38
+ ],
+ "picto_cap": {
+  "walk": "move",
+  "jump": "jump",
+  "high_jump": "hold_jump",
+  "drop": "drop",
+  "attack": "attack",
+  "combo": "combo",
+  "air_attack": "r56_air_attack",
+  "dash": "dash",
+  "parry": "parry",
+  "special": "r58_special",
+  "mana": "r58_mana"
+ },
+ "trainers": {
+  "target": {
+   "frames": {
+    "idle": "target.png",
+    "down": "target_down.png"
+   },
+   "anchor": [
+    16,
+    41
+   ],
+   "anchor_down": [
+    21,
+    35
+   ]
+  },
+  "post": {
+   "frames": {
+    "idle": "post.png"
+   },
+   "anchor": [
+    16,
+    58
+   ]
+  },
+  "iron": {
+   "frames": {
+    "bands0": "iron_0.png",
+    "bands1": "iron_1.png",
+    "bands2": "iron_2.png",
+    "bands3": "iron_3.png"
+   },
+   "anchor": [
+    17,
+    59
+   ]
+  },
+  "gold": {
+   "frames": {
+    "idle": "gold_idle.png",
+    "tell": "gold_tell.png"
+   },
+   "anchor": [
+    11,
+    60
+   ],
+   "arm_sheet": "gold_arm_angles.png",
+   "arm_n": 31,
+   "arm_root": [
+    0,
+    -38
+   ],
+   "arm_anchor": [
+    48,
+    48
+   ]
+  },
+  "mark": {
+   "frames": {
+    "idle": "mark_idle.png",
+    "lit": "mark_lit.png",
+    "done": "mark_done.png"
+   },
+   "anchor": [
+    20,
+    5
+   ],
+   "by_w": true
+  },
+  "lip": {
+   "frames": {
+    "idle": "mark_idle_32.png",
+    "lit": "mark_lit_32.png",
+    "done": "mark_done_32.png"
+   },
+   "anchor": [
+    16,
+    5
+   ],
+   "by_w": true
+  },
+  "ledge": {
+   "frames": {
+    "idle": "mark_idle.png",
+    "lit": "mark_lit.png",
+    "done": "mark_done.png"
+   },
+   "anchor": [
+    20,
+    5
+   ],
+   "by_w": true
+  },
+  "block": {
+   "frames": {
+    "idle": "mark_idle.png",
+    "lit": "mark_lit.png",
+    "done": "mark_done.png"
+   },
+   "anchor": [
+    20,
+    5
+   ],
+   "by_w": true
+  },
+  "trapdoor": {
+   "frames": {
+    "idle": "trap_idle.png",
+    "lit": "trap_lit.png",
+    "done": "trap_done.png"
+   },
+   "anchor": [
+    24,
+    0
+   ]
+  },
+  "highmark": {
+   "frames": {
+    "idle": "lamp_dark.png",
+    "lit": "lamp_lit.png",
+    "done": "lamp_next.png"
+   },
+   "anchor": [
+    8,
+    17
+   ],
+   "rope_up": true
+  },
+  "sack": {
+   "angle_sheet": "sack_angles.png",
+   "angle_n": 31,
+   "anchor": [
+    72,
+    72
+   ],
+   "rope_up": true,
+   "z": -7
+  },
+  "redbag": {
+   "angle_sheet": "redbag_angles.png",
+   "angle_n": 31,
+   "anchor": [
+    110,
+    110
+   ],
+   "z": -1,
+   "rope_up": true
+  },
+  "pit": {
+   "frames": {
+    "idle": "mud.png"
+   },
+   "anchor": [
+    0,
+    -26
+   ]
+  },
+  "log": {
+   "frames": {
+    "idle": "log.png"
+   },
+   "anchor": [
+    20,
+    8
+   ]
+  },
+  "lever": {
+   "frames": {
+    "idle": "lever_idle.png",
+    "lit": "lever_lit.png",
+    "done": "lever_done.png"
+   },
+   "anchor": [
+    17,
+    42
+   ]
+  },
+  "crank": {
+   "frames": {
+    "idle": "crank_idle.png",
+    "lit": "crank_lit.png",
+    "done": "crank_done.png"
+   },
+   "anchor": [
+    17,
+    38
+   ]
+  },
+  "bell": {
+   "frames": {
+    "idle": "bell_idle.png",
+    "lit": "bell_lit.png",
+    "done": "bell_done.png"
+   },
+   "anchor": [
+    16,
+    42
+   ]
+  },
+  "hollow": {
+   "frames": {
+    "idle": "hollow.png"
+   },
+   "anchor": [
+    15,
+    40
+   ]
+  }
+ },
+ "rooms_by_id": {
+  "move": {
+   "pieces": [
+    {
+     "name": "wall_c_0",
+     "png": "wall_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_a_1",
+     "png": "wall_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "jump": {
+   "pieces": [
+    {
+     "name": "wall_a_0",
+     "png": "wall_a.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_d_1",
+     "png": "wall_d.png",
+     "x": 338,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "jump_across": {
+   "pieces": [
+    {
+     "name": "wall_e_0",
+     "png": "wall_e.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_c_1",
+     "png": "wall_c.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "hold_jump": {
+   "pieces": [
+    {
+     "name": "wall_d_0",
+     "png": "wall_d.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_a_1",
+     "png": "wall_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "drop": {
+   "pieces": [
+    {
+     "name": "wall_a_0",
+     "png": "wall_a.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_c_1",
+     "png": "wall_c.png",
+     "x": 338,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "attack": {
+   "pieces": [
+    {
+     "name": "wall_c_0",
+     "png": "wall_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_e_1",
+     "png": "wall_e.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "combo": {
+   "pieces": [
+    {
+     "name": "wall_a_0",
+     "png": "wall_a.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_d_1",
+     "png": "wall_d.png",
+     "x": 338,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_statue",
+     "png": "lm_statue.png",
+     "x": 500,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  },
+  "air_attack": {
+   "pieces": [
+    {
+     "name": "wall_e_0",
+     "png": "wall_e.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_a_1",
+     "png": "wall_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "dash": {
+   "pieces": [
+    {
+     "name": "wall_d_0",
+     "png": "wall_d.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_c_1",
+     "png": "wall_c.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_spears",
+     "png": "lm_spears.png",
+     "x": 440,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  },
+  "parry": {
+   "pieces": [
+    {
+     "name": "wall_c_0",
+     "png": "wall_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_a_1",
+     "png": "wall_a.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_banner",
+     "png": "lm_banner.png",
+     "x": 150,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  },
+  "touch": {
+   "pieces": [
+    {
+     "name": "wall_e_0",
+     "png": "wall_e.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_d_1",
+     "png": "wall_d.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "exam2": {
+   "pieces": [
+    {
+     "name": "wall_f_0",
+     "png": "wall_f.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_c_1",
+     "png": "wall_c.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "course": {
+   "pieces": [
+    {
+     "name": "wall_d_0",
+     "png": "wall_d.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_f_1",
+     "png": "wall_f.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "exam": {
+   "pieces": [
+    {
+     "name": "bal_0",
+     "png": "balustrade.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_1",
+     "png": "balustrade.png",
+     "x": 305,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_2",
+     "png": "balustrade.png",
+     "x": 610,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "spar": {
+   "pieces": [
+    {
+     "name": "bal_0",
+     "png": "balustrade.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_1",
+     "png": "balustrade.png",
+     "x": 305,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "bal_2",
+     "png": "balustrade.png",
+     "x": 610,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "weapon": {
+   "pieces": [
+    {
+     "name": "wall_a_0",
+     "png": "wall_a.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_e_1",
+     "png": "wall_e.png",
+     "x": 338,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  },
+  "special": {
+   "pieces": [
+    {
+     "name": "wall_d_0",
+     "png": "wall_d.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_c_1",
+     "png": "wall_c.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "lm_lantern",
+     "png": "lm_lantern.png",
+     "x": 540,
+     "y": 2,
+     "z": -19
+    }
+   ]
+  },
+  "mana": {
+   "pieces": [
+    {
+     "name": "wall_c_0",
+     "png": "wall_c.png",
+     "x": 0,
+     "y": 2,
+     "z": -20
+    },
+    {
+     "name": "wall_d_1",
+     "png": "wall_d.png",
+     "x": 344,
+     "y": 2,
+     "z": -20
+    }
+   ]
+  }
+ },
+ "fg": [],
+ "r59": {
+  "_what": "Run 59 lane Y (row WORLD > R59 TUTORIAL PASS): the ONE kit's overrides, read only while R59Scope.tutorial() is ON (tools/r59y/kit59.py)",
+  "plank_m": "r59/plank59_m.png",
+  "plank_l": "r59/plank59_l.png",
+  "plank_r": "r59/plank59_r.png",
+  "lamp_lit": "r59/lamp59_lit.png",
+  "lamp_next": "r59/lamp59_next.png",
+  "arrow_next": "r59/arrow59.png",
+  "gal": {
+   "head": "r59/gal_head.png",
+   "arm": "r59/gal_arm.png",
+   "end": "r59/gal_end.png",
+   "hook": "r59/gal_hook.png",
+   "shaft": "r59/gal_shaft.png",
+   "foot": "r59/gal_foot.png",
+   "end_pivot": [
+    16,
+    20
+   ],
+   "hook_pivot": [
+    6,
+    8
+   ],
+   "post_w": 19,
+   "reach": 90,
+   "ceiling_max": 96
+  },
+  "rim_colors": [
+   "#f8f2e0",
+   "#9af5dc"
+  ],
+  "rim_dim": [
+   "#b5b4d0",
+   "#2ed0be"
+  ],
+  "rim_step": 24,
+  "trainers": {
+   "mark": {
+    "anchor": [
+     20,
+     5
+    ],
+    "by_w": true,
+    "frames": {
+     "idle": "r59/mark59_idle.png",
+     "lit": "r59/mark59_lit.png",
+     "done": "r59/mark59_done.png"
+    }
+   },
+   "block": {
+    "anchor": [
+     20,
+     5
+    ],
+    "by_w": true,
+    "frames": {
+     "idle": "r59/mark59_idle.png",
+     "lit": "r59/mark59_lit.png",
+     "done": "r59/mark59_done.png"
+    }
+   },
+   "ledge": {
+    "anchor": [
+     20,
+     5
+    ],
+    "by_w": true,
+    "frames": {
+     "idle": "r59/mark59_idle.png",
+     "lit": "r59/mark59_lit.png",
+     "done": "r59/mark59_done.png"
+    }
+   },
+   "lip": {
+    "anchor": [
+     16,
+     5
+    ],
+    "by_w": true,
+    "frames": {
+     "idle": "r59/mark59_idle_32.png",
+     "lit": "r59/mark59_lit_32.png",
+     "done": "r59/mark59_done_32.png"
+    }
+   },
+   "trapdoor": {
+    "anchor": [
+     24,
+     0
+    ],
+    "frames": {
+     "idle": "r59/trap59_idle.png",
+     "lit": "r59/trap59_lit.png",
+     "done": "r59/trap59_done.png"
+    }
+   },
+   "highmark": {
+    "anchor": [
+     8,
+     17
+    ],
+    "frames": {
+     "done": "r59/lamp59_next.png",
+     "idle": "lamp_dark.png",
+     "lit": "r59/lamp59_lit.png"
+    },
+    "rope_up": true
+   },
+   "thrower": {
+    "anchor": [
+     22,
+     50
+    ],
+    "frames": {
+     "idle": "r59/thrower59.png",
+     "tell": "r59/thrower59_tell.png"
+    }
+   },
+   "shot": {
+    "anchor": [
+     4,
+     4
+    ],
+    "frames": {
+     "idle": "r59/shot59.png",
+     "red": "r59/shot59_red.png"
+    },
+    "z": 2
+   },
+   "sack": {
+    "anchor": [
+     72,
+     72
+    ],
+    "angle_n": 31,
+    "angle_sheet": "r59/sack59_angles.png",
+    "rope_up": true,
+    "z": -7
+   },
+   "target": {
+    "anchor": [
+     16,
+     41
+    ],
+    "anchor_down": [
+     21,
+     35
+    ],
+    "frames": {
+     "down": "r59/target_down59.png",
+     "idle": "r59/target59.png"
+    }
+   },
+   "lever": {
+    "anchor": [
+     21,
+     42
+    ],
+    "frames": {
+     "idle": "r59/lever59_idle.png",
+     "lit": "r59/lever59_lit.png",
+     "done": "r59/lever59_done.png"
+    }
+   },
+   "crank": {
+    "anchor": [
+     21,
+     37
+    ],
+    "frames": {
+     "idle": "r59/crank59_idle.png",
+     "lit": "r59/crank59_lit.png",
+     "done": "r59/crank59_done.png"
+    }
+   },
+   "bell": {
+    "anchor": [
+     10,
+     54
+    ],
+    "frames": {
+     "idle": "r59/bell59_idle.png",
+     "lit": "r59/bell59_lit.png",
+     "done": "r59/bell59_done.png"
+    }
+   }
+  },
+  "rim_kinds": [
+   "target",
+   "sack",
+   "iron",
+   "post",
+   "hollow",
+   "lever",
+   "crank",
+   "bell",
+   "highmark",
+   "mark",
+   "lip",
+   "ledge",
+   "block",
+   "trapdoor"
+  ],
+  "wall_swap": {
+   "wall_a.png": "r59/wall59_a.png",
+   "wall_b.png": "r59/wall59_b.png",
+   "wall_c.png": "r59/wall59_c.png",
+   "wall_d.png": "r59/wall59_d.png",
+   "wall_e.png": "r59/wall59_e.png",
+   "wall_f.png": "r59/wall59_f.png",
+   "balustrade.png": "r59/balustrade59.png"
+  },
+  "post_shaft": "r59/post59_shaft.png"
+ }
+}

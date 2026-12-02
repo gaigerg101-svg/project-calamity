@@ -1,0 +1,2928 @@
+{
+ "_about": "Run 16 contract (docs/goal16/LANE_RULES.md, Contracts). Lane A owns the timing; lane B draws to the clip names and tick lengths here; a change goes through the lead. Desire is 'it'. All ticks are 60 Hz, counted from 0 = the first tick of the wind-up. Rects are [x, y, w, h] in px relative to its feet (the sheet's anchor), facing right, y up is negative. A clip's tick_to_frame must be exactly `ticks` long (the game never stretches a clip that fits; a faster variant drops ticks from the HOLD drawing named in `hold`, never from the first or the last drawing). `drawings` and `starts` are lane A's suggestion for where each drawing begins inside the clip: lane B may add in-betweens but keeps the clip name, the tick length and the key poses on their ticks. `draw_box` is the smallest box the opaque pixels of the clip's contact drawings must fill: the hitbox sits inside it (test: tests/r16_a_fair_test.gd). Design: docs/design/DESIRE_FIGHT.md v2.",
+ "version": 3,
+ "bar_move": "lunge",
+ "fall_r18": {
+  "_about": "Run 18 lane A (P3 CONTRACT, 12 Nov 17:00): phase 3, the winged monster in the Fall. Lane B's readability set (the lead's names): few strong poses, every key pose held >= 8 ticks (a fast move adds a runtime afterimage, lane A). Ticks at 60 Hz; `hold` = the drawing held over 8-12 ticks (the authored key pose).",
+  "poses": {
+   "p3_glide": {
+    "ticks": 48,
+    "loop": true,
+    "drawings": 6,
+    "hold": "",
+    "pose": "wings spread, circling him in the air (its idle and its travel)"
+   },
+   "p3_cast_open": {
+    "ticks": 40,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last (>= 10)",
+    "pose": "the chest opens, wings wide back: the Shard Ring and the Spiral leave from the chest"
+   },
+   "p3_cast_open_hold": {
+    "ticks": 32,
+    "loop": true,
+    "drawings": 4,
+    "hold": "",
+    "pose": "optional: the open pose breathing while the Spiral turns (falls back to holding p3_cast_open's last drawing)"
+   },
+   "p3_plunge_windup": {
+    "ticks": 44,
+    "loop": false,
+    "drawings": 6,
+    "hold": "last (10)",
+    "pose": "the coil in the air, tilted on its dive line, claws gold from tick 14 (gold = parry)"
+   },
+   "p3_plunge": {
+    "ticks": 12,
+    "loop": false,
+    "drawings": 3,
+    "hold": "",
+    "pose": "the dive along one diagonal (smear on the first drawing)"
+   },
+   "p3_lance": {
+    "ticks": 44,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last (12)",
+    "pose": "one arm points straight down at his column: the Sky Lance"
+   },
+   "p3_curtain": {
+    "ticks": 40,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last (10)",
+    "pose": "both wings sweep up from below: the Feather Curtain rises"
+   },
+   "p3_eyes": {
+    "ticks": 40,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last (10)",
+    "pose": "both hands to its face, then flung open: Hungry Eyes"
+   },
+   "p3_hurt": {
+    "ticks": 10,
+    "loop": false,
+    "drawings": 3,
+    "hold": "",
+    "pose": "a flinch in the air"
+   },
+   "p3_stagger": {
+    "ticks": 90,
+    "loop": false,
+    "drawings": 8,
+    "hold": "",
+    "pose": "parried: tumbles back, hangs open, rights itself in the last 8 ticks"
+   }
+  },
+  "attacks": {
+   "shards": {
+    "pose": "p3_cast_open",
+    "tell": 40,
+    "pattern": "the Shard Ring, wider gaps, slower (the mobile style died in it 88%) Run 19: 1-2 of the 8 gold, the rest crimson."
+   },
+   "plunge": {
+    "pose": "p3_plunge_windup + p3_plunge",
+    "tell": 44,
+    "pattern": "a dive along ONE diagonal band (one LINE mark), gold: parry or leave the band"
+   },
+   "lance": {
+    "pose": "p3_lance",
+    "tell": 44,
+    "pattern": "a column of falling light at his x, then the lance"
+   },
+   "curtain": {
+    "pose": "p3_curtain",
+    "tell": 40,
+    "pattern": "a wall of feathers rising past him with 1-2 sliding gaps Run 19: its warning is ONE glowing band along the bottom of the view, broken at the gaps (never a row of ticks); the wall is a continuous band of feathers."
+   },
+   "eyes": {
+    "pose": "p3_eyes",
+    "tell": 40,
+    "pattern": "3 curving eyes (the shot caps); cut them for mana"
+   },
+   "converge": {
+    "name": "The Converging Spiral",
+    "kind": "red",
+    "poses": ["p3_cast_open", "p3_cast_open_hold", "p3_cast_open_recover"],
+    "tell": 40,
+    "mark_from": 6,
+    "active": [46, 300],
+    "punish": [188, 218],
+    "pattern": "Run 20 B (replaces the Spiral; signature, on a downbeat): a 150 px ring round his spot, thin and dim with a 0.8 rad gap (40 ticks), lights and CLOSES at 1.25 px/t while its gap turns (6 shards ride it, one gold). As it closes two rings arm on the point (32 ticks, gaps shown) and burst outward at 1.9 px/t, gap 60 px to one side of him then the other. Rides the camera."
+   },
+   "spiral": {
+    "pose": "p3_cast_open (+ hold)",
+    "tell": 40,
+    "pattern": "low health signature: a crimson spiral from its chest with marked gaps"
+   },
+   "storm": {
+    "name": "the Wing Storm",
+    "poses": ["p3_curtain", "p3_glide"],
+    "tell": 40,
+    "mark_from": 8,
+    "pattern": "Run 19: flares at the wing tips; each wing throws 6 feathers 5 ticks apart that curve in so the two arcs cross in front of him."
+   },
+   "grid": {
+    "name": "the Lance Grid",
+    "poses": ["p3_lance", "p3_glide"],
+    "tell": 44,
+    "mark_from": 8,
+    "pattern": "Run 19: 2 upright + 2 level lines (one of each through him); lances down the upright ones on 44, along the level ones on 60."
+   },
+   "plume": {
+    "name": "the Plume Barrage",
+    "poses": ["p3_eyes", "p3_eyes_recover"],
+    "tell": 40,
+    "mark_from": 8,
+    "pattern": "Run 19: 3 bursts of 3 feathers 18 ticks apart, each aimed then; the last burst's middle is gold."
+   }
+  },
+  "rules": "no hits from off screen; the first 3-5 s of the Fall are steering with no attacks; health 260 (Run 19); it circles him and stays on screen; at most 16 shots (Run 19) on screen"
+ },
+ "hall_r18": {
+  "_about": "Run 18 lane A (P1 CONTRACT, 12 Nov 15:15): phase 1 is the TALL UPRIGHT FORM floating in the Hall. Few strong poses, many patterns: every phase-1 attack is launched from these 11 poses (lane B draws them; lane B may rename, tell lane A). Ticks are 60 Hz. A clip is exactly `ticks` long; `drawings` is the minimum count; `hold` names the one drawing that may be held over 12 ticks (the authored key pose) and is where a longer variant adds ticks. Until lane B's drawings land each pose plays the stand-in clip from assets/bosses/desire_r15/desire.json named in `stand_in`. Facing +x, anchor at its feet (it floats: the anchor is in the air). Desire is 'it'.",
+  "form": "tall upright: the flowing floating form of GG's 09_fall_3000m.png (fall_idle). Head up, spine near vertical, wings and rags trailing, claws loose. Never the hunched crawler (that is phase 2).",
+  "size": "about 64-80 px wide x 96-110 px tall in a 160 x 128 cell (the existing sheet's cell). The body box for the hero push-out and hurtbox: [-18, -100, 36, 92] from the anchor.",
+  "poses": {
+   "p1_idle": {
+    "ticks": 64,
+    "loop": true,
+    "drawings": 8,
+    "hold": "",
+    "stand_in": "fall_idle",
+    "pose": "breathing float: chest rises over 32 ticks and falls over 32, hair and rags drift up, wings slow; the body bobs 2 px (the game adds the float bob, not the drawing)"
+   },
+   "p1_drift": {
+    "ticks": 48,
+    "loop": true,
+    "drawings": 6,
+    "hold": "",
+    "stand_in": "drift",
+    "pose": "gliding toward a spot: leaning 15-20 deg into the travel, rags streaming behind; used while it moves faster than 1.5 px a tick"
+   },
+   "p1_cast_a": {
+    "ticks": 40,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last",
+    "stand_in": "lance_point",
+    "pose": "ONE ARM RAISED: the right arm sweeps up over the head, palm open to the ceiling, the halo lifts off the head on the last drawing. Launches: the Halo Wheel, Glass Rain"
+   },
+   "p1_cast_a_release": {
+    "ticks": 10,
+    "loop": false,
+    "drawings": 2,
+    "hold": "",
+    "stand_in": "throw_release",
+    "pose": "the arm snaps down and forward (a smear on the first drawing)"
+   },
+   "p1_cast_b": {
+    "ticks": 40,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last",
+    "stand_in": "fan_windup",
+    "pose": "WINGS FORWARD: both wings swing forward and cup round it like a fan held to the chest, feathers spread. Launches: the Gilded Volley"
+   },
+   "p1_cast_b_release": {
+    "ticks": 10,
+    "loop": false,
+    "drawings": 2,
+    "hold": "",
+    "stand_in": "fan_release",
+    "pose": "the wings fling open (a smear on the first drawing): the feathers leave the wing tips"
+   },
+   "p1_cast_c": {
+    "ticks": 44,
+    "loop": false,
+    "drawings": 5,
+    "hold": "last",
+    "stand_in": "pillar_windup",
+    "pose": "BOTH ARMS UP, wings spread wide behind, head tipped back: the summoning pose. Launches: Covetous Wisps, the Rose Dance (held while the pattern turns)"
+   },
+   "p1_cast_recover": {
+    "ticks": 30,
+    "loop": false,
+    "drawings": 4,
+    "hold": "",
+    "stand_in": "fan_recover",
+    "pose": "the arms fall, it sags 4-6 px, head down: OPEN (the punish read). Shared by all three casts"
+   },
+   "p1_lunge_windup": {
+    "ticks": 44,
+    "loop": false,
+    "drawings": 6,
+    "hold": "last",
+    "stand_in": "reach_windup",
+    "pose": "COIL: it draws back and up, wings high, the right claw pulled back behind the hip and glowing GOLD from tick 14 (gold = parry). The Last Snatch holds the last drawing 26 ticks more (70)"
+   },
+   "p1_lunge": {
+    "ticks": 12,
+    "loop": false,
+    "drawings": 3,
+    "hold": "",
+    "stand_in": "reach_strike",
+    "pose": "the glide lunge: body near horizontal, the gold claw far out in front, rags whipped back (a smear on the first drawing)"
+   },
+   "p1_lunge_recover": {
+    "ticks": 36,
+    "loop": false,
+    "drawings": 4,
+    "hold": "",
+    "stand_in": "reach_recover",
+    "pose": "it overshoots, brakes and rises back upright; head turned away: OPEN"
+   },
+   "p1_hurt": {
+    "ticks": 10,
+    "loop": false,
+    "drawings": 3,
+    "hold": "",
+    "stand_in": "hurt",
+    "pose": "a flinch: the head snaps back, it drops 3 px; the body flash keeps its outline"
+   },
+   "p1_blink_out": {
+    "ticks": 16,
+    "loop": false,
+    "drawings": 6,
+    "hold": "",
+    "stand_in": "veil_out",
+    "pose": "it wraps itself in its wings and comes apart into feathers (the feathers are lane A's pixelfx burst on top, the drawing thins to nothing)"
+   },
+   "p1_blink_in": {
+    "ticks": 14,
+    "loop": false,
+    "drawings": 5,
+    "hold": "",
+    "stand_in": "veil_in",
+    "pose": "feathers gather and it unfolds facing the hero"
+   },
+   "p1_stagger": {
+    "ticks": 90,
+    "loop": false,
+    "drawings": 8,
+    "hold": "",
+    "stand_in": "parried_reel",
+    "pose": "parried: thrown back 12 ticks, then it hangs low and slack (claws down, head lolling, wings drooped) for the rest, breathing hard; no text, the stagger shows on the body only. The last 8 ticks it pulls itself upright"
+   }
+  },
+  "attacks": {
+   "volley": {
+    "name": "the Gilded Volley",
+    "kind": "gold",
+    "poses": ["p1_cast_b", "p1_cast_b_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 10,
+    "active": [40, 120],
+    "punish": [50, 80],
+    "pattern": "a fan of 3-5 slow feathers (1.9 px a tick, straight, 14 deg apart) aimed at the hero; the first or the last is gold: parry it back for damage. Mark: a short flare at each wing tip where a feather will leave (tick 10)."
+   },
+   "rings": {
+    "name": "The Halo Rings",
+    "kind": "red",
+    "poses": ["p1_cast_c", "p1_cast_c_hold", "p1_cast_c_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 6,
+    "active": [46, 400],
+    "punish": [176, 206],
+    "pattern": "Run 20 B (replaces the Covetous Wisps): 3 rings (4 under 40%) leave its chest 40 ticks apart. Each first sits round its chest thin and dim WITH ITS GAP (40 ticks), then lights and widens at 1.7 px/t. The gap is cut 64 px to one side of him, then the other (>= 2.6 hero widths where it reaches him). One DesireSweep node each."
+   },
+   "rays": {
+    "name": "The Gilded Rays",
+    "kind": "red",
+    "poses": ["p1_cast_a", "p1_cast_a_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 6,
+    "active": [46, 174],
+    "punish": [176, 206],
+    "pattern": "Run 20 B (replaces the Candle Souls): 3 rays from its raised hand to the floor, 120 px apart, the middle one on him; thin dim lines for 40 ticks, then lit, their feet sweep the floor at 1.1 px/t, turn once at 64 ticks and sweep back. Out: a wedge (120 px at the floor)."
+   },
+   "wisps": {
+    "name": "Covetous Wisps",
+    "kind": "red",
+    "poses": ["p1_cast_c", "p1_cast_recover"],
+    "tell": 44,
+    "mark_from": 8,
+    "active": [44, 260],
+    "punish": [44, 74],
+    "pattern": "3-4 crimson eye-wisps flare in around it (tick 8) and orbit it; on tick 44 they chase for 150 ticks (turn <= 90 deg/s, speed <= 0.7x his run), then fly straight and pop. One hit cuts each."
+   },
+   "halo": {
+    "name": "the Halo Wheel",
+    "kind": "red",
+    "poses": ["p1_cast_a", "p1_cast_a_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 10,
+    "active": [40, 230],
+    "punish": [50, 80],
+    "pattern": "the halo leaves its head, drops to the floor and rolls across it (out: jump it), then comes back on a higher arc 40-56 px over the floor (back: stay low). Mark: a floor glow rising and fading upward along the roll, a thin arc line for the return."
+   },
+   "glass": {
+    "name": "Glass Rain",
+    "kind": "red",
+    "poses": ["p1_cast_a", "p1_cast_a_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 4,
+    "active": [40, 130],
+    "punish": [50, 80],
+    "pattern": "the windows crack: 3-4 columns of falling light mark where shards will fall, staggered 16 ticks; each column shows 36+ ticks before its shard. Balconies shelter."
+   },
+   "snatch": {
+    "name": "the Gilded Snatch",
+    "kind": "gold",
+    "poses": ["p1_lunge_windup", "p1_lunge", "p1_lunge_recover"],
+    "tell": 44,
+    "mark_from": 14,
+    "active": [44, 56],
+    "punish": [56, 92],
+    "pattern": "a glide lunge along a thin line to where he stands at tick 34 (the line shows from tick 14 and locks on 34). Parry = stagger (p1_stagger) and a free punish."
+   },
+   "rose": {
+    "name": "the Rose Dance",
+    "kind": "red",
+    "poses": ["p1_cast_c", "p1_cast_recover"],
+    "tell": 44,
+    "mark_from": 10,
+    "active": [44, 284],
+    "punish": [44, 74],
+    "pattern": "low health signature (below 35%): a slow spinning rose window of 8 shards around it with two clear gaps, widening outward over 240 ticks. Mark: a faint ring where the rose forms."
+   },
+   "last_snatch": {
+    "name": "the Last Snatch",
+    "kind": "gold",
+    "poses": ["p1_lunge_windup (70)", "p1_lunge", "p1_lunge_recover"],
+    "tell": 70,
+    "mark_from": 14,
+    "active": [70, 82],
+    "punish": [82, 217],
+    "pattern": "Run 19: its FINAL ATTACK below 10% health, every other pick (not a gate): a 70-tick coil, gold, a glide along a thin line to where he stood. Parried: it hangs open 1.5x the Snatch's stagger (the big punish). 0 health ends the Hall at once (the transformation starts 28 ticks after the blow), whatever it is doing."
+   },
+   "lances": {
+    "name": "Ethereal Lances",
+    "kind": "red",
+    "poses": ["p1_cast_a", "p1_cast_a_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 6,
+    "active": [46, 140],
+    "punish": [60, 100],
+    "pattern": "Run 19: 3-4 thin lines edge to edge, 14 ticks apart (the first through him, the others 72 px either side); 40 ticks (+ <= 1 beat) after each line a lance (7 px/tick) flies along it. Step off each line."
+   },
+   "burst": {
+    "name": "the Halo Burst",
+    "kind": "red",
+    "poses": ["p1_cast_a", "p1_cast_a_release", "p1_cast_recover"],
+    "tell": 40,
+    "mark_from": 8,
+    "active": [40, 200],
+    "punish": [50, 90],
+    "pattern": "CUT in Run 19 (0 hits in 40+ starts; code kept). Was: Run 19: a ring at its halo; 6 halo pieces fan out turning like a pinwheel, slow, and on age 70 fly straight back to its chest."
+   },
+   "candles": {
+    "name": "Candle Souls",
+    "kind": "violet",
+    "poses": ["p1_cast_c", "p1_cast_recover"],
+    "tell": 36,
+    "mark_from": 4,
+    "active": [36, 310],
+    "punish": [46, 76],
+    "pattern": "Run 19: flares on the Hall's candelabra (or its hand); the flames drift after him at <= 0.5x his run for 4 s. Pale violet: cut them."
+   },
+   "mirror": {
+    "name": "the Mirror",
+    "kind": "gold",
+    "poses": ["p1_cast_b", "p1_blink_out", "p1_blink_in", "p1_cast_recover"],
+    "tell": 38,
+    "mark_from": 12,
+    "active": [50, 350],
+    "punish": [56, 90],
+    "pattern": "Run 19: it leaves an image of itself in the cast and blinks to his other side; the image's hand flares, then fires a 5-feather fan (the middle gold) and fades."
+   }
+  },
+  "movement": "it hovers 1.5-3 hero heights (72-144 px) over the floor, 160-260 px from the hero, following with a lag (a damped spring, pixel snapped); it blinks to the other side every 6-10 s (p1_blink_out, 20 ticks gone, p1_blink_in).",
+  "bar": "wind-up >= 4 drawings, strike 2-3 with a smear, recovery >= 4, an idle that breathes, no drawing held over 12 ticks unless it is the `hold` drawing"
+ },
+ "hall_r17": {
+  "_about": "Run 17 lane A (HALL MOVES, 12 Nov 08:10): the Hall is these 4 attacks plus the Last Snatch (the Snatch's phase-end variant) and the Veil (movement, never a blow). Lane B draws exactly these clips at these tick lengths. Everything else that was in the Hall is cut from the Hall (data kept for tests until retired). Every danger shows at the exact hitbox size at least 30 ticks before it is active (mark_from), read from its body first.",
+  "attacks": ["lunge", "rake", "grasp", "volley"],
+  "phase_end": "last_gift",
+  "movement": ["veil"],
+  "cut": ["feast", "starve", "lunge_fast", "lunge_feint", "rake_fast", "grasp_wide", "volley_five"],
+  "clips": {
+   "lunge": {
+    "windup": ["lunge_windup", 44, 6],
+    "strike": ["lunge_strike", 10, 3],
+    "recovery": ["lunge_recover", 46, 6],
+    "tell": 44,
+    "mark_from": 14,
+    "active": [44, 52],
+    "punish": [56, 100]
+   },
+   "rake": {
+    "windup": ["rake_windup", 40, 5],
+    "strike": ["rake_strike", 8, 3],
+    "recovery": ["rake_recover", 36, 5],
+    "tell": 40,
+    "mark_from": 10,
+    "active": [40, 46],
+    "punish": [50, 84],
+    "note": "windup 36 -> 40 (the hold drawing 3 is 4 ticks longer: starts 0,5,11,30,35)",
+    "second_sweep": "Run 17 (09:55): most Rakes are followed by the Backhand (rake_back_windup 28 / rake_strike 8 / rake_recover 34, drawn in Run 16) under the same mark: jump, land, jump"
+   },
+   "grasp": {
+    "windup": ["grasp_windup", 44, 5],
+    "strike": ["grasp_strike", 6, 2],
+    "recovery": ["grasp_recover", 58, 5],
+    "tell": 50,
+    "mark_from": 10,
+    "active": [50, 80],
+    "punish": [50, 108],
+    "hazard": "grasp_claw: 26 x 40 px, 3 in a row 26 px apart, burst 6 ticks (3 drawings) then stand 24, sink 6"
+   },
+   "volley": {
+    "windup": ["volley_windup", 46, 5],
+    "strike": ["volley_strike", 24, 6],
+    "recovery": ["volley_recover", 34, 4],
+    "tell": 46,
+    "mark_from": 16,
+    "active": [46, 200],
+    "punish": [64, 104],
+    "hazard": "3 feathers 14 x 10, level, 4.8 px a tick (was 6.4)"
+   },
+   "last_gift": {
+    "windup": ["last_gift_windup", 70, 6],
+    "strike": ["lunge_strike", 10, 3],
+    "recovery": ["lunge_recover", 46, 6],
+    "tell": 70,
+    "mark_from": 40,
+    "active": [70, 78],
+    "note": "Run 17: its recovery is lunge_recover as drawn (46 ticks, was listed as 60); no new clip"
+   }
+  },
+  "bar": "wind-up >= 4 drawings, strike 2-3 with a smear, recovery >= 4, an idle that breathes, no drawing held over 12 ticks unless it is the named held key pose"
+ },
+ "cloister_r17": {
+  "_about": "Run 17 lane A (CLOISTER MOVES, 12 Nov 08:55): the Cloister is these 3 attacks (lane B drew their strikes: r17b da8ea7f5) and the chest ring at 0 (the grapple ends it). Lane B finishes wind-ups and recoveries to these ticks. Every danger shows at the exact hitbox size 30+ ticks before it is active (mark_from), read from its body first. It never hangs out of his reach over a gap for more than about 1.5 s (the lead's walkthrough).",
+  "attacks": ["stoop", "scythe", "rain"],
+  "cut": ["scythe_back", "string_harry", "clutch", "shed", "tempest", "falling_star", "stoop_fast", "stoop_feint", "scythe_fast"],
+  "clips": {
+   "stoop": {
+    "windup": ["stoop_windup", 46, 6],
+    "strike": ["stoop_strike", 10, 3],
+    "recovery": ["stoop_recover", 56, 5],
+    "tell": 46,
+    "mark_from": 16,
+    "active": [46, 56],
+    "punish": [60, 112],
+    "way_out": "walk or dash off the mark (it follows him until tick 20, then it is fixed)"
+   },
+   "scythe": {
+    "windup": ["scythe_windup", 40, 5],
+    "strike": ["scythe_strike", 14, 3],
+    "recovery": ["scythe_recover", 40, 4],
+    "tell": 40,
+    "mark_from": 10,
+    "active": [40, 54],
+    "punish": [58, 94],
+    "way_out": "jump it (8-32 px over the deck), drop through, dash through"
+   },
+   "rain": {
+    "windup": ["rain_windup", 40, 5],
+    "strike": ["rain_strike", 40, 4],
+    "recovery": ["rain_recover", 36, 4],
+    "tell": 40,
+    "mark_from": 10,
+    "active": [40, 104],
+    "punish": [82, 116],
+    "way_out": "stand between two marks, or parry one (gold)"
+   }
+  },
+  "bar": "as the Hall: wind-up >= 4 drawings, strike 2-3 with a smear, recovery >= 4, no drawing held over 12 ticks unless it is the named held key pose",
+  "hall_note": "Hall change since HALL MOVES: the Grasp is 4 claws (104 px), its lock and crack on tick 10 (was 20); clips unchanged"
+ },
+ "fall_r17": {
+  "_about": "Run 17 lane A (FALL MOVES, 12 Nov 09:50): the Fall is these 3 attacks, health 400, and it opens with a STEERING moment: 240 ticks (4 s) of falling and steering left and right with nothing attacking (wind, the cliff rushing past), then straight into the fight. Its hands are always empty. Every danger shows at the exact hitbox size 30+ ticks before it is active (mark_from), read from its body first; nothing from off screen; a safe lane always exists.",
+  "attacks": ["shards", "plunge", "lance"],
+  "health": 400,
+  "opening": {
+   "ticks": 240,
+   "what": "it falls beside him (fall idle, hair and rags streaming up), no tell, no mark, no hazard; he steers; the camera looks ahead downward",
+   "clip": "fall_idle (the existing idle in the air; lane B: a falling idle loop if budget allows, else the idle)"
+  },
+  "cut": ["hurl", "scythe_air", "grab", "string_ruin", "rain_of_shards", "plunge_fast", "lance_twin"],
+  "clips": {
+   "shards": {
+    "windup": ["shards_windup", 48, 5],
+    "strike": ["shards_strike", 54, 2],
+    "recovery": ["shards_recover", 40, 4],
+    "tell": 48,
+    "mark_from": 18,
+    "active": [48, 102],
+    "punish": [104, 142],
+    "kind": "gold",
+    "way_out": "parry each shard back, or cross its line of fire (each aim fixed 8 ticks before it leaves, with a glint)"
+   },
+   "plunge": {
+    "windup": ["lunge_windup", 44, 6],
+    "strike": ["lunge_strike", 10, 3],
+    "recovery": ["lunge_recover", 46, 6],
+    "tell": 52,
+    "mark_from": 14,
+    "active": [44, 52],
+    "punish": [56, 100],
+    "kind": "gold",
+    "way_out": "air-dash out of its line, parry it, or grapple away (the Snatch, in the air)",
+    "note": "Run 17 (10:45): played with a 52-tick wind-up from the 44-tick lunge_windup: the COIL hold drawing runs 8 ticks longer; no new drawing"
+   },
+   "lance": {
+    "windup": ["lance_windup", 60, 4],
+    "strike": ["lance_strike", 14, 2],
+    "recovery": ["lance_recover", 44, 4],
+    "tell": 60,
+    "mark_from": 30,
+    "active": [60, 74],
+    "punish": [64, 118],
+    "kind": "red",
+    "way_out": "move sideways out of the marked column (one arm pointing straight up, then snapping down; empty hands)"
+   }
+  },
+  "bar": "as the Hall: wind-up >= 4 drawings, strike 2-3 with a smear, recovery >= 4, no drawing held over 12 ticks unless it is the named held key pose"
+ },
+ "_format": "A move: id, name, phase (chamber | ledge | fall | any), kind (gold = parry it, red = get out of the way, none = no blow), class (lunge, sweep, denial, projectile, grab, dive, teleport, string, setpiece, desperation, end), status (bar = built first, next, later), priority (lane B's drawing order, 1 first), frames {windup, strike, recovery: clip, ticks, drawings, pose}, total_ticks, tell_ticks (ticks from the first pose tick to the first tick that can hurt), events {hit_on, hit_off, parry_from, parry_to, punish_from, punish_to, gold_from, gold_to, aim_lock, sound[], camera[]}, hitboxes[] (body blows) or hazards[] (things it leaves in the world), motion, way_out[], variants[]. A string lists `sequence` (move ids and the link gap in ticks before each) and adds no clips. `follow_up: true` = only ever seen as a later hit of an authored string or set-piece (its tell may be 20-29 ticks; every stand-alone tell is 30 or more). Every move, the Fall's included, is drawn on look C; the true form only replaces the spent body at the end of the Fall (lead, 11 Nov). A Fall move that names a Chamber or Ledge clip reuses that clip.",
+ "shared_clips": [
+  {
+   "clip": "idle",
+   "ticks": 72,
+   "loop": true,
+   "pose": "hovering low, hunched, arms hanging with the claws open, hair and rags moving, the halo arc plain"
+  },
+  {
+   "clip": "stalk",
+   "ticks": 48,
+   "loop": true,
+   "pose": "gliding toward its start spot: body leaned into the move, one claw leading, head fixed on him (replaces `drift`)"
+  },
+  {
+   "clip": "turn",
+   "ticks": 10,
+   "pose": "a real turn through the front (3 drawings), never a flip pop"
+  },
+  {
+   "clip": "evade_hop",
+   "ticks": 14,
+   "pose": "a flat hop back 70 px: arms tucked, wings one beat, lands in the idle silhouette (its answer to a hit)"
+  },
+  {
+   "clip": "hurt",
+   "ticks": 10,
+   "pose": "the hit reaction: head and shoulder snap away from the blow, rags flare (2-3 drawings)"
+  },
+  {
+   "clip": "parried_reel",
+   "ticks": 12,
+   "pose": "knocked back, arms thrown up, wings flared"
+  },
+  {
+   "clip": "stagger_open",
+   "ticks": 90,
+   "loop": true,
+   "pose": "sunk low, head bowed, wings on the floor, neck bare: the big open read; the halo arc tilted and plain"
+  },
+  {
+   "clip": "veil_out",
+   "ticks": 16,
+   "pose": "the teleport, out: wings wrap round it from both sides, it sinks into them and thins to a slit (5 drawings: gather, wrap, close, thin, gone)"
+  },
+  {
+   "clip": "veil_in",
+   "ticks": 14,
+   "pose": "the teleport, in: a slit opens, the wings unwrap, it is already looking at him (4 drawings)"
+  },
+  {
+   "clip": "stage_break",
+   "ticks": 40,
+   "pose": "a stage line is crossed (66%, 33%): it arches back, claws to its own chest, and screams without a mouth sound; then drops back to idle"
+  }
+ ],
+ "moves": [
+  {
+   "id": "lunge",
+   "name": "The Snatch",
+   "phase": "chamber",
+   "kind": "gold",
+   "class": "lunge",
+   "status": "bar",
+   "priority": 1,
+   "what": "It stops dead, sinks and coils with both arms drawn back, then throws itself flat across the room, claws first, to where he stood, and lands over-reached with its claws in the floor. One long body read (the coil), one short cue (the tip forward), a fast strike, a long open recovery.",
+   "frames": {
+    "windup": {
+     "clip": "lunge_windup",
+     "ticks": 44,
+     "drawings": 6,
+     "starts": [0, 5, 10, 18, 32, 38],
+     "hold": 3,
+     "pose": ["0 (ticks 0-4) BRAKE: it stops mid-drift, upright for one beat, head snaps to him; hair and rags still swing forward from the stop.", "1 (5-9) SINK: the whole body drops about 10 px toward the floor, knees fold under, wings start to close.", "2 (10-17) DRAW: both arms pull back past its hips, elbows high behind it, claws open and spread; chest low, head low and forward.", "3 (18-31) COIL, the key pose (held): a drawn bow lying on its side. Spine arched, haunches up behind, both claws far back behind the hips, wings folded flat along the back like an arrow's fletching, chin almost on the floor, eyes on him. Silhouette: low, long, pointed at him. Only hair and rag tips move. The halo arc is its gold here (the game tints the glow layer; draw the arc as usual).", "4 (32-37) TIP, the 'it goes now' cue: weight rolls forward over the front, shoulders drop 3-4 px, back claws dig, hair swings forward past the face.", "5 (38-43) RELEASE: toes leave, arms start forward from the hips, body stretches to about 3/4 length, 2-3 px of smear on the claws."]
+    },
+    "strike": {
+     "clip": "lunge_strike",
+     "ticks": 10,
+     "drawings": 3,
+     "starts": [0, 2, 8],
+     "pose": ["0 (ticks 44-45) LAUNCH smear: the body one flat streak, claws forward, a 6-8 px smear on arms and hair.", "1 (46-51) FLIGHT, the contact drawing: fully stretched and level, both claws thrown out in front with the tips at least 72 px in front of the anchor, head between the arms, hair, wings and rags streaming straight back. Nothing higher than 56 px over the feet line: he can jump it.", "2 (52-53) BITE: claws slam down and forward into the floor, body still stretched behind them, rear lifting."],
+     "draw_box": [16, -50, 56, 42]
+    },
+    "recovery": {
+     "clip": "lunge_recover",
+     "ticks": 46,
+     "drawings": 6,
+     "starts": [0, 6, 12, 30, 36, 41],
+     "hold": 2,
+     "pose": ["0 (ticks 54-59) SKID: claws dug in ahead, the body folds up behind them from its own speed, rags and hair overshoot forward over the head.", "1 (60-65) SLUMP: the rear drops, chest on the floor line, arms straight out in front and stuck.", "2 (66-83) OPEN, the punish read (held): head down between the outstretched arms, face hidden by hair, wings limp and spread on the floor, back of the neck and spine bare to him. The halo arc hangs tilted and plain (never gold here). Slow 1 px breathing only.", "3 (84-89) TUG: it wrenches one claw free, shoulders jerk up.", "4 (90-94) RISE: second claw free, body lifts to half height, head comes up toward him.", "5 (95-99) SETTLE: back to the idle silhouette (must flow into idle drawing 0)."]
+    }
+   },
+   "total_ticks": 100,
+   "tell_ticks": 44,
+   "events": {
+    "gold_from": 10,
+    "gold_to": 44,
+    "aim_lock": 32,
+    "hit_on": 44,
+    "hit_off": 52,
+    "parry_from": 44,
+    "parry_to": 52,
+    "punish_from": 56,
+    "punish_to": 100,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_lunge_windup",
+      "note": "a dry inhale; silent until GG picks"
+     },
+     {
+      "tick": 32,
+      "id": "dsr_lunge_commit",
+      "note": "claws scrape stone"
+     },
+     {
+      "tick": 44,
+      "id": "dsr_lunge_hit",
+      "note": "the rush of air"
+     },
+     {
+      "tick": 52,
+      "id": "dsr_lunge_land",
+      "note": "claws bite the floor"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both",
+      "note": "Events.boss_move_started: the camera holds both in frame for the tell"
+     },
+     {
+      "tick": 52,
+      "op": "shake",
+      "px": 2,
+      "ticks": 8
+     }
+    ],
+    "mark_from": 14
+   },
+   "motion": {
+    "_about": "what its body does in the world (lane A's code; lane B draws in place, no travel inside the cell)",
+    "sink_px": 0,
+    "start_range_px": [110, 260],
+    "aim": "its direction is fixed when it draws its arms back (tick 10); at aim_lock (tick 32) the landing spot is fixed: his x at that tick plus overshoot_px past him (a body length, so it lands clear of him), clamped to the arena and to max_travel_px. If a wall or its reach would stop it on top of him it lands 64 px short of him instead, claws on him. After tick 32 it cannot re-aim.",
+    "overshoot_px": 96,
+    "max_travel_px": 360,
+    "travel_ticks": [44, 52],
+    "skid_px": 10,
+    "skid_ticks": [52, 60]
+   },
+   "hitboxes": [
+    {
+     "from": 44,
+     "to": 52,
+     "rect": [16, -50, 56, 42],
+     "note": "the claws and forearms in the FLIGHT drawing; nothing behind its shoulders hurts"
+    }
+   ],
+   "damage": 1,
+   "knockback": [220, -120],
+   "way_out": ["dash through it (the dash's invincibility covers the 8 active ticks)", "jump over it (the blow is 50 px tall; it flies level)", "parry it (gold): it reels and is open for the parry window", "step back out of reach if he is already far (it carries at most 360 px)"],
+   "on_parried": {
+    "clips": ["parried_reel", "stagger_open"],
+    "open_ticks": 72
+   },
+   "open_read": "from punish_from to punish_to: the OPEN drawing, the halo light off and its glow at plain colour, Events.boss_punish(it, true); the hero's hits do the punish share.",
+   "variants": [
+    {
+     "id": "lunge",
+     "when": "first met, chamber 100-50%",
+     "windup": 44,
+     "strike": 10,
+     "recovery": 46
+    }
+   ],
+   "extra_clips": [
+    {
+     "clip": "lunge_feint_out",
+     "ticks": 14,
+     "drawings": 3,
+     "pose": "from COIL: arms drop, it springs up and back to the idle silhouette (reverse of SINK, with a small hop)"
+    }
+   ]
+  },
+  {
+   "id": "rake",
+   "name": "The Rake",
+   "phase": "chamber",
+   "kind": "red",
+   "class": "sweep",
+   "status": "next",
+   "priority": 2,
+   "what": "Up close it turns side-on, cocks one long arm far back along the floor and scythes it forward in a flat arc at ankle height. Jump it.",
+   "frames": {
+    "windup": {
+     "clip": "rake_windup",
+     "ticks": 40,
+     "drawings": 5,
+     "starts": [0, 5, 11, 30, 35],
+     "hold": 2,
+     "pose": ["0 TURN side-on to him, near hand plants on the floor", "1 REACH BACK: the far arm swings back and down behind it", "2 COCKED (held): the arm stretched far back along the floor, claws spread flat, body twisted away, head turned over the shoulder to him; a low wide triangle", "3 the shoulder dips, the planted hand grips", "4 the arm starts forward, 2 px smear"]
+    },
+    "strike": {
+     "clip": "rake_strike",
+     "ticks": 8,
+     "drawings": 3,
+     "starts": [0, 2, 6],
+     "pose": ["0 smear: the arm a flat crescent along the floor", "1 CONTACT: the arm fully forward and low, claws 80 px in front of the anchor, nothing of the blow higher than 30 px", "2 follow-through: the arm past its front, body pulled round after it"],
+     "draw_box": [4, -30, 76, 30]
+    },
+    "recovery": {
+     "clip": "rake_recover",
+     "ticks": 36,
+     "drawings": 5,
+     "starts": [0, 6, 12, 26, 31],
+     "hold": 2,
+     "pose": ["0 over-swung, twisted open", "1 it catches itself on the swinging hand", "2 OPEN (held): chest turned to him, striking arm wrapped across its own body, head down", "3 unwinds", "4 back to idle"]
+    }
+   },
+   "total_ticks": 84,
+   "tell_ticks": 40,
+   "events": {
+    "aim_lock": 30,
+    "hit_on": 40,
+    "hit_off": 46,
+    "punish_from": 50,
+    "punish_to": 84,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_rake_windup"
+     },
+     {
+      "tick": 40,
+      "id": "dsr_rake_hit"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 40,
+      "op": "shake",
+      "px": 1,
+      "ticks": 6
+     }
+    ],
+    "mark_from": 10
+   },
+   "motion": {
+    "start_range_px": [0, 110],
+    "step_in_px": 24,
+    "step_ticks": [40, 46]
+   },
+   "hitboxes": [
+    {
+     "from": 40,
+     "to": 46,
+     "rect": [4, -30, 76, 30],
+     "note": "the forearm and claws along the floor"
+    }
+   ],
+   "damage": 1,
+   "knockback": [180, -140],
+   "way_out": ["jump it (30 px tall)", "walk or dash back out of its 80 px reach (the crimson floor band shows the reach from tick 10)", "dash through to its back"],
+   "variants": [
+    {
+     "id": "rake",
+     "windup": 40,
+     "strike": 8,
+     "recovery": 36
+    }
+   ]
+  },
+  {
+   "id": "rake_back",
+   "name": "The Backhand",
+   "phase": "chamber",
+   "kind": "red",
+   "class": "sweep",
+   "status": "next",
+   "priority": 3,
+   "follow_up": true,
+   "what": "Only after a Rake: the same arm comes straight back the other way, a little higher. Jump again. (Build 2: its tell is 28 ticks, was 22: at 22 a jump could not be started in time on a human reaction; it landed 4 of 6.)",
+   "frames": {
+    "windup": {
+     "clip": "rake_back_windup",
+     "ticks": 28,
+     "drawings": 3,
+     "starts": [0, 6, 22],
+     "hold": 1,
+     "pose": ["0 from the Rake's follow-through: the arm stops across its body", "1 COCKED the other way (held): elbow up, the back of the claw toward him", "2 the elbow drops, starts back"]
+    },
+    "strike": {
+     "clip": "rake_back_strike",
+     "ticks": 8,
+     "drawings": 3,
+     "starts": [0, 2, 6],
+     "pose": ["0 smear", "1 CONTACT: the arm flung out flat in front, back of the claws leading, top of the blow 34 px", "2 the arm carries on up and behind it"],
+     "draw_box": [4, -34, 76, 34]
+    },
+    "recovery": {
+     "clip": "rake_back_recover",
+     "ticks": 32,
+     "drawings": 4,
+     "starts": [0, 6, 22, 27],
+     "hold": 1,
+     "pose": ["0 the arm high behind, body leaning back", "1 OPEN (held): front bare, off balance backwards", "2 rocks forward", "3 idle"]
+    }
+   },
+   "total_ticks": 68,
+   "tell_ticks": 28,
+   "events": {
+    "hit_on": 28,
+    "hit_off": 34,
+    "punish_from": 36,
+    "punish_to": 68,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_rake_back_windup"
+     },
+     {
+      "tick": 28,
+      "id": "dsr_rake_hit"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 28,
+      "op": "shake",
+      "px": 1,
+      "ticks": 6
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [0, 130],
+    "step_in_px": 24,
+    "step_ticks": [28, 34]
+   },
+   "hitboxes": [
+    {
+     "from": 28,
+     "to": 34,
+     "rect": [4, -34, 76, 34]
+    }
+   ],
+   "damage": 1,
+   "knockback": [180, -140],
+   "way_out": ["jump it", "stay out of reach after the first Rake", "dash through"],
+   "variants": []
+  },
+  {
+   "id": "grasp",
+   "name": "The Grasp",
+   "phase": "chamber",
+   "kind": "red",
+   "class": "denial",
+   "status": "next",
+   "priority": 4,
+   "what": "It rears up to its full height with both arms over its head, slams them into the floor to the wrists, and pale claws burst up out of the stone under him and to both sides. It is stuck by its own arms while they stand.",
+   "frames": {
+    "windup": {
+     "clip": "grasp_windup",
+     "ticks": 44,
+     "drawings": 5,
+     "starts": [0, 6, 14, 34, 40],
+     "hold": 2,
+     "pose": ["0 it straightens", "1 arms rise, wings open", "2 REARED (held): the tallest shape in the fight: body upright, both arms straight overhead with the claws together, wings spread wide, head back", "3 a jolt upward, toes off the floor", "4 the arms start down, smear"]
+    },
+    "strike": {
+     "clip": "grasp_strike",
+     "ticks": 6,
+     "drawings": 2,
+     "starts": [0, 2],
+     "pose": ["0 smear down", "1 both arms in the floor to the wrists, body folded over them, wings thrown forward"]
+    },
+    "recovery": {
+     "clip": "grasp_recover",
+     "ticks": 58,
+     "drawings": 5,
+     "starts": [0, 8, 42, 48, 53],
+     "hold": 1,
+     "pose": ["0 hunched over its buried arms, shoulders working", "1 OPEN (held): pulling, head down, back bare, wings sagging", "2 one arm out", "3 both out, lifting", "4 idle"]
+    }
+   },
+   "total_ticks": 108,
+   "tell_ticks": 50,
+   "events": {
+    "aim_lock": 10,
+    "hit_on": 50,
+    "hit_off": 80,
+    "punish_from": 50,
+    "punish_to": 108,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_grasp_windup"
+     },
+     {
+      "tick": 44,
+      "id": "dsr_grasp_slam"
+     },
+     {
+      "tick": 50,
+      "id": "dsr_grasp_burst"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 44,
+      "op": "shake",
+      "px": 2,
+      "ticks": 8
+     }
+    ],
+    "mark_from": 10
+   },
+   "motion": {
+    "start_range_px": [90, 400]
+   },
+   "hazards": [
+    {
+     "type": "floor_claw",
+     "count": 3,
+     "at": "a band of 3 claws 26 px apart (78 px wide) centred on his x at aim_lock (tick 10), clamped inside the arena; none within 40 px of its own body (the band shifts away from it)",
+     "mark_from": 10,
+     "burst": 50,
+     "stand_ticks": 30,
+     "rect": [-13, -40, 26, 40],
+     "look": "Build 3 (critic, hard fail on the column of light): an irregular 1 px crack, then crimson-magenta spikes with a white core NO TALLER THAN HIS WAIST, drawn behind him (game/bosses/desire_burst.gd). Lane B: pale claws bursting from the stone, the same size, as Desire-owned drawings",
+     "mark": "Run 17: the exact hitbox of every claw (26 x 40) as a crimson-magenta danger mark from tick 10 (40 ticks before the burst: the screen bot showed 30 could not be run out of after a human reaction)",
+     "spacing_px": 26
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, -180],
+   "way_out": ["run out of the band (45 px each side of where he stood at tick 10: 40 ticks of warning)", "stand on a balcony tier: the claws stop at 40 px, the first tier is above them", "dash through it before the burst", "go to its body: nothing bursts within 40 px of it"],
+   "variants": [
+    {
+     "id": "grasp",
+     "windup": 44,
+     "strike": 6,
+     "recovery": 58
+    }
+   ]
+  },
+  {
+   "id": "volley",
+   "name": "The Volley",
+   "phase": "chamber",
+   "kind": "gold",
+   "class": "projectile",
+   "status": "next",
+   "priority": 5,
+   "what": "From range its wings sweep up behind its head and snap forward and DOWN one after the other: three feathers skim the floor at him in a low ladder. Jump them, dash through them, or parry the first and it flies back.",
+   "frames": {
+    "windup": {
+     "clip": "volley_windup",
+     "ticks": 46,
+     "drawings": 5,
+     "starts": [0, 6, 12, 30, 36],
+     "hold": 2,
+     "pose": ["0 it lifts 6 px, chest opens", "1 wings sweep up", "2 DRAWN (held): both wings high and back behind its head, body arched, arms loose at its sides; a tall Y", "3 the wing tips quiver", "4 the first wing starts forward"]
+    },
+    "strike": {
+     "clip": "volley_strike",
+     "ticks": 24,
+     "drawings": 6,
+     "starts": [0, 3, 6, 9, 12, 16],
+     "pose": ["0 right wing snaps forward (feather 1 leaves on tick 40)", "1 it comes back", "2 left wing snaps (feather 2, tick 46)", "3 back", "4 both wings snap (feather 3, tick 52)", "5 wings low and open, held to the end of the clip"]
+    },
+    "recovery": {
+     "clip": "volley_recover",
+     "ticks": 34,
+     "drawings": 4,
+     "starts": [0, 6, 24, 29],
+     "hold": 1,
+     "pose": ["0 wings hanging forward", "1 OPEN (held): wings low and spread, slow to fold, head tilted", "2 folding", "3 idle"]
+    }
+   },
+   "total_ticks": 104,
+   "tell_ticks": 46,
+   "events": {
+    "gold_from": 12,
+    "gold_to": 64,
+    "hit_on": 46,
+    "hit_off": 64,
+    "parry_from": 46,
+    "parry_to": 200,
+    "punish_from": 64,
+    "punish_to": 104,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_volley_windup"
+     },
+     {
+      "tick": 46,
+      "id": "dsr_volley_feather"
+     },
+     {
+      "tick": 52,
+      "id": "dsr_volley_feather"
+     },
+     {
+      "tick": 58,
+      "id": "dsr_volley_feather"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ],
+    "mark_from": 16
+   },
+   "motion": {
+    "start_range_px": [160, 460]
+   },
+   "hazards": [
+    {
+     "type": "feather",
+     "count": 3,
+     "release": [46, 52, 58],
+     "origin": [30, -62],
+     "heights": [-8, -16, -24],
+     "level": true,
+     "level_px": 70,
+     "speed_px_t": 4.8,
+     "life_ticks": 170,
+     "lead_ticks": 10,
+     "lead_max_px": 40,
+     "rect": [-7, -5, 14, 10],
+     "reflect_damage": 16,
+     "note": "Build 2 (human bot: 8 of 9 landed at 10 ticks apart, chest height, aimed down from the wing): they fly LEVEL along the floor, a ladder of three heights (8, 16 and 24 px over it), 6 ticks apart, so they read as three and ONE jump, ONE dash or ONE parry answers the whole volley. The lead is gone: a level shot needs no aim"
+    }
+   ],
+   "damage": 1,
+   "knockback": [150, -60],
+   "way_out": ["parry the first feather (it flies back for 16)", "jump the three (level, the highest 24 px over the floor)", "dash through them"],
+   "variants": [
+    {
+     "id": "volley",
+     "windup": 46,
+     "strike": 24,
+     "recovery": 34
+    }
+   ]
+  },
+  {
+   "id": "veil",
+   "name": "The Veil",
+   "phase": "any",
+   "kind": "none",
+   "class": "teleport",
+   "status": "next",
+   "priority": 6,
+   "what": "The teleport as a pose sequence. It wraps itself in its wings and thins away, then unwraps somewhere else, already looking at him. It never hurts. It is how the brain gets to a start spot that is too far to stalk to, cuts off a runner, and comes back into the frame.",
+   "frames": {
+    "windup": {
+     "clip": "veil_out",
+     "ticks": 16,
+     "drawings": 5,
+     "starts": [0, 3, 6, 10, 13],
+     "pose": ["see shared_clips"]
+    },
+    "strike": {
+     "clip": "",
+     "ticks": 10,
+     "drawings": 0,
+     "pose": ["gone: nothing is drawn"]
+    },
+    "recovery": {
+     "clip": "veil_in",
+     "ticks": 14,
+     "drawings": 4,
+     "starts": [0, 4, 8, 11],
+     "pose": ["see shared_clips"]
+    }
+   },
+   "total_ticks": 40,
+   "tell_ticks": 0,
+   "events": {
+    "hurtbox_off": 12,
+    "hurtbox_on": 36,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_veil_out"
+     },
+     {
+      "tick": 26,
+      "id": "dsr_veil_in"
+     }
+    ],
+    "camera": []
+   },
+   "motion": {
+    "dest": "the start spot of the move it has already chosen; never closer than 110 px to him, never outside the arena, always inside the camera frame",
+    "after": "the next tell is a full first-met tell (30 ticks or more): it never strikes out of the veil"
+   },
+   "hitboxes": [],
+   "damage": 0,
+   "way_out": ["nothing to dodge: turn to face where it unwraps"],
+   "variants": []
+  },
+  {
+   "id": "string_maul",
+   "name": "The Rake, two sweeps",
+   "phase": "chamber",
+   "kind": "red",
+   "class": "string",
+   "status": "next",
+   "priority": 0,
+   "what": "Run 17: the Rake and its Backhand as ONE move to read: the arm sweeps out, then straight back. One crimson mark covers both sweeps from the Rake's tick 10 until the Backhand lands (its tell is far over 30 ticks counted from the mark). Jump, land, jump.",
+   "sequence": [
+    {
+     "move": "rake",
+     "link": 0
+    },
+    {
+     "move": "rake_back",
+     "link": 6
+    }
+   ],
+   "short": [
+    {
+     "move": "rake",
+     "link": 0
+    },
+    {
+     "move": "rake_back",
+     "link": 6
+    }
+   ],
+   "unlock": {
+    "short": 1.0,
+    "full": 1.0
+   },
+   "way_out": ["each hit keeps its own way out; the link gaps (6 and 10 ticks) are too short to punish, the last recovery is the window"],
+   "variants": []
+  },
+  {
+   "id": "feast",
+   "name": "The Feast",
+   "phase": "chamber",
+   "kind": "gold",
+   "class": "setpiece",
+   "status": "next",
+   "priority": 7,
+   "what": "The Chamber's set-piece, forced once at 50%. It rises off the floor at the edge of the frame with its wings at full span, coils in the air and swoops clean across the hall through him: low, then high, then low, turning in the air at each end. Parry all three and the streak heals him. After the third it ploughs into the floor and lies there.",
+   "frames": {
+    "windup": {
+     "clip": "feast_windup",
+     "ticks": 60,
+     "drawings": 6,
+     "starts": [0, 8, 18, 40, 48, 54],
+     "hold": 2,
+     "pose": ["0 it lifts off the floor", "1 wings unfold", "2 SPREAD (held): 60 px up, wings at full span, arms wide and low, head back: the biggest shape in the Chamber", "3 it tucks: wings fold, knees up", "4 COILED in the air, pointed down at him", "5 release"]
+    },
+    "strike": {
+     "clip": "swoop_strike",
+     "ticks": 18,
+     "drawings": 3,
+     "starts": [0, 2, 15],
+     "pose": ["0 launch smear", "1 FLIGHT (held): level and stretched, both claws forward (the Snatch's flight seen from the air: wings half open)", "2 it flares to brake"],
+     "draw_box": [16, -50, 56, 42]
+    },
+    "recovery": {
+     "clip": "feast_crash",
+     "ticks": 70,
+     "drawings": 6,
+     "starts": [0, 6, 14, 52, 60, 66],
+     "hold": 2,
+     "pose": ["0 it hits the floor on its chest", "1 slides, wings folding under it", "2 OPEN (held): flat out face down, wings crumpled, one arm under it", "3 pushes up", "4 kneeling", "5 idle"]
+    }
+   },
+   "extra_clips": [
+    {
+     "clip": "swoop_coil_low",
+     "ticks": 34,
+     "pose": "the coil before a LOW swoop: it points level along the floor at him (critic, Build 2: the two coils must not look the same)"
+    },
+    {
+     "clip": "swoop_coil_high",
+     "ticks": 34,
+     "pose": "the coil before a HIGH swoop: higher, pointing over his head"
+    },
+    {
+     "clip": "swoop_coil",
+     "ticks": 34,
+     "drawings": 4,
+     "starts": [0, 6, 28, 31],
+     "hold": 1,
+     "pose": "the turn at the end of a pass and the coil for the next: brakes, turns through the front, COILED in the air pointing back at him (held), release"
+    }
+   ],
+   "announced_as": ["feast", "feast_2", "feast_3"],
+   "passes": [
+    {
+     "n": 1,
+     "height": "low",
+     "tell": 60,
+     "hit_on": 60,
+     "hit_off": 78
+    },
+    {
+     "n": 2,
+     "height": "high",
+     "tell": 34,
+     "hit_on": 112,
+     "hit_off": 130
+    },
+    {
+     "n": 3,
+     "height": "low",
+     "tell": 34,
+     "hit_on": 164,
+     "hit_off": 182
+    }
+   ],
+   "total_ticks": 252,
+   "tell_ticks": 60,
+   "events": {
+    "gold_from": 18,
+    "gold_to": 182,
+    "hit_on": 60,
+    "hit_off": 182,
+    "parry_from": 60,
+    "parry_to": 182,
+    "punish_from": 186,
+    "punish_to": 252,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_feast_windup"
+     },
+     {
+      "tick": 60,
+      "id": "dsr_swoop"
+     },
+     {
+      "tick": 112,
+      "id": "dsr_swoop"
+     },
+     {
+      "tick": 164,
+      "id": "dsr_swoop"
+     },
+     {
+      "tick": 182,
+      "id": "dsr_feast_crash"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 182,
+      "op": "shake",
+      "px": 3,
+      "ticks": 10
+     }
+    ]
+   },
+   "motion": {
+    "start": "the frame's edge on its side of him: at most 280 px from him, never outside the arena",
+    "pass_px": 520,
+    "beyond_px": 210,
+    "low_y": "its feet 0 px over the floor",
+    "high_px": 84,
+    "high_y": "its feet 84 px over the floor HE stands on (he stays on the floor under it, or parries in the air)",
+    "contact": "its claws reach where he stood at the lock 6 ticks into every swoop, whatever the distance",
+    "coil": "each coil ends at most 280 px from him, in frame"
+   },
+   "hitboxes": [
+    {
+     "from": 60,
+     "to": 78,
+     "rect": [16, -50, 56, 42]
+    },
+    {
+     "from": 112,
+     "to": 130,
+     "rect": [16, -50, 56, 42]
+    },
+    {
+     "from": 164,
+     "to": 182,
+     "rect": [16, -50, 56, 42]
+    }
+   ],
+   "damage": 1,
+   "knockback": [220, -120],
+   "way_out": ["low pass: jump it, dash through it or parry it", "high pass: stay on the floor (it clears a standing hero by about 34 px), or parry it from a jump", "three parries in a row heal 1 HP; the third parry opens it"],
+   "variants": [
+    {
+     "id": "feast",
+     "windup": 60,
+     "strike": 18,
+     "recovery": 70
+    }
+   ]
+  },
+  {
+   "id": "starve",
+   "name": "Starving",
+   "phase": "chamber",
+   "kind": "gold",
+   "class": "desperation",
+   "status": "later",
+   "priority": 0,
+   "what": "Once, at 20%: the Feast with five passes (low, high, low, low, high), the same 26-tick coils, then a 90-tick crash. No new drawings.",
+   "uses": "feast",
+   "passes_n": 5,
+   "pass_heights": ["low", "high", "low", "low", "high"],
+   "recovery_ticks": 90,
+   "coil_ticks": 46,
+   "first_ticks": 72,
+   "opens_with": "stage_break (40 ticks, no blow): the scream announces it",
+   "total_ticks": 358,
+   "tell_ticks": 60,
+   "way_out": ["as the Feast"],
+   "variants": []
+  },
+  {
+   "id": "last_gift",
+   "name": "The Last Snatch",
+   "phase": "chamber",
+   "kind": "gold",
+   "class": "end",
+   "status": "later",
+   "priority": 8,
+   "what": "At 0 health nothing can hurt it and the room dims. It backs to the far side of the frame and winds up the biggest Snatch of the fight. It repeats until he parries it: the phase ends on its skill. (The id stays `last_gift`: the room's beat and the wall break hang on it.)",
+   "frames": {
+    "windup": {
+     "clip": "last_gift_windup",
+     "ticks": 70,
+     "drawings": 6,
+     "starts": [0, 8, 16, 26, 58, 64],
+     "hold": 3,
+     "pose": ["the Snatch's wind-up, bigger: 0 BRAKE", "1 SINK", "2 DRAW", "3 COIL (held 32 ticks), wings spread wide this time and shaking", "4 TIP", "5 RELEASE"]
+    },
+    "strike": {
+     "clip": "lunge_strike",
+     "ticks": 10,
+     "drawings": 3,
+     "pose": ["the Snatch's strike clip"],
+     "draw_box": [16, -50, 56, 42]
+    },
+    "recovery": {
+     "clip": "lunge_recover",
+     "ticks": 46,
+     "drawings": 6,
+     "pose": ["the Snatch's recovery, its OPEN drawing held 14 ticks longer"]
+    }
+   },
+   "total_ticks": 126,
+   "tell_ticks": 70,
+   "events": {
+    "gold_from": 16,
+    "gold_to": 70,
+    "aim_lock": 58,
+    "hit_on": 70,
+    "hit_off": 78,
+    "parry_from": 70,
+    "parry_to": 78,
+    "punish_from": 0,
+    "punish_to": 0,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_last_windup"
+     },
+     {
+      "tick": 70,
+      "id": "dsr_lunge_hit"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 70,
+      "op": "shake",
+      "px": 3,
+      "ticks": 10
+     }
+    ],
+    "mark_from": 40
+   },
+   "motion": {
+    "start_range_px": [200, 300],
+    "overshoot_px": 34,
+    "max_travel_px": 420
+   },
+   "hitboxes": [
+    {
+     "from": 70,
+     "to": 78,
+     "rect": [16, -50, 56, 42]
+    }
+   ],
+   "damage": 1,
+   "knockback": [260, -160],
+   "way_out": ["parry it (the phase ends)", "dash through or jump it (it winds up again)"],
+   "no_punish": "nothing hurts it here; the parry is the punish",
+   "variants": []
+  },
+  {
+   "id": "stoop",
+   "name": "The Stoop",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "dive",
+   "status": "next",
+   "priority": 9,
+   "what": "Its wings snap shut and it shoots up to hang at the top of the frame beside him, a dark spearhead tilted along the line it will dive on. It dives to where he is going, not where he is, and sticks in the deck.",
+   "frames": {
+    "windup": {
+     "clip": "stoop_windup",
+     "ticks": 46,
+     "drawings": 6,
+     "starts": [0, 4, 9, 14, 30, 40],
+     "hold": 3,
+     "pose": ["0 wings snap shut", "1 it shoots up, a streak", "2 slows at the top", "3 HANG (held): 128 px over the deck, head down, wings folded tight to a point, arms along its sides, tilted along the dive line", "4 it tips further, a shiver through the folded wings", "5 release, 3 px smear"]
+    },
+    "strike": {
+     "clip": "stoop_strike",
+     "ticks": 10,
+     "drawings": 3,
+     "starts": [0, 2, 8],
+     "pose": ["0 smear along the dive line", "1 DIVE (contact): a narrow spear, claws leading, wings a tight wedge behind", "2 impact: claws in the deck, wings bursting open"],
+     "draw_box": [-22, -58, 44, 58]
+    },
+    "recovery": {
+     "clip": "stoop_recover",
+     "ticks": 56,
+     "drawings": 5,
+     "starts": [0, 6, 40, 46, 51],
+     "hold": 1,
+     "pose": ["0 wings sprawled open on the deck from the impact", "1 STUCK (held): hands in the deck to the wrists, wings spread flat, pulling, head down", "2 one hand free", "3 it lifts, wings beat once", "4 hovering idle"]
+    }
+   },
+   "total_ticks": 112,
+   "tell_ticks": 46,
+   "events": {
+    "aim_lock": 20,
+    "hit_on": 46,
+    "hit_off": 56,
+    "punish_from": 60,
+    "punish_to": 112,
+    "hurtbox_off": 1,
+    "hurtbox_on": 46,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_stoop_windup"
+     },
+     {
+      "tick": 30,
+      "id": "dsr_stoop_commit"
+     },
+     {
+      "tick": 46,
+      "id": "dsr_stoop_dive"
+     },
+     {
+      "tick": 56,
+      "id": "dsr_stoop_land"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 56,
+      "op": "shake",
+      "px": 3,
+      "ticks": 10
+     }
+    ],
+    "mark_from": 16
+   },
+   "motion": {
+    "hang_px": 128,
+    "hang_side_px": 120,
+    "lock_before_hit": 26,
+    "dive_side_px": 36,
+    "aim": "26 ticks before the dive (tick 20; the fast variant too): his x plus his speed over lead_ticks, snapped to floor that is still there",
+    "lead_ticks": 20,
+    "lead_max_px": 48,
+    "mark": "a 1 px floor mark its width from the lock until it lands",
+    "why": "Build 3: with the lock 16 ticks before the dive a player who reacts to the mark (about 12 ticks) could not walk the 30 px out of its 44 px body. 22 ticks: he who stands walks out with a tick to spare or dashes. Build 3 numbers (the bot was hit by 10 of 12): the lock is 26 ticks before the dive, the hurting spear 28 px wide, the lead 20 ticks; he who runs straight is caught by the lead; he who stops, turns round or dashes is clear"
+   },
+   "hitboxes": [
+    {
+     "from": 46,
+     "to": 56,
+     "rect": [-14, -58, 28, 58],
+     "note": "the spear of its body in the dive (Build 3: 28 px, narrower than the 44 px drawing: the wings do not hurt)"
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, -200],
+   "way_out": ["turn round after tick 30: it dives where he WAS going", "dash off the mark", "it never dives at a gap; a pit costs footing only"],
+   "variants": [
+    {
+     "id": "stoop",
+     "windup": 46,
+     "strike": 10,
+     "recovery": 56
+    },
+    {
+     "id": "stoop_fast",
+     "when": "ledge below 50%, and inside strings",
+     "windup": 36,
+     "strike": 10,
+     "recovery": 48
+    },
+    {
+     "id": "stoop_feint",
+     "when": "rare, ledge below 60%",
+     "windup": 46,
+     "strike": 10,
+     "recovery": 56,
+     "note": "the fixed-delay feint: it holds HANG 18 ticks longer and re-locks once (a second floor mark replaces the first). The pose and the mark stay true: watch the mark, not the count."
+    }
+   ]
+  },
+  {
+   "id": "scythe",
+   "name": "The Scythe",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "sweep",
+   "status": "next",
+   "priority": 10,
+   "what": "It hangs side-on at his height with one wing drawn right back like a blade, then glides through him with the wing swept flat ahead. Jump it, or drop through the deck.",
+   "frames": {
+    "windup": {
+     "clip": "scythe_windup",
+     "ticks": 40,
+     "drawings": 5,
+     "starts": [0, 6, 12, 30, 36],
+     "hold": 2,
+     "pose": ["0 it drops to his height and turns side-on", "1 the near wing opens and swings back", "2 DRAWN (held): one wing stretched back and up behind it, long edge toward him, body leaning away, the other wing folded, arms tucked", "3 the wing edge dips level", "4 it starts forward"]
+    },
+    "strike": {
+     "clip": "scythe_strike",
+     "ticks": 14,
+     "drawings": 3,
+     "starts": [0, 2, 11],
+     "pose": ["0 smear", "1 CUT (held): the wing swept flat out in front of the body, edge leading, 70 px ahead of the anchor, 36 px tall", "2 the wing carries on past"],
+     "draw_box": [0, -44, 70, 36]
+    },
+    "recovery": {
+     "clip": "scythe_recover",
+     "ticks": 40,
+     "drawings": 4,
+     "starts": [0, 6, 30, 35],
+     "hold": 1,
+     "pose": ["0 it banks, the wing trailing", "1 OPEN (held): slowed, back to him, the cutting wing hanging", "2 turn", "3 idle"]
+    }
+   },
+   "total_ticks": 94,
+   "tell_ticks": 40,
+   "events": {
+    "aim_lock": 30,
+    "hit_on": 40,
+    "hit_off": 54,
+    "punish_from": 58,
+    "punish_to": 94,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_scythe_windup"
+     },
+     {
+      "tick": 40,
+      "id": "dsr_scythe_cut"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 40,
+      "op": "shake",
+      "px": 1,
+      "ticks": 6
+     }
+    ],
+    "mark_from": 10
+   },
+   "motion": {
+    "start_range_px": [150, 240],
+    "height": "its feet level with his at aim_lock",
+    "travel_px": 320,
+    "travel_ticks": [40, 54]
+   },
+   "hitboxes": [
+    {
+     "from": 40,
+     "to": 54,
+     "rect": [0, -32, 70, 24],
+     "note": "the wing's edge, low (Build 3: 8 to 32 px over the deck, so a plain jump clears it for 26 ticks; the drawing may be taller)"
+    }
+   ],
+   "damage": 1,
+   "knockback": [200, -120],
+   "way_out": ["jump it (36 px tall, at his height when it locked)", "drop through the deck or off a ring", "dash through"],
+   "variants": [
+    {
+     "id": "scythe",
+     "windup": 40,
+     "strike": 14,
+     "recovery": 40
+    },
+    {
+     "id": "scythe_fast",
+     "when": "ledge below 50%",
+     "windup": 32,
+     "strike": 14,
+     "recovery": 36
+    }
+   ]
+  },
+  {
+   "id": "scythe_back",
+   "name": "The Return Cut",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "sweep",
+   "status": "later",
+   "priority": 11,
+   "follow_up": true,
+   "what": "Only after a Scythe: it turns in the bank and cuts back along the same line with the other wing.",
+   "frames": {
+    "windup": {
+     "clip": "scythe_back_windup",
+     "ticks": 24,
+     "drawings": 3,
+     "starts": [0, 8, 19],
+     "hold": 1,
+     "pose": ["0 the bank becomes a turn", "1 DRAWN the other way (held), the far wing back", "2 starts forward"]
+    },
+    "strike": {
+     "clip": "scythe_strike",
+     "ticks": 14,
+     "drawings": 3,
+     "pose": ["the Scythe's strike clip"],
+     "draw_box": [0, -44, 70, 36]
+    },
+    "recovery": {
+     "clip": "scythe_recover",
+     "ticks": 40,
+     "drawings": 4,
+     "pose": ["the Scythe's recovery clip"]
+    }
+   },
+   "total_ticks": 78,
+   "tell_ticks": 24,
+   "events": {
+    "aim_lock": 16,
+    "hit_on": 24,
+    "hit_off": 38,
+    "punish_from": 42,
+    "punish_to": 78,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_scythe_back_windup"
+     },
+     {
+      "tick": 24,
+      "id": "dsr_scythe_cut"
+     }
+    ],
+    "camera": []
+   },
+   "motion": {
+    "travel_px": 320,
+    "travel_ticks": [24, 38]
+   },
+   "hitboxes": [
+    {
+     "from": 24,
+     "to": 38,
+     "rect": [0, -32, 70, 24]
+    }
+   ],
+   "damage": 1,
+   "knockback": [200, -120],
+   "way_out": ["jump again", "drop", "dash through"],
+   "variants": []
+  },
+  {
+   "id": "rain",
+   "name": "The Shedding Rain",
+   "phase": "ledge",
+   "kind": "gold",
+   "class": "projectile",
+   "status": "next",
+   "priority": 12,
+   "what": "It rises with its wings joined overhead and beats them five times: five feathers drop in a line that walks along the deck toward and past him, a floor mark under each first. Stand between two, or parry one back.",
+   "frames": {
+    "windup": {
+     "clip": "rain_windup",
+     "ticks": 40,
+     "drawings": 5,
+     "starts": [0, 6, 12, 30, 36],
+     "hold": 2,
+     "pose": ["0 it rises 30 px", "1 wings lift", "2 JOINED (held): both wings straight up and touching over its head, body hanging long below them, arms crossed on its chest; a tall thin blade", "3 the wings part a little", "4 first beat starts"]
+    },
+    "strike": {
+     "clip": "rain_strike",
+     "ticks": 40,
+     "drawings": 4,
+     "starts": [0, 3, 5, 7],
+     "loop_ticks": 8,
+     "pose": ["an 8-tick wing beat played five times: 0 down-beat smear, 1 wings low (a feather leaves), 2 lifting, 3 high"]
+    },
+    "recovery": {
+     "clip": "rain_recover",
+     "ticks": 36,
+     "drawings": 4,
+     "starts": [0, 6, 26, 31],
+     "hold": 1,
+     "pose": ["0 wings drop", "1 OPEN (held): it sinks 30 px, wings hanging, head down", "2 folds", "3 idle"]
+    }
+   },
+   "total_ticks": 116,
+   "tell_ticks": 40,
+   "events": {
+    "gold_from": 12,
+    "gold_to": 80,
+    "aim_lock": 16,
+    "hit_on": 40,
+    "hit_off": 104,
+    "parry_from": 40,
+    "parry_to": 104,
+    "punish_from": 82,
+    "punish_to": 116,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_rain_windup"
+     },
+     {
+      "tick": 40,
+      "id": "dsr_rain_beat"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ],
+    "mark_from": 10
+   },
+   "motion": {
+    "start_range_px": [120, 360],
+    "rise_px": 30
+   },
+   "hazards": [
+    {
+     "type": "feather_drop",
+     "count": 5,
+     "release": [40, 48, 56, 64, 72],
+     "spacing_px": 60,
+     "fall": "straight down onto its mark, drawn tilted (Build 3: on a 45 degree slant it crossed 50 px of floor below his head, so standing between two marks was a hit)",
+     "land_x": "from its side of him: his x at aim_lock -120, -60, 0, +60, +120 (floor that is still there only)",
+     "fall_px_t": 3.0,
+     "mark_from": 10,
+     "mark": "a 1 px floor mark the feather's width at each landing spot, from tick 16 + 8 n",
+     "rect": [-7, -9, 14, 18],
+     "reflect_damage": 16
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, -120],
+   "way_out": ["stand between two marks (46 px of clear deck)", "parry one feather back at it", "leave the line: it is 240 px long"],
+   "variants": [
+    {
+     "id": "rain",
+     "windup": 40,
+     "strike": 40,
+     "recovery": 36
+    }
+   ]
+  },
+  {
+   "id": "clutch",
+   "name": "The Clutch",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "grab",
+   "status": "next",
+   "priority": 13,
+   "what": "It hangs low with both arms thrown wide open, claws spread: the only time it opens its arms. Then it swoops in to close them on him. Caught, he is held for a beat, hurt once and thrown back to the middle of the deck. It cannot be parried.",
+   "frames": {
+    "windup": {
+     "clip": "clutch_windup",
+     "ticks": 44,
+     "drawings": 5,
+     "starts": [0, 6, 14, 34, 40],
+     "hold": 2,
+     "pose": ["0 it sinks low", "1 the arms open", "2 OPEN ARMS (held): both arms flung wide and a little forward, every claw spread, wings high behind, chest toward him; a wide cross", "3 the claws flex", "4 it leans in"]
+    },
+    "strike": {
+     "clip": "clutch_strike",
+     "ticks": 12,
+     "drawings": 3,
+     "starts": [0, 2, 9],
+     "pose": ["0 smear", "1 SWOOP (held): arms closing in front of it like tongs, the claws 58 px ahead of the anchor", "2 the arms clap shut"],
+     "draw_box": [14, -52, 44, 44]
+    },
+    "recovery": {
+     "clip": "clutch_recover",
+     "ticks": 50,
+     "drawings": 5,
+     "starts": [0, 6, 34, 40, 45],
+     "hold": 1,
+     "pose": ["0 arms wrapped round nothing, carried on by its speed", "1 OPEN (held): hugging itself, looking at its empty claws, drifting", "2 the arms drop", "3 turn", "4 idle"]
+    }
+   },
+   "extra_clips": [
+    {
+     "clip": "clutch_hold",
+     "ticks": 20,
+     "drawings": 3,
+     "pose": "it has him: both claws closed in front of its chest (the hero is drawn by the game at its `palm` socket), it lifts 16 px, then throws"
+    }
+   ],
+   "total_ticks": 106,
+   "tell_ticks": 44,
+   "events": {
+    "aim_lock": 34,
+    "hit_on": 44,
+    "hit_off": 54,
+    "punish_from": 60,
+    "punish_to": 106,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_clutch_windup"
+     },
+     {
+      "tick": 44,
+      "id": "dsr_clutch_swoop"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [140, 220],
+    "height": "its feet 6 px over the deck",
+    "travel_px": 250,
+    "travel_ticks": [44, 54],
+    "caught": "held 20 ticks, 1 damage, thrown 120 px toward the middle of the deck, never toward a gap"
+   },
+   "hitboxes": [
+    {
+     "from": 44,
+     "to": 54,
+     "rect": [14, -38, 44, 30],
+     "note": "between the closing claws, low (Build 3: a plain jump clears it)"
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, 0],
+   "way_out": ["jump over it (it swoops along the deck)", "dash through", "be on a ring above it"],
+   "variants": [
+    {
+     "id": "clutch",
+     "windup": 44,
+     "strike": 12,
+     "recovery": 50
+    }
+   ]
+  },
+  {
+   "id": "shed",
+   "name": "The Shed",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "denial",
+   "status": "later",
+   "priority": 14,
+   "what": "It curls into a shuddering ball in the air, then bursts open: four long rag-quills drop and stand in the deck round him, and stay. The deck gets smaller for a while.",
+   "frames": {
+    "windup": {
+     "clip": "shed_windup",
+     "ticks": 40,
+     "drawings": 5,
+     "starts": [0, 6, 12, 30, 36],
+     "hold": 2,
+     "pose": ["0 it pulls in", "1 wings wrap", "2 BALLED (held): knees up, wings wrapped right round it, only the hair hanging out; it shudders 1 px", "3 the ball swells", "4 it starts to open"]
+    },
+    "strike": {
+     "clip": "shed_strike",
+     "ticks": 8,
+     "drawings": 2,
+     "starts": [0, 3],
+     "pose": ["0 burst smear", "1 flung wide open, arms and wings out, the quills gone from its wings"]
+    },
+    "recovery": {
+     "clip": "shed_recover",
+     "ticks": 44,
+     "drawings": 4,
+     "starts": [0, 6, 34, 39],
+     "hold": 1,
+     "pose": ["0 hanging open", "1 OPEN (held): limp, wings thin and ragged, sinking", "2 gathers", "3 idle"]
+    }
+   },
+   "total_ticks": 92,
+   "tell_ticks": 48,
+   "events": {
+    "aim_lock": 22,
+    "hit_on": 48,
+    "hit_off": 128,
+    "punish_from": 50,
+    "punish_to": 92,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_shed_windup"
+     },
+     {
+      "tick": 40,
+      "id": "dsr_shed_burst"
+     },
+     {
+      "tick": 48,
+      "id": "dsr_shed_land"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 48,
+      "op": "shake",
+      "px": 1,
+      "ticks": 6
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [100, 360]
+   },
+   "hazards": [
+    {
+     "type": "quill",
+     "count": 4,
+     "land_x": "his x at aim_lock -96, 0, +96, and 192 on the side he is moving to",
+     "mark_from": 22,
+     "land": 48,
+     "stand_ticks": 80,
+     "rect": [-8, -40, 16, 40],
+     "mark": "a 1 px floor mark from tick 22"
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, -160],
+   "way_out": ["step off the mark (26 ticks of warning, 80 px of clear deck between quills)", "afterwards: jump the quills (40 px tall) or go round"],
+   "variants": [
+    {
+     "id": "shed",
+     "windup": 40,
+     "strike": 8,
+     "recovery": 44
+    }
+   ]
+  },
+  {
+   "id": "string_harry",
+   "name": "The Harrying",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "string",
+   "status": "later",
+   "priority": 0,
+   "what": "The Ledge's string: Scythe, Return Cut, then a fast Stoop. Jump, jump, run.",
+   "sequence": [
+    {
+     "move": "scythe",
+     "link": 0
+    },
+    {
+     "move": "scythe_back",
+     "link": 8
+    },
+    {
+     "move": "stoop_fast",
+     "link": 12
+    }
+   ],
+   "short": [
+    {
+     "move": "scythe",
+     "link": 0
+    },
+    {
+     "move": "scythe_back",
+     "link": 8
+    }
+   ],
+   "unlock": {
+    "short": 0.9,
+    "full": 0.65
+   },
+   "way_out": ["each hit keeps its own way out; the Stoop's stuck recovery is the window"],
+   "variants": []
+  },
+  {
+   "id": "tempest",
+   "name": "The Tempest",
+   "phase": "ledge",
+   "kind": "gold",
+   "class": "setpiece",
+   "status": "later",
+   "priority": 15,
+   "what": "The Ledge's set-piece, forced once at 50% with the lightning. It climbs to the top middle of the frame with its wings at full span and a gale leans on him. Four lines of feathers sweep the deck, each with one gap two feathers wide; the gap moves. Then it drops to the deck, spent.",
+   "frames": {
+    "windup": {
+     "clip": "tempest_windup",
+     "ticks": 60,
+     "drawings": 5,
+     "starts": [0, 10, 20, 48, 54],
+     "hold": 2,
+     "pose": ["0 it climbs", "1 wings unfold", "2 FULL SPAN (held): upright at the top of the frame, wings as wide as they go, arms out, hair blown sideways by its own gale", "3 the wings draw back", "4 first beat"]
+    },
+    "strike": {
+     "clip": "tempest_strike",
+     "ticks": 176,
+     "drawings": 4,
+     "loop_ticks": 44,
+     "pose": ["a 44-tick great wing beat played four times: draw back (20), beat (6: a line of feathers leaves), follow through (10), lift (8)"]
+    },
+    "recovery": {
+     "clip": "tempest_recover",
+     "ticks": 80,
+     "drawings": 5,
+     "starts": [0, 10, 20, 64, 72],
+     "hold": 2,
+     "pose": ["0 the wings fail", "1 it drops", "2 SPENT (held): on its knees on the deck, wings spread flat, arms hanging, head down", "3 pushes up", "4 hover idle"]
+    }
+   },
+   "total_ticks": 316,
+   "tell_ticks": 86,
+   "events": {
+    "gold_from": 20,
+    "gold_to": 236,
+    "hit_on": 86,
+    "hit_off": 250,
+    "parry_from": 86,
+    "parry_to": 250,
+    "punish_from": 250,
+    "punish_to": 316,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_tempest_windup"
+     },
+     {
+      "tick": 80,
+      "id": "dsr_tempest_beat"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ]
+   },
+   "motion": {
+    "start": "top middle of the frame, 150 px over the deck",
+    "gale": {
+     "from": 30,
+     "to": 236,
+     "push_px_t": 1,
+     "rule": "the wind leans on him; it never pushes him off an edge"
+    }
+   },
+   "hazards": [
+    {
+     "type": "feather_line",
+     "lines": 4,
+     "release": [80, 124, 168, 212],
+     "per_line": 9,
+     "spacing_px": 56,
+     "gap": "two neighbouring feathers are missing; the gap is never further than 150 px from him and never the same slot twice running",
+     "fall_px_t": 3.0,
+     "mark_from_before": 30,
+     "rect": [-7, -9, 14, 18],
+     "reflect_damage": 16
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, -120],
+   "way_out": ["run to the gap (the marks show it 30 ticks ahead)", "dash through a line", "parry one feather"],
+   "variants": [
+    {
+     "id": "tempest",
+     "windup": 60,
+     "strike": 176,
+     "recovery": 80
+    }
+   ]
+  },
+  {
+   "id": "falling_star",
+   "name": "The Falling Star",
+   "phase": "ledge",
+   "kind": "red",
+   "class": "desperation",
+   "status": "later",
+   "priority": 0,
+   "what": "Once, at 20%: three Stoops in a row (tells 46, 36, 36), then it is stuck 90 ticks. No new drawings.",
+   "uses": "stoop",
+   "sequence": [
+    {
+     "move": "stoop",
+     "link": 0
+    },
+    {
+     "move": "stoop_fast",
+     "link": 4,
+     "recovery_cut_to": 16
+    },
+    {
+     "move": "stoop_fast",
+     "link": 4,
+     "recovery": 90
+    }
+   ],
+   "total_ticks": 260,
+   "tell_ticks": 46,
+   "way_out": ["as the Stoop, three times; change direction each time"],
+   "variants": []
+  },
+  {
+   "id": "shards",
+   "name": "The Shard Ring",
+   "phase": "fall",
+   "kind": "gold",
+   "class": "projectile",
+   "status": "later",
+   "priority": 16,
+   "what": "Kept from Run 15 (it landed 15-44% and teaches the parry in motion). It curls, the broken halo's shards spin up round it, and it uncurls in six jerks: one shard at him each time. Parry them back.",
+   "frames": {
+    "windup": {
+     "clip": "shards_windup",
+     "ticks": 48,
+     "drawings": 5,
+     "starts": [0, 8, 16, 38, 44],
+     "hold": 2,
+     "pose": ["0 it pulls in", "1 knees to chest", "2 CURLED (held): a tight knot, wings wrapped, the shards lifting off its halo and circling", "3 the knot tightens", "4 first jerk"]
+    },
+    "strike": {
+     "clip": "shards_strike",
+     "ticks": 54,
+     "drawings": 2,
+     "loop_ticks": 7,
+     "pose": ["a 7-tick jerk played six times: one arm whips out (a shard leaves), back"]
+    },
+    "recovery": {
+     "clip": "shards_recover",
+     "ticks": 40,
+     "drawings": 4,
+     "starts": [0, 6, 30, 35],
+     "hold": 1,
+     "pose": ["0 uncurled, arms out", "1 OPEN (held): spread and slack, no halo shards left round it", "2 the shards drift back", "3 idle"]
+    }
+   },
+   "total_ticks": 142,
+   "tell_ticks": 48,
+   "events": {
+    "gold_from": 16,
+    "gold_to": 102,
+    "hit_on": 48,
+    "hit_off": 102,
+    "parry_from": 48,
+    "parry_to": 242,
+    "punish_from": 104,
+    "punish_to": 142,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_shards_windup"
+     },
+     {
+      "tick": 48,
+      "id": "dsr_shard"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ],
+    "mark_from": 18
+   },
+   "motion": {
+    "start_range_px": [120, 420]
+   },
+   "hazards": [
+    {
+     "type": "shard",
+     "count": 3,
+     "release_every": 14,
+     "aim_lock_before": 8,
+     "past_aim_px": 60,
+     "why": "Build 4: lane E's pilot was hit by 39 of 56. They leave 9 ticks apart (was 7) and fly 4.2 px a tick (the first pass of Build 4, 12 apart at 2.6, left slow shards arriving long after the move: 8 hits in 13); each one's aim is fixed 8 ticks before it leaves and it glints white for those ticks",
+     "release_from": 48,
+     "orbit_px": 34,
+     "speed_px_t": 2.6,
+     "life_ticks": 140,
+     "rect": [-6, -6, 12, 12],
+     "reflect_damage": 14
+    }
+   ],
+   "damage": 1,
+   "knockback": [150, -60],
+   "way_out": ["parry each back", "move across the line of fire (each is aimed where he is)", "put a slab between"],
+   "variants": [
+    {
+     "id": "shards",
+     "windup": 48,
+     "strike": 54,
+     "recovery": 40
+    }
+   ]
+  },
+  {
+   "id": "hurl",
+   "name": "The Hurl",
+   "phase": "fall",
+   "kind": "red",
+   "class": "projectile",
+   "status": "later",
+   "priority": 17,
+   "what": "Kept from Run 15 (18-50%; the only attack that leaves him something), changed by GG's addendum: its hands stay EMPTY while it falls. It stretches one arm back at the cliff with its claws hooked, as if pulling on a rope, and points the other at him; a slab of the academy tears loose from the cliff behind it (the game draws the slab; it never touches it) and flies along the line its arm points. Dodge it, then stand on it.",
+   "frames": {
+    "windup": {
+     "clip": "hurl_windup",
+     "ticks": 52,
+     "drawings": 5,
+     "starts": [0, 8, 16, 40, 47],
+     "hold": 2,
+     "pose": ["0 it turns half away, one arm reaches back toward the cliff", "1 the claws of that hand hook shut on nothing", "2 BECKON (held): the back arm stretched out behind it at the cliff, claws hooked and straining, the other arm pointing straight at him, body twisted between the two; both hands EMPTY", "3 the back arm starts to drag forward, shoulders turning", "4 it hauls"]
+    },
+    "strike": {
+     "clip": "hurl_strike",
+     "ticks": 8,
+     "drawings": 2,
+     "starts": [0, 3],
+     "pose": ["0 smear: the back arm whipped through to the front", "1 both arms thrown forward at him, claws open and empty, body pulled after them"]
+    },
+    "recovery": {
+     "clip": "hurl_recover",
+     "ticks": 44,
+     "drawings": 4,
+     "starts": [0, 6, 34, 39],
+     "hold": 1,
+     "pose": ["0 pulled over by the haul", "1 OPEN (held): bent forward, both arms hanging empty", "2 straightens", "3 idle"]
+    }
+   },
+   "total_ticks": 104,
+   "tell_ticks": 52,
+   "events": {
+    "aim_lock": 40,
+    "hit_on": 52,
+    "hit_off": 150,
+    "punish_from": 60,
+    "punish_to": 104,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_hurl_windup"
+     },
+     {
+      "tick": 52,
+      "id": "dsr_hurl_throw"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [160, 460]
+   },
+   "hazards": [
+    {
+     "type": "slab",
+     "count": 1,
+     "release": 52,
+     "speed_px_t": 3.75,
+     "width": 72,
+     "height": 14,
+     "origin": "the edge of the box behind it, at its height: a crack of crimson light shows there from tick 16 (the tell he can see, F15), the slab is on screen from tick 40",
+     "aim": "his chest at aim_lock (tick 40)",
+     "after": "it stays in the debris field as a foothold (lane E owns footholds; never crimson once it has landed, F17)"
+    }
+   ],
+   "damage": 1,
+   "knockback": [180, -100],
+   "way_out": ["leave the line its arm points along (12 ticks from the lock to the throw, then the flight)", "dash through", "grapple away"],
+   "variants": [
+    {
+     "id": "hurl",
+     "windup": 52,
+     "strike": 8,
+     "recovery": 44
+    }
+   ]
+  },
+  {
+   "id": "plunge",
+   "name": "The Plunge",
+   "phase": "fall",
+   "kind": "gold",
+   "class": "lunge",
+   "status": "later",
+   "priority": 18,
+   "what": "The Snatch in free fall: it coils above and to one side of him and throws itself through him along a slant. The same read, the same answers, no floor.",
+   "frames": {
+    "windup": {
+     "clip": "lunge_windup",
+     "ticks": 44,
+     "drawings": 6,
+     "starts": [0, 5, 10, 18, 32, 38],
+     "hold": 3,
+     "pose": ["the Snatch's wind-up clip, reused (same ticks, same key poses; the coil hangs in the air)"]
+    },
+    "strike": {
+     "clip": "lunge_strike",
+     "ticks": 10,
+     "drawings": 3,
+     "starts": [0, 2, 8],
+     "pose": ["the Snatch's strike"],
+     "draw_box": [16, -50, 56, 42]
+    },
+    "recovery": {
+     "clip": "lunge_recover",
+     "ticks": 46,
+     "drawings": 6,
+     "starts": [0, 6, 12, 30, 36, 41],
+     "hold": 2,
+     "pose": ["the Snatch's recovery, tumbling instead of stuck: over-reached, turning slowly, back to him"]
+    }
+   },
+   "total_ticks": 100,
+   "tell_ticks": 44,
+   "events": {
+    "gold_from": 10,
+    "gold_to": 44,
+    "aim_lock": 20,
+    "hit_on": 44,
+    "hit_off": 52,
+    "parry_from": 44,
+    "parry_to": 52,
+    "punish_from": 56,
+    "punish_to": 100,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_lunge_windup"
+     },
+     {
+      "tick": 44,
+      "id": "dsr_lunge_hit"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     },
+     {
+      "tick": 52,
+      "op": "shake",
+      "px": 2,
+      "ticks": 8
+     }
+    ],
+    "mark_from": 14
+   },
+   "motion": {
+    "start": "150-260 px from him, 40-90 px above him",
+    "aim": "a straight line through his chest at tick 32, 60 px past him",
+    "max_travel_px": 340,
+    "travel_ticks": [44, 52]
+   },
+   "hitboxes": [
+    {
+     "from": 44,
+     "to": 52,
+     "rect": [16, -42, 56, 26],
+     "note": "Build 4: 26 px tall (was 42) and the line is fixed 16 ticks before the blow (was 12): in the air there is no jump over it, he has to leave its height"
+    }
+   ],
+   "damage": 1,
+   "knockback": [220, -60],
+   "way_out": ["air-dash across its line", "parry it", "grapple to a slab or a ring"],
+   "variants": [
+    {
+     "id": "plunge",
+     "windup": 52,
+     "strike": 10,
+     "recovery": 46,
+     "note": "Run 17: 8 ticks longer in its COIL hold (the screen bot: 35-50% landed on the mobile and ranged styles); the lock stays on tick 20, so 32 ticks of a fixed line"
+    },
+    {
+     "id": "plunge_fast",
+     "when": "fall below 50%, and inside strings",
+     "windup": 34,
+     "strike": 10,
+     "recovery": 40
+    }
+   ]
+  },
+  {
+   "id": "scythe_air",
+   "name": "The Broken Wing",
+   "phase": "fall",
+   "kind": "red",
+   "class": "sweep",
+   "status": "later",
+   "priority": 19,
+   "what": "The Scythe in free fall with the broken wing: a flat cut across the box at his height. Rise or drop out of its 36 px.",
+   "frames": {
+    "windup": {
+     "clip": "scythe_windup",
+     "ticks": 40,
+     "drawings": 5,
+     "starts": [0, 6, 12, 30, 36],
+     "hold": 2,
+     "pose": ["the Scythe's wind-up clip, reused"]
+    },
+    "strike": {
+     "clip": "scythe_strike",
+     "ticks": 14,
+     "drawings": 3,
+     "starts": [0, 2, 11],
+     "pose": ["the Scythe's strike"],
+     "draw_box": [0, -44, 70, 36]
+    },
+    "recovery": {
+     "clip": "scythe_recover",
+     "ticks": 40,
+     "drawings": 4,
+     "starts": [0, 6, 30, 35],
+     "hold": 1,
+     "pose": ["the Scythe's recovery"]
+    }
+   },
+   "total_ticks": 94,
+   "tell_ticks": 40,
+   "events": {
+    "aim_lock": 30,
+    "hit_on": 40,
+    "hit_off": 54,
+    "punish_from": 58,
+    "punish_to": 94,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_scythe_windup"
+     },
+     {
+      "tick": 40,
+      "id": "dsr_scythe_cut"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [150, 260],
+    "travel_px": 360,
+    "travel_ticks": [40, 54]
+   },
+   "hitboxes": [
+    {
+     "from": 40,
+     "to": 54,
+     "rect": [0, -44, 70, 36]
+    }
+   ],
+   "damage": 1,
+   "knockback": [200, -120],
+   "way_out": ["move up or down out of its height (it locked at tick 30)", "dash through", "grapple"],
+   "variants": [
+    {
+     "id": "scythe_air",
+     "windup": 40,
+     "strike": 14,
+     "recovery": 40
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "name": "The Clash",
+   "phase": "fall",
+   "kind": "gold",
+   "class": "setpiece",
+   "status": "later",
+   "priority": 20,
+   "what": "Kept from Run 15 as the Fall's set-piece, forced once at 50%: it pulls back with both hands open and rushes him. Parry it and they clash: it hangs open for 180 ticks and the chest ring shines. Reel in and cut.",
+   "frames": {
+    "windup": {
+     "clip": "grab_windup",
+     "ticks": 56,
+     "drawings": 5,
+     "starts": [0, 8, 16, 44, 50],
+     "hold": 2,
+     "pose": ["0 it backs off", "1 arms open", "2 COILED (held): pulled far back, both hands open toward him, the reaching hands of the opening's catch", "3 a lurch", "4 it starts in"]
+    },
+    "strike": {
+     "clip": "grab_strike",
+     "ticks": 12,
+     "drawings": 3,
+     "starts": [0, 2, 9],
+     "pose": ["0 smear", "1 RUSH: both hands out in front, 60 px ahead of the anchor", "2 hands close"],
+     "draw_box": [0, -84, 64, 84]
+    },
+    "recovery": {
+     "clip": "grab_recover",
+     "ticks": 60,
+     "drawings": 4,
+     "starts": [0, 8, 48, 54],
+     "hold": 1,
+     "pose": ["0 carried past", "1 OPEN (held): turning slowly, hands empty", "2 gathers", "3 idle"]
+    }
+   },
+   "total_ticks": 128,
+   "tell_ticks": 56,
+   "events": {
+    "gold_from": 16,
+    "gold_to": 56,
+    "aim_lock": 44,
+    "hit_on": 56,
+    "hit_off": 68,
+    "parry_from": 56,
+    "parry_to": 68,
+    "punish_from": 72,
+    "punish_to": 128,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_grab_windup"
+     },
+     {
+      "tick": 56,
+      "id": "dsr_grab_rush"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ]
+   },
+   "motion": {
+    "start_range_px": [140, 320],
+    "rush_px_t": 6,
+    "rush_from": 20
+   },
+   "hitboxes": [
+    {
+     "from": 56,
+     "to": 68,
+     "rect": [0, -84, 64, 84]
+    }
+   ],
+   "damage": 1,
+   "knockback": [220, -160],
+   "on_parried": {
+    "clips": ["clash"],
+    "open_ticks": 180
+   },
+   "after": {
+    "breath_ticks": 60,
+    "why": "lane E (FINALE_WORLD.md 6.2): none of its hitboxes is live for 60 ticks after the Clash at 50%, so the backdrop can turn"
+   },
+   "way_out": ["parry it: the clash", "air-dash out of its line", "grapple away"],
+   "variants": [
+    {
+     "id": "grab",
+     "windup": 56,
+     "strike": 12,
+     "recovery": 60
+    }
+   ]
+  },
+  {
+   "id": "lance",
+   "name": "The Sky Lance",
+   "phase": "fall",
+   "kind": "red",
+   "class": "denial",
+   "status": "later",
+   "priority": 21,
+   "what": "Kept from Run 15 (20-50%): it points one arm straight up; two short ticks show at the top and bottom edges of the screen over his x; a hollow column of light stands there. Below 40% a second one follows on the side he moved to.",
+   "frames": {
+    "windup": {
+     "clip": "lance_windup",
+     "ticks": 60,
+     "drawings": 4,
+     "starts": [0, 10, 20, 54],
+     "hold": 2,
+     "pose": ["0 the arm rises", "1 straight up", "2 POINTING (held): one arm and one finger straight up, the other hand over its eyes, body long and still", "3 the finger drops an inch"]
+    },
+    "strike": {
+     "clip": "lance_strike",
+     "ticks": 14,
+     "drawings": 2,
+     "starts": [0, 3],
+     "pose": ["0 the arm snaps down", "1 held down, head up"]
+    },
+    "recovery": {
+     "clip": "lance_recover",
+     "ticks": 44,
+     "drawings": 4,
+     "starts": [0, 6, 34, 39],
+     "hold": 1,
+     "pose": ["0 arm down", "1 OPEN (held): slumped, arm hanging", "2 lifts", "3 idle"]
+    }
+   },
+   "total_ticks": 118,
+   "tell_ticks": 60,
+   "events": {
+    "aim_lock": 30,
+    "hit_on": 60,
+    "hit_off": 74,
+    "punish_from": 64,
+    "punish_to": 118,
+    "sound": [
+     {
+      "tick": 0,
+      "id": "dsr_lance_windup"
+     },
+     {
+      "tick": 60,
+      "id": "dsr_lance"
+     }
+    ],
+    "camera": [
+     {
+      "tick": 0,
+      "op": "frame_both"
+     }
+    ],
+    "mark_from": 30
+   },
+   "motion": {
+    "start_range_px": [100, 460]
+   },
+   "hazards": [
+    {
+     "type": "lance",
+     "count": 1,
+     "at": "his x at aim_lock (tick 30)",
+     "mark_from": 30,
+     "mark": "4 px ticks at the top and bottom screen edges, never across him",
+     "stand_from": 60,
+     "stand_ticks": 14,
+     "half_px": 12,
+     "look": "hollow: two edges and a sparse dither"
+    }
+   ],
+   "damage": 1,
+   "knockback": [0, 160],
+   "way_out": ["move sideways 20 px any time in the 30 ticks after the marks show"],
+   "variants": [
+    {
+     "id": "lance",
+     "windup": 60,
+     "strike": 14,
+     "recovery": 44
+    },
+    {
+     "id": "lance_twin",
+     "when": "fall below 40%",
+     "windup": 60,
+     "strike": 42,
+     "recovery": 44,
+     "note": "a second lance 28 ticks later, 90 px to the side he moved to, with its own edge marks 30 ticks ahead"
+    }
+   ]
+  },
+  {
+   "id": "string_ruin",
+   "name": "The Ruin",
+   "phase": "fall",
+   "kind": "red",
+   "class": "string",
+   "status": "later",
+   "priority": 0,
+   "what": "The Fall's string: the Hurl, then it follows its own slab in with a fast Plunge, then the Broken Wing on the way back. Dodge, parry, rise.",
+   "sequence": [
+    {
+     "move": "hurl",
+     "link": 0
+    },
+    {
+     "move": "plunge_fast",
+     "link": 12
+    },
+    {
+     "move": "scythe_air",
+     "link": 10
+    }
+   ],
+   "short": [
+    {
+     "move": "hurl",
+     "link": 0
+    },
+    {
+     "move": "plunge_fast",
+     "link": 12
+    }
+   ],
+   "unlock": {
+    "short": 0.9,
+    "full": 0.6
+   },
+   "way_out": ["each hit keeps its own way out; the slab it threw is now his foothold"],
+   "variants": []
+  },
+  {
+   "id": "rain_of_shards",
+   "name": "The Rain of Shards",
+   "phase": "fall",
+   "kind": "gold",
+   "class": "desperation",
+   "status": "later",
+   "priority": 0,
+   "what": "Once, at 20%: two Shard Rings back to back (the second curl 30 ticks, a follow-up), twelve shards, then it is open 90 ticks. Parry and shots together. No new drawings.",
+   "uses": "shards",
+   "rings": 2,
+   "second_windup": 30,
+   "recovery_ticks": 90,
+   "total_ticks": 248,
+   "tell_ticks": 48,
+   "way_out": ["as the Shard Ring"],
+   "variants": []
+  }
+ ],
+ "cloister_r19": {
+  "_about": "Run 19 lane A: phase 2's attacks (the monster, game/bosses/desire_crawl.gd). Every pattern reuses lane B's monster clips (few poses, many patterns). Ticks at 60 Hz; a release waits for the next beat (<= 1 beat, never shortening the tell).",
+  "attacks": {
+   "rake": {
+    "name": "the Rake and Backhand",
+    "poses": ["rake_windup", "rake_strike", "rake_back_windup", "rake_back_strike", "rake_back_recover"],
+    "tell": 40,
+    "pattern": "a low sweep along the deck, most times the arm comes back: jump, land, jump."
+   },
+   "scythe": {
+    "name": "the Scythe",
+    "poses": ["scythe_windup", "scythe_strike", "scythe_recover"],
+    "tell": 40,
+    "pattern": "Run 19: the body stays; a crescent of wing-edge skims the deck at shin height, 9 px/t, 480 px, its whole path marked by a deck glow (jump it). It used to glide through him."
+   },
+   "needles": {
+    "name": "Bone Needles",
+    "poses": ["shed_windup", "shed_strike", "shed_recover"],
+    "tell": 40,
+    "pattern": "Run 19: flares on 3 spines; a 5-6 needle fan at him (12 deg, 3.2 px/t), from the tower face or the deck."
+   },
+   "stoop": {
+    "name": "the Stoop",
+    "poses": ["stoop_windup", "stoop_strike", "stoop_recover"],
+    "tell": 46,
+    "pattern": "a head-first dive at a column of falling light."
+   },
+   "spit": {
+    "name": "Ichor Spit",
+    "poses": ["shed_windup", "shed_strike", "shed_recover"],
+    "tell": 40,
+    "pattern": "3 arcing globs, short puddles."
+   },
+   "shriek": {
+    "name": "the Shriek",
+    "poses": ["grasp_windup", "grasp_strike", "grasp_recover"],
+    "tell": 44,
+    "pattern": "Run 19: a ring of up to 12 shards widens from its head with ONE 3-spoke gap turned within 50 deg of him."
+   },
+   "grasp": {
+    "name": "the Grasp",
+    "poses": ["grasp_windup", "grasp_strike", "grasp_recover"],
+    "tell": 40,
+    "pattern": "claws burst from cracks round him."
+   },
+   "moths": {
+    "name": "the Moth Swarm",
+    "poses": ["rain_windup", "rain_strike", "rain_recover"],
+    "tell": 40,
+    "pattern": "Run 19: 5-6 moths drift after him at 1.0 px/t for 2.5-4 s. Pale violet: cut them."
+   },
+   "rain": {
+    "name": "the Shedding Rain",
+    "poses": ["rain_windup", "rain_strike", "rain_recover"],
+    "tell": 40,
+    "pattern": "feathers down 5 columns 50 px apart."
+   },
+   "eruption": {
+    "name": "Bone Eruption",
+    "kind": "red",
+    "poses": ["grasp_windup", "grasp_strike", "grasp_recover"],
+    "tell": 36,
+    "mark_from": 10,
+    "active": [46, 200],
+    "punish": [52, 92],
+    "pattern": "Run 20 B (replaces the Moth Swarm): a crack runs along the deck from its claws to 140 px past him (all shown at once, 36+ ticks before the first claw); pale bone hands (24 px, standing 9 ticks) burst one after another at 5 px/t (a running wave: jump it); under half health a second wave runs back 30 ticks later."
+   },
+   "walls": {
+    "name": "The Shard Walls",
+    "kind": "red",
+    "poses": ["rain_windup", "rain_strike", "rain_recover"],
+    "tell": 40,
+    "mark_from": 6,
+    "active": [46, 320],
+    "punish": [166, 226],
+    "pattern": "Run 20 B (replaces the Shedding Rain): 2 slanted walls (3 under half health) of glass panes (560 px, slant +-18 px) hang over the deck 60 ticks apart, each shown thin and dim with its 72 px GAP for 40 ticks, then sink at 1.5 px/t while the gap slides 0.6 px/t. Stand under the gap as it passes."
+   },
+   "mortar": {
+    "name": "the Ichor Mortar",
+    "poses": ["shed_windup", "shed_strike", "shed_recover"],
+    "tell": 40,
+    "pattern": "CUT in Run 19 (it landed 72-91% in every retune; code kept). Was: 2-3 high lobs to columns; each bursts on the deck."
+   }
+  }
+ }
+}

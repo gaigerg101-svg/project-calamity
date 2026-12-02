@@ -1,0 +1,74 @@
+{
+ "id": "forest_burrow_maw",
+ "name": "Burrow Maw",
+ "family": "amalgam",
+ "_note": "Run 31 F: the Trials' Gullet Miner re-skinned in root and moss for the Root Shaft: it waits in the root wall and spits.",
+ "hp": 14,
+ "poise": 2,
+ "stagger_f": 72,
+ "speed_px_s": 60,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "weight": "medium",
+ "aura": "family",
+ "verb": "keeps 140-220 px away and spits arcing acid globs that leave puddles for 4 s",
+ "answer": "close the gap (dash in, or grapple its helmet lamp: the hook pulls you to it) and hit it; angle shots over the puddles",
+ "body": [
+  20,
+  38
+ ],
+ "hurtbox": [
+  -11,
+  -40,
+  22,
+  40
+ ],
+ "keep_min_px": 140,
+ "keep_max_px": 220,
+ "glob_dmg": 1,
+ "glob_gravity": 0.16,
+ "puddle_f": 240,
+ "puddle_w": 30,
+ "puddle_dmg": 1,
+ "puddle_every_f": 60,
+ "hook_radius": 10,
+ "cooldown_f": 70,
+ "parry_stagger_f": 60,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "spit": {
+   "tell_f": 30,
+   "active_f": 10,
+   "recover_f": 26,
+   "damage": 1,
+   "tell": "red",
+   "tell_at": [
+    17,
+    -27
+   ],
+   "clip_tell": "spit",
+   "clip_attack": "spit",
+   "clip_recover": "spit"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_miner_tell",
+  "attack": "enemy_miner_spit",
+  "hurt": "enemy_miner_hurt",
+  "die": "enemy_die",
+  "splat": "enemy_acid_splat",
+  "block": "",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "pulse": true
+ },
+ "min_spit_px": 70,
+ "min_tell_f": 30
+}

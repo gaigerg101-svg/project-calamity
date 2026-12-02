@@ -1,0 +1,72 @@
+{
+ "_note": "Run 63 A: this place has no place lights; only the hero's light (char).",
+ "char": {
+  "ambient": "9888ff",
+  "ambient_k": 0.6,
+  "fill": 0.95,
+  "key": "ffa070",
+  "key_k": 0.12,
+  "rim": "ffb890",
+  "rim_k": 0.85,
+  "shade": 0.28,
+  "shade2": 0.14,
+  "times": {
+   "crimson": {
+    "ambient": "ff88b0",
+    "ambient_k": 0.55,
+    "key": "ff7090",
+    "key_k": 0.16,
+    "rim": "e05a7a",
+    "rim_k": 0.8
+   }
+  },
+  "phase": {
+   "group": "r59_boss",
+   "at": {
+    "2": "crimson"
+   }
+  },
+  "scenes": {
+   "cairnspire_r59.tscn": {
+    "glows": [
+     {
+      "x": 126,
+      "y": 194,
+      "colour": "ffb070",
+      "reach": 96
+     },
+     {
+      "x": 484,
+      "y": 190,
+      "colour": "ffb070",
+      "reach": 96
+     },
+     {
+      "x": 575,
+      "y": 190,
+      "colour": "ffb070",
+      "reach": 96
+     },
+     {
+      "x": 676,
+      "y": 193,
+      "colour": "ffb070",
+      "reach": 96
+     },
+     {
+      "x": 901,
+      "y": 193,
+      "colour": "ffb070",
+      "reach": 96
+     },
+     {
+      "x": 931,
+      "y": 192,
+      "colour": "ffb070",
+      "reach": 96
+     }
+    ]
+   }
+  }
+ }
+}

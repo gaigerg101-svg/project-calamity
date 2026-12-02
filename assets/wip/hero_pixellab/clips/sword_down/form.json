@@ -1,0 +1,109 @@
+{
+ "pass": false,
+ "fails": [
+  "feet baseline moves by 6 px (bottoms [83, 83, 83, 83, 85, 87, 89])"
+ ],
+ "summary": {
+  "frames": 7,
+  "kind": "attack",
+  "baseline_spread_px": 6,
+  "hist_intersection": 0.612,
+  "max_count_jump": 0.138,
+  "max_centre_jump_px": 4.75,
+  "heights": [
+   40,
+   37,
+   36,
+   36,
+   45,
+   46,
+   49
+  ]
+ },
+ "per_frame": [
+  {
+   "frame": 0,
+   "alpha_ok": true,
+   "height": 40,
+   "bottom": 83,
+   "count": 705,
+   "centre": [
+    61.9,
+    63.51
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 1,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 83,
+   "count": 632,
+   "centre": [
+    65.16,
+    66.28
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 2,
+   "alpha_ok": true,
+   "height": 36,
+   "bottom": 83,
+   "count": 608,
+   "centre": [
+    64.96,
+    66.89
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 3,
+   "alpha_ok": true,
+   "height": 36,
+   "bottom": 83,
+   "count": 615,
+   "centre": [
+    64.34,
+    67.31
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 4,
+   "alpha_ok": true,
+   "height": 45,
+   "bottom": 85,
+   "count": 700,
+   "centre": [
+    62.87,
+    66.74
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 5,
+   "alpha_ok": true,
+   "height": 46,
+   "bottom": 87,
+   "count": 673,
+   "centre": [
+    58.21,
+    67.66
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 6,
+   "alpha_ok": true,
+   "height": 49,
+   "bottom": 89,
+   "count": 643,
+   "centre": [
+    55.6,
+    68.33
+   ],
+   "palette": 1.0
+  }
+ ]
+}

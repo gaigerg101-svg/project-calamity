@@ -1,0 +1,181 @@
+{
+ "_about": "Run 31 lane S (GG note 6): the lore objects read with Q (game/story/lore.gd). spots: marker name -> its lines, said in order over the object. Lines merge into StoryLines like lines.json (who: look = silent cream words, mono = his thought). All DRAFT: GG and his partner rewrite them here.",
+ "spots": {
+  "LoreSpot_home": [
+   "lore_portrait_1",
+   "lore_portrait_2",
+   "lore_portrait_3"
+  ],
+  "LoreSpot_yard1": [
+   "lore_tally_1",
+   "lore_tally_2"
+  ],
+  "LoreSpot_yard2": [
+   "lore_riders_1",
+   "lore_riders_2"
+  ],
+  "LoreSpot_town": [
+   "lore_drawing_1",
+   "lore_drawing_2"
+  ],
+  "LoreSpot_road": [
+   "lore_ledger_1",
+   "lore_ledger_2"
+  ],
+  "LoreSpot_bridge": [
+   "lore_bridge_1",
+   "lore_bridge_2"
+  ],
+  "LoreSpot_grave": [
+   "lore_grave_1",
+   "lore_grave_2"
+  ],
+  "LoreSpot_shrine": [
+   "lore_shrine_1",
+   "lore_shrine_2"
+  ],
+  "LoreSpot_warning": [
+   "lore_warning_1"
+  ]
+ },
+ "lines": {
+  "lore_portrait_1": {
+   "who": "look",
+   "text": "Mother. Elara, by her own hand. One eye lit like a lamp.",
+   "tag": "DRAFT",
+   "want": "the portrait: the 'touched' eye, shown",
+   "s": 6.1,
+   "rewrite": "r32"
+  },
+  "lore_portrait_2": {
+   "who": "look",
+   "text": "On the back: 'The spring the amber found me. Paint it true.'",
+   "tag": "DRAFT",
+   "want": "the portrait: the Ichor finds a person",
+   "s": 6.2,
+   "rewrite": "r32"
+  },
+  "lore_portrait_3": {
+   "who": "mono",
+   "text": "It gave her the light first. The fever came after, to collect.",
+   "tag": "DRAFT",
+   "want": "him: the cost, said as his own grief",
+   "s": 4.5
+  },
+  "lore_tally_1": {
+   "who": "look",
+   "text": "Falls, cut in the rail. A long row, and a short one.",
+   "tag": "DRAFT",
+   "want": "the fence: the family practised here",
+   "s": 5.9,
+   "rewrite": "r32"
+  },
+  "lore_tally_2": {
+   "who": "look",
+   "text": "Under the short column, smaller: LIAR.",
+   "tag": "DRAFT",
+   "want": "the fence: a joke between the two of them",
+   "s": 3.0
+  },
+  "lore_riders_1": {
+   "who": "look",
+   "text": "CAIRNSPIRE RIDERS. New moon. Any child who lights lamps without flint.",
+   "tag": "DRAFT",
+   "want": "the notice: the academy takes the touched",
+   "s": 6.3,
+   "rewrite": "r32"
+  },
+  "lore_riders_2": {
+   "who": "look",
+   "text": "Paid in silver. Someone has scratched out 'paid'.",
+   "tag": "DRAFT",
+   "want": "the notice: the town's distrust",
+   "s": 3.5
+  },
+  "lore_drawing_1": {
+   "who": "look",
+   "text": "Chalk, signed PELL: a giant lying down, houses on his shoulder.",
+   "tag": "DRAFT",
+   "want": "the drawing: the town lives on a dead god",
+   "s": 6.0,
+   "rewrite": "r32"
+  },
+  "lore_drawing_2": {
+   "who": "look",
+   "text": "Orange chalk drips out of his side, down to black trees.",
+   "tag": "DRAFT",
+   "want": "the drawing: the god bleeds the Ichor, the trees rot",
+   "s": 5.8,
+   "rewrite": "r32"
+  },
+  "lore_ledger_1": {
+   "who": "look",
+   "text": "TREES LOST TO THE ROT. Spring 4. Summer 11. Autumn 30.",
+   "tag": "DRAFT",
+   "want": "the ledger: the rot is speeding up",
+   "s": 4.5
+  },
+  "lore_ledger_2": {
+   "who": "look",
+   "text": "The last line, shakier: stop counting.",
+   "tag": "DRAFT",
+   "want": "the ledger: someone gave up",
+   "s": 3.0
+  },
+  "lore_bridge_1": {
+   "who": "look",
+   "text": "Cut into the rail post: DON'T TRUST THE MIDDLE.",
+   "tag": "DRAFT",
+   "want": "the bridge: a warning he'll ignore",
+   "s": 3.5
+  },
+  "lore_bridge_2": {
+   "who": "look",
+   "text": "Older cuts under it, worn smooth. The same words.",
+   "tag": "DRAFT",
+   "want": "the bridge: the rot has been here a long time",
+   "s": 3.5
+  },
+  "lore_grave_1": {
+   "who": "look",
+   "text": "TOMAS FEN. DRANK THE AMBER POOL TO CURE HIS COUGH.",
+   "tag": "DRAFT",
+   "want": "the grave: Ichor heals, and kills",
+   "s": 5.4,
+   "rewrite": "r32"
+  },
+  "lore_grave_2": {
+   "who": "look",
+   "text": "Under it, cut later: IT STOPPED.",
+   "tag": "DRAFT",
+   "want": "the grave: the cost, with no comment",
+   "s": 3.0
+  },
+  "lore_shrine_1": {
+   "who": "look",
+   "text": "A LITTLE OF HIS BLOOD, BE WARM. A LOT, BE HIS.",
+   "tag": "DRAFT",
+   "want": "the shrine: how the power works, as the old people said it",
+   "s": 5.5,
+   "rewrite": "r32"
+  },
+  "lore_shrine_2": {
+   "who": "mono",
+   "text": "My hands are warm. They have been since the gorge.",
+   "tag": "DRAFT",
+   "want": "him: he is already taking it",
+   "s": 4.0
+  },
+  "lore_warning_1": {
+   "who": "look",
+   "text": "Cut into the bark, weeping amber: THE HEART IS AWAKE. GO ROUND.",
+   "tag": "DRAFT",
+   "want": "the warning: the Sapheart ahead, and no way round",
+   "s": 6.3,
+   "rewrite": "r32"
+  }
+ },
+ "triggers": {
+  "RiverIntoRoots": "forest_roots_mono"
+ }
+}

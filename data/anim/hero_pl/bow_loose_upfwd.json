@@ -1,0 +1,112 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  5,
+  6,
+  9
+ ],
+ "ticks": 21,
+ "clip": "bow_loose_upfwd",
+ "drawings": [
+  {
+   "name": "full",
+   "src": "assets/wip/ranger_r9/keys/upfwd_full_east.png",
+   "hold": 1,
+   "kind": "draw"
+  },
+  {
+   "name": "release",
+   "src": "assets/wip/ranger_r9/keys/upfwd_release_east.png",
+   "hold": 5,
+   "kind": "loose"
+  },
+  {
+   "name": "follow",
+   "src": "assets/wip/ranger_r9/keys/upfwd_release_east.png",
+   "hold": 6,
+   "kind": "loose"
+  },
+  {
+   "name": "recover",
+   "src": "assets/wip/ranger_r9/keys/upfwd_full_east.png",
+   "hold": 9,
+   "kind": "loose"
+  }
+ ],
+ "bow": [
+  {
+   "lock": false,
+   "frame": 0,
+   "name": "full",
+   "x": 66,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    51,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 1,
+   "name": "release",
+   "x": 68,
+   "y": 33,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 28,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    51,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 2,
+   "name": "follow",
+   "x": 68,
+   "y": 33,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 28,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    51,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 3,
+   "name": "recover",
+   "x": 66,
+   "y": 32,
+   "state": "rest",
+   "draw": 0,
+   "angle_k": 28,
+   "arrow": false,
+   "nock_gap": null,
+   "back": [
+    51,
+    34
+   ]
+  }
+ ],
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. bow[i]: the bow hand (x, y, cell px), draw state, angle step, nocked arrow, the nock's gap to the back hand"
+}

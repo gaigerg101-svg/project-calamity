@@ -1,0 +1,63 @@
+{
+ "clip": "bow_parry_run",
+ "canvas": [
+  96,
+  80
+ ],
+ "baseline": 75,
+ "pivot_x": 44,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto",
+ "note": "Run 25 A (A4): the bow guard while running; rig-driven skeleton (estimate_skeleton on bow_parry drawing 2 + the run's contact/pass stride, lean 3 %), animate_with_skeleton_v3 candidate A (docs/pixellab_log_r25.md); dx: the fist on the standing guard's",
+ "drawings": [
+  {
+   "name": "contact_a",
+   "src": "r25/guard_run/ba_f0.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "pass_a",
+   "src": "r25/guard_run/ba_f1.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "contact_b",
+   "src": "r25/guard_run/ba_f2.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "pass_b",
+   "src": "r25/guard_run/ba_f3.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "contact_a_2",
+   "src": "r25/guard_run/ba_f0.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "pass_a_2",
+   "src": "r25/guard_run/ba_f1.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "contact_b_2",
+   "src": "r25/guard_run/ba_f2.png",
+   "hold": 5,
+   "dx": 0
+  },
+  {
+   "name": "pass_b_2",
+   "src": "r25/guard_run/ba_f3.png",
+   "hold": 5,
+   "dx": 0
+  }
+ ]
+}

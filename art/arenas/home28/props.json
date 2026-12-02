@@ -1,0 +1,119 @@
+{
+ "room": "home28",
+ "made_by": "tools/r28/o_home28.py (Run 28 lane O); Run 30 A: one cottage (proofs/r30/a/home: inpaint 1 the valley + the inner doorway, inpaint 2 the right end + the door; the left end trimmed to the roof)",
+ "room_w": 720,
+ "floor_y": 320,
+ "plates": {
+  "far": 680
+ },
+ "sky": true,
+ "items": [
+  {
+   "id": "cot_1",
+   "kind": "cot",
+   "piece": "in the room picture",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    205,
+    306,
+    105,
+    14
+   ]
+  },
+  {
+   "id": "door_1",
+   "kind": "door",
+   "piece": "in the room picture (Run 30 A: the house's right end inpainted, a plank door)",
+   "class": "prop",
+   "rule": "door",
+   "layer": "play",
+   "rect": [
+    637,
+    250,
+    33,
+    70
+   ]
+  },
+  {
+   "id": "hearth_1",
+   "kind": "hearth",
+   "piece": "in the room picture",
+   "class": "prop",
+   "rule": "furniture",
+   "layer": "play",
+   "rect": [
+    556,
+    291,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "hearth_fire",
+   "kind": "fire",
+   "piece": "in the room picture",
+   "class": "light",
+   "rule": "brazier",
+   "layer": "play",
+   "rect": [
+    562,
+    296,
+    22,
+    24
+   ],
+   "note": "the hearth's own fire: the room's key light (its warm wash on the plaster)"
+  },
+  {
+   "id": "portrait_1",
+   "kind": "portrait",
+   "piece": "pixen:portrait",
+   "class": "prop",
+   "rule": "wall",
+   "layer": "play",
+   "rect": [
+    468,
+    250,
+    16,
+    19
+   ]
+  },
+  {
+   "id": "sword_1",
+   "kind": "sword",
+   "piece": "pixen:sword",
+   "class": "prop",
+   "rule": "wall",
+   "layer": "play",
+   "rect": [
+    138,
+    262,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "table_1",
+   "kind": "table_lamp",
+   "piece": "pixen:table",
+   "class": "prop",
+   "rule": "lamp",
+   "layer": "play",
+   "rect": [
+    488,
+    291,
+    22,
+    29
+   ]
+  }
+ ],
+ "spots": {
+  "HeroSpot": 250,
+  "CorvinSpot": 534,
+  "Door": 654,
+  "ObjCot": 255,
+  "ObjPortrait": 480,
+  "ObjSword": 150
+ }
+}

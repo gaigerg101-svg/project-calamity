@@ -1,0 +1,394 @@
+{
+ "_about": "Run 59 lane H: the last fight at Cairnspire (docs/goal59/BOSS_DESIGN.md): the grey box's numbers. Ticks at 60 Hz, px in world pixels. The name is a WORKING name: the name and every word are GG's and his partner's.",
+ "name": "THE HEADMASTER",
+ "max_hp": 700,
+ "plea_hp": 1,
+ "phase_line": 0.5,
+ "seed": 59,
+ "first_gap_f": 60,
+ "body_rect": [
+  -14,
+  -60,
+  28,
+  60
+ ],
+ "walk_px_f": [
+  1.2,
+  1.6
+ ],
+ "range_px": [
+  140,
+  260
+ ],
+ "spare_f": 120,
+ "kill_f": 100,
+ "release_f": 60,
+ "spare_hold_f": 60,
+ "spare_range_px": 110,
+ "parried_f": 60,
+ "parried_mult": 2,
+ "hit_quiet_f": 45,
+ "gap_f": [
+  50,
+  32
+ ],
+ "moves": {
+  "crook_sweep": {
+   "phases": [
+    1,
+    2
+   ],
+   "near_px": 130,
+   "tell_f": 46,
+   "mark_f": 8,
+   "live_f": 8,
+   "rec_f": 34,
+   "reach_px": 110,
+   "height_px": 32,
+   "damage": 1,
+   "weight": 3,
+   "p1_no_twice": true,
+   "no_twice": true,
+   "weight_p2": 1
+  },
+  "lantern_motes": {
+   "phases": [
+    1,
+    2
+   ],
+   "band_px": [
+    120,
+    420
+   ],
+   "tell_f": 42,
+   "mark_f": 8,
+   "lock_f": 20,
+   "count": [
+    3,
+    5
+   ],
+   "every_f": 10,
+   "speed_px_f": 2.0,
+   "warn_f": 14,
+   "range_px": 420,
+   "strike_f": 8,
+   "rec_f": 30,
+   "shot_quiet_f": 40,
+   "damage": 1,
+   "weight": 2,
+   "perch_x": 2,
+   "fan_deg": [
+    0,
+    -7,
+    7,
+    -14,
+    14
+   ],
+   "lower_px": 45,
+   "lead_f": 36,
+   "lead_max_px": 96,
+   "lead_min_px": 40
+  },
+  "gold_question": {
+   "phases": [
+    1,
+    2
+   ],
+   "band_px": [
+    100,
+    420
+   ],
+   "tell_f": 42,
+   "gold_from_f": 12,
+   "strike_f": 8,
+   "rec_f": 30,
+   "range_px": 420,
+   "returned_dmg": 16,
+   "shot_quiet_f": 40,
+   "damage": 1,
+   "weight": 1,
+   "returned_pct": 0.04,
+   "lower_px": 45
+  },
+  "blink_step": {
+   "phases": [
+    1,
+    2
+   ],
+   "tell_f": 0,
+   "out_f": 12,
+   "gone_f": 6,
+   "in_f": 12,
+   "dist_px": [
+    160,
+    240
+   ],
+   "mark_w": 32,
+   "hug_after_f": 150,
+   "far_px": 420,
+   "no_move_blink_f": 40,
+   "after_gap_f": [
+    8,
+    8
+   ],
+   "weight": 0,
+   "cool_f": 360
+  },
+  "ichor_rain": {
+   "phases": [
+    2
+   ],
+   "band_px": [
+    0,
+    420
+   ],
+   "tell_f": 50,
+   "mark_f": 8,
+   "lock_f": 20,
+   "strike_f": 10,
+   "rec_f": 30,
+   "live_f": 24,
+   "count": 5,
+   "gap_px": 60,
+   "w_px": 24,
+   "damage": 2,
+   "weight": 2,
+   "perch_x": 4
+  },
+  "hall_sweep": {
+   "phases": [
+    2
+   ],
+   "band_px": [
+    0,
+    420
+   ],
+   "needs_floor": true,
+   "tell_f": 44,
+   "mark_f": 8,
+   "strike_f": 8,
+   "rec_f": 34,
+   "ring_w": 48,
+   "wave_w": 24,
+   "wave_h": 20,
+   "start_px": 12,
+   "speed_px_f": 6.0,
+   "range_px": 420,
+   "dirs": [
+    -1,
+    1
+   ],
+   "shot_quiet_f": 40,
+   "damage": 2,
+   "weight": 2
+  }
+ },
+ "lantern_px": [
+  25,
+  -53
+ ],
+ "_moves_about": "docs/goal59/BOSS_DESIGN.md section 4 (v2, the critic's fixes): every first-met tell = mark + 30 + the escape; P2 keeps the P1 tells (speed from gaps 60 -> 44 and 3 -> 5 motes). A shot counts for 'no new tell while one of his shots lives' only for its first shot_quiet_f ticks.",
+ "lantern_px_tell": [
+  [
+   27,
+   -47
+  ],
+  [
+   27,
+   -47
+  ],
+  [
+   27,
+   -47
+  ],
+  [
+   20,
+   -51
+  ],
+  [
+   12,
+   -56
+  ],
+  [
+   8,
+   -58
+  ],
+  [
+   7,
+   -58
+  ],
+  [
+   7,
+   -58
+  ],
+  [
+   7,
+   -58
+  ]
+ ],
+ "_lantern_about": "the drawn lantern's centre (px from his feet, facing right) per drawing of the cast tell (mote_tell's 9 drawings), measured on cantor_gold_r55.png; lantern_px = the strike drawing's, where the shots leave",
+ "hug_px": 60,
+ "fit_px": 200,
+ "_moves_about_r60": "Run 60 lane B (docs/goal60/BOSS_FIGHT_PLAN.md section 1, the critic's C1-C5): blink_step (P1 + P2: movement, never a hit; the hugging answer after hug_after_f ticks within hug_px, the way back from far_px, or no_move_blink_f ticks with no move that fits), ichor_rain (P2: the anti-perch columns, first live 50 = 8 + 30 + the measured escape), hall_sweep (P2: two moving fronts). weight = the draw's odds; perch_x multiplies it while the hero stands on a gallery. fan_deg: P2's five motes fan round the locked line. returned_pct: the parry's reward as a share of max HP (H2).",
+ "tells": {
+  "_about": "Run 60 lane B: THE READER's table (tools/r60b/reader.gd): a tell is named by what is DRAWN: the pose (drawn_pose()) + a mark's shape + kind. The bot acts on these names only; 'move' labels a reading afterwards, never what the bot does.",
+  "crook_arc": {
+   "pose": [
+    "reap"
+   ],
+   "shape": "sweep",
+   "kind": "red",
+   "move": "crook_sweep",
+   "also": [
+    "crook_turn"
+   ]
+  },
+  "red_glint": {
+   "pose": [
+    "cast_red"
+   ],
+   "shape": "glint",
+   "kind": "red",
+   "move": "lantern_motes"
+  },
+  "gold_glint": {
+   "pose": [
+    "cast",
+    "release"
+   ],
+   "shape": "glint",
+   "kind": "gold",
+   "move": "gold_question"
+  },
+  "gold_seed": {
+   "pose": [],
+   "shape": "shot",
+   "kind": "gold",
+   "move": "gold_question"
+  },
+  "return_mark": {
+   "pose": [
+    "blink"
+   ],
+   "shape": "blink",
+   "kind": "move",
+   "move": "blink_step"
+  },
+  "rain_columns": {
+   "pose": [
+    "cast_red"
+   ],
+   "shape": "column_warn",
+   "kind": "red",
+   "move": "ichor_rain",
+   "also": [
+    "lantern_lines"
+   ]
+  },
+  "floor_ring": {
+   "pose": [
+    "raise"
+   ],
+   "shape": "wave_warn",
+   "kind": "red",
+   "move": "hall_sweep"
+  }
+ },
+ "_hp_about": "Run 60 B: HP = the person bot's measured dps x 120 s (the one knob for time): at the real arrival (level 7, 7 HP, damage x1.08) dps 5.8 (6 fights, 03:56) -> 700. Earlier: dps 4.8-5.1 at level 1 -> 600.",
+ "p2_string_moves": 1,
+ "p2_string_gap_f": 16,
+ "_reading3_about": "Run 60 B after reading 3 (22/24, crook 44 %, motes 0/63): the lantern's lower_px 80 -> 45 (the 80 px rule lowered EVERY volley: a hero closing in is inside 80 by the lock; only a hugging hero, inside 45, lowers it now), P2 gap 44 -> 38 and one more move at 16 ticks after a blink's move (the lead's lever a). No tell shorter.",
+ "p2_pair_chance": 0.6,
+ "_reading4_about": "Run 60 B after reading 4 (14/24 at level 4 / 6 HP) and the real arrival (level 7 / 7 HP / damage x1.08, the lead's walk 2b): the lead's levers a (gaps P1 60 -> 50, P2 38 -> 32) and b (in P2 a second move follows any move at 16 ticks, 60 % of the time, each with its full tell). No tell shorter.",
+ "_heavy_about": "The lead's lever c (03:53, a paper change approved): in P2 the two heavy moves, ichor_rain and hall_sweep, deal 2; every other move deals 1 (docs/goal59/BOSS_DESIGN.md section 4, the Run 60 line).",
+ "_reading5_about": "Run 60 B after reading 5 (13/24 at the real arrival, crook 39 % of hits): in P2 the crook's draw weight 3 -> 1 (weight_p2): P2's close range goes more to the hall sweep and the rain.",
+ "plea_grace_f": 30,
+ "r63": {
+  "_about": "Run 63 H (B4, docs/goal63/MOMENTS_headmaster.md s. 3): laid over the numbers above only with BOSSES > R63 WAR + HALL BOSS ON (R63BossData.merged): faster (gaps -25 %, walk +25 %, the blink cool 360 -> 270; no tell shorter) and the HEX at 66 % and 33 % (a 40-tick tell, one of double jump / grapple / special sealed 12 s).",
+  "gap_f": [
+   32,
+   20
+  ],
+  "walk_px_f": [
+   1.5,
+   2.0
+  ],
+  "r63_hex": {
+   "lines": [
+    0.66,
+    0.33
+   ],
+   "tell_f": 40,
+   "seal_f": 720,
+   "rec_f": 24
+  },
+  "moves": {
+   "blink_step": {
+    "cool_f": 270
+   },
+   "crook_sweep": {
+    "phases": []
+   },
+   "crook_turn": {
+    "phases": [
+     1,
+     2
+    ],
+    "near_px": 130,
+    "tell_f": 46,
+    "mark_f": 8,
+    "live_f": 8,
+    "back_live_at": 76,
+    "rec_f": 34,
+    "reach_px": 110,
+    "height_px": 32,
+    "damage": 1,
+    "weight": 2,
+    "weight_p2": 1,
+    "no_twice": true,
+    "_about": "Run 63 H (B4 s. 3c-1): the crook in front (live 46..53) then behind (live 76..83), both arcs drawn from tick 8; replaces crook_sweep with the row ON"
+   },
+   "lantern_motes": {
+    "phases": []
+   },
+   "lantern_lines": {
+    "phases": [
+     1,
+     2
+    ],
+    "band_px": [
+     100,
+     520
+    ],
+    "tell_f": 72,
+    "mark_f": 8,
+    "lock_f": 20,
+    "drop_f": 72,
+    "every_f": 12,
+    "hang_px": 80,
+    "w_px": 24,
+    "gap_px": 80,
+    "count": [
+     3,
+     5
+    ],
+    "speed_px_f": 4.0,
+    "warn_f": 2,
+    "damage": 1,
+    "weight": 1.5,
+    "rec_f": 30,
+    "shot_quiet_f": 40,
+    "perch_x": 2,
+    "_about": "Run 63 H (B4 s. 3v2 H1): motes hang 80 px over their floor spots (64 px apart, 24 px columns: 40 px gaps) from the lock, then drop straight down one by one from tick 50, nearest the Headmaster first; the columns are the rain shape (column_warn); replaces lantern_motes with the row ON"
+   }
+  },
+  "_reading1": "03:14 reading 1 (shipping rows: r63_boss_wh, r63_combat, r63_three_weapons; sword person bot; level 7, 7 HP, air jumps 1): 13 of 24 (OUT by 1), ttk medians 116.5-119.0 s, phases 0.48-0.52, 0 no-tell deaths, largest lantern_lines 29 % of hits; winners end HP median 1. Knob 1 (gaps): [38, 24] -> [34, 22]; no tell changes",
+  "r63_taken_by_weapon": {
+   "arcanum": 0.62,
+   "sagitta": 0.8
+  },
+  "_reading2": "03:41-03:55 reading 2 at the shipping rows (gaps 34/22): sword 12/24 IN (113.7-121.0 s, lantern_lines 32 % of hits); bow (the sword policy with arrows) 5/24 OUT low (105-107 s, lantern_lines 52 % of hits, lands 62 % of uses); staff (tools/r62b/staff_bot.gd v2) 12/24 IN but 64-74 s (OUT: staff dps ~9.8 vs sword ~6.0) and lantern_lines 63 % of hits. Changes: lantern_lines fairer (the drops from tick 62, 12 ticks apart, spots 80 px apart: 56 px of clear floor between columns); the staff deals x0.62 to him (his lantern drinks spells)",
+  "_reading3": "04:23 reading 3 (shipping rows, K pace 0.94 pinned; lines from 62, 80 px apart; staff x0.62): sword 13/24 OUT by 1 (112.8-119.0 s, crook_turn 36 %), staff 9/24 IN (95-105 s, lantern_lines ~68 % of hits: the staff bot meets the lines at its 150 px), bow 19/24 OUT high (101-103 s). Changes: gaps 34/22 -> 32/20; lantern_lines first drop 62 -> 72 (the first-met sum: lock 20 + 30 + a 40 px step 12 = 62, now 10 to spare); the bow deals x0.8 ; lantern_lines weight 2 -> 1.5 (at range in P1 it was 2 of 3 moves)",
+  "_reading4": "05:15 reading 4 (main merged at 04:40; pace 0.94; gaps 32/20; lines from 72, weight 1.5; bow x0.8, staff x0.62): sword 16/24 OUT high (113-122 s, crook_turn 38 %), staff 7/24 IN but 81-97 s and lantern_lines 64 % of hits, bow 9/24 IN (139-140 s, every claim met). These are the numbers shipped at head 4 (the last read); reading 5 tries sword x0.85, staff x0.5, lines weight 1.0, crook 1.6"
+ }
+}

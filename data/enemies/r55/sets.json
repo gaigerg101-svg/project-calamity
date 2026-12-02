@@ -1,0 +1,117 @@
+{
+ "_about": "Run 55 lane D (docs/goal55/ATTACK_SETS.md; GG 28 Nov 17:48 'more well thought out and more parriable at times'): each route enemy's learnable attack set, read by game/enemies/r55_attack_sets.gd behind F2 WORLD > R55 ATTACK SETS (R55Scope.attack_sets(): never the finale, BEGIN only with R55 BEGIN PARTS). A kind listed here plays its set INSTEAD of Run 54's every-2nd gold count (data/enemies/r54/gold.json); a kind not listed plays Run 54 exactly. Row OFF = Run 54 exactly. Kept out of data/enemies/<kind>.json so the kinds' own data stays Run 54 byte for byte.",
+ "_shape": "kinds.<enemy id> = {attack, string: [{tell: red|gold, tell_f?}, ...], link_f, break_px, break_dy_px} (a STRING: the steps play one after another; a step that is not the last recovers link_f ticks and the next step's tell starts at once; the last step is the attack's own ticks, so a gold finisher is the red attack tick for tick, RULES_E E4) (+ string_every: N = only every Nth use plays the string, the others one plain red blow) | {attack, every: N} (the Nth, 2Nth .. use is gold, Run 54's rule) ; + follow_gold: true (in a pair, its first blow after a lead's shot is gold). pairs[] = {id, lead: [kinds], follow: [kinds], radius_px, dy_px, gap_f, follow_window_f}: one tell at a time among the pair's members within radius_px of each other (the Snow's rule, SnowEnemies.claim, carried to the Wasteland), a lead (the distraction) and a follow (the threat).",
+ "kinds": {
+  "snow_pilgrim": {
+   "attack": "shove",
+   "string": [
+    {
+     "tell": "red"
+    },
+    {
+     "tell": "red",
+     "tell_f": 30
+    },
+    {
+     "tell": "gold"
+    }
+   ],
+   "link_f": 14,
+   "break_px": 120,
+   "break_dy_px": 48,
+   "_why": "THE SLAB DRIVE: shove (red, 36), shove (red, 30), DRIVE (GOLD, the shove's own 36 / 8 / 44). Two pushes you step back from or jump onto the hood, then the third is the one you stand and parry: the slab drops, open x3 for 100 ticks (RULES_E E1). The gold comes 14 + 36 = 50 ticks after the blow before it (E3 >= 14). Every tell >= 30 (first-met rule); the speed is in the 14-tick links. The string breaks when he is farther than 120 px or 48 px above / below (no shoving at air across a room).",
+   "close_px": 36,
+   "close_px_s": 150,
+   "close_f": 24,
+   "_why_close": "close_*: the DRIVE's tell (the string's last) slides it toward him (150 px/s for its first 24 ticks, until he is 36 px in front): a hero the first push knocked back meets the gold drive, not air (the lead's front probe: without it F parried nothing). Only the last tell closes in: with the middle one pursuing too a stand-still player ate 3 a string (6 in 600 ticks)."
+  },
+  "snow_tortoise": {
+   "attack": "snap",
+   "string": [
+    {
+     "tell": "red"
+    },
+    {
+     "tell": "gold"
+    }
+   ],
+   "link_f": 16,
+   "break_px": 140,
+   "break_dy_px": 50,
+   "_why": "THE DOUBLE SNAP: snap (red, 36 / 12), link 16, SNAP (GOLD, the snap's own 36 / 12 / 60). The head comes out twice; the first teaches where it reaches (the crimson ground line), the second is the one to stand and parry (the shell opens, x3 for 100 ticks). Its answer stays FLANK: behind it neither snap reaches. Gold 16 + 36 = 52 ticks after the first snap's blow.",
+   "close_px": 44,
+   "close_px_s": 120,
+   "close_f": 24,
+   "_why_close": "close_*: its gold snap's tell shuffles it toward him (120 px/s for 24 ticks, until he is 44 px in front) so the gold snap reaches the hero the first snap knocked back (at 90 px/s 2 of 3 gold snaps met air in the front probe)."
+  },
+  "snow_bell": {
+   "attack": "toll",
+   "string": [
+    {
+     "tell": "red"
+    },
+    {
+     "tell": "red"
+    }
+   ],
+   "string_every": 3,
+   "link_f": 14,
+   "break_px": 420,
+   "break_dy_px": 240,
+   "_why": "THE PEAL: toll, toll, then a DOUBLE toll (two waves 36 + 8 + 14 = 58 ticks apart) every 3rd beat: '1, 1, 1-2'. A sound wave: never gold (E5). The second wave of the double comes while he is landing from the first: the rhythm is the lesson."
+  },
+  "wl_trooper": {
+   "attack": "lunge",
+   "every": 2,
+   "follow_gold": true,
+   "_why": "Alone (W1, W2's lip): Run 54's every 2nd lunge gold, red first (it is the lunge's teacher). In a pair (THE CROSSFIRE with a Grenadier, THE LANTERN LINE with a Kite): its first lunge after the lead's shot is gold, every other lunge red: dodge the shot, then stand and parry the soldier."
+  },
+  "wl_mule": {
+   "attack": "slam",
+   "every": 2,
+   "follow_gold": true,
+   "_why": "Alone: Run 54's every 2nd slam gold. With a Kite (W4's exam): its first slam after the flare is gold (step out of the line, then parry the hooves, or jump the wave as always)."
+  }
+ },
+ "pairs": [
+  {
+   "id": "wl_pair",
+   "lead": [
+    "wl_grenadier",
+    "wl_kite"
+   ],
+   "follow": [
+    "wl_trooper",
+    "wl_mule"
+   ],
+   "radius_px": 560,
+   "dy_px": 220,
+   "gap_f": 24,
+   "follow_window_f": 120,
+   "_why": "THE WASTELAND PAIR (a distraction and a threat; ROLES_ANIM Doom tiers): the Grenadier's lob or the Kite's flare is the distraction (red, a shot: never gold), the Trooper's lunge or the Mule's slam is the threat. One tell at a time among the members within 560 px (the Snow has had this since Run 37; the Wasteland had none: a coil and a lob could tell at once), 24 ticks after a blow before the next tell. The threat's first blow inside 120 ticks of the lead's blow is GOLD (follow_gold): the shot moves you, the soldier's blow is the one you parry. Ticks and damage of every attack: Run 54's (the contract with lane A).",
+   "lead_gap_f": 48,
+   "_why_gap": "lead_gap_f: after a LEAD's blow the turn is held 48 ticks (not 24): its glob / flare is still in the air; the threat's tell starts after the shot has landed or nearly"
+  }
+ ],
+ "first_tell": {
+  "_why": "RULES R7 (Run 54's six Trials tells under 30): each kind's FIRST use of the attack tells 30; every later use keeps its own quick tell (the swarm's 12, the duelist's 18). The duelist's thrust2 / thrust3 / riposte are follow-ups of a string: unchanged.",
+  "mote_moth": {
+   "dart": 30
+  },
+  "gilt_duelist": {
+   "thrust1": 30
+  },
+  "warded_pilgrim": {
+   "shove": 30
+  },
+  "gullet_miner": {
+   "spit": 30
+  },
+  "hollow_acolyte": {
+   "censer": 30
+  },
+  "ichor_thrall": {
+   "swing": 30
+  }
+ }
+}

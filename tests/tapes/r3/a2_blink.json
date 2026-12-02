@@ -1,0 +1,53 @@
+{
+ "scene": "combat",
+ "preset": "crisp",
+ "spawn": [
+  300,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "dummy_hp": 100000,
+ "slot_a": "umbra",
+ "playtest": {
+  "show_reach": true
+ },
+ "name": "r3_a2_blink",
+ "_about": "Run 03 A2 reel tape for res://rooms/combat/combat_lab.tscn (scene key: combat), about 3 s: the dagger blink (right click) through the first dummy to the right (an X cut, hit flash and freeze on it, dark violet afterimages along the way) and landing in the second dummy's face (the move's own hit), then back to the left through the first one again. SHOW REACH on.",
+ "length": 150,
+ "straw_a_x": 330,
+ "straw_b_x": 420,
+ "mouse": [
+  [
+   0,
+   56,
+   110.0,
+   0.0
+  ],
+  [
+   56,
+   150,
+   -110.0,
+   0.0
+  ]
+ ],
+ "holds": {
+  "weapon_4": [
+   [
+    2,
+    4
+   ]
+  ],
+  "attack_b": [
+   [
+    20,
+    24
+   ],
+   [
+    70,
+    74
+   ]
+  ]
+ }
+}

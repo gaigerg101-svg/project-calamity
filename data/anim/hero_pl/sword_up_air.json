@@ -1,0 +1,160 @@
+{
+ "cell": [
+  64,
+  80
+ ],
+ "anchor": [
+  32,
+  75
+ ],
+ "drawings": [
+  {
+   "name": "windup",
+   "src": "takes/r7_airup_a/raw/f02.png",
+   "hold": 3,
+   "shift": [
+    -1,
+    13
+   ]
+  },
+  {
+   "name": "smear",
+   "src": "takes/r7_airup_a/raw/f04.png",
+   "hold": 1,
+   "shift": [
+    -1,
+    10
+   ]
+  },
+  {
+   "name": "contact",
+   "src": "takes/r7_airup_a/raw/f06.png",
+   "hold": 3,
+   "shift": [
+    -1,
+    6
+   ]
+  },
+  {
+   "name": "follow",
+   "src": "takes/r7_airup_a/raw/f07.png",
+   "hold": 3,
+   "shift": [
+    -1,
+    6
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/r7_airup_rec/raw/f02.png",
+   "hold": 4,
+   "shift": [
+    -1,
+    6
+   ]
+  },
+  {
+   "name": "recover_b",
+   "src": "takes/r7_airup_rec/raw/f04.png",
+   "hold": 4,
+   "shift": [
+    -1,
+    6
+   ]
+  },
+  {
+   "name": "recover_c",
+   "src": "takes/r7_airup_rec/raw/f05.png",
+   "hold": 4,
+   "shift": [
+    -1,
+    6
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  1,
+  3,
+  3,
+  4,
+  4,
+  4
+ ],
+ "ticks": 22,
+ "clip": "sword_up_air",
+ "feet_x": [
+  31.5,
+  31.0,
+  23.5,
+  23.5,
+  23.5,
+  22.5,
+  23.0
+ ],
+ "front_foot_x": [
+  31.5,
+  31.0,
+  34.0,
+  34.0,
+  34.0,
+  35.0,
+  34.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 17,
+   "y": 57,
+   "angle": 135.0,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 45,
+   "y": 41,
+   "angle": 0.0,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 36,
+   "y": 22,
+   "angle": 303.75,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 36,
+   "y": 22,
+   "angle": 270.0,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 36,
+   "y": 22,
+   "angle": 281.25,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 37,
+   "y": 22,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 40,
+   "y": 26,
+   "angle": 337.5,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 A: a new full-body take drawing with an empty hand; the sword layer draws the blade (tools/pixellab/sword_socket.py apply_manual)"
+ }
+}

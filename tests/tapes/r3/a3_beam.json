@@ -1,0 +1,60 @@
+{
+ "name": "r3_a3_beam",
+ "_about": "Run 03 A3 reel tape for res://rooms/combat/combat_lab.tscn (scene key: combat). The Arcanum beam (right click, hold to charge, release) at three aims: level, up 30 degrees, up 54 degrees, over the training dummies. It runs to the first wall or the screen edge, whichever is closer (the old beam stopped at 200 px). Watch: the start flare at the hand, the long violet body with the white core, the burst where it hits a wall, no burst where it leaves the picture.",
+ "scene": "combat",
+ "preset": "crisp",
+ "spawn": [
+  300,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "dummy_hp": 100000,
+ "slot_a": "arcanum",
+ "straw_a_x": 358,
+ "straw_b_x": 520,
+ "length": 230,
+ "mouse": [
+  [
+   0,
+   70,
+   110.0,
+   -12.0
+  ],
+  [
+   70,
+   140,
+   110.0,
+   -64.0
+  ],
+  [
+   140,
+   230,
+   70.0,
+   -96.0
+  ]
+ ],
+ "holds": {
+  "attack_b": [
+   [
+    10,
+    46
+   ],
+   [
+    80,
+    116
+   ],
+   [
+    150,
+    186
+   ]
+  ],
+  "weapon_2": [
+   [
+    2,
+    4
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1207 @@
+{
+ "tracks": {
+  "ost_01_title": {
+   "name": "ost_01_title",
+   "src": "res://audio/mus/ost/ost_01_title.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_01_title.ogg",
+   "before": {
+    "lufs": -16.6,
+    "lra": 9.8,
+    "tp": -4.5
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 9.8,
+    "tp": -3.8
+   },
+   "normalization": "linear",
+   "duration_s": 149.6,
+   "bytes": 3066751,
+   "loop_window": {
+    "duration_s": 149.6,
+    "body_db": -16.55,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 144.1,
+    "tempo": 143.55,
+    "beats": 337,
+    "loop_start": 1.486,
+    "loop_end": 119.583,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -1.74,
+    "seam_min_db_vs_body": -3.31,
+    "seam_max_db_vs_body": 1.46,
+    "seam_min_db_vs_neighbours": -1.3,
+    "seam_peak": 0.619,
+    "loops_simulated": 10
+   }
+  },
+  "ost_05_town": {
+   "name": "ost_05_town",
+   "src": "res://audio/mus/ost/ost_05_town.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_05_town.ogg",
+   "before": {
+    "lufs": -15.4,
+    "lra": 2.8,
+    "tp": -2.8
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 2.8,
+    "tp": -3.4
+   },
+   "normalization": "linear",
+   "duration_s": 134.8,
+   "bytes": 3178765,
+   "loop_window": {
+    "duration_s": 134.8,
+    "body_db": -16.16,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 133.1,
+    "tempo": 107.67,
+    "beats": 233,
+    "loop_start": 7.012,
+    "loop_end": 124.087,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.01,
+    "seam_min_db_vs_body": -0.81,
+    "seam_max_db_vs_body": 1.28,
+    "seam_min_db_vs_neighbours": -0.88,
+    "seam_peak": 0.656,
+    "loops_simulated": 10
+   }
+  },
+  "ost_06_yard": {
+   "name": "ost_06_yard",
+   "src": "res://audio/mus/ost/ost_06_yard.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_06_yard.ogg",
+   "before": {
+    "lufs": -14.8,
+    "lra": 2.2,
+    "tp": -3.5
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 2.1,
+    "tp": -4.6
+   },
+   "normalization": "linear",
+   "duration_s": 115.68,
+   "bytes": 2623795,
+   "loop_window": {
+    "duration_s": 115.68,
+    "body_db": -16.13,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 115.6,
+    "tempo": 117.45,
+    "beats": 220,
+    "loop_start": 3.019,
+    "loop_end": 102.702,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.41,
+    "seam_min_db_vs_body": -0.36,
+    "seam_max_db_vs_body": 2.14,
+    "seam_min_db_vs_neighbours": -1.37,
+    "seam_peak": 0.5813,
+    "loops_simulated": 10
+   }
+  },
+  "ost_09_road": {
+   "name": "ost_09_road",
+   "src": "res://audio/mus/ost/ost_09_road.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_09_road.ogg",
+   "before": {
+    "lufs": -16.3,
+    "lra": 7.8,
+    "tp": -4.4
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 7.7,
+    "tp": -4.0
+   },
+   "normalization": "linear",
+   "duration_s": 149.6,
+   "bytes": 3173645,
+   "loop_window": {
+    "duration_s": 149.6,
+    "body_db": -17.71,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 147.4,
+    "tempo": 136.0,
+    "beats": 299,
+    "loop_start": 15.882,
+    "loop_end": 126.897,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.56,
+    "seam_min_db_vs_body": -0.16,
+    "seam_max_db_vs_body": 2.37,
+    "seam_min_db_vs_neighbours": -0.37,
+    "seam_peak": 0.5733,
+    "loops_simulated": 10
+   }
+  },
+  "ost_10_awakening": {
+   "name": "ost_10_awakening",
+   "src": "res://audio/mus/ost/ost_10_awakening.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_10_awakening.ogg",
+   "before": {
+    "lufs": -14.3,
+    "lra": 8.7,
+    "tp": -3.3
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 8.6,
+    "tp": -5.0
+   },
+   "normalization": "linear",
+   "duration_s": 104.4,
+   "bytes": 2195662,
+   "loop_window": {
+    "duration_s": 104.4,
+    "body_db": -17.0,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 99.5,
+    "tempo": 143.55,
+    "beats": 228,
+    "loop_start": 0.0,
+    "loop_end": 104.4,
+    "loop": false
+   }
+  },
+  "ost_12_choice": {
+   "name": "ost_12_choice",
+   "src": "res://audio/mus/ost/ost_12_choice.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_12_choice.ogg",
+   "before": {
+    "lufs": -15.8,
+    "lra": 6.3,
+    "tp": -3.2
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 6.3,
+    "tp": -3.4
+   },
+   "normalization": "linear",
+   "duration_s": 54.84,
+   "bytes": 1063848,
+   "loop_window": {
+    "duration_s": 54.84,
+    "body_db": -15.52,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 49.4,
+    "tempo": 69.84,
+    "beats": 54,
+    "loop_start": 14.629,
+    "loop_end": 45.859,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.85,
+    "seam_min_db_vs_body": -0.34,
+    "seam_max_db_vs_body": 2.6,
+    "seam_min_db_vs_neighbours": 0.32,
+    "seam_peak": 0.6031,
+    "loops_simulated": 10
+   }
+  },
+  "ost_13_game_over": {
+   "name": "ost_13_game_over",
+   "src": "res://audio/mus/ost/ost_13_game_over.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_13_game_over.ogg",
+   "before": {
+    "lufs": -16.0,
+    "lra": 5.4,
+    "tp": -3.4
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 5.4,
+    "tp": -3.4
+   },
+   "normalization": "linear",
+   "duration_s": 47.4,
+   "bytes": 963254,
+   "loop_window": {
+    "duration_s": 47.4,
+    "body_db": -16.38,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 44.0,
+    "tempo": 143.55,
+    "beats": 87,
+    "loop_start": 0.0,
+    "loop_end": 47.4,
+    "loop": false
+   }
+  },
+  "ost_14_credits": {
+   "name": "ost_14_credits",
+   "src": "res://audio/mus/ost/ost_14_credits.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_14_credits.ogg",
+   "before": {
+    "lufs": -15.6,
+    "lra": 7.5,
+    "tp": -3.8
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 7.4,
+    "tp": -4.2
+   },
+   "normalization": "linear",
+   "duration_s": 209.44,
+   "bytes": 4418103,
+   "loop_window": {
+    "duration_s": 209.44,
+    "body_db": -17.7,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 204.2,
+    "tempo": 143.55,
+    "beats": 481,
+    "loop_start": 0.0,
+    "loop_end": 209.44,
+    "loop": false
+   }
+  },
+  "ost_15_forest_explore": {
+   "name": "ost_15_forest_explore",
+   "src": "res://audio/mus/ost/ost_15_forest_explore.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_15_forest_explore.ogg",
+   "before": {
+    "lufs": -15.4,
+    "lra": 4.8,
+    "tp": -3.7
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 4.8,
+    "tp": -4.1
+   },
+   "normalization": "linear",
+   "duration_s": 134.76,
+   "bytes": 2846752,
+   "loop_window": {
+    "duration_s": 134.76,
+    "body_db": -16.41,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 129.4,
+    "tempo": 123.05,
+    "beats": 256,
+    "loop_start": 7.105,
+    "loop_end": 123.135,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.52,
+    "seam_min_db_vs_body": 0.2,
+    "seam_max_db_vs_body": 1.58,
+    "seam_min_db_vs_neighbours": 0.18,
+    "seam_peak": 0.4807,
+    "loops_simulated": 10
+   }
+  },
+  "ost_16_forest_danger": {
+   "name": "ost_16_forest_danger",
+   "src": "res://audio/mus/ost/ost_16_forest_danger.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_16_forest_danger.ogg",
+   "before": {
+    "lufs": -16.1,
+    "lra": 2.9,
+    "tp": -5.3
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 2.9,
+    "tp": -5.2
+   },
+   "normalization": "linear",
+   "duration_s": 119.84,
+   "bytes": 2567258,
+   "loop_window": {
+    "duration_s": 119.84,
+    "body_db": -16.84,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 116.7,
+    "tempo": 143.55,
+    "beats": 272,
+    "loop_start": 5.178,
+    "loop_end": 109.134,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.53,
+    "seam_min_db_vs_body": 0.1,
+    "seam_max_db_vs_body": 1.46,
+    "seam_min_db_vs_neighbours": -0.18,
+    "seam_peak": 0.5278,
+    "loops_simulated": 10
+   }
+  },
+  "ost_18_snow_explore": {
+   "name": "ost_18_snow_explore",
+   "src": "res://audio/mus/ost/ost_18_snow_explore.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_18_snow_explore.ogg",
+   "before": {
+    "lufs": -16.5,
+    "lra": 10.3,
+    "tp": -4.1
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 10.2,
+    "tp": -3.3
+   },
+   "normalization": "linear",
+   "duration_s": 134.2,
+   "bytes": 2467165,
+   "loop_window": {
+    "duration_s": 134.2,
+    "body_db": -17.11,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 131.3,
+    "tempo": 92.29,
+    "beats": 194,
+    "loop_start": 3.437,
+    "loop_end": 114.707,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 2.68,
+    "seam_min_db_vs_body": 2.57,
+    "seam_max_db_vs_body": 5.07,
+    "seam_min_db_vs_neighbours": 0.96,
+    "seam_peak": 0.7404,
+    "loops_simulated": 10
+   }
+  },
+  "ost_20_wasteland_explore": {
+   "name": "ost_20_wasteland_explore",
+   "src": "res://audio/mus/ost/ost_20_wasteland_explore.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_20_wasteland_explore.ogg",
+   "before": {
+    "lufs": -16.7,
+    "lra": 4.8,
+    "tp": -5.2
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 4.8,
+    "tp": -4.5
+   },
+   "normalization": "linear",
+   "duration_s": 134.52,
+   "bytes": 2683113,
+   "loop_window": {
+    "duration_s": 134.52,
+    "body_db": -16.72,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 131.5,
+    "tempo": 123.05,
+    "beats": 258,
+    "loop_start": 3.228,
+    "loop_end": 118.886,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.51,
+    "seam_min_db_vs_body": -0.15,
+    "seam_max_db_vs_body": 2.55,
+    "seam_min_db_vs_neighbours": 0.55,
+    "seam_peak": 0.5234,
+    "loops_simulated": 10
+   }
+  },
+  "ost_22_cairnspire": {
+   "name": "ost_22_cairnspire",
+   "src": "res://audio/mus/ost/ost_22_cairnspire.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_22_cairnspire.ogg",
+   "before": {
+    "lufs": -14.7,
+    "lra": 4.7,
+    "tp": -2.4
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 4.6,
+    "tp": -3.9
+   },
+   "normalization": "linear",
+   "duration_s": 134.72,
+   "bytes": 2944733,
+   "loop_window": {
+    "duration_s": 134.72,
+    "body_db": -18.22,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 132.1,
+    "tempo": 99.38,
+    "beats": 213,
+    "loop_start": 1.115,
+    "loop_end": 123.484,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.75,
+    "seam_min_db_vs_body": -0.84,
+    "seam_max_db_vs_body": 2.23,
+    "seam_min_db_vs_neighbours": -2.02,
+    "seam_peak": 0.5127,
+    "loops_simulated": 10
+   }
+  },
+  "ost_24_sapheart": {
+   "name": "ost_24_sapheart",
+   "src": "res://audio/mus/ost/ost_24_sapheart.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_24_sapheart.ogg",
+   "before": {
+    "lufs": -16.4,
+    "lra": 2.2,
+    "tp": -5.6
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 2.2,
+    "tp": -5.6
+   },
+   "normalization": "linear",
+   "duration_s": 178.8,
+   "bytes": 3836442,
+   "loop_window": {
+    "duration_s": 178.8,
+    "body_db": -17.36,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 176.2,
+    "tempo": 112.35,
+    "beats": 327,
+    "loop_start": 8.104,
+    "loop_end": 175.543,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.75,
+    "seam_min_db_vs_body": -1.05,
+    "seam_max_db_vs_body": 1.44,
+    "seam_min_db_vs_neighbours": 0.04,
+    "seam_peak": 0.4834,
+    "loops_simulated": 10
+   }
+  },
+  "ost_25_rimefang": {
+   "name": "ost_25_rimefang",
+   "src": "res://audio/mus/ost/ost_25_rimefang.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_25_rimefang.ogg",
+   "before": {
+    "lufs": -16.3,
+    "lra": 2.9,
+    "tp": -4.9
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 2.8,
+    "tp": -4.6
+   },
+   "normalization": "linear",
+   "duration_s": 178.8,
+   "bytes": 3630035,
+   "loop_window": {
+    "duration_s": 178.8,
+    "body_db": -17.39,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 175.9,
+    "tempo": 172.27,
+    "beats": 494,
+    "loop_start": 1.138,
+    "loop_end": 172.71,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -1.51,
+    "seam_min_db_vs_body": -1.38,
+    "seam_max_db_vs_body": 0.85,
+    "seam_min_db_vs_neighbours": 1.15,
+    "seam_peak": 0.5477,
+    "loops_simulated": 10
+   }
+  },
+  "ost_26_iron_procession": {
+   "name": "ost_26_iron_procession",
+   "src": "res://audio/mus/ost/ost_26_iron_procession.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_26_iron_procession.ogg",
+   "before": {
+    "lufs": -16.2,
+    "lra": 3.3,
+    "tp": -5.0
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 3.3,
+    "tp": -4.9
+   },
+   "normalization": "linear",
+   "duration_s": 178.8,
+   "bytes": 3912858,
+   "loop_window": {
+    "duration_s": 178.8,
+    "body_db": -18.19,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 176.3,
+    "tempo": 152.0,
+    "beats": 445,
+    "loop_start": 4.435,
+    "loop_end": 171.874,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.13,
+    "seam_min_db_vs_body": 0.37,
+    "seam_max_db_vs_body": 2.6,
+    "seam_min_db_vs_neighbours": 0.56,
+    "seam_peak": 0.5047,
+    "loops_simulated": 10
+   }
+  },
+  "ost_32_victory": {
+   "name": "ost_32_victory",
+   "src": "res://audio/mus/ost/ost_32_victory.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_32_victory.ogg",
+   "before": {
+    "lufs": -17.7,
+    "lra": 2.9,
+    "tp": -5.2
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 2.9,
+    "tp": -3.8
+   },
+   "normalization": "linear",
+   "duration_s": 29.76,
+   "bytes": 605415,
+   "loop_window": {
+    "duration_s": 29.76,
+    "body_db": -17.64,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 29.7,
+    "tempo": 152.0,
+    "beats": 69,
+    "loop_start": 0.0,
+    "loop_end": 29.76,
+    "loop": false
+   }
+  },
+  "ost_33_final_boss": {
+   "name": "ost_33_final_boss",
+   "src": "res://audio/mus/ost/ost_33_final_boss.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_33_final_boss.ogg",
+   "before": {
+    "lufs": -16.6,
+    "lra": 3.2,
+    "tp": -5.6
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 3.1,
+    "tp": -5.0
+   },
+   "normalization": "linear",
+   "duration_s": 209.6,
+   "bytes": 4586435,
+   "loop_window": {
+    "duration_s": 209.6,
+    "body_db": -18.01,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 206.2,
+    "tempo": 103.36,
+    "beats": 355,
+    "loop_start": 7.198,
+    "loop_end": 199.297,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.74,
+    "seam_min_db_vs_body": -0.66,
+    "seam_max_db_vs_body": 1.38,
+    "seam_min_db_vs_neighbours": -0.14,
+    "seam_peak": 0.5349,
+    "loops_simulated": 10
+   }
+  },
+  "ost_11_shrine_el1": {
+   "name": "ost_11_shrine_el1",
+   "src": "res://audio/mus/ost/ost_11_shrine_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_11_shrine_el1.ogg",
+   "before": {
+    "lufs": -21.4,
+    "lra": 3.5,
+    "tp": -7.4
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 3.0,
+    "tp": -2.1
+   },
+   "normalization": "dynamic",
+   "duration_s": 120.1,
+   "bytes": 2532094,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.41,
+    "intro_end_raw": 1.5,
+    "outro_start_raw": 114.3,
+    "tempo": 60.09,
+    "beats": 111,
+    "loop_start": 12.074,
+    "loop_end": 108.066,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.31,
+    "seam_min_db_vs_body": -2.74,
+    "seam_max_db_vs_body": 1.24,
+    "seam_min_db_vs_neighbours": -3.17,
+    "seam_peak": 0.4355,
+    "loops_simulated": 10
+   }
+  },
+  "ost_11_shrine_el2": {
+   "name": "ost_11_shrine_el2",
+   "src": "res://audio/mus/ost/ost_11_shrine_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_11_shrine_el2.ogg",
+   "before": {
+    "lufs": -16.4,
+    "lra": 3.6,
+    "tp": -0.9
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 3.5,
+    "tp": -1.8
+   },
+   "normalization": "dynamic",
+   "duration_s": 120.1,
+   "bytes": 2599249,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -18.97,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 60.09,
+    "beats": 117,
+    "loop_start": 7.059,
+    "loop_end": 95.062,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 1.62,
+    "seam_min_db_vs_body": 0.01,
+    "seam_max_db_vs_body": 5.88,
+    "seam_min_db_vs_neighbours": 0.66,
+    "seam_peak": 0.6698,
+    "loops_simulated": 10
+   }
+  },
+  "ost_17_deep_forest_el1": {
+   "name": "ost_17_deep_forest_el1",
+   "src": "res://audio/mus/ost/ost_17_deep_forest_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_17_deep_forest_el1.ogg",
+   "before": {
+    "lufs": -15.3,
+    "lra": 2.7,
+    "tp": -1.2
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 1.8,
+    "tp": -2.0
+   },
+   "normalization": "dynamic",
+   "duration_s": 120.1,
+   "bytes": 2555834,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.79,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 80.75,
+    "beats": 136,
+    "loop_start": 10.565,
+    "loop_end": 94.575,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.21,
+    "seam_min_db_vs_body": 0.11,
+    "seam_max_db_vs_body": 2.42,
+    "seam_min_db_vs_neighbours": 0.75,
+    "seam_peak": 0.5941,
+    "loops_simulated": 10
+   }
+  },
+  "ost_17_deep_forest_el2": {
+   "name": "ost_17_deep_forest_el2",
+   "src": "res://audio/mus/ost/ost_17_deep_forest_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_17_deep_forest_el2.ogg",
+   "before": {
+    "lufs": -14.5,
+    "lra": 4.3,
+    "tp": -1.1
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 4.2,
+    "tp": -2.6
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2435318,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.51,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 161.5,
+    "beats": 309,
+    "loop_start": 2.694,
+    "loop_end": 113.685,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -1.03,
+    "seam_min_db_vs_body": -2.95,
+    "seam_max_db_vs_body": 1.48,
+    "seam_min_db_vs_neighbours": -2.07,
+    "seam_peak": 0.5299,
+    "loops_simulated": 10
+   }
+  },
+  "ost_19_snow_danger_el1": {
+   "name": "ost_19_snow_danger_el1",
+   "src": "res://audio/mus/ost/ost_19_snow_danger_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_19_snow_danger_el1.ogg",
+   "before": {
+    "lufs": -12.1,
+    "lra": 2.5,
+    "tp": -0.2
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 2.5,
+    "tp": -4.0
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2693243,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.57,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 152.0,
+    "beats": 300,
+    "loop_start": 1.277,
+    "loop_end": 108.46,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.68,
+    "seam_min_db_vs_body": -0.1,
+    "seam_max_db_vs_body": 0.94,
+    "seam_min_db_vs_neighbours": -0.26,
+    "seam_peak": 0.6047,
+    "loops_simulated": 10
+   }
+  },
+  "ost_19_snow_danger_el2": {
+   "name": "ost_19_snow_danger_el2",
+   "src": "res://audio/mus/ost/ost_19_snow_danger_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_19_snow_danger_el2.ogg",
+   "before": {
+    "lufs": -11.2,
+    "lra": 11.3,
+    "tp": -0.1
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 11.7,
+    "tp": -4.7
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2559403,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -18.22,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 152.0,
+    "beats": 290,
+    "loop_start": 0.859,
+    "loop_end": 114.08,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -2.03,
+    "seam_min_db_vs_body": -3.55,
+    "seam_max_db_vs_body": 0.61,
+    "seam_min_db_vs_neighbours": -2.72,
+    "seam_peak": 0.5083,
+    "loops_simulated": 10
+   }
+  },
+  "ost_21_wasteland_danger_el1": {
+   "name": "ost_21_wasteland_danger_el1",
+   "src": "res://audio/mus/ost/ost_21_wasteland_danger_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_21_wasteland_danger_el1.ogg",
+   "before": {
+    "lufs": -12.4,
+    "lra": 2.4,
+    "tp": -0.4
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 2.4,
+    "tp": -3.5
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2708626,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.8,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 119.1,
+    "tempo": 143.55,
+    "beats": 287,
+    "loop_start": 4.621,
+    "loop_end": 113.871,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -0.56,
+    "seam_min_db_vs_body": -1.39,
+    "seam_max_db_vs_body": 2.08,
+    "seam_min_db_vs_neighbours": -0.45,
+    "seam_peak": 0.6298,
+    "loops_simulated": 10
+   }
+  },
+  "ost_21_wasteland_danger_el2": {
+   "name": "ost_21_wasteland_danger_el2",
+   "src": "res://audio/mus/ost/ost_21_wasteland_danger_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_21_wasteland_danger_el2.ogg",
+   "before": {
+    "lufs": -10.7,
+    "lra": 2.1,
+    "tp": 0.0
+   },
+   "after": {
+    "lufs": -16.2,
+    "lra": 2.1,
+    "tp": -4.8
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2742534,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -18.92,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 143.55,
+    "beats": 287,
+    "loop_start": 1.324,
+    "loop_end": 103.933,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -1.04,
+    "seam_min_db_vs_body": -0.93,
+    "seam_max_db_vs_body": 0.51,
+    "seam_min_db_vs_neighbours": -0.43,
+    "seam_peak": 0.5342,
+    "loops_simulated": 10
+   }
+  },
+  "ost_23_trials_el1": {
+   "name": "ost_23_trials_el1",
+   "src": "res://audio/mus/ost/ost_23_trials_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_23_trials_el1.ogg",
+   "before": {
+    "lufs": -12.2,
+    "lra": 5.6,
+    "tp": 0.2
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 5.6,
+    "tp": -3.7
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2846913,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.74,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 116.2,
+    "tempo": 152.0,
+    "beats": 284,
+    "loop_start": 1.277,
+    "loop_end": 113.267,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -3.43,
+    "seam_min_db_vs_body": -4.85,
+    "seam_max_db_vs_body": -0.02,
+    "seam_min_db_vs_neighbours": -1.93,
+    "seam_peak": 0.555,
+    "loops_simulated": 10
+   }
+  },
+  "ost_23_trials_el2": {
+   "name": "ost_23_trials_el2",
+   "src": "res://audio/mus/ost/ost_23_trials_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_23_trials_el2.ogg",
+   "before": {
+    "lufs": -11.8,
+    "lra": 5.7,
+    "tp": -0.7
+   },
+   "after": {
+    "lufs": -16.1,
+    "lra": 5.7,
+    "tp": -4.8
+   },
+   "normalization": "linear",
+   "duration_s": 110.028,
+   "bytes": 2628363,
+   "loop_window": {
+    "duration_s": 110.028,
+    "body_db": -18.06,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 108.8,
+    "tempo": 152.0,
+    "beats": 257,
+    "loop_start": 2.879,
+    "loop_end": 98.871,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -4.02,
+    "seam_min_db_vs_body": -4.17,
+    "seam_max_db_vs_body": -0.03,
+    "seam_min_db_vs_neighbours": -1.89,
+    "seam_peak": 0.5427,
+    "loops_simulated": 10
+   }
+  },
+  "ost_03_home_el1": {
+   "name": "ost_03_home_el1",
+   "src": "res://audio/mus/ost/ost_03_home_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_03_home_el1.ogg",
+   "before": {
+    "lufs": -16.4,
+    "lra": 7.6,
+    "tp": -2.7
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 7.6,
+    "tp": -2.4
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2490729,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -16.84,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 109.0,
+    "tempo": 143.55,
+    "beats": 280,
+    "loop_start": 1.881,
+    "loop_end": 96.409,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": -2.37,
+    "seam_min_db_vs_body": -4.26,
+    "seam_max_db_vs_body": 1.87,
+    "seam_min_db_vs_neighbours": -1.09,
+    "seam_peak": 0.5946,
+    "loops_simulated": 10
+   }
+  },
+  "ost_08_evening_el1": {
+   "name": "ost_08_evening_el1",
+   "src": "res://audio/mus/ost/ost_08_evening_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_08_evening_el1.ogg",
+   "before": {
+    "lufs": -16.5,
+    "lra": 8.6,
+    "tp": -4.3
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 8.6,
+    "tp": -3.7
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2374709,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -15.9,
+    "intro_end_raw": 27.0,
+    "outro_start_raw": 112.2,
+    "tempo": 143.55,
+    "beats": 277,
+    "loop_start": 29.861,
+    "loop_end": 104.072,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.98,
+    "seam_min_db_vs_body": 0.56,
+    "seam_max_db_vs_body": 1.98,
+    "seam_min_db_vs_neighbours": 1.33,
+    "seam_peak": 0.6275,
+    "loops_simulated": 10
+   }
+  },
+  "ost_34_aurora_el1": {
+   "name": "ost_34_aurora_el1",
+   "src": "res://audio/mus/ost/ost_34_aurora_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_34_aurora_el1.ogg",
+   "before": {
+    "lufs": -16.4,
+    "lra": 4.7,
+    "tp": -2.2
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 4.3,
+    "tp": -1.9
+   },
+   "normalization": "dynamic",
+   "duration_s": 120.1,
+   "bytes": 2437540,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.91,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 92.29,
+    "beats": 187,
+    "loop_start": 7.268,
+    "loop_end": 114.544,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 1.0,
+    "seam_min_db_vs_body": 0.79,
+    "seam_max_db_vs_body": 3.8,
+    "seam_min_db_vs_neighbours": 0.76,
+    "seam_peak": 0.7204,
+    "loops_simulated": 10
+   }
+  },
+  "ost_34_aurora_el2": {
+   "name": "ost_34_aurora_el2",
+   "src": "res://audio/mus/ost/ost_34_aurora_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_34_aurora_el2.ogg",
+   "before": {
+    "lufs": -17.4,
+    "lra": 5.0,
+    "tp": -4.3
+   },
+   "after": {
+    "lufs": -15.9,
+    "lra": 5.0,
+    "tp": -2.9
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2305804,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.59,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 114.3,
+    "tempo": 184.57,
+    "beats": 355,
+    "loop_start": 3.111,
+    "loop_end": 103.909,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 2.72,
+    "seam_min_db_vs_body": 1.7,
+    "seam_max_db_vs_body": 3.02,
+    "seam_min_db_vs_neighbours": 1.42,
+    "seam_peak": 0.6562,
+    "loops_simulated": 10
+   }
+  },
+  "ost_35_climb_el1": {
+   "name": "ost_35_climb_el1",
+   "src": "res://audio/mus/ost/ost_35_climb_el1.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_35_climb_el1.ogg",
+   "before": {
+    "lufs": -14.7,
+    "lra": 6.6,
+    "tp": -1.0
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 6.5,
+    "tp": -2.3
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2568691,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -16.85,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 115.8,
+    "tempo": 123.05,
+    "beats": 237,
+    "loop_start": 7.036,
+    "loop_end": 100.775,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 0.06,
+    "seam_min_db_vs_body": -0.78,
+    "seam_max_db_vs_body": 1.71,
+    "seam_min_db_vs_neighbours": -0.48,
+    "seam_peak": 0.6182,
+    "loops_simulated": 10
+   }
+  },
+  "ost_35_climb_el2": {
+   "name": "ost_35_climb_el2",
+   "src": "res://audio/mus/ost/ost_35_climb_el2.mp3",
+   "ogg": "res://audio/mus/ost/norm/ost_35_climb_el2.ogg",
+   "before": {
+    "lufs": -16.4,
+    "lra": 7.0,
+    "tp": -3.0
+   },
+   "after": {
+    "lufs": -16.0,
+    "lra": 7.0,
+    "tp": -2.5
+   },
+   "normalization": "linear",
+   "duration_s": 120.033,
+   "bytes": 2611418,
+   "loop_window": {
+    "duration_s": 120.033,
+    "body_db": -17.18,
+    "intro_end_raw": 0.0,
+    "outro_start_raw": 120.0,
+    "tempo": 123.05,
+    "beats": 240,
+    "loop_start": 7.5,
+    "loop_end": 117.656,
+    "loop": true,
+    "seam_mode": "bars",
+    "seam_est_db": 1.44,
+    "seam_min_db_vs_body": 1.44,
+    "seam_max_db_vs_body": 2.49,
+    "seam_min_db_vs_neighbours": 2.0,
+    "seam_peak": 0.6355,
+    "loops_simulated": 10
+   }
+  }
+ },
+ "target": {
+  "lufs": -16.0,
+  "tp": -1.5,
+  "lra": 11.0,
+  "rate": 48000,
+  "xfade_s": 2.5
+ }
+}

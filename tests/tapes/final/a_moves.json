@@ -1,0 +1,57 @@
+{
+ "name": "a_moves",
+ "scene": "lab",
+ "note": "Night 02 A4 for the final GIF (main captures it): movement lab, about 10 s. A long fall from the air and a HARD land, run left and stop (skid), run off the ledge (fall, land), a high jump with the apex float and the fall, then E: the hook latches on the underside of a one-way platform, the swing (right pumps it), a jump releases it, the fall and a landing.",
+ "preset": "crisp",
+ "length": 610,
+ "spawn": [
+  1500,
+  180
+ ],
+ "facing": 1,
+ "relics": [
+  "line"
+ ],
+ "holds": {
+  "move_left": [
+   [
+    90,
+    125
+   ],
+   [
+    170,
+    205
+   ]
+  ],
+  "jump": [
+   [
+    250,
+    272
+   ],
+   [
+    510,
+    512
+   ]
+  ],
+  "grapple": [
+   [
+    370,
+    372
+   ]
+  ],
+  "move_right": [
+   [
+    460,
+    502
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   370,
+   640,
+   -30,
+   -100
+  ]
+ ]
+}

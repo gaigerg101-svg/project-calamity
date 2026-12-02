@@ -1,0 +1,41 @@
+{
+ "clip": "wall_cling",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "r12/keys/warm/wall_slide_costume.png",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "cling_a",
+   "src": "takes/r12_wallcling_a/warm/f05.png",
+   "hold": 10,
+   "dx": 15
+  },
+  {
+   "name": "cling_b",
+   "src": "takes/r12_wallcling_a/warm/f06.png",
+   "hold": 10,
+   "dx": 15
+  },
+  {
+   "name": "cling_c",
+   "src": "takes/r12_wallcling_a/warm/f07.png",
+   "hold": 10,
+   "dx": 15
+  },
+  {
+   "name": "cling_d",
+   "src": "takes/r12_wallcling_a/warm/f08.png",
+   "hold": 10,
+   "dx": 15
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

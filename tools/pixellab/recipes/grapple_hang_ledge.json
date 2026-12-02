@@ -1,0 +1,65 @@
+{
+ "clip": "grapple_hang_ledge",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "takes/r12_ledge_d/warm/f03.png",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "hang_0",
+   "src": "takes/r12_ledge_d/warm/f01.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_1",
+   "src": "takes/r12_ledge_d/warm/f02.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_2",
+   "src": "takes/r12_ledge_d/warm/f03.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_3",
+   "src": "takes/r12_ledge_d/warm/f04.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_4",
+   "src": "takes/r12_ledge_d/warm/f05.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_5",
+   "src": "takes/r12_ledge_d/warm/f04.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_6",
+   "src": "takes/r12_ledge_d/warm/f03.png",
+   "hold": 7,
+   "dx": -20
+  },
+  {
+   "name": "hang_7",
+   "src": "takes/r12_ledge_d/warm/f02.png",
+   "hold": 7,
+   "dx": -20
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

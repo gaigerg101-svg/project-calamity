@@ -1,0 +1,38 @@
+{
+ "_about": "tools/r49a/grid.py config. holes: a flat-colour region of one panel (seed in PANEL pixels, the colours exactly as PixelLab painted them) is cut to alpha 0 so the deep band shows through.",
+ "holes": [
+  {
+   "panel": [
+    0,
+    1
+   ],
+   "seed": [
+    440,
+    176
+   ],
+   "colours": [
+    [
+     38,
+     56,
+     108
+    ]
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "panel": [
+    0,
+    1
+   ],
+   "box": [
+    600,
+    204,
+    660,
+    280
+   ],
+   "src_dx": -240
+  }
+ ],
+ "_fills": "fills: a box of one panel (panel pixels) where flat dark leftovers of the style's calm-band slot are filled with shadowed brick (unband()'s detector cannot see a dithered flat patch beside a pier)."
+}

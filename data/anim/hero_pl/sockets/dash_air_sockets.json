@@ -1,0 +1,116 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "dash_air",
+ "cell_size": [
+  96,
+  64
+ ],
+ "strips": {
+  "dash_air": {
+   "dir": "",
+   "mask": "masks/dash_air.png",
+   "drawings": [
+    {
+     "i": 0,
+     "head": [
+      57,
+      19
+     ],
+     "back": [
+      30,
+      24
+     ],
+     "hand": [
+      68,
+      31
+     ],
+     "hand_back": [
+      68,
+      31
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      59,
+      24
+     ]
+    },
+    {
+     "i": 1,
+     "head": [
+      57,
+      18
+     ],
+     "back": [
+      34,
+      24
+     ],
+     "hand": [
+      68,
+      31
+     ],
+     "hand_back": [
+      25,
+      30
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      59,
+      24
+     ]
+    },
+    {
+     "i": 2,
+     "head": [
+      56,
+      19
+     ],
+     "back": [
+      53,
+      24
+     ],
+     "hand": [
+      68,
+      31
+     ],
+     "hand_back": [
+      68,
+      31
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      59,
+      24
+     ]
+    },
+    {
+     "i": 3,
+     "head": [
+      57,
+      18
+     ],
+     "back": [
+      34,
+      24
+     ],
+     "hand": [
+      68,
+      31
+     ],
+     "hand_back": [
+      24,
+      30
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      59,
+      24
+     ]
+    }
+   ]
+  }
+ }
+}

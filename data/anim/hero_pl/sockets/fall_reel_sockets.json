@@ -1,0 +1,84 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "fall_reel",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "fall_reel": {
+   "dir": "",
+   "mask": "masks/fall_reel.png",
+   "drawings": [
+    {
+     "i": 0,
+     "head": [
+      48,
+      19
+     ],
+     "back": [
+      42,
+      25
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      47,
+      26
+     ]
+    },
+    {
+     "i": 1,
+     "head": [
+      45,
+      15
+     ],
+     "back": [
+      38,
+      23
+     ],
+     "boots_px": 0,
+     "feet_show": false,
+     "eye": [
+      43,
+      19
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      13,
+      58
+     ],
+     "foot_r": [
+      19,
+      56
+     ],
+     "head": [
+      42,
+      15
+     ],
+     "back": [
+      30,
+      25
+     ],
+     "hand": [
+      38,
+      30
+     ],
+     "hand_back": [
+      14,
+      43
+     ],
+     "boots_px": 18,
+     "feet_show": true,
+     "ankle_y": 50,
+     "eye": [
+      38,
+      17
+     ]
+    }
+   ]
+  }
+ }
+}

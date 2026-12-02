@@ -1,0 +1,36 @@
+{
+ "_about": "Run 22 lane B (GG F4: a level-up moment, upgrades and progression you can see). The level bar: the Ichor the hero EARNS (an enemy's shards, a broken dummy; never what the Grimoire takes away, never the SHOWCASE purse) fills it. xp = Ichor earned in total to reach that level (level 1 = 0). Every level gives ONE small stat: max_hp (+N health), max_mana (+N mana), damage_pct (+N% damage dealt), and in the second ring crit_pct and move_speed_pct (off by default: see ring2). Read through game/progression/levels.gd and Loadout (level(), level_progress(), level_stat()). F2 SKILLS > R22 LEVELS OFF = Run 21 (no bar, no stats, no moment). ring2 (crit_pct: the chance a hero hit is a crit, x1.5; move_speed_pct: run speed) is a second reward on some levels; it only counts with F2 SKILLS > R22 LEVEL RING 2 ON (default OFF: GG sets feel numbers). story_off: true = the story chain (rooms/showcase, rooms/finale: title, opening, landing room, finale) plays at base stats, no levels, no xp, no card (the Desire fight was tuned there; false lifts it). card_stats (Run 27 T, GG DECIDE default): the level-up moment shows only for these stats (a level of damage_pct or a ring-2 stat is quiet; the stat still applies); card_once_per_room: at most one moment a room. stop_ticks: a hit-stop on him when a level lands (0 = none, the default: GG, no stall; max 30).",
+ "story_off": true,
+ "card_stats": ["max_hp", "max_mana"],
+ "card_once_per_room": true,
+ "max_level": 10,
+ "stop_ticks": 0,
+ "card_ticks": 120,
+ "moment_ticks": 54,
+ "labels": {
+  "max_hp": "HEALTH",
+  "max_mana": "MANA",
+  "damage_pct": "% DAMAGE",
+  "crit_pct": "% CRIT",
+  "move_speed_pct": "% SPEED"
+ },
+ "ring2": [
+  {"level": 3, "stat": "move_speed_pct", "amount": 2},
+  {"level": 5, "stat": "crit_pct", "amount": 2},
+  {"level": 6, "stat": "move_speed_pct", "amount": 2},
+  {"level": 8, "stat": "crit_pct", "amount": 3},
+  {"level": 9, "stat": "move_speed_pct", "amount": 2},
+  {"level": 10, "stat": "crit_pct", "amount": 3}
+ ],
+ "levels": [
+  {"level": 2, "xp": 8, "stat": "max_hp", "amount": 1},
+  {"level": 3, "xp": 20, "stat": "max_mana", "amount": 10},
+  {"level": 4, "xp": 36, "stat": "damage_pct", "amount": 4},
+  {"level": 5, "xp": 56, "stat": "max_hp", "amount": 1},
+  {"level": 6, "xp": 80, "stat": "max_mana", "amount": 10},
+  {"level": 7, "xp": 110, "stat": "damage_pct", "amount": 4},
+  {"level": 8, "xp": 146, "stat": "max_hp", "amount": 1},
+  {"level": 9, "xp": 190, "stat": "max_mana", "amount": 10},
+  {"level": 10, "xp": 240, "stat": "damage_pct", "amount": 6}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "_note": "Run 43 lane L (docs/goal43/ITER_L.md): the Forest's living loops (see data/live_snow.json for the shape).",
+ "place": "forest",
+ "kinds": {},
+ "auto": [],
+ "scenes": {},
+ "scenes_a": {},
+ "_note_r44": "Run 44 A (docs/goal44/ITER_A.md): merged when F2 LIFE > R44 LIVING WORLD is ON. glowcap_pulse = the Deep's glowcap cluster breathing (tools/r44a/glowcap_pulse.py; an overlay on rooms/forest/chunks/d0.tscn Cap1 at its own top-left 268, 253, z just above it).",
+ "r44": {
+  "kinds": {
+   "glowcap_pulse": {
+    "strip": "r44_glowcap_pulse",
+    "driver": "loop",
+    "z": -7,
+    "fps": 8
+   }
+  },
+  "scenes_a": {
+   "deep": [
+    {
+     "kind": "glowcap_pulse",
+     "x": 268,
+     "y": 253
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"sagitta_backstep"
+source = "Night 01 D1 backstep shot; Day 01 GG: no attack moves the hero backwards, so it fires in place (free)."
+type = &"sagitta"
+input_kind = &"down_attack"
+situation = &"ground"
+startup_f = 6
+active_f = 1
+recovery_f = 12
+dash_cancel_from_f = 10
+damage = 2
+hitstop_tier = 1
+impact_tier = &"light"
+knockback_px_s = Vector2(90, -20)
+move_mode = &"free"
+sprite_anim = &"bow_loose"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"shoot"
+grip_mode = &"bow"
+fx_socket = &"bow_string"
+impact_fx_id = &"hit_impact_sagitta"
+release_f = 6
+projectile_id = &"sagitta_arrow"
+projectile_socket = &"bow_string"
+projectile_speed_px_f = 9.0
+projectile_gravity = 0.02
+projectile_angle_deg = 0.0
+projectile_half = 3.0
+projectile_life_f = 60
+close_range_px = 56.0
+close_mult = 0.5
+sfx = &"sfx_swing_light_02"
+sfx_f = 6
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"bow_hit"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 6,
+"sound": &"cast_sagitta_backstep"
+}])
+layer = &"full"
+dirs = 1
+plant = false

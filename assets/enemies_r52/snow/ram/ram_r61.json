@@ -1,0 +1,30 @@
+{
+ "png": "ram_r61.png",
+ "cell": [
+  96,
+  72
+ ],
+ "anchor": [
+  41,
+  71
+ ],
+ "clips": {
+  "charge_strike_r54": {
+   "row": 0,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "raw": true,
+   "loop_from": 0
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61b.py (a part drawn in context by PixelLab on the kind's own drawings); replaces this clip by name only with WORLD > R61 SNOW ON"
+}

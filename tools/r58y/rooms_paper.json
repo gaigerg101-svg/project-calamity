@@ -1,0 +1,33 @@
+{
+  "_what": "Run 58 lane Y: lane T's 14 lessons as grey pieces (room-local px), read from T's paper v1 (docs/goal58/TUTORIAL_DESIGN.md sections 2 and 7, 09:55) for the art preview only; T's own data/story/r58_tutorial.json replaces it when it exists. Origins: standing trainers at the foot centre, hanging ones at the rope pivot, a mark at its top centre, a pit at its top left.",
+  "rooms": [
+    {"id": "move", "ground": [[0, 320, 640, 40]], "plates": [{"x": 320, "cap": "move", "picto": "walk"}],
+     "trainers": [{"kind": "mark", "x": 80, "y": 320}, {"kind": "mark", "x": 560, "y": 320, "lit": true}], "hero": 300},
+    {"id": "jump", "ground": [[0, 320, 640, 40]], "plates": [{"x": 520, "cap": "jump", "picto": "jump"}],
+     "trainers": [{"kind": "block", "x": 170, "y": 320}, {"kind": "block", "x": 450, "y": 320}, {"kind": "log", "x": 590, "y": 312}], "hero": 300},
+    {"id": "hold_jump", "ground": [[0, 320, 640, 40], [380, 256, 180, 16], [120, 192, 180, 16], [380, 128, 236, 16], [616, 128, 24, 192]],
+     "plates": [{"x": 300, "cap": "hold_jump", "picto": "high_jump"}], "trainers": [{"kind": "redbag", "x": 470, "y": 40, "angle": 0.3}],
+     "gate_y": [64, 128], "hero": 200},
+    {"id": "drop", "ground": [[0, 320, 640, 40]], "oneway": [[0, 128, 640, 8], [0, 192, 640, 8], [0, 256, 640, 8]],
+     "plates": [{"x": 420, "cap": "drop", "picto": "drop", "floor_y": 128}], "trainers": [{"kind": "mark", "x": 544, "y": 128, "lit": true}], "hero": 300, "hero_y": 128},
+    {"id": "attack", "ground": [[0, 320, 640, 40]], "plates": [{"x": 340, "cap": "attack", "picto": "attack"}],
+     "trainers": [{"kind": "target", "x": 260, "y": 320}, {"kind": "target", "x": 140, "y": 320, "down": true}, {"kind": "target", "x": 480, "y": 290}], "hero": 210},
+    {"id": "combo", "ground": [[0, 320, 640, 40]], "plates": [{"x": 220, "cap": "combo", "picto": "combo"}],
+     "trainers": [{"kind": "post", "x": 360, "y": 320}, {"kind": "redbag", "x": 440, "y": 200, "angle": -0.4}], "hero": 320},
+    {"id": "air_attack", "ground": [[0, 320, 640, 40]], "plates": [{"x": 400, "cap": "r56_air_attack", "picto": "air_attack"}],
+     "trainers": [{"kind": "sack", "x": 300, "y": 210}, {"kind": "sack", "x": 160, "y": 210}, {"kind": "sack", "x": 480, "y": 180, "angle": 0.35}], "hero": 250},
+    {"id": "dash", "ground": [[0, 320, 220, 40], [420, 320, 220, 40]], "plates": [{"x": 150, "cap": "dash", "picto": "dash"}],
+     "trainers": [{"kind": "pit", "x": 220, "y": 320, "w": 200}, {"kind": "redbag", "x": 320, "y": 150, "angle": 0.5}], "hero": 200},
+    {"id": "parry", "ground": [[0, 320, 640, 40]], "plates": [{"x": 220, "cap": "parry", "picto": "parry"}],
+     "trainers": [{"kind": "gold", "x": 420, "y": 320, "tell": true}], "hero": 360},
+    {"id": "exam", "ground": [[0, 320, 120, 40], [300, 320, 340, 40]], "oneway": [[340, 220, 300, 8]], "plates": [],
+     "trainers": [{"kind": "pit", "x": 120, "y": 320, "w": 180}, {"kind": "sack", "x": 210, "y": 200}, {"kind": "gold", "x": 520, "y": 320}, {"kind": "redbag", "x": 590, "y": 180, "angle": -0.2}], "gate_reps": 4, "hero": 60},
+    {"id": "spar", "ground": [[0, 320, 640, 40]], "plates": [], "trainers": [], "hero": 260, "open": true},
+    {"id": "weapon", "ground": [[0, 320, 640, 40], [480, 272, 80, 16]], "plates": [{"x": 120, "cap": "attack", "picto": "attack"}],
+     "trainers": [{"kind": "target", "x": 300, "y": 320}, {"kind": "target", "x": 520, "y": 272}, {"kind": "target", "x": 420, "y": 300}], "hero": 200},
+    {"id": "special", "ground": [[0, 320, 640, 40]], "plates": [{"x": 260, "cap": "r58_special", "picto": "special"}],
+     "trainers": [{"kind": "iron", "x": 460, "y": 320, "bands": 2}], "hero": 340},
+    {"id": "mana", "ground": [[0, 320, 640, 40]], "plates": [{"x": 340, "cap": "r58_mana", "picto": "mana"}],
+     "trainers": [{"kind": "target", "x": 140, "y": 320}, {"kind": "target", "x": 200, "y": 320}, {"kind": "target", "x": 260, "y": 320}, {"kind": "iron", "x": 440, "y": 320}, {"kind": "gold", "x": 540, "y": 320}], "gate_reps": 2, "hero": 380}
+  ]
+}

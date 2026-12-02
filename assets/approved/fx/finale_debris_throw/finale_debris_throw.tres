@@ -1,0 +1,88 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/finale_debris_throw/finale_debris_throw.png" id="1_dgnwj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6neym"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(0, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0rd8d"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(250, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbfgl"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(500, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tbnae"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(750, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvey2"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(1000, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_up876"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(1250, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bcj6"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(1500, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_km5u5"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(1750, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81ykc"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(2000, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0pod"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(2250, 0, 250, 208)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0qgg"]
+atlas = ExtResource("1_dgnwj")
+region = Rect2(0, 208, 250, 208)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_6neym")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_0rd8d")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_mbfgl")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_tbnae")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_qvey2")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_up876")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_0bcj6")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_km5u5")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_81ykc")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_g0pod")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_w0qgg")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

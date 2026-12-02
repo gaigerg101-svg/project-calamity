@@ -1,0 +1,37 @@
+{
+ "cell": [
+  140,
+  41
+ ],
+ "pivot": [
+  8,
+  35
+ ],
+ "pivot_m": [
+  131,
+  35
+ ],
+ "frames": 29,
+ "rows": 2,
+ "fps": 30,
+ "mode": "frames",
+ "erupt": 19,
+ "angles": [],
+ "mirrored": true,
+ "behaviour": "floor",
+ "source": "pixelfx ice/ice-spikes (cell A, picked by eye: proofs/fx_pick/r38_e_floor_wave.html)",
+ "opts": {
+  "palette": [
+   "#12081a",
+   "#1e2844",
+   "#3a5a88",
+   "#7aa0c8",
+   "#b8d8ee",
+   "#e0314a",
+   "#ff5a5a",
+   "#ffd8c0"
+  ],
+  "reach": 120,
+  "height": 24
+ }
+}

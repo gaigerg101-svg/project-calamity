@@ -1,0 +1,285 @@
+{
+ "frames": [
+  {
+   "filename": "world_worm_spike a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 1",
+   "frame": {
+    "x": 208,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 2",
+   "frame": {
+    "x": 416,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 3",
+   "frame": {
+    "x": 624,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 4",
+   "frame": {
+    "x": 832,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 5",
+   "frame": {
+    "x": 1040,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 6",
+   "frame": {
+    "x": 1248,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 7",
+   "frame": {
+    "x": 1456,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 8",
+   "frame": {
+    "x": 1664,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  },
+  {
+   "filename": "world_worm_spike a000 9",
+   "frame": {
+    "x": 1872,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 132
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_worm_spike.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2080,
+   "h": 132
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/earth-spike",
+   "name": "Earth spike",
+   "fps": 12,
+   "loop": false,
+   "frames": 10,
+   "frameSize": [
+    208,
+    132
+   ],
+   "pivot": [
+    97,
+    125
+   ],
+   "columns": 10,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "umbra",
+   "snap": "ichor,hero_leather,bone,white",
+   "options": {
+    "palette": [
+     "#1a1526",
+     "#3b221f",
+     "#6b4230",
+     "#9c6a42",
+     "#b8a58a",
+     "#d4c4a8",
+     "#f8f2e0",
+     "#ffffff"
+    ],
+    "glow": [
+     "#3b221f",
+     "#8a4410",
+     "#e08a14",
+     "#ffc934",
+     "#fff08a"
+    ],
+    "height": 40
+   }
+  }
+ }
+}

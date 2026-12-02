@@ -1,0 +1,367 @@
+{
+ "note": "Run 39 U item 2: the recipe of every R38 node's REPLAY clip (stage, weapon, owned nodes, key presses, window). tools/r39u/u_clip.gd records the ones with no 'frozen' flag; the five 'frozen' ones were recorded in Run 38 (tools/r38u/u_clip.gd, flat lab, 80 px window) and stay. tests/r39_u_clips_test.gd: every node has a clip and no two recipes (or strips) are the same.",
+ "clips": {
+  "ledge": {
+   "stage": "ledge",
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "ledge"
+   ],
+   "start": [
+    440,
+    232
+   ],
+   "settle": 30,
+   "acts": [
+    {
+     "t": 2,
+     "do": "move_right",
+     "hold": 17
+    },
+    {
+     "leave": 8,
+     "do": "jump",
+     "hold": 14
+    }
+   ],
+   "canvas": [
+    176,
+    98
+   ],
+   "parts": [
+    {
+     "follow": [
+      176,
+      98,
+      0,
+      -10
+     ],
+     "fixed_x": 500,
+     "ymin": 132,
+     "ymax": 232,
+     "dst": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "pull": {
+   "stage": "ledge",
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "reach",
+    "pull"
+   ],
+   "start": [
+    190,
+    320
+   ],
+   "settle": 30,
+   "aim": [
+    302,
+    200
+   ],
+   "acts": [
+    {
+     "t": 8,
+     "do": "grapple",
+     "hold": 30
+    },
+    {
+     "hang": 12,
+     "do": "jump",
+     "hold": 10
+    },
+    {
+     "hang": 12,
+     "do": "move_right",
+     "hold": 30
+    }
+   ],
+   "canvas": [
+    176,
+    96
+   ],
+   "parts": [
+    {
+     "follow": [
+      176,
+      96,
+      30,
+      -10
+     ],
+     "dst": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "well": {
+   "stage": "ledge",
+   "w": "arcanum",
+   "tier": 1,
+   "nodes": [
+    "well"
+   ],
+   "start": [
+    200,
+    320
+   ],
+   "settle": 30,
+   "mana": 4.0,
+   "acts": [],
+   "canvas": [
+    176,
+    96
+   ],
+   "parts": [
+    {
+     "src": [
+      0,
+      0,
+      176,
+      44
+     ],
+     "dst": [
+      0,
+      0
+     ]
+    },
+    {
+     "follow": [
+      176,
+      52,
+      0,
+      4
+     ],
+     "dst": [
+      0,
+      44
+     ]
+    }
+   ]
+  },
+  "magnet": {
+   "stage": "ledge",
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "magnet"
+   ],
+   "start": [
+    300,
+    320
+   ],
+   "settle": 30,
+   "acts": [
+    {
+     "t": 3,
+     "ichor": [
+      168,
+      92
+     ]
+    },
+    {
+     "t": 9,
+     "ichor": [
+      150,
+      70
+     ]
+    },
+    {
+     "t": 15,
+     "ichor": [
+      172,
+      50
+     ]
+    },
+    {
+     "t": 21,
+     "ichor": [
+      120,
+      94
+     ]
+    },
+    {
+     "t": 27,
+     "ichor": [
+      166,
+      78
+     ]
+    }
+   ],
+   "canvas": [
+    176,
+    96
+   ],
+   "parts": [
+    {
+     "src": [
+      0,
+      0,
+      176,
+      96
+     ],
+     "dst": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "heart": {
+   "stage": "ledge",
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [],
+   "start": [
+    200,
+    320
+   ],
+   "settle": 30,
+   "acts": [
+    {
+     "t": 20,
+     "buy": "heart"
+    }
+   ],
+   "canvas": [
+    176,
+    96
+   ],
+   "parts": [
+    {
+     "src": [
+      0,
+      0,
+      176,
+      44
+     ],
+     "dst": [
+      0,
+      0
+     ]
+    },
+    {
+     "follow": [
+      176,
+      52,
+      0,
+      4
+     ],
+     "dst": [
+      0,
+      44
+     ]
+    }
+   ]
+  },
+  "leap": {
+   "stage": "lab",
+   "frozen": true,
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "ledge",
+    "leap"
+   ],
+   "acts": [
+    [
+     6,
+     "jump",
+     22
+    ]
+   ]
+  },
+  "reach": {
+   "stage": "lab",
+   "frozen": true,
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "reach"
+   ],
+   "start": [
+    1490,
+    318
+   ],
+   "acts": [
+    [
+     8,
+     "grapple",
+     40
+    ]
+   ]
+  },
+  "drift": {
+   "stage": "lab",
+   "frozen": true,
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "drift"
+   ],
+   "acts": [
+    [
+     4,
+     "jump",
+     12
+    ],
+    [
+     26,
+     "jump",
+     60
+    ]
+   ]
+  },
+  "ward": {
+   "stage": "lab",
+   "frozen": true,
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "heart",
+    "ward"
+   ],
+   "acts": [
+    [
+     4,
+     "move_right",
+     80
+    ],
+    [
+     14,
+     "dash",
+     1
+    ]
+   ]
+  },
+  "parry": {
+   "stage": "lab",
+   "frozen": true,
+   "w": "ferrum",
+   "tier": 1,
+   "nodes": [
+    "heart",
+    "ward",
+    "parry"
+   ],
+   "acts": [
+    [
+     10,
+     "parry",
+     1
+    ],
+    [
+     44,
+     "parry",
+     1
+    ]
+   ]
+  }
+ }
+}

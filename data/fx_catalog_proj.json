@@ -1,0 +1,893 @@
+{
+ "path_blood": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   120,
+   50
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   47
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_blood/path_blood.png",
+  "json": "res://assets/approved/fx/path_blood/path_blood.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.02,
+    0.08
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_blood/path_blood.tres",
+  "note": "Run 05 C3: blood finisher at tier 4 (grow 1.0)"
+ },
+ "path_blood_g1": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   124,
+   52
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   49
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_blood_g1/path_blood_g1.png",
+  "json": "res://assets/approved/fx/path_blood_g1/path_blood_g1.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.02,
+    0.08
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_blood_g1/path_blood_g1.tres",
+  "note": "Run 05 C3: blood finisher at tier 5 (grow 1.15)"
+ },
+ "path_blood_g2": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   128,
+   54
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   51
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_blood_g2/path_blood_g2.png",
+  "json": "res://assets/approved/fx/path_blood_g2/path_blood_g2.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.02,
+    0.08
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_blood_g2/path_blood_g2.tres",
+  "note": "Run 05 C3: blood finisher at tier 6 (grow 1.3)"
+ },
+ "path_blood_g3": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   132,
+   62
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   54
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_blood_g3/path_blood_g3.png",
+  "json": "res://assets/approved/fx/path_blood_g3/path_blood_g3.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.02,
+    0.08
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_blood_g3/path_blood_g3.tres",
+  "note": "Run 05 C3: blood finisher at tier 7 (grow 1.45)"
+ },
+ "path_blood_t8": {
+  "pixelfx_id": "calamity/path-blood",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   134,
+   68
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   57
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_blood_t8/path_blood_t8.png",
+  "json": "res://assets/approved/fx/path_blood_t8/path_blood_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.02,
+    0.08
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_blood_t8/path_blood_t8.tres",
+  "note": "Run 05 C3: blood finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_ember": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   78,
+   52
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   45
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ember/path_ember.png",
+  "json": "res://assets/approved/fx/path_ember/path_ember.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.2
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ember/path_ember.tres",
+  "note": "Run 05 C3: ember finisher at tier 4 (grow 1.0)"
+ },
+ "path_ember_g1": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   80,
+   56
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   48
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ember_g1/path_ember_g1.png",
+  "json": "res://assets/approved/fx/path_ember_g1/path_ember_g1.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.2
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ember_g1/path_ember_g1.tres",
+  "note": "Run 05 C3: ember finisher at tier 5 (grow 1.15)"
+ },
+ "path_ember_g2": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   51
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ember_g2/path_ember_g2.png",
+  "json": "res://assets/approved/fx/path_ember_g2/path_ember_g2.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.2
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ember_g2/path_ember_g2.tres",
+  "note": "Run 05 C3: ember finisher at tier 6 (grow 1.3)"
+ },
+ "path_ember_g3": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   90,
+   60
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   53
+  ],
+  "frames": 20,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ember_g3/path_ember_g3.png",
+  "json": "res://assets/approved/fx/path_ember_g3/path_ember_g3.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.2
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ember_g3/path_ember_g3.tres",
+  "note": "Run 05 C3: ember finisher at tier 7 (grow 1.45)"
+ },
+ "path_ember_pillar": {
+  "pixelfx_id": "calamity/path-ember",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   96,
+   72
+  ],
+  "fps": 30,
+  "pivot": [
+   2,
+   64
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ember_pillar/path_ember_pillar.png",
+  "json": "res://assets/approved/fx/path_ember_pillar/path_ember_pillar.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.2
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ember_pillar/path_ember_pillar.tres",
+  "note": "Run 05 C3: ember finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_ichor_sigil": {
+  "pixelfx_id": "calamity/path-ichor-sigil",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   56,
+   56
+  ],
+  "fps": 30,
+  "pivot": [
+   27,
+   27
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_ichor_sigil/path_ichor_sigil.png",
+  "json": "res://assets/approved/fx/path_ichor_sigil/path_ichor_sigil.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.12
+   ],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_ichor_sigil/path_ichor_sigil.tres",
+  "note": "Run 12 D: pick 49 B (arcane/rune-circle), the tier 8 Ichor extra of every path finisher; replaces path_smite (GG: the thin vertical beam)"
+ },
+ "path_smite": {
+  "pixelfx_id": "calamity/path-smite",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   72,
+   102
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   94
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_smite/path_smite.png",
+  "json": "res://assets/approved/fx/path_smite/path_smite.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_smite/path_smite.tres",
+  "note": "Run 05 C3: the Ichor extra (holy/smite fork) fired with every tier 8 path finisher"
+ },
+ "path_starfall": {
+  "pixelfx_id": "calamity/path-starfall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   90
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_starfall/path_starfall.png",
+  "json": "res://assets/approved/fx/path_starfall/path_starfall.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1,
+    0.17,
+    0.24
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_starfall/path_starfall.tres",
+  "note": "Run 05 C3: starfall finisher at tier 4 (grow 1.0)"
+ },
+ "path_starfall_g1": {
+  "pixelfx_id": "calamity/path-starfall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   92,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   90
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_starfall_g1/path_starfall_g1.png",
+  "json": "res://assets/approved/fx/path_starfall_g1/path_starfall_g1.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1,
+    0.17,
+    0.24
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_starfall_g1/path_starfall_g1.tres",
+  "note": "Run 05 C3: starfall finisher at tier 5 (grow 1.15)"
+ },
+ "path_starfall_g2": {
+  "pixelfx_id": "calamity/path-starfall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   90
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_starfall_g2/path_starfall_g2.png",
+  "json": "res://assets/approved/fx/path_starfall_g2/path_starfall_g2.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1,
+    0.17,
+    0.24
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_starfall_g2/path_starfall_g2.tres",
+  "note": "Run 05 C3: starfall finisher at tier 6 (grow 1.3)"
+ },
+ "path_starfall_g3": {
+  "pixelfx_id": "calamity/path-starfall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   90
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_starfall_g3/path_starfall_g3.png",
+  "json": "res://assets/approved/fx/path_starfall_g3/path_starfall_g3.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1,
+    0.17,
+    0.24
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_starfall_g3/path_starfall_g3.tres",
+  "note": "Run 05 C3: starfall finisher at tier 7 (grow 1.45)"
+ },
+ "path_starfall_t8": {
+  "pixelfx_id": "calamity/path-starfall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   118,
+   96
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   90
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_starfall_t8/path_starfall_t8.png",
+  "json": "res://assets/approved/fx/path_starfall_t8/path_starfall_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1,
+    0.17,
+    0.24
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_starfall_t8/path_starfall_t8.tres",
+  "note": "Run 05 C3: starfall finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "path_storm": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_storm/path_storm.png",
+  "json": "res://assets/approved/fx/path_storm/path_storm.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0,
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_storm/path_storm.tres",
+  "note": "Run 05 C3: storm finisher at tier 4 (grow 1.0)"
+ },
+ "path_storm_g1": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_storm_g1/path_storm_g1.png",
+  "json": "res://assets/approved/fx/path_storm_g1/path_storm_g1.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0,
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_storm_g1/path_storm_g1.tres",
+  "note": "Run 05 C3: storm finisher at tier 5 (grow 1.15)"
+ },
+ "path_storm_g2": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_storm_g2/path_storm_g2.png",
+  "json": "res://assets/approved/fx/path_storm_g2/path_storm_g2.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0,
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_storm_g2/path_storm_g2.tres",
+  "note": "Run 05 C3: storm finisher at tier 6 (grow 1.3)"
+ },
+ "path_storm_g3": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   86,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_storm_g3/path_storm_g3.png",
+  "json": "res://assets/approved/fx/path_storm_g3/path_storm_g3.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0,
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_storm_g3/path_storm_g3.tres",
+  "note": "Run 05 C3: storm finisher at tier 7 (grow 1.45)"
+ },
+ "path_storm_t8": {
+  "pixelfx_id": "calamity/path-storm",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   98,
+   94
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   79
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_storm_t8/path_storm_t8.png",
+  "json": "res://assets/approved/fx/path_storm_t8/path_storm_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0,
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_storm_t8/path_storm_t8.tres",
+  "note": "Run 05 C3: storm finisher at tier 8 (grow 1.6, gold Ichor)"
+ },
+ "proj_chain_link": {
+  "pixelfx_id": "calamity/chain-link",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   44,
+   68
+  ],
+  "fps": 30,
+  "pivot": [
+   10,
+   34
+  ],
+  "frames": 5,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/proj_chain_link/proj_chain_link.png",
+  "json": "res://assets/approved/fx/proj_chain_link/proj_chain_link.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/proj_chain_link/proj_chain_link.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "proj_missile": {
+  "pixelfx_id": "calamity/arcane-missile",
+  "palette_ramp": "arcanum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -78,
+   -66,
+   -54,
+   -42,
+   -30,
+   -18,
+   -6,
+   6,
+   18,
+   30,
+   42,
+   54,
+   66,
+   78,
+   90
+  ],
+  "size": [
+   32,
+   46
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   23
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/proj_missile/proj_missile.png",
+  "json": "res://assets/approved/fx/proj_missile/proj_missile.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/proj_missile/proj_missile.tres",
+  "row_order": [
+   90,
+   78,
+   66,
+   54,
+   42,
+   30,
+   18,
+   6,
+   -6,
+   -18,
+   -30,
+   -42,
+   -54,
+   -66,
+   -78,
+   -90
+  ]
+ },
+ "status_bleeding": {
+  "pixelfx_id": "calamity/status-mark",
+  "palette_ramp": "ferrum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   28,
+   38
+  ],
+  "fps": 20,
+  "pivot": [
+   14,
+   35
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/status_bleeding/status_bleeding.png",
+  "json": "res://assets/approved/fx/status_bleeding/status_bleeding.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/status_bleeding/status_bleeding.tres",
+  "note": "Run 05 C3: the bleeding status loop on a body (feet at the pivot, 28x48)"
+ },
+ "status_burning": {
+  "pixelfx_id": "calamity/status-mark",
+  "palette_ramp": "umbra",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   52
+  ],
+  "fps": 20,
+  "pivot": [
+   12,
+   49
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/status_burning/status_burning.png",
+  "json": "res://assets/approved/fx/status_burning/status_burning.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/status_burning/status_burning.tres",
+  "note": "Run 05 C3: the burning status loop on a body (feet at the pivot, 28x48)"
+ },
+ "status_shocked": {
+  "pixelfx_id": "calamity/status-mark",
+  "palette_ramp": "arcanum",
+  "kind": "arc",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   44
+  ],
+  "fps": 20,
+  "pivot": [
+   11,
+   41
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/status_shocked/status_shocked.png",
+  "json": "res://assets/approved/fx/status_shocked/status_shocked.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/status_shocked/status_shocked.tres",
+  "note": "Run 05 C3: the shocked status loop on a body (feet at the pivot, 28x48)"
+ }
+}

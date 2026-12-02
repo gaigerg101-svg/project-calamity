@@ -1,0 +1,30 @@
+{
+ "id": "awakening",
+ "kind": "stinger",
+ "label": "AWAKENING",
+ "desc": "the hair whitens a stage: a burst, 2x on him, a dip",
+ "cooldown": 480,
+ "steps": [
+  {
+   "op": "aura",
+   "on": true
+  },
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -24
+  },
+  {
+   "op": "dip",
+   "db": -12,
+   "f": 40
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "unsmash"
+  }
+ ]
+}

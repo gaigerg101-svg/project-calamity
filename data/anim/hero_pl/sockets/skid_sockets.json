@@ -1,0 +1,322 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "skid",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "skid": {
+   "dir": "",
+   "mask": "masks/skid.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      32,
+      59
+     ],
+     "foot_r": [
+      48,
+      53
+     ],
+     "head": [
+      47,
+      12
+     ],
+     "back": [
+      33,
+      26
+     ],
+     "hand": [
+      56,
+      27
+     ],
+     "hand_back": [
+      33,
+      57
+     ],
+     "boots_px": 39,
+     "feet_show": true,
+     "ankle_y": 47,
+     "eye": [
+      48,
+      18
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      31,
+      59
+     ],
+     "foot_r": [
+      60,
+      58
+     ],
+     "head": [
+      38,
+      14
+     ],
+     "back": [
+      29,
+      27
+     ],
+     "hand": [
+      50,
+      28
+     ],
+     "hand_back": [
+      25,
+      36
+     ],
+     "boots_px": 49,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      41,
+      17
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      31,
+      59
+     ],
+     "foot_r": [
+      61,
+      58
+     ],
+     "head": [
+      38,
+      15
+     ],
+     "back": [
+      27,
+      28
+     ],
+     "hand": [
+      50,
+      28
+     ],
+     "hand_back": [
+      25,
+      36
+     ],
+     "boots_px": 43,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      39,
+      21
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      31,
+      59
+     ],
+     "foot_r": [
+      60,
+      59
+     ],
+     "head": [
+      38,
+      15
+     ],
+     "back": [
+      27,
+      28
+     ],
+     "hand": [
+      50,
+      28
+     ],
+     "hand_back": [
+      25,
+      36
+     ],
+     "boots_px": 55,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      39,
+      21
+     ]
+    },
+    {
+     "i": 4,
+     "foot_l": [
+      33,
+      59
+     ],
+     "foot_r": [
+      59,
+      59
+     ],
+     "head": [
+      41,
+      14
+     ],
+     "back": [
+      30,
+      27
+     ],
+     "hand": [
+      53,
+      29
+     ],
+     "hand_back": [
+      28,
+      35
+     ],
+     "boots_px": 58,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      42,
+      20
+     ]
+    },
+    {
+     "i": 5,
+     "foot_l": [
+      36,
+      59
+     ],
+     "foot_r": [
+      56,
+      59
+     ],
+     "head": [
+      44,
+      12
+     ],
+     "back": [
+      34,
+      26
+     ],
+     "hand": [
+      54,
+      32
+     ],
+     "hand_back": [
+      32,
+      36
+     ],
+     "boots_px": 49,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      45,
+      18
+     ]
+    },
+    {
+     "i": 6,
+     "foot_l": [
+      37,
+      58
+     ],
+     "foot_r": [
+      54,
+      59
+     ],
+     "head": [
+      48,
+      12
+     ],
+     "back": [
+      39,
+      26
+     ],
+     "hand": [
+      56,
+      33
+     ],
+     "hand_back": [
+      36,
+      37
+     ],
+     "boots_px": 40,
+     "feet_show": true,
+     "ankle_y": 52,
+     "eye": [
+      49,
+      18
+     ]
+    },
+    {
+     "i": 7,
+     "foot_l": [
+      41,
+      59
+     ],
+     "foot_r": [
+      53,
+      59
+     ],
+     "head": [
+      48,
+      11
+     ],
+     "back": [
+      39,
+      25
+     ],
+     "hand": [
+      55,
+      34
+     ],
+     "hand_back": [
+      38,
+      36
+     ],
+     "boots_px": 57,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      49,
+      17
+     ]
+    },
+    {
+     "i": 8,
+     "foot_l": [
+      40,
+      59
+     ],
+     "foot_r": [
+      53,
+      59
+     ],
+     "head": [
+      47,
+      11
+     ],
+     "back": [
+      39,
+      25
+     ],
+     "hand": [
+      54,
+      57
+     ],
+     "hand_back": [
+      38,
+      36
+     ],
+     "boots_px": 58,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      48,
+      17
+     ]
+    }
+   ]
+  }
+ }
+}

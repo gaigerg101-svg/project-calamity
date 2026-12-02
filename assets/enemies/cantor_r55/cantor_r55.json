@@ -1,0 +1,215 @@
+{
+ "cell": [
+  58,
+  64
+ ],
+ "anchor": [
+  25,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  }
+ },
+ "extra": [
+  {
+   "png": "cantor_atk_r55.png",
+   "cell": [
+    84,
+    68
+   ],
+   "anchor": [
+    32,
+    66
+   ],
+   "clips": {
+    "mote_recover": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      11,
+      5,
+      4,
+      4,
+      4,
+      3,
+      3
+     ],
+     "raw": true
+    },
+    "hook_tell": {
+     "row": 1,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      11
+     ],
+     "raw": true
+    },
+    "hook_strike": {
+     "row": 2,
+     "frames": 2,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      1
+     ],
+     "raw": true
+    },
+    "hook_recover": {
+     "row": 3,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt": {
+     "row": 4,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt_back": {
+     "row": 5,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "parried": {
+     "row": 6,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      8,
+      6,
+      6
+     ],
+     "raw": true
+    },
+    "death": {
+     "row": 7,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4,
+      8
+     ],
+     "raw": true
+    }
+   }
+  },
+  {
+   "png": "cantor_gold_r55.png",
+   "cell": [
+    72,
+    76
+   ],
+   "anchor": [
+    27,
+    74
+   ],
+   "clips": {
+    "mote_tell": {
+     "row": 0,
+     "frames": 9,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      11
+     ],
+     "raw": true
+    },
+    "mote_strike": {
+     "row": 1,
+     "frames": 2,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      1
+     ],
+     "raw": true
+    }
+   }
+  }
+ ],
+ "_about": "Run 55 lane N: tools/r55n/cantor55.py (the Rime Cantor on a rig of rigid parts: PixelLab N03 c1 body, N07 lit lantern, N10 back panel, N04 / N05 key drawings)"
+}

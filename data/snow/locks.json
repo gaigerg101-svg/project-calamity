@@ -1,0 +1,18 @@
+{
+ "_about": "Run 45 W: the Snow's arena locks (game/world/snow/snow_lock.gd). Keyed by layout (\"trail_r38\" = the shaped trail). x / y world px. waves[0] is documentation: the enemies already standing between x_in and x_out when he passes trigger_x (here: the s2_ram of the beat s2_g, x 10190). Later waves drop in from above after a 60 tick breather (the whole fight is about 35-40 s with the ram first: the lead's 20-45 s). cp is the checkpoint set inside the arena.",
+ "trail_r38": [
+  {
+   "id": "s2_lock",
+   "x_in": 9880,
+   "trigger_x": 9910,
+   "x_out": 10500,
+   "floor_y": -40,
+   "cp": [9950, -40],
+   "waves": [
+    [],
+    [{"kind": "pilgrim", "x": 10040}, {"kind": "wisp", "x": 10320, "y": -140}],
+    [{"kind": "pilgrim", "x": 10450}]
+   ]
+  }
+ ]
+}

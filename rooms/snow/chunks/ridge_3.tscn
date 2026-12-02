@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/world/snow/snow_chunk.gd" id="1_chunk"]
+
+[node name="RIDGE_3" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 420.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 130.0, 310.0, 130.0, 310.0, 420.0, 0.0, 420.0), PackedVector2Array(310.0, 320.0, 450.0, 320.0, 450.0, 420.0, 310.0, 420.0), PackedVector2Array(450.0, 130.0, 510.0, 130.0, 550.0, 130.0, 550.0, -110.0, 640.0, -110.0, 640.0, 420.0, 450.0, 420.0)])
+walls = Array[Rect2]([])
+platforms = Array[Rect2]([Rect2(314.0, 272.0, 64.0, 8.0), Rect2(398.0, 225.0, 64.0, 8.0), Rect2(314.0, 178.0, 64.0, 8.0), Rect2(458.0, 70.0, 70.0, 8.0), Rect2(380.0, 10.0, 70.0, 8.0), Rect2(458.0, -50.0, 70.0, 8.0), Rect2(550.0, -166.0, 70.0, 8.0), Rect2(630.0, -222.0, 10.0, 8.0)])
+ice_walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "spawn", "x": 90.0, "y": 130.0, "kind": "wisp", "id": "s5_a"}, {"k": "thin_ice", "x": 302.0, "y": 130.0, "w": 156}])
+greybox = true

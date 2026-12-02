@@ -1,0 +1,32 @@
+{
+ "_about": "Run 63 W (W4, WORLD > R63 WASTELAND; GG 1 Dec: \"wastleland needs more enimies ... a few areas that force up those walls and do mini gaughtlents\"): three sealed arenas on place44 read by game/world/wasteland/r63_gauntlet.gd (SnowLock's rules: the exit wall stands, the entry wall rises at trigger_x, a checkpoint inside, waves drop in after a breather, a death restarts the waves, the last foe down opens both walls and lights the exit beacon; a stalled wave is spent, the arena opens after 120 s whatever is left). Each follows a breather: the picket after w1_a's one trooper, the lorry after the wire rows' lamp (cp_w2_start), the valve after w3_c's pipeline platforming (no foe). floor_y = the ground's walk line at the span (place44.json ground). adds = foes added on his line outside the arenas (standing, placed when he comes within 700 px so their chunk is streamed in). Counts: place44 17 + 17 in the arenas + 2 added = 36 (Run 64 W, 2 Dec 09:45, waves picket 2/2/1/1, lorry 1/1/1/1/1, valve 1/2/1/1/1: K's meter, sword, real damage: picket 30.4 s / 2 hits, lorry 36.5 s / 1, valve 32.2 s / 2, 0 deaths; magic 22.7 / 1, 32.8 / 9 and a death at 11 s in the first two waves (main's waves: the same death, 8 hits), 25.0 / 1. Before: 30 (r63next_w 05:39, K's meter: picket 2 / trooper + grenadier / 1 = 24.8 s, 1 hit; lorry 1 / 1 / 1 = 25.8 s, 1 hit, 0 deaths; valve 1 / trooper + grenadier = 15.1 s, 2 hits; NOT lane-checked. Before: 9 in the arenas + 2 added = 28 (05:12, read with K's fighting meter tools/r38/e_wl_room.tscn at real damage, HP 5, sword: the picket 13.4 s / 1 hit with 3 troopers -> 4 foes; the lorry and the valve 31 / 40 s but 9 / 7 hits and a death each, the place's own grenadier and troopers standing inside their spans -> one foe fewer each; read again: picket 20.1 s / 1 hit, lorry 15.5 s / 1, valve 31.9 s / 5 and a death -> the lorry's second wave two troopers, the valve's first one).",
+ "place44": [
+  {"id": "picket", "x_in": 1980, "trigger_x": 2080, "x_out": 2440, "floor_y": 260, "cp": [2120, 260],
+   "waves": [[{"kind": "trooper", "x": 2240, "y": 260}, {"kind": "trooper", "x": 2380, "y": 260}],
+             [{"kind": "trooper", "x": 2180, "y": 260}, {"kind": "grenadier", "x": 2400, "y": 260}],
+             [{"kind": "trooper", "x": 2300, "y": 260}],
+             [{"kind": "trooper", "x": 2200, "y": 260}]]},
+  {"id": "lorry", "x_in": 4330, "trigger_x": 4420, "x_out": 4790, "floor_y": 320, "cp": [4450, 320],
+   "waves": [[{"kind": "trooper", "x": 4720, "y": 320}],
+             [{"kind": "trooper", "x": 4460, "y": 320}],
+             [{"kind": "trooper", "x": 4740, "y": 320}],
+             [{"kind": "trooper", "x": 4500, "y": 320}],
+             [{"kind": "trooper", "x": 4600, "y": 320}]]},
+  {"id": "valve", "x_in": 14440, "trigger_x": 14580, "x_out": 15040, "floor_y": 320, "cp": [14620, 320],
+   "waves": [[{"kind": "trooper", "x": 14920, "y": 320}],
+             [{"kind": "trooper", "x": 14660, "y": 320}, {"kind": "grenadier", "x": 14960, "y": 320}],
+             [{"kind": "trooper", "x": 14980, "y": 320}],
+             [{"kind": "trooper", "x": 14800, "y": 320}],
+             [{"kind": "trooper", "x": 14700, "y": 320}]]}
+ ],
+ "embers": {
+  "_why": "lane A's burning drums (R63Ember, 20x32, centred on x, bottom on y): the wire field had no light near his line (the lead 04:00): two on its flat floor clear of the wire rows (3500-3604, 3946-4063); two in the picket, one each in the lorry and the valve",
+  "place44": [[3440, 319], [3760, 320], [2130, 260], [2390, 260], [4400, 320], [14700, 320]]
+ },
+ "adds": {
+  "place44": [
+   {"id": "r63_w5_t1", "kind": "trooper", "x": 18700, "y": 262, "why": "w5 (the dark mast far off): 1690 px of flat with one kite: a trooper on his line"},
+   {"id": "r63_w5_g1", "kind": "grenadier", "x": 19250, "y": 255, "why": "w5: a grenadier before the boss's gate"}
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "parry_boss",
+ "kind": "stinger",
+ "label": "PERFECT PARRY ON A BOSS",
+ "desc": "freeze 3 and gold rings",
+ "cooldown": 300,
+ "leads_into": [
+  "finale_t1",
+  "finale_clash"
+ ],
+ "steps": [
+  {
+   "op": "freeze",
+   "f": 3
+  },
+  {
+   "op": "rings",
+   "target": "hero",
+   "dy": 0,
+   "fx": "beat_rings"
+  },
+  {
+   "op": "wait",
+   "f": 3
+  }
+ ]
+}

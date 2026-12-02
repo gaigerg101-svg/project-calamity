@@ -1,0 +1,29 @@
+{
+ "_about": "Run 20 lane A: the hero's warm hit spark (data/fx_picks.json row r20a_spark; proofs/fx_pick/r20_spark/zoom_tall.png, zoom_sky.png): candidate B, pixelfx calamity/hit-impact (the game's spark) in a crimson-ember ramp (never gold: gold is the parry), 5 aim rows, a 1 px ink outline added by tools/r20/fx_r20a_build.py. Candidate A (impacts/hit-spark) read best but is 58-130 px: over the 48 px impact budget at every scale tried. python tools/r20/fx_r20a_build.py all --godot",
+ "hit_spark_warm": {
+  "effect": "calamity/hit-impact",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e8823a",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "impact",
+  "max": 48,
+  "pad": 1,
+  "snap": "ferrum_1,ferrum_2,umbra_3,white,ferrum_3,ferrum_4",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ }
+}

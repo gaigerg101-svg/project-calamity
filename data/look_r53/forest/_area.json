@@ -1,0 +1,37 @@
+{
+  "_about": "Run 53 lane V (F2 WORLD > R53 LOOK BEGIN, OFF: the showcase route): the Forest's bands are Layer_<id> (p0 sky 0.0, gwf 0.12, l3 0.5, l5 0.85, fg 1.5 front). Audit: l3 and l5 were one value (16 vs 14 luma): a teal haze on l3 (and a little on gwf) separates them; the room's PostGrade gets the shadow ink and the corner vignette. flakes: drifting spores near the camera (2 px, slow, parallax 1.3: the Forest's near particle layer).",
+  "haze": {
+    "colour": "3d5a62",
+    "base_from": 0.5,
+    "steps": 24,
+    "gwf": [
+      0.06,
+      0.18
+    ],
+    "l3": [
+      0.14,
+      0.3
+    ]
+  },
+  "grade": {
+    "shadow_amt": 0.15,
+    "vig_1": 0.05,
+    "vig_2": 0.1,
+    "sat": 1.03,
+    "contrast": 1.05,
+    "tint": [
+      0.99,
+      1.0,
+      1.01
+    ]
+  },
+  "flakes": {
+    "n": 10,
+    "size": 2,
+    "colour": "7fa898",
+    "parallax": 1.3,
+    "fall": 0.18,
+    "wind": 0.5,
+    "z": 26
+  }
+}

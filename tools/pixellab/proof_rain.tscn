@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://rooms/light/rain_room.tscn" id="1_room"]
+[ext_resource type="Script" path="res://tools/pixellab/proof_rain.gd" id="2_proof"]
+
+[node name="World" instance=ExtResource("1_room")]
+script = ExtResource("2_proof")

@@ -1,0 +1,67 @@
+{
+ "_about": "Run 57 lane D: the new boss arena's painted art (tools/r57d/arena57.py), read by R57ArenaArt.dress (game/bosses/wasteland/r57/art/r57_arena_art.gd) which lane W's arena calls: the depth bands (WastelandRoom's layer format), the play pictures (the trench floor, its top row ON W's walk line y 296), the watch tower (its plank tops ON W's planks 208 / 128), the seals' panels (children of W's seal bodies). OFF until the lead's look in game.",
+ "on": true,
+ "layers": [
+  {
+   "id": "far_0",
+   "path": "res://art/arenas/wasteland57/far.png",
+   "scroll": 0.08,
+   "x": 0,
+   "y": -12
+  },
+  {
+   "id": "mid_0",
+   "path": "res://art/arenas/wasteland57/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -5
+  }
+ ],
+ "play": [
+  {
+   "path": "res://art/arenas/wasteland57/play_00.png",
+   "x": 0,
+   "y": 296
+  },
+  {
+   "path": "res://art/arenas/wasteland57/play_01.png",
+   "x": 640,
+   "y": 296
+  },
+  {
+   "path": "res://art/arenas/wasteland57/play_02.png",
+   "x": 1280,
+   "y": 296
+  }
+ ],
+ "tower": {
+  "path": "res://art/arenas/wasteland57/tower.png",
+  "x": 1068,
+  "y": 96
+ },
+ "front": [
+  {
+   "path": "res://art/arenas/wasteland57/front_mouth.png",
+   "x": 1,
+   "y": 229
+  },
+  {
+   "path": "res://art/arenas/wasteland57/front_mouth.png",
+   "x": 1834,
+   "y": 229,
+   "flip": true
+  }
+ ],
+ "seals": {
+  "west": "res://art/arenas/wasteland57/seal.png",
+  "west_at": [
+   200,
+   -48
+  ],
+  "east": "res://art/arenas/wasteland57/seal.png",
+  "east_at": [
+   1512,
+   -48
+  ]
+ }
+}

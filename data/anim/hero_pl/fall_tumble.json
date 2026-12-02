@@ -1,0 +1,118 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "tumble_0",
+   "src": "takes/r13_tumble_rot/warm/f00.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_1",
+   "src": "takes/r13_tumble_rot/warm/f01.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_2",
+   "src": "takes/r13_tumble_rot/warm/f02.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_3",
+   "src": "takes/r13_tumble_rot/warm/f03.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_4",
+   "src": "takes/r13_tumble_rot/warm/f04.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_5",
+   "src": "takes/r13_tumble_rot/warm/f05.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_6",
+   "src": "takes/r13_tumble_rot/warm/f06.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tumble_7",
+   "src": "takes/r13_tumble_rot/warm/f07.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "ticks": 24,
+ "clip": "fall_tumble",
+ "feet_x": [
+  35.0,
+  29.0,
+  24.5,
+  40.5,
+  38.5,
+  25.5,
+  29.0,
+  36.0
+ ],
+ "front_foot_x": [
+  35.0,
+  40.5,
+  24.5,
+  40.5,
+  38.5,
+  25.5,
+  29.0,
+  36.0
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

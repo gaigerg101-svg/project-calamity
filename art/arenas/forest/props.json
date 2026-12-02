@@ -1,0 +1,172 @@
+{
+ "room": "forest",
+ "made_by": "tools/r28/w_forest.py (Run 28 lane W)",
+ "room_w": 4800,
+ "floor_y": 320,
+ "plates": {
+  "p0": 640,
+  "gwf": 1139,
+  "l3": 2720,
+  "l5": 4176,
+  "fg": 6880
+ },
+ "parallax": "plate pixel p is on screen at world x = p + L * (1 - scroll), L = the camera's left edge",
+ "items": [
+  {
+   "id": "log_1180",
+   "piece": "gen:forest_ground_0",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    1180,
+    240,
+    125,
+    80
+   ]
+  },
+  {
+   "id": "snag_2820",
+   "piece": "gen:forest_paint_mid",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    2790,
+    220,
+    60,
+    100
+   ]
+  },
+  {
+   "id": "snag_3580",
+   "piece": "gen:forest_paint_mid",
+   "class": "prop",
+   "rule": "props",
+   "layer": "play",
+   "rect": [
+    3550,
+    222,
+    60,
+    98
+   ]
+  },
+  {
+   "id": "ledge_2010_266",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2010,
+    266,
+    82,
+    9
+   ]
+  },
+  {
+   "id": "ledge_2040_212",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2040,
+    212,
+    82,
+    9
+   ]
+  },
+  {
+   "id": "ledge_2010_158",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2010,
+    158,
+    82,
+    9
+   ]
+  },
+  {
+   "id": "ledge_2040_104",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2040,
+    104,
+    82,
+    9
+   ]
+  },
+  {
+   "id": "ledge_2030_40",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2030,
+    40,
+    100,
+    9
+   ]
+  },
+  {
+   "id": "ledge_2142_40",
+   "piece": "ledge:ledge",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2142,
+    40,
+    94,
+    9
+   ]
+  },
+  {
+   "id": "giant_trunk",
+   "piece": "code:trunk_wall",
+   "class": "structure",
+   "rule": "structure",
+   "layer": "play",
+   "rect": [
+    2236,
+    40,
+    64,
+    280
+   ]
+  }
+ ],
+ "removed_r30": [
+  "axe_stump",
+  "axe_stump_2",
+  "axe_stump_3",
+  "bone_pile",
+  "camp_2",
+  "camp_3",
+  "collapsed_hut",
+  "dead_camp",
+  "fence_2",
+  "fence_gate",
+  "fungus_stump",
+  "fungus_stump_1",
+  "hart_skeleton",
+  "log_2960",
+  "log_3500",
+  "log_pile",
+  "old_well",
+  "old_well_2",
+  "sap_buckets",
+  "shrine_2",
+  "stump_shrine",
+  "tipped_cart",
+  "trail_sign",
+  "tree_ward"
+ ]
+}

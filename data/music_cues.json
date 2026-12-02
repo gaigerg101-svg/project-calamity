@@ -1,0 +1,26 @@
+{
+ "_about": "Run 13 contract 4. Music.cue(id) sets the placeholder track's level (0..1) over fade_s seconds. Silent unless F2 MUSIC > PLACEHOLDER is on. Drop GG's file at `track` and it plays; nothing else needs changing.",
+ "track": "res://audio/mus/mus_the_lullaby_that_broke.mp3",
+ "cues": {
+  "p1_calm": {
+   "level": 0.45,
+   "fade_s": 2.0
+  },
+  "swell_1": {
+   "level": 1.0,
+   "fade_s": 6.0
+  },
+  "fall_theme": {
+   "level": 1.0,
+   "fade_s": 0.05
+  },
+  "cut": {
+   "level": 0.0,
+   "fade_s": 0.05
+  },
+  "sting": {
+   "level": 0.7,
+   "fade_s": 0.05
+  }
+ }
+}

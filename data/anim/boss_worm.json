@@ -1,0 +1,16 @@
+{
+ "_about": "The Veinwyrm's pose table (Run 03 B4). Written with the first drawings, kept as the reference for tools/boss_art/worm_art.py (the sheets) and game/bosses/worm/veinwyrm.gd (the head's path). Nothing rotates at runtime: every node is one of 16 drawings (angle index = round(direction / 22.5 deg), 0 = pointing right, clockwise on screen).",
+ "sheets": {
+  "worm_seg": {"cell": 32, "angles": 16, "rows": ["normal", "dark", "crystal (lit overlay, HDR x2.4)"], "body": "rounded bone plate 14 x 22, a seam at each end, a ridge, one amber crystal on the back"},
+  "worm_head": {"cell": 48, "angles": 16, "rows": ["normal closed", "normal open", "dark closed", "dark open", "crystal (lit overlay)"], "body": "skull 30 x 23 with a wedge nose, an amber eye, two back crystals; the mouth is a seam (closed) or a wedge with fangs and a glowing throat (open)"},
+  "worm_tail": {"cell": 32, "angles": 16, "rows": ["normal", "dark", "crystal"], "body": "a cone that tapers behind, one crystal"}
+ },
+ "colours": {"bone": ["#f8f2e0", "#b8a58a", "#9c6a42", "#6b4230"], "outline": "#3b221f", "crystal": ["#8a4410", "#bf5700", "#e8823a"], "lit": ["#ffc934", "#fff08a"], "spit": "enemy_3 / enemy_4 (sickly gold-green) only on the spit and its pool"},
+ "head_paths": {
+  "rear": {"f0": "floor shudders at the exit x (world_worm_quake), head travels under the floor to it", "startup_f": 40, "rise_f": 30, "hold": "sway +-9 px, bob 3 px at rear_h above the floor", "dive": "recovery_f frames, quadratic ease into the floor"},
+  "leap": {"f0": "quake mark", "startup_f": 40, "launch": "ballistic, peak 120 px, g 0.3 px/f^2, lands at the far side", "after": "straight down into the floor, then level under it"},
+  "burst": {"f0": "quake + spike mark under the hero", "startup_f": 36, "launch": "ballistic, peak 150 px, back down in place"},
+  "plea": {"in": "110 f: head slides up onto the ledge, tail dims first, one segment every 8 f", "rest": "chin on the ledge point", "nudge": "pull back 6 px over 60 f, shove 22 px in 8 f, return over 42 f"}
+ },
+ "secondary_motion": "every node trails the one in front (chain follow, spacing 13 px): the body lags, swings and straightens by itself; the head sways and bobs at the top of a rear"
+}

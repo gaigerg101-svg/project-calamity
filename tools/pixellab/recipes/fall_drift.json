@@ -1,0 +1,32 @@
+{
+ "clip": "fall_drift",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "tilt",
+   "src": "takes/r13_drift_a/warm/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "sweep",
+   "src": "takes/r13_drift_a/warm/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "lean",
+   "src": "takes/r13_drift_a/warm/f03.png",
+   "hold": 4
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

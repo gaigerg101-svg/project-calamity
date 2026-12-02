@@ -1,0 +1,43 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  61
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 4,
+   "fps": 4,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 4,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 36 lane B: lantern_bloom, tools/r36/b_enemy_art.py (one PixelLab drawing, the clips made from it)"
+}

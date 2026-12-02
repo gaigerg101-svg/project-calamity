@@ -1,0 +1,105 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "double_jump_0",
+   "src": "takes/s2_dj_flip_a/raw/f01.png",
+   "hold": 2,
+   "shift": [
+    -1,
+    -3
+   ]
+  },
+  {
+   "name": "double_jump_1",
+   "src": "takes/s2_dj_flip_a/raw/f02.png",
+   "hold": 2,
+   "shift": [
+    1,
+    -2
+   ]
+  },
+  {
+   "name": "double_jump_2",
+   "src": "takes/s2_dj_flip_a/raw/f03.png",
+   "hold": 2,
+   "shift": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "double_jump_3",
+   "src": "takes/s2_dj_flip_a/raw/f04.png",
+   "hold": 2,
+   "shift": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "double_jump_4",
+   "src": "takes/s2_dj_flip_a/raw/f06.png",
+   "hold": 2,
+   "shift": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "double_jump_5",
+   "src": "takes/s2_dj_flip_a/raw/f07.png",
+   "hold": 2,
+   "shift": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "double_jump_6",
+   "src": "takes/s2_dj_flip_a/raw/f08.png",
+   "hold": 3,
+   "shift": [
+    -2,
+    -3
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 15,
+ "clip": "double_jump",
+ "feet_x": [
+  26.5,
+  34.5,
+  23.5,
+  32.0,
+  27.3,
+  23.0,
+  43.0
+ ],
+ "front_foot_x": [
+  35.0,
+  34.5,
+  23.5,
+  32.0,
+  27.3,
+  39.5,
+  43.0
+ ]
+}

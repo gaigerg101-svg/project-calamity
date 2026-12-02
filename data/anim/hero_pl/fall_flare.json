@@ -1,0 +1,70 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "swing",
+   "src": "takes/r13_flare_a/warm/f02.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "reach",
+   "src": "takes/r13_flare_a/warm/f04.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "burst",
+   "src": "takes/r13_flare_a/warm/f06.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "open",
+   "src": "takes/r13_flare_a/warm/f08.png",
+   "hold": 6,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  2,
+  3,
+  6
+ ],
+ "ticks": 12,
+ "clip": "fall_flare",
+ "feet_x": [
+  25.0,
+  35.0,
+  35.0,
+  35.0
+ ],
+ "front_foot_x": [
+  25.0,
+  35.0,
+  35.0,
+  35.0
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

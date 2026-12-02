@@ -1,0 +1,64 @@
+{
+ "id": "opening_awaken_r60",
+ "kind": "scene",
+ "label": "OPENING: THE AWAKENING (R60: no close-up)",
+ "desc": "Run 60 O (STORY > R60 OPENING): opening_awaken without the smash / unsmash close-up (GG T5, 15 Nov: \"no camera zooms\"); the same marks on the same ticks",
+ "cooldown": 600,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 10
+  },
+  {
+   "op": "dip",
+   "db": -14,
+   "f": 170
+  },
+  {
+   "op": "mark",
+   "name": "hush"
+  },
+  {
+   "op": "wait",
+   "f": 44
+  },
+  {
+   "op": "wait",
+   "f": 20
+  },
+  {
+   "op": "mark",
+   "name": "ignite"
+  },
+  {
+   "op": "wait",
+   "f": 64
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "mark",
+   "name": "release"
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 14
+  },
+  {
+   "op": "wait",
+   "f": 14
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

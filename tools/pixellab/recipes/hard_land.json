@@ -1,0 +1,37 @@
+{
+ "clip": "hard_land",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "impact",
+   "src": "takes/r13_land_a/warm/f00.png",
+   "hold": 45
+  },
+  {
+   "name": "heave",
+   "src": "takes/r13_land_a/warm/f05.png",
+   "hold": 14
+  },
+  {
+   "name": "push",
+   "src": "takes/r13_land_a/warm/f06.png",
+   "hold": 8
+  },
+  {
+   "name": "up",
+   "src": "takes/r13_land_a/warm/f08.png",
+   "hold": 12
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

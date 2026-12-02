@@ -1,0 +1,18 @@
+{
+ "id": "low_health",
+ "kind": "stinger",
+ "label": "LOW HEALTH",
+ "desc": "crossing to the last point: a grey edge and the sound falls back; never loops",
+ "cooldown": 1800,
+ "steps": [
+  {
+   "op": "edge",
+   "f": 150
+  },
+  {
+   "op": "dip",
+   "db": -6,
+   "f": 90
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/r61s/boss_render.gd" id="1"]
+
+[node name="R61SBossRender" type="Node"]
+script = ExtResource("1")

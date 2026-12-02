@@ -1,0 +1,296 @@
+{
+ "cell": [
+  256,
+  176
+ ],
+ "source": "assets/bosses/rimefang_r46/idle.png",
+ "parts": [
+  {
+   "name": "jaw",
+   "z": 9,
+   "pivot": [
+    204.01,
+    88.0
+   ],
+   "parent": "head",
+   "joint": "head",
+   "bone": [
+    "head",
+    "fang_tip"
+   ]
+  },
+  {
+   "name": "head",
+   "z": 8,
+   "pivot": [
+    186.01,
+    85.99
+   ],
+   "parent": "chest",
+   "joint": "neck",
+   "bone": [
+    "neck",
+    "nose"
+   ]
+  },
+  {
+   "name": "crest",
+   "z": 7,
+   "pivot": [
+    160,
+    72
+   ],
+   "parent": "chest",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "nf_paw",
+   "z": 5,
+   "pivot": [
+    159.16,
+    135.27
+   ],
+   "parent": "nf_lo",
+   "joint": "wrist_near_front",
+   "bone": [
+    "wrist_near_front",
+    "paw_near_front"
+   ]
+  },
+  {
+   "name": "nf_lo",
+   "z": 4,
+   "pivot": [
+    149.89,
+    112.39
+   ],
+   "parent": "nf_up",
+   "joint": "elbow_near_front",
+   "bone": [
+    "elbow_near_front",
+    "wrist_near_front"
+   ]
+  },
+  {
+   "name": "nf_up",
+   "z": 3,
+   "pivot": [
+    156.7,
+    89.51
+   ],
+   "parent": "chest",
+   "joint": "shoulder_near_front",
+   "bone": [
+    "shoulder_near_front",
+    "elbow_near_front"
+   ]
+  },
+  {
+   "name": "ff_paw",
+   "z": -3,
+   "pivot": [
+    199.37,
+    132.19
+   ],
+   "parent": "ff_lo",
+   "joint": "wrist_far_front",
+   "bone": [
+    "wrist_far_front",
+    "paw_far_front"
+   ]
+  },
+  {
+   "name": "ff_lo",
+   "z": -4,
+   "pivot": [
+    183.27,
+    112.39
+   ],
+   "parent": "ff_up",
+   "joint": "elbow_far_front",
+   "bone": [
+    "elbow_far_front",
+    "wrist_far_front"
+   ]
+  },
+  {
+   "name": "nh_paw",
+   "z": 12,
+   "pivot": [
+    75.06,
+    131.56
+   ],
+   "parent": "nh_lo",
+   "joint": "ankle_near_hind",
+   "bone": [
+    "ankle_near_hind",
+    "paw_near_hind"
+   ]
+  },
+  {
+   "name": "nh_lo",
+   "z": 11,
+   "pivot": [
+    91.14,
+    109.91
+   ],
+   "parent": "nh_up",
+   "joint": "knee_near_hind",
+   "bone": [
+    "knee_near_hind",
+    "ankle_near_hind"
+   ]
+  },
+  {
+   "name": "nh_up",
+   "z": 10,
+   "pivot": [
+    102.89,
+    87.03
+   ],
+   "parent": "hips",
+   "joint": "hip_near_hind",
+   "bone": [
+    "hip_near_hind",
+    "knee_near_hind"
+   ]
+  },
+  {
+   "name": "fh_paw",
+   "z": -3,
+   "pivot": [
+    122.06,
+    129.71
+   ],
+   "parent": "fh_lo",
+   "joint": "ankle_far_hind",
+   "bone": [
+    "ankle_far_hind",
+    "paw_far_hind"
+   ]
+  },
+  {
+   "name": "fh_lo",
+   "z": -4,
+   "pivot": [
+    123.29,
+    109.3
+   ],
+   "parent": "fh_up",
+   "joint": "knee_far_hind",
+   "bone": [
+    "knee_far_hind",
+    "ankle_far_hind"
+   ]
+  },
+  {
+   "name": "t5",
+   "z": -2,
+   "pivot": [
+    44,
+    96
+   ],
+   "parent": "t4",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t4",
+   "z": -2,
+   "pivot": [
+    40,
+    118
+   ],
+   "parent": "t3",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t3",
+   "z": -2,
+   "pivot": [
+    56,
+    126
+   ],
+   "parent": "t2",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t2",
+   "z": -2,
+   "pivot": [
+    66,
+    110
+   ],
+   "parent": "t1",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "t1",
+   "z": -2,
+   "pivot": [
+    82,
+    100
+   ],
+   "parent": "hips",
+   "joint": null,
+   "bone": null
+  },
+  {
+   "name": "fh_up",
+   "z": -5,
+   "pivot": [
+    123.9,
+    87.65
+   ],
+   "parent": "hips",
+   "joint": "hip_far_hind",
+   "bone": [
+    "hip_far_hind",
+    "knee_far_hind"
+   ]
+  },
+  {
+   "name": "ff_up",
+   "z": -5,
+   "pivot": [
+    181.43,
+    93.23
+   ],
+   "parent": "chest",
+   "joint": "shoulder_far_front",
+   "bone": [
+    "shoulder_far_front",
+    "elbow_far_front"
+   ]
+  },
+  {
+   "name": "chest",
+   "z": 1,
+   "pivot": [
+    125.0,
+    95.0
+   ],
+   "parent": "hips",
+   "joint": "pelvis",
+   "bone": [
+    "pelvis",
+    "chest"
+   ]
+  },
+  {
+   "name": "hips",
+   "z": 0,
+   "pivot": [
+    125.0,
+    95.0
+   ],
+   "parent": null,
+   "joint": "pelvis",
+   "bone": null
+  }
+ ]
+}

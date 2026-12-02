@@ -1,0 +1,76 @@
+{
+ "id": "lens_warden",
+ "name": "Lens Warden",
+ "family": "human",
+ "_note": "Run 11 lane B, ENEMIES.md row 6. Damage is the doc's halved (hero 5 HP). Its cover is a mantlet it plants on the side it first sees you from.",
+ "hp": 12,
+ "poise": 2,
+ "stagger_f": 72,
+ "speed_px_s": 0,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "weight": "medium",
+ "aura": "family",
+ "verb": "peeks over a tall pavise and fires a charged beam across the room",
+ "answer": "aimed shots over the pavise (from above, or angled down from a platform), or get behind it: the pavise only covers one side",
+ "body": [
+  18,
+  40
+ ],
+ "hurtbox": [
+  -9,
+  -44,
+  18,
+  44
+ ],
+ "hurtbox_stand": [
+  -9,
+  -44,
+  18,
+  44
+ ],
+ "cover_top": -40,
+ "from_above_px": 44,
+ "lock_f": 10,
+ "beam_dmg": 2,
+ "beam_len_px": 640,
+ "sight_px": 420,
+ "cooldown_f": 140,
+ "parry_stagger_f": 60,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "beam": {
+   "tell_f": 40,
+   "active_f": 6,
+   "recover_f": 44,
+   "damage": 2,
+   "tell": "red",
+   "knock": [
+    220,
+    -120
+   ],
+   "tell_at": [
+    12,
+    -36
+   ],
+   "clip_tell": "aim",
+   "clip_attack": "aim",
+   "clip_recover": "aim"
+  }
+ },
+ "sounds": {
+  "tell": "enemy_warden_aim",
+  "attack": "enemy_warden_fire",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "enemy_armor_block",
+  "stagger": ""
+ },
+ "nature_fx": [{"on": "attack", "fx": "en22_warden", "at": [0, 0]}],
+ "attack_fx_r25": [{"on": "attack", "fx": "en25_warden", "at": [0, 0], "flip": true}]
+}

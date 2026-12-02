@@ -1,0 +1,651 @@
+{
+ "_about": "Run 22 lane A (GG_WANTS A11/F5, 'pixelfx much more, for attacks AND upgrades'): the ring-less BIG burst (calamity/big-hit, the picked candidate A of proofs/r22/a/fx_pick/big_burst_ferrum.png) for the combo's last hit and the charged shot, per weapon ramp; the bow's third look (impacts/bullet-impact, pick A of bow_burst_sagitta.png). Each with a 1 px ink outline (tools/r22/a_fx_build.py). Never gold. data/fx_picks.json rows r22a_*",
+ "hit_r22a_ferrum_big": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "star",
+   "height": 12,
+   "spark": 0.3,
+   "seed": 3
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_arcanum_big": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "star",
+   "height": 12,
+   "spark": 0.3,
+   "seed": 3
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_sagitta_big": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "star",
+   "height": 12,
+   "spark": 0.3,
+   "seed": 3
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_sagitta_c": {
+  "effect": "impacts/bullet-impact",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 10
+  },
+  "angles": [
+   -30,
+   0,
+   30
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 40
+ },
+ "hit_r22a_ferrum_cleave_full": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "fan",
+   "height": 12,
+   "spark": 0.3,
+   "seed": 8
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_ferrum_cleave_tap": {
+  "effect": "impacts/hit-spark",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 0
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_ferrum_reaper": {
+  "effect": "melee/claw-swipe",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_ferrum_spin_slash": {
+  "effect": "melee/dagger-flurry",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 45
+ },
+ "hit_r22a_ferrum_charged_cleave": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "radius": 20
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_arcanum_rune_pillar": {
+  "effect": "calamity/sigil-burst",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "reach": 28,
+   "seed": 14
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_arcanum_starfall": {
+  "effect": "calamity/big-hit",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "fan",
+   "height": 12,
+   "spark": 0.3,
+   "seed": 21
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_arcanum_void_orb": {
+  "effect": "melee/dagger-flurry",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 30,
+  "tail_min": 45
+ },
+ "hit_r22a_sagitta_ice_lance": {
+  "effect": "impacts/hit-spark",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 0
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "hit_r22a_sagitta_spirit_arrows": {
+  "effect": "melee/claw-swipe",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "fps": 30,
+  "tail_min": 12
+ },
+ "loco_r22a_heel_spark": {
+  "effect": "calamity/hit-spark",
+  "opts": {
+   "palette": [
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "height": 3,
+   "spark": 0.12,
+   "seed": 4
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "snap": "steel,white",
+  "ramp": "steel",
+  "fps": 30,
+  "tail_min": 6
+ },
+ "hit_r22a_tierup_ferrum": {
+  "effect": "calamity/tier-burst",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "embers",
+   "seed": 5
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 20,
+  "tail_min": 14
+ },
+ "hit_r22a_tierbig_ferrum": {
+  "effect": "calamity/tier-burst",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "rise",
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 20,
+  "tail_min": 14
+ },
+ "hit_r22a_tierup_arcanum": {
+  "effect": "calamity/tier-burst",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "helix",
+   "seed": 9
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 20,
+  "tail_min": 14
+ },
+ "hit_r22a_tierbig_arcanum": {
+  "effect": "calamity/tier-burst",
+  "opts": {
+   "palette": [
+    "#1a1240",
+    "#2e2273",
+    "#5b47c9",
+    "#8f80f0",
+    "#b0a4ff",
+    "#d0c8ff",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "rise",
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "arcanum,white",
+  "ramp": "arcanum",
+  "fps": 20,
+  "tail_min": 14
+ },
+ "hit_r22a_tierup_sagitta": {
+  "effect": "holy/blessing",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta",
+  "ramp": "sagitta",
+  "fps": 15,
+  "tail_min": 6
+ },
+ "hit_r22a_tierbig_sagitta": {
+  "effect": "calamity/tier-burst",
+  "opts": {
+   "palette": [
+    "#06222a",
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#5fe6cc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "shape": "rise",
+   "seed": 7
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "sagitta",
+  "ramp": "sagitta",
+  "fps": 20,
+  "tail_min": 14
+ },
+ "hit_r22a_ferrum_c": {
+  "effect": "calamity/umbra-cut",
+  "opts": {
+   "palette": [
+    "#2a0510",
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#e8823a",
+    "#ff7a66",
+    "#f8f2e0",
+    "#ffffff"
+   ],
+   "radius": 11
+  },
+  "angles": [
+   -90,
+   -45,
+   0,
+   45,
+   90
+  ],
+  "angle_opt": "angle",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "fps": 30,
+  "tail_min": 8
+ }
+}

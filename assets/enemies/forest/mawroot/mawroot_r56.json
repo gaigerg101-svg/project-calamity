@@ -1,0 +1,28 @@
+{
+ "_about": "Run 56 lane A: the first Mawroot's idle re-timed so no drawing is held over 12 ticks (was 14); the same drawings of mawroot_r45.png. Read only while R56Scope.anim() acts.",
+ "png": "mawroot_r45.png",
+ "cell": [
+  120,
+  112
+ ],
+ "anchor": [
+  48,
+  110
+ ],
+ "clips": {
+  "idle_r45": {
+   "row": 3,
+   "frames": 4,
+   "fps": 10,
+   "loop": true,
+   "holds": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "raw": true,
+   "loop_from": 0
+  }
+ }
+}

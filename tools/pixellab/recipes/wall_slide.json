@@ -1,0 +1,65 @@
+{
+ "clip": "wall_slide",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "r12/keys/warm/wall_slide_costume.png",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "slide_0",
+   "src": "takes/r12_slide_b/warm/f00.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_1",
+   "src": "takes/r12_slide_b/warm/f01.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_2",
+   "src": "takes/r12_slide_b/warm/f02.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_3",
+   "src": "takes/r12_slide_b/warm/f03.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_4",
+   "src": "takes/r12_slide_b/warm/f04.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_5",
+   "src": "takes/r12_slide_b/warm/f05.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_6",
+   "src": "takes/r12_slide_b/warm/f06.png",
+   "hold": 4,
+   "dx": 15
+  },
+  {
+   "name": "slide_7",
+   "src": "takes/r12_slide_b/warm/f07.png",
+   "hold": 4,
+   "dx": 15
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

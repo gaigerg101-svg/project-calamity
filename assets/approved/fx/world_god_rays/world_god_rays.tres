@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/world_god_rays/world_god_rays.png" id="1_17v3y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dba1"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(0, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h57w2"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(310, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxt3v"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(620, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufol5"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(930, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j3oeq"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(1240, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1jd5"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(1550, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mfk7n"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(1860, 0, 310, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2i2jk"]
+atlas = ExtResource("1_17v3y")
+region = Rect2(2170, 0, 310, 180)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_2dba1")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_h57w2")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_kxt3v")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_ufol5")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_j3oeq")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_b1jd5")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_mfk7n")
+}, {
+"duration": 30.0,
+"texture": SubResource("AtlasTexture_2i2jk")
+}],
+"loop": 1,
+"name": &"a000",
+"speed": 60.0
+}]

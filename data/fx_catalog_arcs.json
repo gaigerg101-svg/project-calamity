@@ -1,0 +1,454 @@
+{
+ "arc_dagger_flurry": {
+  "pixelfx_id": "calamity/umbra-flurry",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -23,
+   0,
+   23
+  ],
+  "size": [
+   118,
+   106
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   61
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_dagger_flurry/arc_dagger_flurry.png",
+  "json": "res://assets/approved/fx/arc_dagger_flurry/arc_dagger_flurry.json",
+  "act": {
+   "windup": 0.4,
+   "hits": [
+    0.05,
+    0.105,
+    0.16,
+    0.215,
+    0.27,
+    0.325,
+    0.42
+   ],
+   "freeze": 0.12,
+   "recovery": 0.1
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_dagger_flurry/arc_dagger_flurry.tres",
+  "note": "Run 05 B-s2: calamity/umbra-flurry = melee/dagger-flurry with fat lens-shaped crescents (W 9-11, R 17-21) and one broad finishing cut (R 38, W 18); the old one was thin and small. 3 rows (-23, 0, 23) to stay under the 160 px cell cap."
+ },
+ "arc_dagger_thrust": {
+  "pixelfx_id": "melee/thrust",
+  "palette_ramp": "umbra",
+  "kind": "arc_aimed",
+  "angles": [
+   -23,
+   0,
+   23
+  ],
+  "size": [
+   142,
+   122
+  ],
+  "fps": 30,
+  "pivot": [
+   19,
+   51
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_dagger_thrust/arc_dagger_thrust.png",
+  "json": "res://assets/approved/fx/arc_dagger_thrust/arc_dagger_thrust.json",
+  "act": {
+   "windup": 0.46,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.12,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_dagger_thrust/arc_dagger_thrust.tres",
+  "note": "melee/thrust streaks reach 139 px even with reach 50: 5 rows were 144x190 (over the 160 cap), so 3 rows (-23, 0, 23)."
+ },
+ "arc_sword_double": {
+  "pixelfx_id": "melee/double-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   0
+  ],
+  "size": [
+   112,
+   88
+  ],
+  "fps": 30,
+  "pivot": [
+   1,
+   57
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_sword_double/arc_sword_double.png",
+  "json": "res://assets/approved/fx/arc_sword_double/arc_sword_double.json",
+  "act": {
+   "windup": 0.42,
+   "hits": [
+    0.06,
+    0.16
+   ],
+   "freeze": 0.14,
+   "recovery": 0.12
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_sword_double/arc_sword_double.tres",
+  "note": "melee/double-slash is 111 px long forward of the chest: more than one angle row would make the cell taller than 160 (the 9-row cell was 168x222), so one forward row; the game picks it for every aim."
+ },
+ "arc_sword_down": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   60,
+   90
+  ],
+  "size": [
+   94,
+   108
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   43
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_sword_down/arc_sword_down.png",
+  "json": "res://assets/approved/fx/arc_sword_down/arc_sword_down.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_sword_down/arc_sword_down.tres"
+ },
+ "arc_sword_slash": {
+  "pixelfx_id": "calamity/ferrum-slash",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -68,
+   -45,
+   -23,
+   0,
+   23,
+   45,
+   68,
+   90
+  ],
+  "size": [
+   134,
+   144
+  ],
+  "fps": 30,
+  "pivot": [
+   61,
+   71
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_sword_slash/arc_sword_slash.png",
+  "json": "res://assets/approved/fx/arc_sword_slash/arc_sword_slash.json",
+  "act": {
+   "windup": 0.55,
+   "hits": [
+    0.06
+   ],
+   "freeze": 0.14,
+   "recovery": 0.11
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_sword_slash/arc_sword_slash.tres"
+ },
+ "arc_sword_uppercut": {
+  "pixelfx_id": "melee/uppercut",
+  "palette_ramp": "ferrum",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -68,
+   -45,
+   -23
+  ],
+  "size": [
+   120,
+   132
+  ],
+  "fps": 30,
+  "pivot": [
+   50,
+   81
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/arc_sword_uppercut/arc_sword_uppercut.png",
+  "json": "res://assets/approved/fx/arc_sword_uppercut/arc_sword_uppercut.json",
+  "act": {
+   "windup": 0.42,
+   "hits": [
+    0.076
+   ],
+   "freeze": 0.13,
+   "recovery": 0.13
+  },
+  "sprite_frames": "res://assets/approved/fx/arc_sword_uppercut/arc_sword_uppercut.tres"
+ },
+ "fin_earth_spike": {
+  "pixelfx_id": "nature/earth-spike",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   246,
+   140
+  ],
+  "fps": 30,
+  "pivot": [
+   115,
+   125
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_earth_spike/fin_earth_spike.png",
+  "json": "res://assets/approved/fx/fin_earth_spike/fin_earth_spike.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_earth_spike/fin_earth_spike.tres"
+ },
+ "fin_earth_spike_arcanum": {
+  "pixelfx_id": "nature/earth-spike",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   246,
+   140
+  ],
+  "fps": 30,
+  "pivot": [
+   115,
+   125
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_earth_spike_arcanum/fin_earth_spike_arcanum.png",
+  "json": "res://assets/approved/fx/fin_earth_spike_arcanum/fin_earth_spike_arcanum.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_earth_spike_arcanum/fin_earth_spike_arcanum.tres"
+ },
+ "fin_earth_spike_sagitta": {
+  "pixelfx_id": "nature/earth-spike",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   246,
+   140
+  ],
+  "fps": 30,
+  "pivot": [
+   115,
+   125
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_earth_spike_sagitta/fin_earth_spike_sagitta.png",
+  "json": "res://assets/approved/fx/fin_earth_spike_sagitta/fin_earth_spike_sagitta.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_earth_spike_sagitta/fin_earth_spike_sagitta.tres"
+ },
+ "fin_earth_spike_umbra": {
+  "pixelfx_id": "nature/earth-spike",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   246,
+   140
+  ],
+  "fps": 30,
+  "pivot": [
+   115,
+   125
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_earth_spike_umbra/fin_earth_spike_umbra.png",
+  "json": "res://assets/approved/fx/fin_earth_spike_umbra/fin_earth_spike_umbra.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.07
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_earth_spike_umbra/fin_earth_spike_umbra.tres"
+ },
+ "fin_root_snare": {
+  "pixelfx_id": "nature/root-snare",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   114,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   33
+  ],
+  "frames": 53,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_root_snare/fin_root_snare.png",
+  "json": "res://assets/approved/fx/fin_root_snare/fin_root_snare.json",
+  "act": {
+   "windup": 0.16,
+   "hits": [
+    0.4133,
+    1.1667
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_root_snare/fin_root_snare.tres"
+ },
+ "fin_spore_burst": {
+  "pixelfx_id": "nature/spore-burst",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   104,
+   98
+  ],
+  "fps": 30,
+  "pivot": [
+   55,
+   87
+  ],
+  "frames": 57,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_spore_burst/fin_spore_burst.png",
+  "json": "res://assets/approved/fx/fin_spore_burst/fin_spore_burst.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.625
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_spore_burst/fin_spore_burst.tres"
+ },
+ "fin_thorns": {
+  "pixelfx_id": "nature/thorns",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   194,
+   62
+  ],
+  "fps": 30,
+  "pivot": [
+   19,
+   58
+  ],
+  "frames": 46,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_thorns/fin_thorns.png",
+  "json": "res://assets/approved/fx/fin_thorns/fin_thorns.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.08,
+    0.13,
+    0.18,
+    0.23,
+    0.28,
+    0.33
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_thorns/fin_thorns.tres"
+ },
+ "fin_vine_whip": {
+  "pixelfx_id": "nature/vine-whip",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   144,
+   86
+  ],
+  "fps": 30,
+  "pivot": [
+   60,
+   81
+  ],
+  "frames": 40,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/fin_vine_whip/fin_vine_whip.png",
+  "json": "res://assets/approved/fx/fin_vine_whip/fin_vine_whip.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.556
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/fin_vine_whip/fin_vine_whip.tres"
+ }
+}

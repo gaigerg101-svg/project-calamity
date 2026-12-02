@@ -1,0 +1,10 @@
+{
+ "clip": "idle", "canvas": [64, 64], "baseline": 59, "pivot_x": 32, "align": "clip", "loop": true,
+ "drawings": [
+  {"name": "idle_0", "src": "takes/idle_pmm/raw/f00.png", "hold": 10},
+  {"name": "idle_1", "src": "takes/idle_pmm/raw/f01.png", "hold": 10},
+  {"name": "idle_2", "src": "takes/idle_pmm/raw/f02.png", "hold": 10},
+  {"name": "idle_3", "src": "takes/idle_pmm/raw/f03.png", "hold": 10},
+  {"name": "idle_4", "src": "takes/idle_pmm/raw/f04.png", "hold": 10}
+ ]
+}

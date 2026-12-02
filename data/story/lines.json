@@ -1,0 +1,987 @@
+{
+ "_about": "Run 27: every story line in the game (GG and his partner rewrite them here, no code). At most 45 lines (Run 28), each 14 words or fewer, each tagged DRAFT until GG says. {name} = the name typed at BEGIN. who: seren / corvin / desire / card / still. Desire is \"it\" (locked; the concept says \"he\": GG decides). Lane T reads this file (game/story/story_lines.gd); a test counts the lines and the words.",
+ "lines": {
+  "still_world": {
+   "who": "still",
+   "text": "Lie down, both of you. Once, gods walked here, tall as weather.",
+   "tag": "DRAFT",
+   "want": "Corvin (years ago, at the kids' bedside): to get two children to lie down",
+   "beat": 1,
+   "s": 6.3,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "shot_world_2": {
+   "who": "still",
+   "text": "Something hungry came up from the dark. They lay down for good.",
+   "tag": "DRAFT",
+   "want": "Corvin: to tell it plainly, the way his own father did (and name the hunger the player will meet)",
+   "beat": 1,
+   "s": 6.3,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "shot_walk": {
+   "who": "still",
+   "text": "Where they stepped, rivers ran. Where they slept, hills grew.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin (shot cut; kept unsaid)",
+   "beat": 1,
+   "s": 5.8
+  },
+  "shot_fall": {
+   "who": "still",
+   "text": "Then something hungry came up out of the dark, and they fell.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin (shot cut; kept unsaid)",
+   "beat": 1,
+   "s": 6.3
+  },
+  "still_ichor": {
+   "who": "still",
+   "text": "They bleed amber from the rock still. We scrape it for lamps.",
+   "tag": "DRAFT",
+   "want": "Corvin: to make the blood sound like a fact, not a fright",
+   "beat": 1,
+   "s": 6.2,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "still_cost": {
+   "who": "still",
+   "text": "Sometimes it finds a person. One eye lights, like a lamp.",
+   "tag": "DRAFT",
+   "want": "Corvin: to warn them without scaring them",
+   "beat": 1,
+   "s": 5.8,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "shot_forest": {
+   "who": "still",
+   "text": "Down the gorge the forest drinks it. Don't you go down there.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin: to keep them away from the gorge",
+   "beat": 1,
+   "s": 6.2,
+   "rewrite": "r32"
+  },
+  "still_academy": {
+   "who": "still",
+   "text": "Up at Cairnspire they teach the touched not to burn houses down.",
+   "tag": "DRAFT",
+   "want": "Corvin: a story with a good end, for the youngest",
+   "beat": 1,
+   "s": 6.3,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "shot_town": {
+   "who": "still",
+   "text": "And we live on a dead god's shoulder. Wipe your feet.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin: to bring the story home, to this house",
+   "beat": 1,
+   "s": 5.7,
+   "rewrite": "r32"
+  },
+  "shot_kid": {
+   "who": "still",
+   "text": "Did it ever touch Mother?",
+   "tag": "DRAFT",
+   "want": "little Seren: to stay up longer",
+   "beat": 1,
+   "s": 3.0,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "shot_sleep": {
+   "who": "still",
+   "text": "Feet under. Sleep.",
+   "tag": "DRAFT",
+   "want": "Corvin: to not answer",
+   "beat": 1,
+   "s": 2.5,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "mono_cot": {
+   "who": "mono",
+   "text": "A month on this cot. I know the cracks by name.",
+   "tag": "DRAFT",
+   "want": "him: to not get up yet",
+   "beat": 2,
+   "s": 5.5,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "home_whisper": {
+   "who": "desire",
+   "text": "There you are.",
+   "tag": "DRAFT",
+   "want": "Desire: to be half-heard, once (paid off at the awakening)",
+   "beat": 2,
+   "s": 2.5,
+   "route": "r30",
+   "whisper": true
+  },
+  "mono_whisper": {
+   "who": "mono",
+   "text": "Was that Seren? Nobody there.",
+   "tag": "DRAFT",
+   "want": "him: to decide it was nothing",
+   "beat": 2,
+   "s": 3.4,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "obj_cot": {
+   "who": "mono",
+   "text": "My cot. It's got my shape in it now.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "him: to not look at it long",
+   "beat": 2,
+   "s": 4.7,
+   "rewrite": "r32"
+  },
+  "obj_portrait": {
+   "who": "mono",
+   "text": "Mother painted herself the spring the amber found her. One eye lit.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "him: to remember her the right way",
+   "beat": 2,
+   "s": 6.4,
+   "rewrite": "r32"
+  },
+  "obj_sword": {
+   "who": "mono",
+   "text": "Father's guard sword. He stopped oiling it when she died.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "him: to notice what changed in Father",
+   "beat": 2,
+   "s": 5.6,
+   "rewrite": "r32"
+  },
+  "home_corvin": {
+   "who": "corvin",
+   "text": "Seren bought bread. Eat the end, it's going hard.",
+   "tag": "DRAFT",
+   "want": "Corvin: to look after his son without talking about it",
+   "beat": 2,
+   "s": 5.1,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "home_corvin_2": {
+   "who": "corvin",
+   "text": "Her lamp burns Ichor. God's blood. Same stuff that took her.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin: the Ichor named plainly once in the first two minutes (the god's blood) and its cost (it took her), without explaining himself",
+   "beat": 2,
+   "s": 6.0,
+   "rewrite": "r32"
+  },
+  "home_seren_1": {
+   "who": "seren",
+   "text": "Up. I've been patient a whole month. I'm bad at it.",
+   "tag": "DRAFT",
+   "want": "Seren: to get her brother up, with a joke because pleading didn't work",
+   "beat": 2,
+   "s": 5.7,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "home_seren_2": {
+   "who": "seren",
+   "text": "Father's old yard's open again. I told Tam you'd be there.",
+   "tag": "DRAFT",
+   "want": "Seren: to give him a reason to come out that isn't 'you're sad'",
+   "beat": 2,
+   "s": 5.9,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "home_seren_3": {
+   "who": "seren",
+   "text": "Wash your face. You've got the blanket printed on it.",
+   "tag": "DRAFT",
+   "want": "Seren: to tease, so it isn't a big moment",
+   "beat": 2,
+   "s": 5.5,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "home_corvin_3": {
+   "who": "corvin",
+   "text": "Go on. Mind the step, it's loose.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Corvin: to let him go out the door without making it a thing",
+   "beat": 2,
+   "s": 4.0,
+   "rewrite": "r32"
+  },
+  "town_v1": {
+   "who": "villager",
+   "text": "Third tree this month, black at the root. Closer every time.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Bram the woodcutter: to complain about his winter",
+   "beat": 3,
+   "s": 6.0,
+   "resident": "woodcutter",
+   "voice": "v_wood",
+   "rewrite": "r32"
+  },
+  "town_v1b": {
+   "who": "villager",
+   "text": "Smell that? Honey gone off, and I told the council in spring.",
+   "tag": "DRAFT",
+   "want": "Bram: to be right about something",
+   "beat": 3,
+   "s": 6.2,
+   "route": "r30",
+   "resident": "woodcutter",
+   "voice": "v_wood",
+   "rewrite": "r32"
+  },
+  "town_v2": {
+   "who": "villager",
+   "text": "Elara's boy, up! Mind your hands don't go cold like hers.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Old Tam the amber scraper (knew Elara): the touched cost, said as gossip",
+   "beat": 3,
+   "s": 5.8,
+   "resident": "goatherd",
+   "voice": "v_goat",
+   "rewrite": "r32"
+  },
+  "town_v2b": {
+   "who": "villager",
+   "text": "Jory swears something walks the old road. Jory also swears he sings.",
+   "tag": "DRAFT",
+   "want": "Old Tam: to say the scary part like gossip about her son",
+   "beat": 3,
+   "s": 6.5,
+   "route": "r30",
+   "resident": "goatherd",
+   "voice": "v_goat",
+   "rewrite": "r32"
+  },
+  "town_v3": {
+   "who": "villager",
+   "text": "Dark's come eleven minutes earlier since harvest. Council wants lamps by four.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Hesk the lamplighter (Corvin's old watch partner): to count the dark",
+   "beat": 3,
+   "s": 6.8,
+   "resident": "lamplighter",
+   "voice": "v_lamp",
+   "rewrite": "r32"
+  },
+  "town_v4": {
+   "who": "villager",
+   "text": "I drew the god. That bump's his shoulder. We're on it.",
+   "tag": "DRAFT",
+   "want": "Pell (Tam's granddaughter, chalk on every wall): to show off her picture",
+   "beat": 3,
+   "s": 5.8,
+   "route": "r30",
+   "resident": "child",
+   "voice": "v_kid",
+   "rewrite": "r32"
+  },
+  "town_notice": {
+   "who": "look",
+   "text": "CAIRNSPIRE. The trial of the touched, at the new moon.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "the notice: the academy's call (seen, not explained yet)",
+   "beat": 3,
+   "s": 5.5,
+   "rewrite": "r32"
+  },
+  "town_seren_1": {
+   "who": "seren",
+   "text": "Yard's past the mill. Keep up, old man.",
+   "tag": "DRAFT",
+   "want": "Seren: to walk ahead and keep him moving",
+   "beat": 3,
+   "s": 4.5,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "town_seren_wait": {
+   "who": "seren",
+   "text": "Took your time. I counted.",
+   "tag": "DRAFT",
+   "want": "Seren: to tease him for being slow",
+   "beat": 3,
+   "s": 3.4,
+   "route": "r30"
+  },
+  "train_1": {
+   "who": "seren",
+   "text": "Father's yard. Nobody's trained here since the rot came up.",
+   "tag": "DRAFT",
+   "want": "Seren: to make the place matter",
+   "beat": 4,
+   "s": 5.7,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "train_move": {
+   "who": "seren",
+   "text": "Walk me to the stile. Let's see if your legs remember.",
+   "tag": "DRAFT",
+   "want": "Seren: to check his legs work before anything else",
+   "beat": 4,
+   "s": 5.8,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "train_jump": {
+   "who": "seren",
+   "text": "Over it, up the hay. I did this at six.",
+   "tag": "DRAFT",
+   "want": "Seren: to get him up and over, with a reason from their life",
+   "beat": 4,
+   "s": 5.0,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "train_post": {
+   "who": "seren",
+   "text": "Two punches and a kick. Father did it while his supper cooled.",
+   "tag": "DRAFT",
+   "want": "Seren: to hand him Father's drill",
+   "beat": 4,
+   "s": 6.3,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "train_post_done": {
+   "who": "seren",
+   "text": "There's the old you. Don't get smug.",
+   "tag": "DRAFT",
+   "want": "Seren: to show she's relieved, then hide it",
+   "beat": 4,
+   "s": 4.2,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "train_sack": {
+   "who": "seren",
+   "text": "Kick the sack from the air. Father called it 'the wolf'.",
+   "tag": "DRAFT",
+   "want": "Seren: to teach the air kick with a reason",
+   "beat": 4,
+   "s": 5.8,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "mono_training": {
+   "who": "mono",
+   "text": "My arms are shaking. At least they're doing something.",
+   "tag": "DRAFT",
+   "want": "him: to feel his body is his again",
+   "beat": 4,
+   "s": 5.2,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "spar_start": {
+   "who": "seren",
+   "text": "Now me. I'll go easy on you, probably.",
+   "tag": "DRAFT",
+   "want": "Seren: the light pressure, and to see if he's still in there",
+   "beat": 4,
+   "s": 4.5,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "spar_stop": {
+   "who": "seren",
+   "text": "Enough. You drop your left shoulder, same as Father.",
+   "tag": "DRAFT",
+   "want": "Seren: to stop before it gets serious, and to give him Father",
+   "beat": 4,
+   "s": 5.2,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "eve_1": {
+   "who": "seren",
+   "text": "The riders came while you slept. They're testing anyone the amber touched.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Seren: to tell him what she already decided for both of them",
+   "beat": 5,
+   "s": 6.7,
+   "rewrite": "r32"
+  },
+  "eve_2": {
+   "who": "seren",
+   "text": "You lit the hearth from the cot, just by looking. I saw.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Seren: to tell him why it's him, gently",
+   "beat": 5,
+   "s": 6.1,
+   "rewrite": "r32"
+  },
+  "eve_3": {
+   "who": "seren",
+   "text": "I've packed for both of us. You're carrying the heavy one.",
+   "tag": "DRAFT",
+   "want": "Seren: to make the leaving real, with a joke (the goat line cut: GG 18 Nov)",
+   "beat": 5,
+   "s": 5.9,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "eve_corvin": {
+   "who": "corvin",
+   "text": "Take my cloak. The north road's colder than it looks.",
+   "tag": "DRAFT",
+   "want": "Corvin (from inside): to say goodbye without saying it",
+   "beat": 5,
+   "s": 4.2,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "card_later": {
+   "who": "card",
+   "text": "Two weeks later",
+   "tag": "DRAFT",
+   "want": "the card",
+   "beat": 5,
+   "s": 2.5,
+   "route": "r27"
+  },
+  "road_tease": {
+   "who": "seren",
+   "text": "You walk like Father now. Slow, and sulking about it.",
+   "tag": "DRAFT",
+   "want": "Seren: to tease him back into talking (he never answers)",
+   "beat": 6,
+   "s": 5.5,
+   "route": "r30"
+  },
+  "mono_road": {
+   "who": "mono",
+   "text": "The river smells sweet down there. Like honey gone off.",
+   "tag": "DRAFT",
+   "want": "him: to notice the rot has followed them out of town",
+   "beat": 6,
+   "s": 5.5,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "road_seren": {
+   "who": "seren",
+   "text": "Grey ferns, this far out. Don't tell Bram he was right.",
+   "tag": "DRAFT",
+   "want": "Seren: to fill the silence, and to notice the rot",
+   "beat": 6,
+   "s": 5.8,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "bridge_1": {
+   "who": "seren",
+   "text": "Two hundred years old. Let's not be the year it breaks.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Seren: to keep him safe on a bad bridge without fussing",
+   "beat": 6,
+   "s": 5.8,
+   "rewrite": "r32"
+  },
+  "mono_bridge": {
+   "who": "mono",
+   "text": "The planks give like wet bread.",
+   "tag": "DRAFT",
+   "want": "him: to notice too late",
+   "beat": 6,
+   "s": 3.2,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "bridge_2": {
+   "who": "seren",
+   "text": "{name}!",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Seren: to catch him (the one time she uses his name)",
+   "beat": 6,
+   "s": 1.7,
+   "cuts": true
+  },
+  "awaken_hush": {
+   "who": "desire",
+   "text": "There you are.",
+   "tag": "DRAFT",
+   "want": "Desire: to be recognised (the whisper from home, now a voice)",
+   "beat": 7,
+   "s": 2.5,
+   "route": "r30"
+  },
+  "awaken_1": {
+   "who": "desire",
+   "text": "I'm the hungry thing from your father's story. I've been watching.",
+   "tag": "DRAFT",
+   "want": "Desire: to say plainly who it is, warmly, and that it knows him",
+   "beat": 7,
+   "s": 6.2,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "awaken_2": {
+   "who": "desire",
+   "text": "Your sister can't reach you. I can.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Desire: to make the fall its argument",
+   "beat": 7,
+   "s": 4.2
+  },
+  "awaken_offer": {
+   "who": "desire",
+   "text": "Lend me your eye. I'll put my light in your hand.",
+   "tag": "DRAFT",
+   "want": "Desire: to name the trade as a kindness",
+   "beat": 7,
+   "s": 5.6,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "awaken_mana": {
+   "who": "desire",
+   "text": "It runs thin when you spend it. Hurt something, and it fills.",
+   "tag": "DRAFT",
+   "want": "Desire: to name mana once, plainly, as if caring for him",
+   "beat": 7,
+   "s": 6.2,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "awaken_pick": {
+   "who": "desire",
+   "text": "A gift. What shape would you like it in?",
+   "tag": "DRAFT",
+   "want": "Desire: to make him take something from it",
+   "beat": 7,
+   "s": 4.8,
+   "route": "r27",
+   "rewrite": "r32"
+  },
+  "awaken_after": {
+   "who": "desire",
+   "text": "There. Now we can both see.",
+   "tag": "DRAFT",
+   "want": "Desire: the creep starts ('we')",
+   "beat": 7,
+   "s": 3.6,
+   "route": "r30"
+  },
+  "forest_seren": {
+   "who": "seren",
+   "text": "Stay by the river! I'll come round by the mill!",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "Seren (far above): to not lose him too",
+   "beat": 8,
+   "s": 4.2,
+   "rewrite": "r31",
+   "off": "up"
+  },
+  "mono_forest": {
+   "who": "mono",
+   "text": "The bridge, way up there. Follow the river to the mill.",
+   "tag": "DRAFT",
+   "want": "him: the goal, in his own words",
+   "beat": 8,
+   "s": 5.8,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "forest_parry": {
+   "who": "desire",
+   "text": "See the gold? That's where it opens to you.",
+   "tag": "DRAFT",
+   "want": "Desire: to teach the parry as a secret it's sharing",
+   "beat": 9,
+   "s": 4.9,
+   "route": "r30"
+  },
+  "forest_ichor": {
+   "who": "desire",
+   "text": "Amber. Your town scrapes it for lamps. It was mine first.",
+   "tag": "DRAFT",
+   "want": "Desire: to name Ichor once, plainly, as its own",
+   "beat": 10,
+   "s": 5.8,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "forest_shrine": {
+   "who": "desire",
+   "text": "A shrine. Feed it amber, it feeds you. They knelt to us.",
+   "tag": "DRAFT",
+   "want": "Desire: to say what a shrine does (and Tab), then the creep",
+   "beat": 10,
+   "s": 6.1,
+   "route": "r30",
+   "rewrite": "r32"
+  },
+  "forest_dash": {
+   "who": "desire",
+   "text": "Faster than legs. You're welcome.",
+   "tag": "DRAFT",
+   "want": "Desire: to take credit",
+   "beat": 11,
+   "s": 3.0,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "sap_before": {
+   "who": "desire",
+   "text": "Something old is beating in there. I can taste it.",
+   "tag": "DRAFT",
+   "want": "Desire: hunger, before the boss",
+   "beat": 12,
+   "s": 5.4,
+   "route": "r30"
+  },
+  "sap_kill": {
+   "who": "desire",
+   "text": "It was old when I was young. It tasted like spring.",
+   "tag": "DRAFT",
+   "want": "Desire (after a kill): the creep",
+   "beat": 12,
+   "s": 5.7,
+   "route": "r30"
+  },
+  "sap_spare": {
+   "who": "desire",
+   "text": "You'd rather go hungry than eat. We'll see how long that lasts.",
+   "tag": "DRAFT",
+   "want": "Desire (after a spare): the cost of mercy, lightly",
+   "beat": 12,
+   "s": 3.4,
+   "route": "r30",
+   "rewrite": "r31"
+  },
+  "sap_gift": {
+   "who": "desire",
+   "text": "Its roots taught it to climb. That's ours now.",
+   "tag": "DRAFT",
+   "want": "Desire: gives the double jump as 'ours'",
+   "beat": 12,
+   "s": 5.0,
+   "route": "r30"
+  },
+  "mono_kill": {
+   "who": "mono",
+   "text": "It stopped. I did that.",
+   "tag": "DRAFT",
+   "want": "him: to feel the weight of it",
+   "beat": 12,
+   "s": 3.3,
+   "route": "r30"
+  },
+  "mono_spare": {
+   "who": "mono",
+   "text": "Let it keep its forest.",
+   "tag": "DRAFT",
+   "want": "him: to choose who he is",
+   "beat": 12,
+   "s": 3.3,
+   "route": "r30"
+  },
+  "card_cairnspire": {
+   "who": "card",
+   "text": "Cairnspire. Six weeks later.",
+   "tag": "DRAFT",
+   "route": "r28",
+   "want": "the card",
+   "beat": 13,
+   "s": 2.7,
+   "rewrite": "r31"
+  },
+  "cliff_seren_1": {
+   "who": "seren",
+   "text": "The academy takes only those who survive the fall.",
+   "tag": "DRAFT"
+  },
+  "cliff_seren_2": {
+   "who": "seren",
+   "text": "I'll find you inside.",
+   "tag": "DRAFT"
+  },
+  "trials_1": {
+   "who": "desire",
+   "text": "See? We work well together.",
+   "tag": "DRAFT"
+  },
+  "trials_2": {
+   "who": "desire",
+   "text": "That was my strength in your arm.",
+   "tag": "DRAFT"
+  },
+  "trials_3": {
+   "who": "desire",
+   "text": "My power, not yours. Remember that.",
+   "tag": "DRAFT"
+  },
+  "trials_4": {
+   "who": "desire",
+   "text": "Did I say mine? I meant ours, of course.",
+   "tag": "DRAFT"
+  },
+  "trials_5": {
+   "who": "desire",
+   "text": "Without me you would still be on that cot.",
+   "tag": "DRAFT"
+  },
+  "trials_6": {
+   "who": "desire",
+   "text": "I'm so hungry. Go further in.",
+   "tag": "DRAFT"
+  },
+  "hall_chair": {
+   "who": "desire",
+   "text": "The Headmaster's chair is empty. Not for long.",
+   "tag": "DRAFT"
+  },
+  "end_kill": {
+   "who": "seren",
+   "text": "{name}... what did it do to you?",
+   "tag": "DRAFT"
+  },
+  "end_spare": {
+   "who": "seren",
+   "text": "I said I'd find you.",
+   "tag": "DRAFT"
+  },
+  "obj_window": {
+   "who": "mono",
+   "text": "The god's head, past the roofs. Birds won't land on it.",
+   "tag": "DRAFT",
+   "want": "him (R31 home, the window): to look at what he lives under, and not say he is afraid of it",
+   "beat": 2,
+   "s": 5.8,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_step": {
+   "who": "seren",
+   "text": "Crates first. I climbed these before I could hold a stick.",
+   "tag": "DRAFT",
+   "want": "Seren: to start him small without saying he's weak",
+   "beat": 4,
+   "s": 5.9,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_gap": {
+   "who": "seren",
+   "text": "That ditch has mud and the boot I lost at nine.",
+   "tag": "DRAFT",
+   "want": "Seren: to dare him over it",
+   "beat": 4,
+   "s": 5.5,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_ledge": {
+   "who": "seren",
+   "text": "Hay wall. Hold the jump longer, or you'll eat straw.",
+   "tag": "DRAFT",
+   "want": "Seren: to make him hold the jump (the lesson) as a tease",
+   "beat": 4,
+   "s": 5.4,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_swing": {
+   "who": "seren",
+   "text": "Watch the dummy, not your feet. When it swings away, go.",
+   "tag": "DRAFT",
+   "want": "Seren: to teach timing, the way she was taught it",
+   "beat": 4,
+   "s": 5.8,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_fall_1": {
+   "who": "seren",
+   "text": "Get up. I'm counting, even if nobody else is.",
+   "tag": "DRAFT",
+   "want": "Seren: to keep him going (she is counting)",
+   "beat": 4,
+   "s": 5.0,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "train_fall_2": {
+   "who": "seren",
+   "text": "You fall like Father. Loudly.",
+   "tag": "DRAFT",
+   "want": "Seren: to tease the sting out of it",
+   "beat": 4,
+   "s": 2.7,
+   "route": "r31"
+  },
+  "train_fall_3": {
+   "who": "seren",
+   "text": "Again. Slower in the head, faster in the feet.",
+   "tag": "DRAFT",
+   "want": "Seren: one real tip, still a tease",
+   "beat": 4,
+   "s": 3.5,
+   "route": "r31"
+  },
+  "forest_roots_mono": {
+   "who": "mono",
+   "text": "The river goes in under the roots. So do I.",
+   "tag": "DRAFT",
+   "want": "him (W's ROUTE §3): why the Sapheart is in his way: the river is his only road to her",
+   "beat": 10,
+   "s": 3.5,
+   "route": "r31"
+  },
+  "shot_touched": {
+   "who": "still",
+   "text": "The Hollis girl lit our lane by looking. By spring, cold hands.",
+   "tag": "DRAFT",
+   "want": "Corvin (the kids' bedside): to answer 'what does it cost' with a story, not a warning",
+   "beat": 1,
+   "s": 6.3,
+   "route": "r31",
+   "rewrite": "r32"
+  },
+  "town_v3b": {
+   "who": "villager",
+   "voice": "v_lamp",
+   "text": "Riders took the Brannock boy. Silver, and a letter she can't read.",
+   "tag": "DRAFT",
+   "want": "Hesk: to warn him off the notice without saying so",
+   "beat": 3,
+   "s": 6.4,
+   "route": "r31",
+   "resident": "lamplighter",
+   "rewrite": "r32"
+  },
+  "still_cost_2": {
+   "who": "still",
+   "text": "Your mother's hands were always cold, after.",
+   "tag": "DRAFT",
+   "want": "Corvin: the cost, said about her, quietly, then he moves on",
+   "beat": 1,
+   "s": 4.0,
+   "route": "r31"
+  }
+ },
+ "trials_doors": {
+  "yard": "trials_1",
+  "gallery": "trials_2",
+  "cistern": "trials_3",
+  "loft": "trials_4",
+  "chapel": "trials_5",
+  "processional": "trials_6"
+ },
+ "stills": [
+  "world"
+ ],
+ "still_lines": {
+  "world": [
+   "still_world",
+   "still_ichor"
+  ],
+  "academy": [
+   "still_academy"
+  ]
+ },
+ "_stills": "Run 27 T: the stills played after the name, in order (lane W's rooms/story/spaces/still_<id>.tscn; each id's line is still_<id>). The judge kept world only (16 Nov: ichor cut, academy failed twice and is OFF here, cost cut before); still_lines: the lines each still says, in order (the world carries the Ichor line). A line stays in this file when its still is out (unsaid). F2 STORY > R27 STILLS OFF: no stills at all (name -> home).",
+ "shots": [
+  "world",
+  "ichor",
+  "touched",
+  "forest",
+  "academy",
+  "town"
+ ],
+ "shot_lines": {
+  "world": [
+   "still_world",
+   "shot_world_2"
+  ],
+  "walk": [
+   "shot_walk"
+  ],
+  "fall": [
+   "shot_fall"
+  ],
+  "ichor": [
+   "still_ichor",
+   "still_cost",
+   "still_cost_2"
+  ],
+  "forest": [
+   "shot_forest"
+  ],
+  "academy": [
+   "still_academy"
+  ],
+  "town": [
+   "shot_town"
+  ],
+  "touched": [
+   "shot_touched"
+  ]
+ },
+ "shot_focus": {
+  "town": [
+   592,
+   300
+  ]
+ },
+ "shots_kept": [
+  "ichor",
+  "forest",
+  "academy",
+  "town",
+  "touched"
+ ],
+ "shot_f": {
+  "world": 840,
+  "walk": 600,
+  "fall": 600,
+  "ichor": 1080,
+  "forest": 600,
+  "academy": 720,
+  "town": 480,
+  "touched": 600
+ },
+ "_shots": "Run 28 O: the R28 route's opening shots in order (docs/goal28/OPENING.md; shot 1 = Run 27's world still, untouched). shot_lines: the lines each shot types; shot_f: each shot's least time in ticks (60 = 1 s). The fall and walk shots were cut after two takes (the lead's judge, 17 Nov); their lines stay unsaid. 5 shots, 69 s of least time. A shot without its space (rooms/story/spaces/still_<id>.tscn) plays a tinted placeholder until its art is kept.",
+ "default_name": "Wren",
+ "name_max": 12,
+ "_r28": "Run 28 (lead draft, P0): the R28 ROUTE lines carry \"route\": \"r28\" (shots, home objects, town, evening, bridge, the awakening, the Forest, the card). who: look = an object or a notice read on Interact (no speaker). The Run 27 cliff lines stay for R28 ROUTE OFF.",
+ "_r30": "Run 30 lane S (docs/goal30/SCRIPT_DRAFT.md): the whole first act as a DRAFT for GG and his partner to rewrite. Each line has want (what the speaker wants), beat (BEATS.md), s (seconds on screen for a reader). who: still = the opening's narration (Corvin at bedtime, years ago), mono = his own thought (the monologue style), look = an object read on Interact, villager = a resident (resident = which one), desire = its violet. The 45-line cap (Run 28) is retired: the brief asks for a full script.",
+ "shots_r31": [
+  "touched"
+ ],
+ "_r32": "Run 32 lane S (docs/goal32/WORLD_BIBLE.md): every first-act line (beat 1-13 here, every lore.json line) rewritten against the bible: <= 12 words, only that person could say it, no trade-talk filler (the goat is gone). DRAFT. Test: tests/r32_s_lines_test.gd."
+}

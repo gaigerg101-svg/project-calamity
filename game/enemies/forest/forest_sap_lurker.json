@@ -1,0 +1,76 @@
+{
+ "id": "forest_sap_lurker",
+ "name": "Sap Lurker",
+ "family": "forest",
+ "_note": "Run 42 lane E, enemy 1 (docs/goal42/ITER_E.md). A resin pool with a thorn-root tendril. Question: WHERE TO STAND. Rooted. When he stands within engage_px of the pool and not high over it, the pool's glow goes amber -> crimson and its surface bulges (the tell, 40 ticks; a solid crimson line on the floor shows the column from tick 8); the pool then erupts in thorns across its whole width (16 ticks); the tendril sags, its bulb split open, for 60 ticks: x2 damage. It tries again every 110 ticks. Never parryable (crimson).",
+ "hp": 12,
+ "poise": 4,
+ "stagger_f": 50,
+ "speed_px_s": 0,
+ "contact_dmg": 0,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "weight": "heavy",
+ "crunch_push_mult": 0.0,
+ "aura": "#7a3f48",
+ "verb": "the pool it stands in glows crimson and bulges for 40 ticks, then it erupts in thorns across the whole pool",
+ "answer": "step off the glowing pool before it erupts (it only reaches 30 px each side of the pool and 70 px up), then cut the tendril while it hangs open (x2)",
+ "body": [
+  40,
+  60
+ ],
+ "hurtbox": [
+  -16,
+  -60,
+  32,
+  60
+ ],
+ "engage_px": 70,
+ "dy_px": 96,
+ "cooldown_f": 110,
+ "open_mult": 2.0,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "geyser": {
+   "tell_f": 40,
+   "active_f": 16,
+   "recover_f": 60,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -30,
+    -72,
+    60,
+    72
+   ],
+   "knock": [
+    160,
+    -160
+   ],
+   "tell_at": [
+    0,
+    -66
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "strike",
+   "clip_recover": "open"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "",
+  "block": "",
+  "stagger": ""
+ },
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M: the geyser throws brown dirt smoke along the pool's width as the thorns punch up (no new drawings: its own strike clip already draws the thorn row). F2 R45 REAL ATTACKS."
+ }
+}

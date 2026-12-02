@@ -1,0 +1,13 @@
+{
+	"_status": "DRAFT for Alex (Run 33 S): placeholder names from docs/goal32/WORLD_BIBLE.md; Alex and GG write the real ones. Change \"name\" only.",
+	"_how": "The first time he enters a place in a BEGIN run, its name stands at the top of the screen for 2.5 s (PlaceNames). A place is shown once per new game.",
+	"places": [
+		{"id": "town", "name": "THE SHOULDER", "bible": "the hill town on the shoulder of a dead god", "scenes": ["res://rooms/story/town.tscn"]},
+		{"id": "road", "name": "THE GORGE ROAD", "bible": "the one road north along the gorge's rim, over the old bridge", "scenes": ["res://rooms/story/road.tscn"]},
+		{"id": "ichor_forest", "name": "THE ICHOR FOREST", "bible": "the old forest at the gorge's bottom, where the amber seeps", "scenes": ["res://rooms/forest/forest.tscn"]},
+		{"id": "deep_forest", "name": "THE DEEP FOREST", "bible": "the rot's heart: black roots, grey ferns, the glowcaps", "scenes": ["res://rooms/forest/deep.tscn"]},
+		{"id": "sapheart", "name": "THE SAPHEART'S HOLLOW", "bible": "the Greatwood's heart that drinks the amber", "scenes": ["res://rooms/boss/forest_boss.tscn"]},
+		{"id": "cairnspire", "name": "CAIRNSPIRE", "bible": "the academy weeks up the road; its lights ahead on the climb out", "scenes": ["res://rooms/forest/join_hall.tscn", "res://rooms/trials/trials_room.tscn"]},
+		{"id": "hall", "name": "THE HALL", "bible": "Cairnspire's hall, where Desire waits", "scenes": ["res://rooms/finale/finale.tscn"]}
+	]
+}

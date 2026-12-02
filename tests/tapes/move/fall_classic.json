@@ -1,0 +1,27 @@
+{
+ "name": "fall_classic",
+ "preset": "classic",
+ "length": 110,
+ "spawn": [
+  1592,
+  160
+ ],
+ "holds": {
+  "move_down": [
+   [
+    20,
+    24
+   ],
+   [
+    36,
+    90
+   ]
+  ],
+  "jump": [
+   [
+    21,
+    23
+   ]
+  ]
+ }
+}

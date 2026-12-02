@@ -1,0 +1,206 @@
+{
+ "clip": "magic_pillar_run",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  3,
+  2,
+  3,
+  2,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "ticks": 36,
+ "drawings": [
+  {
+   "name": "run_0",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t1.png",
+   "hold": 3
+  },
+  {
+   "name": "run_1",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t2.png",
+   "hold": 3
+  },
+  {
+   "name": "run_2",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t3.png",
+   "hold": 2
+  },
+  {
+   "name": "run_3",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t4.png",
+   "hold": 3
+  },
+  {
+   "name": "run_4",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t5.png",
+   "hold": 2
+  },
+  {
+   "name": "run_5",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t6.png",
+   "hold": 3
+  },
+  {
+   "name": "run_6",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t7.png",
+   "hold": 2
+  },
+  {
+   "name": "run_7",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t8.png",
+   "hold": 2
+  },
+  {
+   "name": "run_8",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t9.png",
+   "hold": 2
+  },
+  {
+   "name": "run_9",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t10.png",
+   "hold": 2
+  },
+  {
+   "name": "run_10",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t11.png",
+   "hold": 2
+  },
+  {
+   "name": "run_11",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t12.png",
+   "hold": 2
+  },
+  {
+   "name": "run_12",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t13.png",
+   "hold": 2
+  },
+  {
+   "name": "run_13",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t14.png",
+   "hold": 2
+  },
+  {
+   "name": "run_14",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t15.png",
+   "hold": 2
+  },
+  {
+   "name": "run_15",
+   "src": "assets/wip/hero_pixellab/r10/specials/pillar16_t16.png",
+   "hold": 2
+  }
+ ],
+ "plant": false,
+ "note": "Run 10 A: the running version of magic_pillar (tools/pixellab/pops/special_version.py), 16 drawings over the move's 36 ticks (drawn by the move's tick)",
+ "release": 2,
+ "sword": [],
+ "tips": [
+  [
+   43,
+   32
+  ],
+  [
+   56,
+   32
+  ],
+  [
+   46,
+   31
+  ],
+  [
+   47,
+   28
+  ],
+  [
+   47,
+   30
+  ],
+  [
+   49,
+   40
+  ],
+  [
+   49,
+   39
+  ],
+  [
+   49,
+   38
+  ],
+  [
+   49,
+   37
+  ],
+  [
+   43,
+   22
+  ],
+  [
+   45,
+   29
+  ],
+  [
+   42,
+   23
+  ],
+  [
+   42,
+   34
+  ],
+  [
+   46,
+   31
+  ],
+  [
+   47,
+   28
+  ],
+  [
+   47,
+   30
+  ]
+ ],
+ "r7": {
+  "manual_sockets": false,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ },
+ "base_of": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  4,
+  4,
+  5,
+  5,
+  5,
+  6,
+  6,
+  6,
+  6
+ ]
+}

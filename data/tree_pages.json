@@ -1,0 +1,234 @@
+{
+ "_about": "Run 06 C2 (lane C): the grimoire skill screen. Numbers GG can change: what a tier costs, what the purse starts with. Costs are first guesses (GG to confirm). Test mode makes everything free. Run 10 C3: snode_fx = the preview effect of each skill node (data/skill_nodes.json), the first that exists plays.",
+ "currency": "ICHOR",
+ "start_purse": 12, "_r60_about": "Run 60 F (U6, SKILLS > R60 UPGRADES): inside BEGIN's story the ten working nodes (MOVE / OTHER) cost r60_node_cost (x7: 140 in all) against the purse a player carries (Run 59's final walk: about 30 after the Sapheart, 100-112 at Rimefang, 142 after the Iron Procession: tools/r60f/purse_curve.py), and the weapon tiers stay closed (in the story a tier is always 1: a bought tier paid and changed nothing). Outside the story and with the row OFF: tier_cost and the nodes' own costs, as before.", "_r61_where": "Run 61 F (N15 / N16 / N17, UI > R61 MENU): where the story gives each found power, as the Tab book's one line says it (UI words). grapple_r61: the words with lane B's N17 row ON (the hook given when the Forest's boss falls).", "r61_where": {"double_jump": "THE FOREST'S BOSS GIVES IT", "grapple": "THE SNOW'S SHRINE GIVES IT", "grapple_r61": "THE FOREST'S BOSS GIVES IT", "dash": "THE YARD'S DASH LESSON", "dash2": "A BURL IN THE FOREST", "float": "ON THE WAY TO CAIRNSPIRE", "wings": "NOT IN CHAPTER 1"}, "r60_node_cost": {"ledge": 7, "leap": 14, "reach": 14, "pull": 21, "drift": 14, "heart": 21, "ward": 14, "parry": 14, "well": 14, "magnet": 7},
+ "tier_cost": {
+  "2": 1,
+  "3": 1,
+  "4": 2,
+  "5": 2,
+  "6": 3,
+  "7": 3,
+  "8": 5
+ },
+ "tabs": {
+  "ferrum": "SWORD",
+  "arcanum": "MAGIC",
+  "sagitta": "BOW",
+  "umbra": "DAGGERS",
+  "movement": "MOVE",
+  "accessories": "GEAR"
+ },
+ "base_fx": {
+  "ferrum": [
+   "ferrum_arc_s1",
+   "ferrum_arc_s2",
+   "ferrum_arc_s3"
+  ],
+  "arcanum": [
+   "arcanum_sigil_burst"
+  ],
+  "sagitta": [
+   "sagitta_plasma"
+  ],
+  "umbra": [
+   "umbra_cut_3"
+  ]
+ },
+ "special_fx": {
+  "ferrum_special": [
+   "ferrum_arc_dash"
+  ],
+  "arcanum_special": [
+   "arcanum_laser"
+  ],
+  "sagitta_special": [
+   "sagitta_plasma"
+  ],
+  "umbra_special": [
+   "umbra_dash_strike"
+  ]
+ },
+ "alt_fx": {
+  "spin_slash": [
+   "ferrum_arc_dash"
+  ],
+  "charged_cleave": [
+   "ferrum_arc_s3"
+  ],
+  "reaper": [
+   "ferrum_arc_s2"
+  ],
+  "rune_pillar": [
+   "arcanum_sigil_burst"
+  ],
+  "starfall": [
+   "path_starfall"
+  ],
+  "void_orb": [
+   "arcanum_charge"
+  ],
+  "grasping_hands": [
+   "fin_thorns",
+   "umbra_cut_3"
+  ],
+  "life_steal": [
+   "umbra_cut_r"
+  ],
+  "ice_lance": [
+   "sagitta_arrow_heavy"
+  ],
+  "spirit_arrows": [
+   "sagitta_arrow"
+  ]
+ },
+ "upgrade_fx": {},
+ "dash_fx": {
+  "dash": [
+   "dash_wind"
+  ],
+  "blink": [
+   "dash_blink_out"
+  ],
+  "hook": [
+   "dash_hook_latch"
+  ],
+  "ram": [
+   "dash_ram_crack"
+  ]
+ },
+ "acc_fx": {
+  "ember_greaves": [
+   "dash_ember_ring"
+  ],
+  "seraph_wings": [
+   "dash_wind"
+  ],
+  "veil_hollow": [
+   "dash_blink_out"
+  ],
+  "thorn_sigil": [
+   "fin_thorns"
+  ],
+  "storm_choker": [
+   "path_storm"
+  ],
+  "grave_lantern": [
+   "relic_ram_shock"
+  ]
+ },
+ "skill_fx": {
+  "grapple": [
+   "relic_hook_latch"
+  ],
+  "ram": [
+   "dash_ram_crack"
+  ]
+ },
+ "snode_fx": {
+  "sword_dash_slash": [
+   "ferrum_arc_dash"
+  ],
+  "sword_spin": [
+   "sp_spin_ring"
+  ],
+  "sword_cleave": [
+   "sp_cleave_wave"
+  ],
+  "sword_reaper": [
+   "sp_reap_drain"
+  ],
+  "sword_dash_reset": [
+   "dash_wind"
+  ],
+  "sword_spin_pull": [
+   "sp_spin_ring"
+  ],
+  "sword_cleave_wave": [
+   "dust_land"
+  ],
+  "sword_reap_heal": [
+   "sp_reap_drain"
+  ],
+  "sword_bleed": [
+   "status_bleeding",
+   "ferrum_arc_s3"
+  ],
+  "magic_beam": [
+   "arcanum_laser"
+  ],
+  "magic_pillar": [
+   "sp_pillar_column"
+  ],
+  "magic_starfall": [
+   "sp_starfall"
+  ],
+  "magic_void": [
+   "sp_void_eclipse"
+  ],
+  "magic_beam_shock": [
+   "status_shocked",
+   "arcanum_laser"
+  ],
+  "magic_pillar_twice": [
+   "sp_pillar_column"
+  ],
+  "magic_star_seek": [
+   "sp_starfall"
+  ],
+  "magic_void_burst": [
+   "sp_void_eclipse"
+  ],
+  "magic_bolt_pierce": [
+   "arcanum_laser"
+  ],
+  "bow_laser": [
+   "bow_laser_end"
+  ],
+  "bow_ice": [
+   "sagitta_arrow_heavy"
+  ],
+  "bow_spirit": [
+   "sagitta_arrow"
+  ],
+  "bow_laser_linger": [
+   "bow_laser_end"
+  ],
+  "bow_laser_mark": [
+   "crit_hit"
+  ],
+  "bow_triple": [
+   "sagitta_arrow"
+  ],
+  "bow_ricochet": [
+   "sagitta_arrow"
+  ],
+  "bow_plasma_split": [
+   "sagitta_plasma"
+  ],
+  "bow_quick_draw": [
+   "sagitta_arrow"
+  ],
+  "bow_fletching": [
+   "sagitta_arrow_heavy"
+  ],
+  "move_double_dash": [
+   "dash_wind"
+  ],
+  "move_hit_dash": [
+   "dash_wind"
+  ],
+  "move_warp_echo": [
+   "dash_blink_out"
+  ],
+  "move_parry_mana": [
+   "parry_flash"
+  ],
+  "move_dash_cut": [
+   "ferrum_arc_dash"
+  ],
+  "move_grapple_pull": [
+   "relic_hook_latch"
+  ]
+ }
+}

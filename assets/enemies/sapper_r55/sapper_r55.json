@@ -1,0 +1,201 @@
+{
+ "cell": [
+  69,
+  40
+ ],
+ "anchor": [
+  34,
+  38
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 24,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  }
+ },
+ "extra": [
+  {
+   "png": "sapper_atk_r55.png",
+   "cell": [
+    83,
+    49
+   ],
+   "anchor": [
+    36,
+    47
+   ],
+   "clips": {
+    "sweep_tell": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      11
+     ],
+     "raw": true
+    },
+    "sweep_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      2,
+      1
+     ],
+     "raw": true
+    },
+    "sweep_recover": {
+     "row": 2,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "lunge_tell": {
+     "row": 3,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      3,
+      11
+     ],
+     "raw": true
+    },
+    "lunge_strike": {
+     "row": 4,
+     "frames": 2,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      1
+     ],
+     "raw": true
+    },
+    "lunge_recover": {
+     "row": 5,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt": {
+     "row": 6,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt_back": {
+     "row": 7,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "death": {
+     "row": 8,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      10
+     ],
+     "raw": true
+    }
+   }
+  }
+ ],
+ "_about": "Run 55 lane N: tools/r55n/sapper55.py (the Wire Sapper on a rig of rigid parts: PixelLab N08 c0 body on the trooper / grenadier colours, N13 plate, N12 key drawings)"
+}

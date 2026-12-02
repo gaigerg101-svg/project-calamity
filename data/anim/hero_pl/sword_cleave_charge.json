@@ -1,0 +1,79 @@
+{
+ "clip": "sword_cleave_charge",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  4,
+  6,
+  6,
+  10
+ ],
+ "ticks": 26,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/cleave_a/f01.png",
+   "hold": 4
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/cleave_a/f04.png",
+   "hold": 6
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/cleave_a/f01.png",
+   "hold": 6
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/cleave_a/f04.png",
+   "hold": 10
+  }
+ ],
+ "plant": false,
+ "note": "Charged Cleave, the charge: crouch, fists over the head. Held on the last drawing while the button is down (26 ticks to full)",
+ "release": 1,
+ "sword": [
+  {
+   "frame": 0,
+   "x": 18,
+   "y": 12,
+   "angle": 236.25,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 41,
+   "y": 18,
+   "angle": 270.0,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 18,
+   "y": 12,
+   "angle": 236.25,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 41,
+   "y": 18,
+   "angle": 270.0,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

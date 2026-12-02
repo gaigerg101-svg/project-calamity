@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_dash_slash"
+source = "Night 01: attack during a dash, 4/4/14. Day 01: adds no speed of its own (the dash it came out of runs out its own frames, then normal control: HeroCombat._dash_carry); a fresh press only | Run 07 A s2: new full-body drawings (the running hit 1 take), blow on tick 5, cancels from f7"
+type = &"ferrum"
+input_kind = &"dash_attack"
+situation = &"dash"
+startup_f = 4
+active_f = 4
+recovery_f = 14
+dash_cancel_from_f = 7
+damage = 3
+hitstop_tier = 2
+impact_tier = &"medium"
+knockback_px_s = Vector2(200, -60)
+hit_rects = Array[Rect2]([Rect2(0, -42, 58, 36), Rect2(4, -42, 62, 36), Rect2(4, -42, 62, 36), Rect2(2, -40, 56, 34)])
+move_mode = &"free"
+sprite_anim = &"dash_slash"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3)
+swing_kind = &"slash"
+swing_dir = 1
+grip_mode = &"one_hand"
+fx_id = &"ferrum_arc_dash"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_offset = Vector2(8, 0)
+fx_offset_note = "the dash carries him about 14 px a frame: the arc spawns 2 frames before the cut and he is about 36 px further on when it lands (28 px in the sheet's pivot, 8 px here)"
+fx_spawn_f = 2
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+spark_fx_id = &"hit_spark"
+sfx = &"sfx_swing_heavy_02"
+sfx_hit = &"sfx_hit_medium_02"
+hit_recipe = &"ferrum_hit_2"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 3,
+"sound": &"whoosh_ferrum_dash_slash"
+}, {
+"db": 0.0,
+"frame": 4,
+"sound": &"hit_ferrum_dash_slash"
+}])
+layer = &"full"
+dirs = 1
+plant = false
+body_holds = PackedInt32Array(4, 2, 6, 10)
+cancel_from_f = 7
+cancel_all = true

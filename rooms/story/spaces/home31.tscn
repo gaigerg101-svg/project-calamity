@@ -1,0 +1,111 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="2_mover"]
+[ext_resource type="Script" path="res://game/world/town/home_ambience.gd" id="w_home_amb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wl"]
+size = Vector2(8, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wr"]
+size = Vector2(8, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chest"]
+size = Vector2(32, 24)
+
+[node name="Home31" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "home31"
+room_w = 688
+floor_y = 340
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(344, 340)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(240, 340)
+
+[node name="CorvinSpot" type="Marker2D" parent="."]
+position = Vector2(500, 340)
+
+[node name="Door" type="Marker2D" parent="."]
+position = Vector2(623, 340)
+
+[node name="DoorYard" type="Marker2D" parent="."]
+position = Vector2(55, 340)
+
+[node name="ObjCot" type="Marker2D" parent="."]
+position = Vector2(240, 340)
+
+[node name="ObjPortrait" type="Marker2D" parent="."]
+position = Vector2(341, 340)
+
+[node name="ObjSword" type="Marker2D" parent="."]
+position = Vector2(123, 340)
+
+[node name="HomeCot" type="Marker2D" parent="."]
+position = Vector2(240, 340)
+
+[node name="HomeWindow" type="Marker2D" parent="."]
+position = Vector2(240, 340)
+
+[node name="HomeChest" type="Marker2D" parent="."]
+position = Vector2(319, 316)
+
+[node name="HomePortrait" type="Marker2D" parent="."]
+position = Vector2(341, 258)
+
+[node name="LoreSpot_home" type="Marker2D" parent="."]
+position = Vector2(341, 340)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 190)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(368, 190)
+
+[node name="ChimneySmoke" type="Node2D" parent="."]
+position = Vector2(536, 14)
+script = ExtResource("2_mover")
+kind = "smoke"
+count = 1
+area = Rect2(0, 0, 1, 1)
+color = Color(0.4627, 0.4235, 0.5961, 1)
+color2 = Color(0.2902, 0.2549, 0.4, 1)
+speed = 0.45
+seed_n = 41
+
+[node name="HearthEmbers" type="Node2D" parent="."]
+position = Vector2(540, 330)
+script = ExtResource("2_mover")
+kind = "embers"
+count = 3
+area = Rect2(-6, 0, 12, 1)
+color = Color(0.7608, 0.4039, 0.3294, 1)
+color2 = Color(0.4784, 0.2471, 0.2824, 1)
+speed = 0.35
+seed_n = 43
+
+[node name="HomeAmbience" type="Node2D" parent="."]
+script = ExtResource("w_home_amb")
+hearth_fire = Rect2(532, 322, 16, 12)
+window_light = Rect2(200, 255, 80, 80)
+lamp = Vector2(472, 304)
+motes = 6
+shaft_png = "res://art/arenas/home31/play.png"
+
+[node name="HouseWalls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="WallLeft" type="CollisionShape2D" parent="HouseWalls"]
+position = Vector2(22, 275)
+shape = SubResource("RectangleShape2D_wl")
+
+[node name="WallRight" type="CollisionShape2D" parent="HouseWalls"]
+position = Vector2(664, 275)
+shape = SubResource("RectangleShape2D_wr")
+
+[node name="Chest" type="CollisionShape2D" parent="HouseWalls"]
+position = Vector2(319, 328)
+shape = SubResource("RectangleShape2D_chest")

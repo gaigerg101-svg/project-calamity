@@ -1,0 +1,133 @@
+{
+ "about": "Run 17 B (tools/r17b/grasp_crack.py): the Grasp's tell for ONE claw, in floor_claw.png's cell (48 x 96, root `anchor` = the floor under the claw). Four claws 26 px apart make one 104 px crack. crack = crack_1..5 (6 ticks each: the crack grows to 26 px, its core heats to white), eye = eye_1..3 (the palm's eye opens in the crack), rise = rise_1..2 (fingertips break the floor); then floor_claw.png's burst. Total 44 ticks. Hand-drawn (pixelfx has no floor crack).",
+ "sheet": "grasp_crack.png",
+ "cell": [
+  48,
+  96
+ ],
+ "anchor": [
+  24,
+  95
+ ],
+ "frames": [
+  {
+   "name": "crack_1",
+   "ticks": 6,
+   "box": [
+    -3,
+    -5,
+    6,
+    5
+   ]
+  },
+  {
+   "name": "crack_2",
+   "ticks": 6,
+   "box": [
+    -6,
+    -6,
+    12,
+    6
+   ]
+  },
+  {
+   "name": "crack_3",
+   "ticks": 6,
+   "box": [
+    -9,
+    -6,
+    18,
+    6
+   ]
+  },
+  {
+   "name": "crack_4",
+   "ticks": 6,
+   "box": [
+    -12,
+    -7,
+    24,
+    7
+   ]
+  },
+  {
+   "name": "crack_5",
+   "ticks": 6,
+   "box": [
+    -13,
+    -7,
+    26,
+    7
+   ]
+  },
+  {
+   "name": "eye_1",
+   "ticks": 3,
+   "box": [
+    -13,
+    -7,
+    26,
+    7
+   ]
+  },
+  {
+   "name": "eye_2",
+   "ticks": 3,
+   "box": [
+    -13,
+    -7,
+    26,
+    7
+   ]
+  },
+  {
+   "name": "eye_3",
+   "ticks": 4,
+   "box": [
+    -13,
+    -7,
+    26,
+    7
+   ]
+  },
+  {
+   "name": "rise_1",
+   "ticks": 2,
+   "box": [
+    -13,
+    -8,
+    26,
+    8
+   ]
+  },
+  {
+   "name": "rise_2",
+   "ticks": 2,
+   "box": [
+    -13,
+    -11,
+    26,
+    11
+   ]
+  }
+ ],
+ "animations": {
+  "crack": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "eye": [
+   5,
+   6,
+   7
+  ],
+  "rise": [
+   8,
+   9
+  ]
+ },
+ "ticks_total": 44
+}

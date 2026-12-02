@@ -1,0 +1,54 @@
+{
+ "name": "relic_lab_menu",
+ "relics": [],
+ "length": 210,
+ "preset": "crisp",
+ "spawn": [
+  200,
+  448
+ ],
+ "facing": 1,
+ "holds": {},
+ "menu_events": [
+  [
+   10,
+   "open"
+  ],
+  [
+   40,
+   "move_down"
+  ],
+  [
+   60,
+   "jump"
+  ],
+  [
+   85,
+   "move_down"
+  ],
+  [
+   105,
+   "jump"
+  ],
+  [
+   130,
+   "move_down"
+  ],
+  [
+   135,
+   "move_down"
+  ],
+  [
+   150,
+   "move_down"
+  ],
+  [
+   160,
+   "jump"
+  ],
+  [
+   185,
+   "open"
+  ]
+ ]
+}

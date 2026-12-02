@@ -1,0 +1,95 @@
+{
+ "cell": [
+  80,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "coil",
+   "src": "takes/r12_walljump_a/warm/f02.png",
+   "hold": 1,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "push",
+   "src": "takes/r12_walljump_a/warm/f03.png",
+   "hold": 2,
+   "shift": [
+    11,
+    0
+   ]
+  },
+  {
+   "name": "launch",
+   "src": "takes/r12_walljump_a/warm/f04.png",
+   "hold": 2,
+   "shift": [
+    19,
+    0
+   ]
+  },
+  {
+   "name": "stretch",
+   "src": "takes/r12_walljump_a/warm/f05.png",
+   "hold": 2,
+   "shift": [
+    17,
+    0
+   ]
+  },
+  {
+   "name": "fly_a",
+   "src": "takes/r12_walljump_a/warm/f06.png",
+   "hold": 2,
+   "shift": [
+    14,
+    0
+   ]
+  },
+  {
+   "name": "fly_b",
+   "src": "takes/r12_walljump_a/warm/f07.png",
+   "hold": 3,
+   "shift": [
+    11,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 12,
+ "clip": "wall_jump",
+ "feet_x": [
+  33.0,
+  27.0,
+  27.0,
+  28.0,
+  24.5,
+  21.0
+ ],
+ "front_foot_x": [
+  33.0,
+  27.0,
+  33.5,
+  28.0,
+  24.5,
+  21.0
+ ],
+ "wall": "back",
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

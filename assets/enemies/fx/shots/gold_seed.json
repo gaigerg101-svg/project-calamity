@@ -1,0 +1,41 @@
+{
+ "cell": [
+  44,
+  26
+ ],
+ "pivot": [
+  36,
+  13
+ ],
+ "pivot_m": [
+  7,
+  13
+ ],
+ "frames": 6,
+ "rows": 10,
+ "fps": 15,
+ "mode": "aim",
+ "erupt": 0,
+ "angles": [
+  -30,
+  -15,
+  0,
+  15,
+  30
+ ],
+ "mirrored": true,
+ "behaviour": "straight",
+ "source": "pixelfx projectiles/plasma-shot (cell A, picked by eye: proofs/fx_pick/r45_m_gold_seed.html)",
+ "opts": {
+  "palette": [
+   "#12081a",
+   "#8a5a1e",
+   "#e08a14",
+   "#ffc934",
+   "#fff08a",
+   "#fff4ea"
+  ],
+  "size": 4,
+  "speed": 40
+ }
+}

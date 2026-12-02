@@ -1,0 +1,179 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "contact_a",
+   "src": "r24/parry_run/c_f0.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "pass_a",
+   "src": "r24/parry_run/c_f1.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "contact_b",
+   "src": "r24/parry_run/c_f2.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "pass_b",
+   "src": "r24/parry_run/c_f3.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "contact_a_2",
+   "src": "r24/parry_run/c_f0.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "pass_a_2",
+   "src": "r24/parry_run/c_f1.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "contact_b_2",
+   "src": "r24/parry_run/c_f2.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  },
+  {
+   "name": "pass_b_2",
+   "src": "r24/parry_run/c_f3.png",
+   "hold": 5,
+   "shift": [
+    -18,
+    -24
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5,
+  5
+ ],
+ "ticks": 40,
+ "clip": "parry_ferrum_r11_run",
+ "feet_x": [
+  18.5,
+  33.5,
+  17.5,
+  33.5,
+  18.5,
+  33.5,
+  17.5,
+  33.5
+ ],
+ "front_foot_x": [
+  45.0,
+  33.5,
+  45.0,
+  33.5,
+  45.0,
+  33.5,
+  45.0,
+  33.5
+ ],
+ "sword": [
+  {
+   "frame": 0,
+   "x": 40,
+   "y": 28,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 1,
+   "x": 40,
+   "y": 27,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 2,
+   "x": 40,
+   "y": 28,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 3,
+   "x": 40,
+   "y": 27,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 4,
+   "x": 40,
+   "y": 28,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 5,
+   "x": 40,
+   "y": 27,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 6,
+   "x": 40,
+   "y": 28,
+   "angle": 315.0,
+   "front": true
+  },
+  {
+   "frame": 7,
+   "x": 40,
+   "y": 27,
+   "angle": 315.0,
+   "front": true
+  }
+ ],
+ "r7": {
+  "manual_sockets": true,
+  "about": "Run 24 A: the guard's socket (parry_ferrum_r11 drawing 2: 41,28 at 315 deg) moved with the fists of each running drawing (skin centroid: -1, 0 / -1)"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "finale_freeze",
+ "kind": "scene",
+ "label": "FINALE: THE CHOICE",
+ "desc": "the dive connects: freeze, an impact frame, a ring, then everything stops: its eye, his hand, the 2x (Run 18 B: no 2x here: GG's 11_cutscene_ride.png, the upscaled background read blocky; at 1x he stands on its back; no ring) (the two comic panels cut: the lead, 17:20)",
+ "cooldown": 600,
+ "keep": [
+  "letterbox"
+ ],
+ "leads_into": [
+  "finale_kill",
+  "finale_spare"
+ ],
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "hook",
+   "id": "fin_impact_final"
+  },
+  {
+   "op": "freeze",
+   "f": 10
+  },
+  {
+   "op": "trauma",
+   "profile": "heavy",
+   "toward": "boss"
+  },
+  {
+   "op": "wait",
+   "f": 10
+  },
+  {
+   "op": "freeze",
+   "f": 3,
+   "why": "Run 17 C (critic B2, hard fail: the impact frame painted him as a whole-body white silhouette): the same hold, nothing painted"
+  },
+  {
+   "op": "wait",
+   "f": 3
+  },
+  {
+   "op": "letterbox",
+   "px": 40,
+   "in_f": 6
+  },
+  {
+   "op": "frame2",
+   "target": "boss",
+   "f": 360,
+   "in_f": 8,
+   "why": "Run 18 B (the Build 1 critic: the ride shot was jammed to the right edge): the two of them centred"
+  },
+  {
+   "op": "cue",
+   "id": "cut"
+  },
+  {
+   "op": "dip",
+   "db": -60,
+   "f": 240
+  },
+  {
+   "op": "hook",
+   "id": "fin_choice_tone"
+  },
+  {
+   "op": "wait",
+   "f": 22
+  },
+  {
+   "op": "wait",
+   "f": 22
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

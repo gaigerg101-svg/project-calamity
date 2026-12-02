@@ -1,0 +1,40 @@
+{
+ "_about": "Run 37 A: the Ridge's painted bands (night). Row r of a band = the S2-like screen row; y = per band (LAYER_Y).",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/ridge/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/ridge/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/ridge/far.png",
+   "scroll": 0.125,
+   "x": 0,
+   "y": -115
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/ridge/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -110
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/ridge/near.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": -150
+  }
+ ]
+}

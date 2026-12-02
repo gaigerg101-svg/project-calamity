@@ -1,0 +1,11 @@
+{
+ "_about": "Run 56 T: the baseline round's Forest lessons, from tools/r56t/forest_probe.gd (rows OFF, player a = stands still, JUMP TO the beat, a still every 30 ticks from the subject on screen: tick 0). The slow film runs past these spots (the lead, 16:15).",
+ "stills": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/t/probe_base/forest_wake_a",
+ "lessons": [
+  {"id": "F1_mawroot", "place": "forest", "input": "attack: LMB (and step away from the red tell)", "tick": 0, "dir": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/t/probe_base/forest_wake_a"},
+  {"id": "F2_bloom", "place": "forest", "input": "parry: F as the gold seed arrives", "tick": 150, "dir": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/t/probe_base/forest_bloom_a"},
+  {"id": "F3_shrine", "place": "forest", "input": "touch: Q at the shrine", "tick": 0, "dir": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/t/probe_base/forest_shrine_a"},
+  {"id": "F4_dash", "place": "forest", "input": "dash: SHIFT over the pit", "tick": 0, "dir": "C:/Users/gaige/calamity-demo-3-r56t/proofs/r56/t/probe_base/forest_pit_a"}
+ ],
+ "controls": []
+}

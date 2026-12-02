@@ -1,0 +1,171 @@
+{
+  "about": "Night 02 A1 pose table for Morcant's locomotion. Written BEFORE drawing; tools/hero_art/hero_anims.mjs turns it into drawings, tools/hero_art/export_hero.mjs into the sheets in assets/approved/hero_rig/. Natural upper body: sword stowed on the back, hands empty (Terraria rule). The weapon-out aim stances live in code (hero_poses.js aimStance / runStance) and are used only while attacking + the F2 hold time.",
+  "units": {
+    "foot_n / foot_f": "[x, up] in game px: x forward of the hips, up above the floor (near foot = the one toward the viewer)",
+    "crouch_px": "hips sink this many game px below standing",
+    "fx fy / bx by": "near / far hand in stock rig units (x forward, y negative = up); standing hands are fx 0.2 fy -15.5 / bx 4.5 by -15.5",
+    "lean": "torso lean forward in stock units (4 = about 17 degrees at the chest)",
+    "hair coat": "lift 0..1.2 (negative presses it down); hairX coatX stream back in stock units (negative = swings forward); sx sy swing the satchel",
+    "bob": "how far the body is up, px, only to drive the spring that lags hair / coat / satchel behind it (1-2 frames, with overshoot)",
+    "hold": "60 Hz ticks each drawing is up; legs and upper body share the table",
+    "smear": "a 1-frame motion smear: speed streaks trailing behind the layer (rows = floor-relative y range, len px, last drawing of the table slot only)"
+  },
+  "defaults": { "stow": "sword", "air": false },
+  "anims": {
+    "idle": {
+      "loop": true, "hold": [30, 30],
+      "note": "2-frame breathing: chest and shoulders rise and fall about 1 px, the hands ride the shoulders, hair and coat settle one beat late",
+      "sec": { "hair": { "base": 0.12, "gain": 0.5, "w": 0.55, "z": 0.45 }, "coat": { "base": 0.1, "gain": 0.35, "w": 0.5, "z": 0.45 }, "satch": { "gain": 0.4, "w": 0.5, "z": 0.5 } },
+      "poses": [
+        { "label": "in: chest up, head up", "crouch_px": 0.3, "bob": 1.0, "lean": 0.5, "foot_n": [-3, 0], "foot_f": [5, 0], "fx": 0.3, "fy": -15.9, "bx": 4.6, "by": -15.9, "hy": -0.25 },
+        { "label": "out: shoulders drop, head nods", "crouch_px": 1.5, "bob": 0.0, "lean": 1.0, "foot_n": [-3, 0], "foot_f": [5, 0], "fx": 0.1, "fy": -14.9, "bx": 4.3, "by": -15.0, "hy": 0.25 }
+      ]
+    },
+    "run": {
+      "loop": true, "hold": [2, 2, 2, 2, 2, 2, 2, 2],
+      "note": "8 drawings at 30 fps, foot-locked to Crisp (planted foot moves back 8 px a drawing). Big arm pump against the legs, torso twist from the hands, head bob, hair and coat trail back and flick on every step",
+      "sec": { "hair": { "base": 0.1, "gain": 0.55, "w": 1.0, "z": 0.3 }, "coat": { "base": 0.2, "gain": 0.45, "w": 0.85, "z": 0.3 }, "satch": { "gain": 0.7, "w": 0.9, "z": 0.3 } },
+      "stream": { "hairX": 1.4, "coatX": 1.6, "sx": -0.4 },
+      "poses": [
+        { "label": "contact: near heel strikes, near arm back", "crouch_px": 2.2, "bob": -2.2, "lean": 3.0, "foot_n": [8, 0], "foot_f": [-11, 12], "fx": -6.8, "fy": -16.8, "bx": 11.3, "by": -24.2, "hy": 0.3 },
+        { "label": "down: weight over the near foot", "crouch_px": 2.7, "bob": -2.7, "lean": 3.2, "foot_n": [0, 0], "foot_f": [0, 11], "fx": -1.9, "fy": -19.0, "bx": 6.4, "by": -22.0, "hy": 0.4 },
+        { "label": "push: near foot drives off its toe", "crouch_px": 2.2, "bob": -2.2, "lean": 3.0, "toe_n": true, "foot_n": [-8, 0], "foot_f": [8, 6], "fx": 4.9, "fy": -22.0, "bx": -0.4, "by": -19.0, "hy": 0.2 },
+        { "label": "air: both feet off, far knee drives", "crouch_px": 0.6, "bob": -0.6, "lean": 3.4, "foot_n": [-13, 5], "foot_f": [12, 2], "fx": 9.8, "fy": -24.2, "bx": -5.3, "by": -16.8, "hy": -0.2 },
+        { "label": "contact: far heel strikes, far arm back", "crouch_px": 2.2, "bob": -2.2, "lean": 3.0, "foot_n": [-11, 12], "foot_f": [8, 0], "fx": 9.8, "fy": -24.2, "bx": -5.3, "by": -16.8, "hy": 0.3 },
+        { "label": "down: weight over the far foot", "crouch_px": 2.7, "bob": -2.7, "lean": 3.2, "foot_n": [0, 11], "foot_f": [0, 0], "fx": 6.4, "fy": -22.0, "bx": -1.9, "by": -19.0, "hy": 0.4 },
+        { "label": "push: far foot drives off its toe", "crouch_px": 2.2, "bob": -2.2, "lean": 3.0, "toe_f": true, "foot_n": [8, 6], "foot_f": [-8, 0], "fx": -0.4, "fy": -19.0, "bx": 4.9, "by": -22.0, "hy": 0.2 },
+        { "label": "air: both feet off, near knee drives", "crouch_px": 0.6, "bob": -0.6, "lean": 3.4, "foot_n": [12, 2], "foot_f": [-13, 5], "fx": -5.3, "fy": -16.8, "bx": 9.8, "by": -24.2, "hy": -0.2 }
+      ]
+    },
+    "run_jog": {
+      "copy": "run", "loop": true, "hold": [2, 2, 2, 2, 2, 2, 2, 2], "set": { "lean": 1.6 }, "arm_scale": 0.65,
+      "note": "the same 8 drawings at the same feet, but upright with smaller arm swings: used below about 70 percent of the run speed, so the torso lean follows speed (the run is leaned right in)",
+      "stream": { "hairX": 0.6, "coatX": 0.7, "sx": -0.2 }
+    },
+    "run_start": {
+      "loop": false, "hold": [2, 2, 3],
+      "note": "push-off: body low and leaning hard into the first step, back foot on its toe, arms thrown back then forward; drawing 1 carries a 1-frame smear behind the legs",
+      "stream": { "hairX": 0.4, "coatX": 0.4 },
+      "poses": [
+        { "label": "crouch + push (smear)", "crouch_px": 4.5, "lean": 6.0, "toe_f": true, "foot_n": [7, 0], "foot_f": [-9, 0], "fx": -7.0, "fy": -18.5, "bx": 9.0, "by": -22.0, "hy": 0.7, "hair": -0.2, "coat": 0.1, "smear": { "rows": [-18, -1], "len": 10 } },
+        { "label": "drive: back leg swings through", "crouch_px": 3.5, "lean": 5.0, "foot_n": [-4, 5], "foot_f": [7, 0], "fx": 6.0, "fy": -22.0, "bx": -3.0, "by": -18.0, "hy": 0.5, "hair": 0.2, "coat": 0.25, "hairX": 0.8, "coatX": 0.9 },
+        { "label": "first stride: rising into the run", "crouch_px": 2.5, "lean": 4.0, "foot_n": [-10, 7], "foot_f": [8, 0], "fx": 8.0, "fy": -23.0, "bx": -4.0, "by": -17.0, "hy": 0.3, "hair": 0.35, "coat": 0.4, "hairX": 1.2, "coatX": 1.4 }
+      ]
+    },
+    "skid": {
+      "loop": false, "hold": [3, 6],
+      "note": "braking or turning at speed: weight back, feet forward and wide, arms flung out for balance, hair and coat swing forward past the body",
+      "poses": [
+        { "label": "brake: lean back, heels dig in", "crouch_px": 3.5, "lean": -4.0, "foot_n": [12, 0], "foot_f": [1, 0], "fx": 9.0, "fy": -24.0, "bx": -5.0, "by": -23.0, "hy": -0.5, "hair": 0.5, "hairX": -2.2, "coat": 0.5, "coatX": -3.0, "sx": 1.2, "sy": 0.6 },
+        { "label": "slide: weight settles, arms come in", "crouch_px": 2.4, "lean": -1.5, "foot_n": [9, 0], "foot_f": [0, 0], "fx": 6.0, "fy": -20.5, "bx": -1.0, "by": -19.0, "hy": -0.2, "hair": 0.1, "hairX": -0.8, "coat": 0.2, "coatX": -1.2, "sx": 0.4 }
+      ]
+    },
+    "crouch": {
+      "loop": true, "hold": [1],
+      "note": "jump squat: the wind-up before a take-off, knees bent, arms down and back",
+      "poses": [ { "label": "squat", "crouch_px": 6.0, "lean": 2.5, "foot_n": [5, 0], "foot_f": [-5, 0], "fx": -4.0, "fy": -13.0, "bx": 8.0, "by": -14.0, "hy": 0.4, "hair": -0.3, "coat": 0.2 } ]
+    },
+    "rise": {
+      "loop": false, "hold": [3, 4, 1],
+      "note": "take-off: 1 STRETCH drawing (legs straight, toes down, arms thrown up, hair and coat pressed down), then the knee drive, then the tuck (held)",
+      "poses": [
+        { "label": "stretch", "air": true, "lean": 0.0, "toe_n": true, "toe_f": true, "foot_n": [2, 3], "foot_f": [-1, 1], "fx": 3.0, "fy": -35.0, "bx": 6.0, "by": -33.0, "hy": -0.8, "hair": -0.6, "coat": -0.1 },
+        { "label": "knee drive", "air": true, "lean": 0.5, "foot_n": [6, 9], "foot_f": [-4, 2], "fx": 6.0, "fy": -31.0, "bx": -3.0, "by": -20.0, "hy": -0.5, "hair": -0.3, "coat": 0.0 },
+        { "label": "tuck, still rising", "air": true, "lean": 0.4, "foot_n": [6, 11], "foot_f": [-3, 6], "fx": 5.5, "fy": -28.0, "bx": -3.0, "by": -21.0, "hy": -0.3, "hair": 0.0, "coat": 0.15 }
+      ]
+    },
+    "apex": {
+      "loop": true, "hold": [7, 7, 7, 7],
+      "note": "weightless float at the top of the jump: knees loose, arms drifting out, hair and coat lift and settle in a slow wave",
+      "poses": [
+        { "label": "float: arms out, hair rising", "air": true, "lean": 0.0, "foot_n": [6, 10], "foot_f": [-3, 7], "fx": 9.5, "fy": -29.5, "bx": -7.0, "by": -29.0, "hy": -0.2, "hair": 0.55, "hairX": 0.3, "coat": 0.6, "coatX": 0.3 },
+        { "label": "float: hair peaks, shoulders tilt", "air": true, "lean": -0.4, "foot_n": [7, 11], "foot_f": [-4, 8], "fx": 11.0, "fy": -26.5, "bx": -8.5, "by": -31.0, "hy": -0.1, "hair": 0.85, "hairX": 0.1, "coat": 0.85, "coatX": 0.1 },
+        { "label": "float: coat peaks, arms drift down", "air": true, "lean": 0.0, "foot_n": [6, 10], "foot_f": [-3, 8], "fx": 9.0, "fy": -23.0, "bx": -6.0, "by": -26.0, "hy": 0.0, "hair": 0.7, "hairX": 0.0, "coat": 0.95, "coatX": 0.0 },
+        { "label": "float: settling before the fall", "air": true, "lean": 0.3, "foot_n": [5, 9], "foot_f": [-2, 6], "fx": 8.0, "fy": -27.0, "bx": -5.0, "by": -28.0, "hy": -0.1, "hair": 0.45, "hairX": -0.2, "coat": 0.55, "coatX": -0.2 }
+      ]
+    },
+    "fall": {
+      "loop": true, "hold": [4, 4, 4, 4],
+      "note": "falling: hair streams straight up, the coat flaps above the hips, arms thrown up and out, legs reaching down for the ground",
+      "poses": [
+        { "label": "arms up wide, coat up", "air": true, "lean": -0.5, "foot_n": [4, 3], "foot_f": [-4, 1], "fx": -6.0, "fy": -30.0, "bx": 10.0, "by": -29.0, "hy": 0.4, "hair": 1.6, "hairX": -0.4, "coat": 1.0, "coatX": -0.6, "sy": -0.6 },
+        { "label": "flap: coat snaps over", "air": true, "lean": -0.8, "foot_n": [5, 3], "foot_f": [-5, 1], "fx": -4.0, "fy": -28.0, "bx": 9.0, "by": -30.5, "hy": 0.5, "hair": 1.9, "hairX": 0.2, "coat": 1.15, "coatX": 0.4, "sy": -0.9 },
+        { "label": "arms lower a little", "air": true, "lean": -0.5, "foot_n": [4, 2], "foot_f": [-4, 1], "fx": -5.5, "fy": -27.0, "bx": 9.5, "by": -27.5, "hy": 0.4, "hair": 1.5, "hairX": -0.2, "coat": 0.9, "coatX": -0.3, "sy": -0.5 },
+        { "label": "flap: coat settles", "air": true, "lean": -0.6, "foot_n": [5, 3], "foot_f": [-5, 2], "fx": -5.0, "fy": -29.5, "bx": 10.0, "by": -28.5, "hy": 0.5, "hair": 1.75, "hairX": 0.1, "coat": 1.05, "coatX": 0.2, "sy": -0.7 }
+      ]
+    },
+    "land": {
+      "loop": false, "hold": [3, 4],
+      "note": "light landing: a squash frame (deep give, arms fall), then the push back up, hair and coat catch up a beat late",
+      "poses": [
+        { "label": "squash", "crouch_px": 6.5, "lean": 2.5, "foot_n": [5, 0], "foot_f": [-5, 0], "fx": 4.0, "fy": -13.5, "bx": 8.0, "by": -14.5, "hy": 0.6, "hair": 0.9, "hairX": 0.2, "coat": 0.9, "coatX": 0.2, "sy": 0.8 },
+        { "label": "rebound", "crouch_px": 2.5, "lean": 1.2, "foot_n": [3, 0], "foot_f": [-3, 0], "fx": 1.0, "fy": -15.0, "bx": 6.0, "by": -15.5, "hy": 0.2, "hair": -0.2, "coat": 0.0, "sy": -0.3 }
+      ]
+    },
+    "hard_land": {
+      "loop": false, "hold": [4, 4, 5],
+      "note": "a long fall (6+ tiles): a very deep squash with one hand down, then a slower rise",
+      "poses": [
+        { "label": "impact: knees fold, near hand to the floor", "crouch_px": 10.0, "lean": 5.0, "foot_n": [7, 0], "foot_f": [-6, 0], "fx": 8.0, "fy": -6.0, "bx": 9.0, "by": -11.0, "hy": 0.9, "hair": 1.0, "hairX": 0.4, "coat": 1.0, "coatX": 0.4, "sy": 1.2 },
+        { "label": "hold the crouch, hair falls", "crouch_px": 7.0, "lean": 3.2, "foot_n": [6, 0], "foot_f": [-5, 0], "fx": 6.0, "fy": -10.0, "bx": 8.0, "by": -14.0, "hy": 0.6, "hair": -0.3, "coat": 0.1, "sy": -0.4 },
+        { "label": "straighten up", "crouch_px": 3.0, "lean": 1.5, "foot_n": [3, 0], "foot_f": [-3, 0], "fx": 1.0, "fy": -15.0, "bx": 6.0, "by": -15.5, "hy": 0.2, "hair": 0.05, "coat": 0.05 }
+      ]
+    },
+    "air_swing": {
+      "loop": true, "hold": [6, 6, 6],
+      "note": "legs under an air swing (the upper body is the attack drawing): knees tucked, the feet and the coat keep moving so the legs never freeze",
+      "poses": [
+        { "label": "tuck, feet forward", "air": true, "lean": 1.5, "foot_n": [7, 12], "foot_f": [1, 9], "fx": 0.0, "fy": -15.0, "bx": 5.0, "by": -15.0, "hair": 0.7, "coat": 0.7, "coatX": 0.2 },
+        { "label": "tuck, feet swing back", "air": true, "lean": 1.2, "foot_n": [5, 13], "foot_f": [-1, 10], "fx": 0.0, "fy": -15.0, "bx": 5.0, "by": -15.0, "hair": 0.9, "coat": 0.9, "coatX": 0.0, "sy": -0.4 },
+        { "label": "tuck, feet settle", "air": true, "lean": 1.4, "foot_n": [6, 11], "foot_f": [0, 8], "fx": 0.0, "fy": -15.0, "bx": 5.0, "by": -15.0, "hair": 0.6, "coat": 0.6, "coatX": 0.3, "sy": 0.2 }
+      ]
+    },
+    "dash": {
+      "loop": false, "hold": [2, 1], "full": true,
+      "note": "full-body lunge: hips low, torso nearly flat, back foot on its toe, arms swept back, hair and coat streaming straight behind; drawing 1 is the 1-frame smear (speed streaks behind the whole body)",
+      "stream": { "hairX": 3.0, "coatX": 3.4, "sx": -1.4 },
+      "poses": [
+        { "label": "lunge + smear", "crouch_px": 5.0, "lean": 8.0, "toe_f": true, "foot_n": [11, 0], "foot_f": [-12, 0], "fx": -9.0, "fy": -19.0, "bx": -4.0, "by": -21.0, "hy": 0.7, "hair": 0.2, "hairX": 2.6, "coat": 0.3, "coatX": 3.0, "smear": { "rows": [-34, -2], "len": 12 } },
+        { "label": "lunge", "crouch_px": 4.0, "lean": 7.0, "toe_f": true, "foot_n": [10, 0], "foot_f": [-11, 0], "fx": -8.0, "fy": -19.0, "bx": -3.0, "by": -21.0, "hy": 0.6, "hair": 0.45, "hairX": 3.4, "coat": 0.5, "coatX": 3.8, "sx": -1.0 }
+      ]
+    },
+    "glide": {
+      "loop": true, "hold": [6, 6, 6, 6],
+      "note": "Night 02 A5, the wings glide (jump held while falling, 60 px/s): arms spread wide and a little up like a cape, body leaning into the air, legs trailing back and up with the toes down, hair streaming straight back, the coat spread open behind and fluttering. 4 drawings at 10 fps so the flutter reads slow and calm",
+      "sec": { "hair": {"base": 0.15, "gain": 0.5, "w": 0.5, "z": 0.3}, "coat": {"base": 0.5, "gain": 0.6, "w": 0.45, "z": 0.3}, "satch": {"gain": 0.5, "w": 0.5, "z": 0.3} },
+      "stream": { "hairX": 3.6, "coatX": 3.6, "sx": -0.8 },
+      "poses": [
+        { "label": "spread: arms wide in a V, coat open behind", "air": true, "bob": 0.0, "lean": 1.6, "foot_n": [-6, 7], "foot_f": [-11, 9], "fx": 14.0, "fy": -33.5, "bx": -11.5, "by": -36.0, "hy": -0.2, "toe_n": true, "toe_f": true },
+        { "label": "ripple: arms rise, coat lifts", "air": true, "bob": 1.0, "lean": 1.8, "foot_n": [-7, 8], "foot_f": [-12, 10], "fx": 14.0, "fy": -35.0, "bx": -11.5, "by": -37.5, "hy": -0.3, "toe_n": true, "toe_f": true },
+        { "label": "ripple: peak, coat full", "air": true, "bob": 1.5, "lean": 2.0, "foot_n": [-6, 8], "foot_f": [-11, 10], "fx": 14.5, "fy": -36.0, "bx": -12.0, "by": -38.0, "hy": -0.3, "toe_n": true, "toe_f": true },
+        { "label": "ripple: arms settle, coat falls back", "air": true, "bob": 0.5, "lean": 1.6, "foot_n": [-5, 7], "foot_f": [-10, 9], "fx": 14.0, "fy": -34.0, "bx": -11.5, "by": -36.5, "hy": -0.2, "toe_n": true, "toe_f": true }
+      ]
+    },
+    "swing_fast": {
+      "loop": true, "hold": [4, 4],
+      "note": "Night 02 A5, grapple swing, the fast part (through the bottom of the arc): both hands up on the rope, the near hand highest (the rope leaves from it), the body leaning the way he is going, legs trailing behind and up, hair and coat streaming back. Faces the swing direction. 2 drawings (the coat and hair flutter)",
+      "stream": { "hairX": 2.2, "coatX": 2.6, "sx": -0.9 },
+      "poses": [
+        { "label": "lean in, legs trailing", "air": true, "lean": 3.2, "foot_n": [-8, 6], "foot_f": [-13, 9], "fx": 8.0, "fy": -37.0, "bx": 9.5, "by": -34.0, "hy": 0.3, "hair": 0.4, "coat": 0.5 },
+        { "label": "flutter: coat and hair snap", "air": true, "lean": 3.4, "foot_n": [-9, 7], "foot_f": [-14, 10], "fx": 8.0, "fy": -37.5, "bx": 9.5, "by": -34.5, "hy": 0.4, "hair": 0.7, "coat": 0.8, "coatX": 3.2 }
+      ]
+    },
+    "swing_hang": {
+      "loop": true, "hold": [5, 5],
+      "note": "Night 02 A5, grapple swing, the slow part (the ends of the arc) and a plain hang from the hook: both hands up on the rope, the body upright, legs hanging with the near knee bent forward, hair and coat falling straight down. 2 drawings (the legs sway)",
+      "sec": { "hair": {"base": 0.1, "gain": 0.5, "w": 0.5, "z": 0.4}, "coat": {"base": 0.15, "gain": 0.4, "w": 0.5, "z": 0.4} },
+      "poses": [
+        { "label": "hang: legs forward", "air": true, "bob": 0.0, "lean": 0.4, "foot_n": [3, 5], "foot_f": [-3, 2], "fx": 6.5, "fy": -37.0, "bx": 8.0, "by": -34.5, "hy": -0.1 },
+        { "label": "hang: legs sway back", "air": true, "bob": 1.0, "lean": 0.6, "foot_n": [1, 4], "foot_f": [-4, 3], "fx": 6.5, "fy": -37.5, "bx": 8.0, "by": -35.0, "hy": 0.0 }
+      ]
+    },
+    "holster": {
+      "loop": false, "hold": [2, 2], "upper_only": true,
+      "note": "the weapon goes away fast: the sword is on his back from the first drawing (it never hangs in the air), the near hand reaches up to the hilt, then comes down to the natural arm swing",
+      "poses": [
+        { "label": "hand up at the hilt", "crouch_px": 1.5, "lean": 0.8, "foot_n": [-3, 0], "foot_f": [5, 0], "fx": -4.5, "fy": -35.0, "bx": 4.4, "by": -16.0, "hy": -0.3 },
+        { "label": "hand coming down", "crouch_px": 1.5, "lean": 0.8, "foot_n": [-3, 0], "foot_f": [5, 0], "fx": -1.5, "fy": -24.0, "bx": 4.4, "by": -15.5, "hy": -0.2 }
+      ]
+    }
+  }
+}

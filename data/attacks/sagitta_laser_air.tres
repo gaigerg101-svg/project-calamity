@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"sagitta_laser_air"
+source = "Run 10 C1: the full bow charge = the laser. A teal Beam (game/combat/beam.gd) from the string along the aim to the first wall or the screen edge, pierces every enemy once, the biggest hit-stop, a small shake. The release sound is the locked charged release."
+type = &"sagitta"
+input_kind = &"shot"
+situation = &"air"
+startup_f = 1
+active_f = 1
+recovery_f = 18
+dash_cancel_from_f = 6
+damage = 12
+hitstop_tier = 4
+impact_tier = &"special"
+knockback_px_s = Vector2(260, -50)
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 5
+air_gravity_mult = 0.35
+sprite_anim = &"bow_loose"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"shoot"
+grip_mode = &"bow"
+fx_socket = &"bow_string"
+impact_fx_id = &"hit_impact_sagitta"
+release_f = 1
+projectile_id = &"bow_laser_a"
+projectile_socket = &"bow_string"
+projectile_speed_px_f = 100.0
+projectile_gravity = 0.0
+projectile_angle_deg = 0.0
+projectile_pierce = 99
+projectile_half = 4.0
+projectile_life_f = 3
+beam_len_px = 999.0
+close_range_px = 0.0
+close_mult = 1.0
+sfx = &"sfx_swing_heavy_02"
+sfx_f = 1
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"bow_plasma_charged"
+repeat = false
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 1,
+"sound": &"cast_sagitta_laser_air"
+}])
+layer = &"full"
+dirs = 1
+plant = false

@@ -1,0 +1,229 @@
+{
+ "frames": [
+  {
+   "filename": "r29f_pod_thorns a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 1",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 2",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 3",
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 4",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 5",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 6",
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  },
+  {
+   "filename": "r29f_pod_thorns a000 7",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 48
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "r29f_pod_thorns.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 480,
+   "h": 48
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/thorns",
+   "name": "Thorns",
+   "fps": 15,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    60,
+    48
+   ],
+   "pivot": [
+    17,
+    43
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "f_danger",
+   "snap": "desire_wine,ferrum_2,ferrum_3,ferrum_4",
+   "options": {
+    "palette": [
+     "#5a1e2e",
+     "#9a1d3c",
+     "#e0314a",
+     "#ff7a66"
+    ]
+   }
+  }
+ }
+}

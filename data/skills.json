@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "note": "Night 02 A2. Nodes unlock IN ORDER inside a branch (a node needs the one before it). 'relic' ties a node to a movement relic: a locked node switches that ability off in play. 'special' nodes are the weapon's RMB move (launch: dash = start a dash and slash, direct = the move itself, up = the weapon's up-attack move). 'mods' on an upgrade node change a mana number while that weapon is in hand. Night 02 A4: the bow and the daggers are back (HeroCombat.showcase_only is false by default) and every weapon has its real special: dash slash, plasma shot (hold to charge), arcane beam (hold to charge), blink strike.",
+  "branches": [
+    {
+      "id": "movement",
+      "name": "MOVEMENT",
+      "weapon": "",
+      "nodes": [
+        {
+          "id": "double_jump",
+          "name": "DOUBLE JUMP",
+          "desc": "jump again in the air",
+          "kind": "move",
+          "relic": "sigh"
+        },
+        {
+          "id": "grapple",
+          "name": "GRAPPLE",
+          "desc": "E hooks tiles, platforms and rings",
+          "kind": "move",
+          "relic": "line"
+        },
+        {
+          "id": "glide",
+          "name": "GLIDE",
+          "desc": "hold jump in the air to fall slowly",
+          "kind": "move",
+          "relic": "wings"
+        },
+        {
+          "id": "ram",
+          "name": "RAMPART RAM",
+          "desc": "the dash is a ram that breaks cracked walls",
+          "kind": "move",
+          "relic": "rampart"
+        }
+      ]
+    },
+    {
+      "id": "ferrum",
+      "name": "FERRUM SWORD",
+      "weapon": "ferrum",
+      "nodes": [
+        {
+          "id": "ferrum_special",
+          "name": "DASH SLASH",
+          "desc": "right click: dash and cut",
+          "kind": "special",
+          "attack": "ferrum_dash_slash",
+          "launch": "dash"
+        },
+        {
+          "id": "ferrum_upgrade",
+          "name": "KEEN EDGE",
+          "desc": "a landed sword hit gives back 2 more mana",
+          "kind": "upgrade",
+          "mods": {
+            "hit_refund_add": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "arcanum",
+      "name": "ARCANUM MAGIC",
+      "weapon": "arcanum",
+      "nodes": [
+        {
+          "id": "arcanum_special",
+          "name": "ARCANE BEAM",
+          "desc": "right click: hold to charge, release fires a beam",
+          "kind": "special",
+          "attack": "arcanum_beam_charge",
+          "launch": "direct"
+        },
+        {
+          "id": "arcanum_upgrade",
+          "name": "DEEP WELL",
+          "desc": "25 more mana while magic is in hand",
+          "kind": "upgrade",
+          "mods": {
+            "mana_max_add": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sagitta",
+      "name": "SAGITTA BOW",
+      "weapon": "sagitta",
+      "hidden": true,
+      "nodes": [
+        {
+          "id": "sagitta_special",
+          "name": "PLASMA SHOT",
+          "desc": "right click: hold to charge, release fires a piercing shot",
+          "kind": "special",
+          "attack": "sagitta_charge",
+          "launch": "direct"
+        },
+        {
+          "id": "sagitta_upgrade",
+          "name": "STEADY HAND",
+          "desc": "held repeats cost 2 less mana",
+          "kind": "upgrade",
+          "mods": {
+            "repeat_cost_add": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "umbra",
+      "name": "UMBRA DAGGERS",
+      "weapon": "umbra",
+      "hidden": true,
+      "nodes": [
+        {
+          "id": "umbra_special",
+          "name": "BLINK STRIKE",
+          "desc": "right click: blink to the pointer and cut",
+          "kind": "special",
+          "attack": "umbra_blink",
+          "launch": "direct"
+        },
+        {
+          "id": "umbra_upgrade",
+          "name": "QUICK HANDS",
+          "desc": "the special costs 10 less mana",
+          "kind": "upgrade",
+          "mods": {
+            "special_cost_add": -10
+          }
+        }
+      ]
+    }
+  ]
+}

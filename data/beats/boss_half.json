@@ -1,0 +1,23 @@
+{
+ "id": "boss_half",
+ "kind": "stinger",
+ "label": "BOSS HURT AT HALF",
+ "desc": "the light gutters for a moment",
+ "cooldown": 900,
+ "steps": [
+  {
+   "op": "silhouette",
+   "f": 2,
+   "inverse": true
+  },
+  {
+   "op": "wait",
+   "f": 2
+  },
+  {
+   "op": "dip",
+   "db": -8,
+   "f": 40
+  }
+ ]
+}

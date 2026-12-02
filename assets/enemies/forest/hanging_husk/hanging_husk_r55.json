@@ -1,0 +1,75 @@
+{
+ "png": "hanging_husk_r55.png",
+ "cell": [
+  63,
+  63
+ ],
+ "anchor": [
+  31,
+  61
+ ],
+ "clips": {
+  "drop_tell_r55": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    5,
+    5,
+    5,
+    5,
+    7,
+    6
+   ],
+   "raw": true,
+   "loop_from": 5
+  },
+  "drop_attack_r55": {
+   "row": 1,
+   "frames": 4,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "loop_from": 0
+  },
+  "drop_recover_r55": {
+   "row": 2,
+   "frames": 10,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    3,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    9
+   ],
+   "raw": true
+  },
+  "death_r55": {
+   "row": 3,
+   "frames": 2,
+   "fps": 6,
+   "loop": false,
+   "holds": [
+    6,
+    12
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 55 lane A: tools/r55a/forest55.py (method ii; OFF on the showcase route until R55 BEGIN PARTS); loaded only while R55Scope.enemy_anim()"
+}

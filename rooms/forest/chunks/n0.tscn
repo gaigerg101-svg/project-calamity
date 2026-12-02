@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/forest/forest_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/forest/n0_play.png" id="2_play"]
+
+[node name="N0" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+greybox = false
+top = -360.0
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+position = Vector2(0, -360)
+texture_filter = 1

@@ -1,0 +1,244 @@
+{
+ "frames": [
+  {
+   "filename": "loco_run_dust a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 1",
+   "frame": {
+    "x": 46,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 2",
+   "frame": {
+    "x": 92,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 3",
+   "frame": {
+    "x": 138,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 4",
+   "frame": {
+    "x": 184,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 5",
+   "frame": {
+    "x": 230,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 6",
+   "frame": {
+    "x": 276,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 7",
+   "frame": {
+    "x": 322,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  },
+  {
+   "filename": "loco_run_dust a000 8",
+   "frame": {
+    "x": 368,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 18
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "loco_run_dust.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 414,
+   "h": 18
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 8,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dash-kick",
+   "name": "Dash kick",
+   "fps": 30,
+   "loop": false,
+   "frames": 9,
+   "frameSize": [
+    46,
+    18
+   ],
+   "pivot": [
+    35,
+    16
+   ],
+   "columns": 9,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white,lavender,dusk",
+   "options": {}
+  }
+ }
+}

@@ -1,0 +1,1319 @@
+{
+  "_note": "Run 05 lane B sword sounds. Each id -> layers; each layer = a pool of bare file names (no extension, found by MoveRunner.sfx_path in audio/sfx/<dir>/) played round robin, never the same one twice in a row, plus db gain. Pitch +/-5% is added by the code. Files were picked by name, length and level, not by ear. Built by tools/sound/build_sword_picks.py; checked by tools/sound/check_picks.py.",
+  "sounds": {
+    "whoosh_ferrum_slash_1": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_light_01", "fx_whoosh_sword_light_02", "fx_whoosh_sword_light_03", "fx_whoosh_sword_light_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "hit_ferrum_slash_1": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_light_01", "fx_hit_sword_light_02", "fx_hit_sword_light_03", "fx_hit_sword_light_04"],
+          "db": -2.0
+        },
+        {
+          "files": ["fx_hit_sword_body_01", "fx_hit_sword_body_02", "fx_hit_sword_body_03", "fx_hit_sword_body_04"],
+          "db": -12.0
+        }
+      ]
+    },
+    "whoosh_ferrum_slash_2": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_medium_01", "fx_whoosh_sword_medium_02", "fx_whoosh_sword_medium_03", "fx_whoosh_sword_medium_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_ferrum_slash_2": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_medium_01", "fx_hit_sword_medium_02", "fx_hit_sword_medium_03", "fx_hit_sword_medium_04"],
+          "db": -1.0
+        },
+        {
+          "files": ["fx_hit_sword_body_01", "fx_hit_sword_body_02", "fx_hit_sword_body_03", "fx_hit_sword_body_04"],
+          "db": -10.0
+        }
+      ]
+    },
+    "whoosh_ferrum_slash_3": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_heavy_01", "fx_whoosh_sword_heavy_02", "fx_whoosh_sword_heavy_03", "fx_whoosh_sword_heavy_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "hit_ferrum_slash_3": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_finisher_01", "fx_hit_sword_finisher_02", "fx_hit_sword_finisher_03", "fx_hit_sword_finisher_04"],
+          "db": 0.0
+        },
+        {
+          "files": ["fx_hit_sword_bodyheavy_01", "fx_hit_sword_bodyheavy_02", "fx_hit_sword_bodyheavy_03"],
+          "db": -6.0
+        },
+        {
+          "files": ["fx_hit_sword_crack_01", "fx_hit_sword_crack_02", "fx_hit_sword_crack_03", "fx_hit_sword_crack_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "whoosh_ferrum_air_slash": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_light_01", "fx_whoosh_sword_light_02", "fx_whoosh_sword_light_03", "fx_whoosh_sword_light_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "hit_ferrum_air_slash": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_light_01", "fx_hit_sword_light_02", "fx_hit_sword_light_03", "fx_hit_sword_light_04"],
+          "db": -2.5
+        },
+        {
+          "files": ["fx_hit_sword_body_01", "fx_hit_sword_body_02", "fx_hit_sword_body_03", "fx_hit_sword_body_04"],
+          "db": -12.0
+        }
+      ]
+    },
+    "whoosh_ferrum_up_slash": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_medium_01", "fx_whoosh_sword_medium_02", "fx_whoosh_sword_medium_03", "fx_whoosh_sword_medium_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_ferrum_up_slash": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_medium_01", "fx_hit_sword_medium_02", "fx_hit_sword_medium_03", "fx_hit_sword_medium_04"],
+          "db": -1.5
+        },
+        {
+          "files": ["fx_hit_sword_body_01", "fx_hit_sword_body_02", "fx_hit_sword_body_03", "fx_hit_sword_body_04"],
+          "db": -10.0
+        }
+      ]
+    },
+    "whoosh_ferrum_pogo": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_down_01", "fx_whoosh_sword_down_02", "fx_whoosh_sword_down_03"],
+          "db": -9.0
+        }
+      ]
+    },
+    "hit_ferrum_pogo": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_pogo_01", "fx_hit_sword_pogo_02", "fx_hit_sword_pogo_03"],
+          "db": -1.0
+        },
+        {
+          "files": ["fx_hit_sword_body_01", "fx_hit_sword_body_02", "fx_hit_sword_body_03", "fx_hit_sword_body_04"],
+          "db": -10.0
+        }
+      ]
+    },
+    "whoosh_ferrum_dash_slash": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_sword_heavy_01", "fx_whoosh_sword_heavy_02", "fx_whoosh_sword_heavy_03", "fx_whoosh_sword_heavy_04"],
+          "db": -7.0
+        },
+        {
+          "files": ["fx_whoosh_sword_dash_01", "fx_whoosh_sword_dash_02", "fx_whoosh_sword_dash_03"],
+          "db": -10.0
+        }
+      ]
+    },
+    "hit_ferrum_dash_slash": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_dash_01", "fx_hit_sword_dash_02", "fx_hit_sword_dash_03"],
+          "db": 0.0
+        },
+        {
+          "files": ["fx_hit_sword_bodyheavy_01", "fx_hit_sword_bodyheavy_02", "fx_hit_sword_bodyheavy_03"],
+          "db": -8.0
+        },
+        {
+          "files": ["fx_hit_sword_crack_01", "fx_hit_sword_crack_02", "fx_hit_sword_crack_03", "fx_hit_sword_crack_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "whoosh_umbra_flurry_l": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -10.0
+        }
+      ]
+    },
+    "hit_umbra_flurry_l": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "whoosh_umbra_flurry_r": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -10.0
+        }
+      ]
+    },
+    "hit_umbra_flurry_r": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "whoosh_umbra_air_l": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -10.0
+        }
+      ]
+    },
+    "hit_umbra_air_l": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "whoosh_umbra_air_r": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -10.0
+        }
+      ]
+    },
+    "hit_umbra_air_r": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "whoosh_umbra_up": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -9.0
+        }
+      ]
+    },
+    "hit_umbra_up": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -2.0
+        }
+      ]
+    },
+    "whoosh_umbra_dive": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_light_01", "fx_whoosh_dagger_light_02", "fx_whoosh_dagger_light_03"],
+          "db": -9.0
+        }
+      ]
+    },
+    "hit_umbra_dive": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -2.0
+        }
+      ]
+    },
+    "whoosh_umbra_flurry_3": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_heavy_01", "fx_whoosh_dagger_heavy_02", "fx_whoosh_dagger_heavy_03"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_umbra_flurry_3": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_heavy_01", "fx_hit_dagger_heavy_02", "fx_hit_dagger_heavy_03", "fx_hit_dagger_heavy_04"],
+          "db": -1.0
+        },
+        {
+          "files": ["fx_hit_dagger_crit_01", "fx_hit_dagger_crit_02", "fx_hit_dagger_crit_03", "fx_hit_dagger_crit_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "whoosh_umbra_air_3": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_heavy_01", "fx_whoosh_dagger_heavy_02", "fx_whoosh_dagger_heavy_03"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_umbra_air_3": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_heavy_01", "fx_hit_dagger_heavy_02", "fx_hit_dagger_heavy_03", "fx_hit_dagger_heavy_04"],
+          "db": -1.0
+        },
+        {
+          "files": ["fx_hit_dagger_crit_01", "fx_hit_dagger_crit_02", "fx_hit_dagger_crit_03", "fx_hit_dagger_crit_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "whoosh_umbra_dash": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_dash_01", "fx_whoosh_dagger_dash_02", "fx_whoosh_dagger_dash_03", "fx_whoosh_dagger_dash_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_umbra_dash": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_heavy_01", "fx_hit_dagger_heavy_02", "fx_hit_dagger_heavy_03", "fx_hit_dagger_heavy_04"],
+          "db": -1.0
+        },
+        {
+          "files": ["fx_hit_dagger_crit_01", "fx_hit_dagger_crit_02", "fx_hit_dagger_crit_03", "fx_hit_dagger_crit_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "whoosh_umbra_blink": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_dash_01", "fx_whoosh_dagger_dash_02", "fx_whoosh_dagger_dash_03", "fx_whoosh_dagger_dash_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "hit_umbra_blink": {
+      "layers": [
+        {
+          "files": ["fx_hit_dagger_heavy_01", "fx_hit_dagger_heavy_02", "fx_hit_dagger_heavy_03", "fx_hit_dagger_heavy_04"],
+          "db": -2.0
+        }
+      ]
+    },
+    "whoosh_arcanum_burst": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_burst_01", "fx_cast_magic_burst_02", "fx_cast_magic_burst_03"],
+          "db": -6.0
+        }
+      ]
+    },
+    "hit_arcanum_burst": {
+      "layers": [
+        {
+          "files": ["fx_hit_magic_bolt_01", "fx_hit_magic_bolt_02", "fx_hit_magic_bolt_03", "fx_hit_magic_bolt_04", "fx_hit_magic_bolt_05"],
+          "db": -3.0
+        }
+      ]
+    },
+    "cast_arcanum_bolt_l": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_bolt_01", "fx_cast_magic_bolt_02", "fx_cast_magic_bolt_03", "fx_cast_magic_bolt_04", "fx_cast_magic_bolt_05"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_arcanum_bolt_r": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_bolt_01", "fx_cast_magic_bolt_02", "fx_cast_magic_bolt_03", "fx_cast_magic_bolt_04", "fx_cast_magic_bolt_05"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_arcanum_air_l": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_air_01", "fx_cast_magic_air_02", "fx_cast_magic_air_03", "fx_cast_magic_air_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_arcanum_air_r": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_air_01", "fx_cast_magic_air_02", "fx_cast_magic_air_03", "fx_cast_magic_air_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_arcanum_down": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_air_01", "fx_cast_magic_air_02", "fx_cast_magic_air_03", "fx_cast_magic_air_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_arcanum_fizzle": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_fizzle_01", "fx_cast_magic_fizzle_02"],
+          "db": -10.0
+        }
+      ]
+    },
+    "cast_arcanum_beam": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_beam_01", "fx_cast_magic_beam_02", "fx_cast_magic_beam_03", "fx_cast_magic_beam_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_arcanum_beam_small": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_beam_01", "fx_cast_magic_beam_02", "fx_cast_magic_beam_03", "fx_cast_magic_beam_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "cast_arcanum_beam_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_beam_01", "fx_cast_magic_beam_02", "fx_cast_magic_beam_03", "fx_cast_magic_beam_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_arcanum_beam_small_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_beam_01", "fx_cast_magic_beam_02", "fx_cast_magic_beam_03", "fx_cast_magic_beam_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "cast_sagitta_quick": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_sagitta_quick_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_sagitta_down": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_sagitta_backstep": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cast_sagitta_heavy": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_sagitta_heavy_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_sagitta_plasma": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -4.0
+        }
+      ]
+    },
+    "cast_sagitta_plasma_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -4.0
+        }
+      ]
+    },
+    "cast_sagitta_plasma_small": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_sagitta_plasma_small_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_quick_01", "fx_cast_bow_quick_02", "fx_cast_bow_quick_03", "fx_cast_bow_quick_04"],
+          "db": -6.0
+        }
+      ]
+    },
+    "cast_sagitta_laser": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -4.0
+        }
+      ]
+    },
+    "cast_sagitta_laser_air": {
+      "layers": [
+        {
+          "files": ["fx_cast_bow_heavy_01", "fx_cast_bow_heavy_02", "fx_cast_bow_heavy_03", "fx_cast_bow_heavy_04"],
+          "db": -4.0
+        }
+      ]
+    },
+    "dash_start": {
+      "layers": [
+        {
+          "files": ["fx_whoosh_dagger_dash_01", "fx_whoosh_dagger_dash_02", "fx_whoosh_dagger_dash_03", "fx_whoosh_dagger_dash_04"],
+          "db": -6.0
+        },
+        {
+          "files": ["fx_cloth_jump_01", "fx_cloth_jump_02", "fx_cloth_jump_03"],
+          "db": -14.0
+        }
+      ]
+    },
+    "dash_skid": {
+      "layers": [
+        {
+          "files": ["fx_cloth_land_01", "fx_cloth_land_02", "fx_cloth_land_03"],
+          "db": -8.0
+        },
+        {
+          "files": ["fx_foot_stone_01", "fx_foot_stone_02", "fx_foot_stone_03", "fx_foot_stone_04", "fx_foot_stone_05"],
+          "db": -12.0
+        }
+      ]
+    },
+    "dash_blink_out": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_burst_01", "fx_cast_magic_burst_02", "fx_cast_magic_burst_03"],
+          "db": -9.0
+        }
+      ]
+    },
+    "dash_blink_in": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_air_01", "fx_cast_magic_air_02", "fx_cast_magic_air_03", "fx_cast_magic_air_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "dash_hook_latch": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_crack_01", "fx_hit_sword_crack_02", "fx_hit_sword_crack_03", "fx_hit_sword_crack_04"],
+          "db": -7.0
+        }
+      ]
+    },
+    "dash_ram_crack": {
+      "layers": [
+        {
+          "files": ["fx_hit_sword_bodyheavy_01", "fx_hit_sword_bodyheavy_02", "fx_hit_sword_bodyheavy_03"],
+          "db": -4.0
+        },
+        {
+          "files": ["fx_hit_sword_crack_01", "fx_hit_sword_crack_02", "fx_hit_sword_crack_03", "fx_hit_sword_crack_04"],
+          "db": -8.0
+        }
+      ]
+    },
+    "dash_ember": {
+      "layers": [
+        {
+          "files": ["fx_cast_magic_bolt_01", "fx_cast_magic_bolt_02", "fx_cast_magic_bolt_03", "fx_cast_magic_bolt_04", "fx_cast_magic_bolt_05"],
+          "db": -16.0
+        }
+      ]
+    },
+    "foot_stone": {
+      "layers": [
+        {
+          "files": ["fx_foot_stone_01", "fx_foot_stone_02", "fx_foot_stone_03", "fx_foot_stone_04", "fx_foot_stone_05"],
+          "db": -9.0
+        }
+      ]
+    },
+    "cloth_jump": {
+      "layers": [
+        {
+          "files": ["fx_cloth_jump_01", "fx_cloth_jump_02", "fx_cloth_jump_03"],
+          "db": -8.0
+        }
+      ]
+    },
+    "cloth_land": {
+      "layers": [
+        {
+          "files": ["fx_cloth_land_01", "fx_cloth_land_02", "fx_cloth_land_03"],
+          "db": -8.0
+        }
+      ]
+    },
+    "proj_impact_bolt": {
+      "layers": [
+        {
+          "files": ["fx_hit_magic_bolt_01", "fx_hit_magic_bolt_02", "fx_hit_magic_bolt_03", "fx_hit_magic_bolt_04", "fx_hit_magic_bolt_05"],
+          "db": -3.0
+        }
+      ]
+    },
+    "proj_impact_missile": {
+      "layers": [
+        {
+          "files": ["fx_hit_magic_bolt_01", "fx_hit_magic_bolt_02", "fx_hit_magic_bolt_03", "fx_hit_magic_bolt_04", "fx_hit_magic_bolt_05"],
+          "db": -2.0
+        },
+        {
+          "files": ["fx_hit_dagger_light_01", "fx_hit_dagger_light_02", "fx_hit_dagger_light_03", "fx_hit_dagger_light_04"],
+          "db": -12.0
+        }
+      ]
+    },
+    "proj_impact_chain": {
+      "layers": [
+        {
+          "files": ["fx_hit_magic_zap_01", "fx_hit_magic_zap_02", "fx_hit_magic_zap_03", "fx_hit_magic_zap_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "proj_impact_arrow": {
+      "layers": [
+        {
+          "files": ["fx_hit_bow_arrow_01", "fx_hit_bow_arrow_02", "fx_hit_bow_arrow_03", "fx_hit_bow_arrow_04", "fx_hit_bow_arrow_05"],
+          "db": -2.0
+        }
+      ]
+    },
+    "proj_impact_plasma": {
+      "layers": [
+        {
+          "files": ["fx_hit_bow_charged_01", "fx_hit_bow_charged_02", "fx_hit_bow_charged_03", "fx_hit_bow_charged_04"],
+          "db": -2.0
+        }
+      ]
+    },
+    "fin_thorns_tick": {
+      "layers": [
+        {
+          "files": ["fx_tick_thorns_01", "fx_tick_thorns_02", "fx_tick_thorns_03", "fx_tick_thorns_04"],
+          "db": -7.0
+        }
+      ]
+    },
+    "fin_vine_whip_hit": {
+      "layers": [
+        {
+          "files": ["fx_hit_vine_01", "fx_hit_vine_02", "fx_hit_vine_03", "fx_hit_vine_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "fin_spore_burst_hit": {
+      "layers": [
+        {
+          "files": ["fx_hit_spore_01", "fx_hit_spore_02"],
+          "db": -4.0
+        }
+      ]
+    },
+    "fin_root_snare_hit": {
+      "layers": [
+        {
+          "files": ["fx_hit_snare_01", "fx_hit_snare_02", "fx_hit_snare_03", "fx_hit_snare_04"],
+          "db": -3.0
+        }
+      ]
+    },
+    "fin_earth_spike_hit": {
+      "layers": [
+        {
+          "files": ["fx_hit_spike_01", "fx_hit_spike_02", "fx_hit_spike_03", "fx_hit_spike_04"],
+          "db": -2.0
+        },
+        {
+          "files": ["fx_tail_spike_01", "fx_tail_spike_02", "fx_tail_spike_03", "fx_tail_spike_04"],
+          "db": -9.0
+        }
+      ]
+    },
+    "proj_flight_bolt": {
+      "layers": [
+        {
+          "files": ["fx_loop_bolt_01", "fx_loop_bolt_02"],
+          "db": 0.0,
+          "loop": true
+        }
+      ]
+    },
+    "proj_flight_missile": {
+      "layers": [
+        {
+          "files": ["fx_loop_missile_01", "fx_loop_missile_02"],
+          "db": 0.0,
+          "loop": true
+        }
+      ]
+    },
+    "proj_flight_chain": {
+      "layers": [
+        {
+          "files": ["fx_loop_chain_01", "fx_loop_chain_02"],
+          "db": 0.0,
+          "loop": true
+        }
+      ]
+    },
+    "proj_flight_arrow": {
+      "layers": [
+        {
+          "files": ["fx_loop_arrow_01", "fx_loop_arrow_02"],
+          "db": 0.0,
+          "loop": true
+        }
+      ]
+    },
+    "proj_flight_plasma": {
+      "layers": [
+        {
+          "files": ["fx_loop_plasma_01", "fx_loop_plasma_02"],
+          "db": 0.0,
+          "loop": true
+        }
+      ]
+    },
+    "alt_spin_whoosh": {
+      "layers": [
+        {
+          "files": [
+            "fx_whoosh_sword_medium_01",
+            "fx_whoosh_sword_medium_02",
+            "fx_whoosh_sword_medium_03",
+            "fx_whoosh_sword_medium_04"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "fx_whoosh_sword_light_01",
+            "fx_whoosh_sword_light_02",
+            "fx_whoosh_sword_light_03",
+            "fx_whoosh_sword_light_04"
+          ],
+          "db": -13.0
+        }
+      ]
+    },
+    "alt_spin_hit": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_sword_medium_01",
+            "fx_hit_sword_medium_02",
+            "fx_hit_sword_medium_03",
+            "fx_hit_sword_medium_04"
+          ],
+          "db": -6.0
+        }
+      ]
+    },
+    "alt_cleave_whoosh": {
+      "layers": [
+        {
+          "files": [
+            "fx_whoosh_sword_heavy_01",
+            "fx_whoosh_sword_heavy_02",
+            "fx_whoosh_sword_heavy_03",
+            "fx_whoosh_sword_heavy_04"
+          ],
+          "db": -7.0
+        }
+      ]
+    },
+    "alt_cleave_slam": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_sword_finisher_01",
+            "fx_hit_sword_finisher_02",
+            "fx_hit_sword_finisher_03",
+            "fx_hit_sword_finisher_04"
+          ],
+          "db": -5.0
+        },
+        {
+          "files": [
+            "layer_body_thump_01"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "fx_hit_sword_crack_01",
+            "fx_hit_sword_crack_02",
+            "fx_hit_sword_crack_03",
+            "fx_hit_sword_crack_04"
+          ],
+          "db": -12.0
+        }
+      ]
+    },
+    "alt_reaper_whoosh": {
+      "layers": [
+        {
+          "files": [
+            "fx_whoosh_sword_heavy_01",
+            "fx_whoosh_sword_heavy_02",
+            "fx_whoosh_sword_heavy_03",
+            "fx_whoosh_sword_heavy_04"
+          ],
+          "db": -9.0
+        },
+        {
+          "files": [
+            "fx_whoosh_sword_light_01",
+            "fx_whoosh_sword_light_02",
+            "fx_whoosh_sword_light_03",
+            "fx_whoosh_sword_light_04"
+          ],
+          "db": -15.0
+        }
+      ]
+    },
+    "alt_reaper_hit": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_sword_bodyheavy_01",
+            "fx_hit_sword_bodyheavy_02",
+            "fx_hit_sword_bodyheavy_03"
+          ],
+          "db": -6.0
+        }
+      ]
+    },
+    "alt_rune_circle": {
+      "layers": [
+        {
+          "files": [
+            "fx_cast_magic_air_01",
+            "fx_cast_magic_air_02",
+            "fx_cast_magic_air_03",
+            "fx_cast_magic_air_04"
+          ],
+          "db": -9.0
+        }
+      ]
+    },
+    "alt_rune_pillar": {
+      "layers": [
+        {
+          "files": [
+            "fx_cast_magic_burst_01",
+            "fx_cast_magic_burst_02",
+            "fx_cast_magic_burst_03"
+          ],
+          "db": -6.0
+        },
+        {
+          "files": [
+            "fx_hit_magic_zap_01",
+            "fx_hit_magic_zap_02",
+            "fx_hit_magic_zap_03",
+            "fx_hit_magic_zap_04"
+          ],
+          "db": -11.0
+        },
+        {
+          "files": [
+            "layer_body_thump_01"
+          ],
+          "db": -14.0
+        }
+      ]
+    },
+    "alt_star_cast": {
+      "layers": [
+        {
+          "files": [
+            "fx_cast_magic_air_01",
+            "fx_cast_magic_air_02",
+            "fx_cast_magic_air_03",
+            "fx_cast_magic_air_04"
+          ],
+          "db": -10.0
+        }
+      ]
+    },
+    "alt_star_land": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_magic_bolt_01",
+            "fx_hit_magic_bolt_02",
+            "fx_hit_magic_bolt_03",
+            "fx_hit_magic_bolt_04",
+            "fx_hit_magic_bolt_05"
+          ],
+          "db": -9.0
+        }
+      ]
+    },
+    "alt_void_cast": {
+      "layers": [
+        {
+          "files": [
+            "fx_cast_magic_beam_01",
+            "fx_cast_magic_beam_02",
+            "fx_cast_magic_beam_03",
+            "fx_cast_magic_beam_04"
+          ],
+          "db": -11.0
+        },
+        {
+          "files": [
+            "fx_cast_magic_air_01",
+            "fx_cast_magic_air_02",
+            "fx_cast_magic_air_03",
+            "fx_cast_magic_air_04"
+          ],
+          "db": -13.0
+        }
+      ]
+    },
+    "alt_hands_rise": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_vine_01",
+            "fx_hit_vine_02",
+            "fx_hit_vine_03",
+            "fx_hit_vine_04"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "fx_tail_spike_01",
+            "fx_tail_spike_02",
+            "fx_tail_spike_03",
+            "fx_tail_spike_04"
+          ],
+          "db": -13.0
+        }
+      ]
+    },
+    "alt_hands_clench": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_snare_01",
+            "fx_hit_snare_02",
+            "fx_hit_snare_03",
+            "fx_hit_snare_04"
+          ],
+          "db": -9.0
+        }
+      ]
+    },
+    "alt_life_cut": {
+      "layers": [
+        {
+          "files": [
+            "fx_whoosh_dagger_heavy_01",
+            "fx_whoosh_dagger_heavy_02",
+            "fx_whoosh_dagger_heavy_03"
+          ],
+          "db": -8.0
+        }
+      ]
+    },
+    "alt_life_hit": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_dagger_crit_01",
+            "fx_hit_dagger_crit_02",
+            "fx_hit_dagger_crit_03",
+            "fx_hit_dagger_crit_04"
+          ],
+          "db": -7.0
+        }
+      ]
+    },
+    "alt_life_drain": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_magic_zap_01",
+            "fx_hit_magic_zap_02",
+            "fx_hit_magic_zap_03",
+            "fx_hit_magic_zap_04"
+          ],
+          "db": -13.0
+        },
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -15.0
+        }
+      ]
+    },
+    "alt_ice_shatter": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_bow_charged_01",
+            "fx_hit_bow_charged_02",
+            "fx_hit_bow_charged_03",
+            "fx_hit_bow_charged_04"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "fx_hit_sword_crack_01",
+            "fx_hit_sword_crack_02",
+            "fx_hit_sword_crack_03",
+            "fx_hit_sword_crack_04"
+          ],
+          "db": -11.0
+        }
+      ]
+    },
+    "acc_wings_flap": {
+      "layers": [
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -9.0
+        },
+        {
+          "files": [
+            "sfx_move_jump_double_01"
+          ],
+          "db": -11.0
+        }
+      ]
+    },
+    "acc_storm_clap": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_magic_zap_01",
+            "fx_hit_magic_zap_02",
+            "fx_hit_magic_zap_03",
+            "fx_hit_magic_zap_04"
+          ],
+          "db": -5.0
+        },
+        {
+          "files": [
+            "fx_cast_magic_burst_01",
+            "fx_cast_magic_burst_02",
+            "fx_cast_magic_burst_03"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "layer_body_thump_01"
+          ],
+          "db": -8.0
+        }
+      ]
+    },
+    "acc_lantern_slam": {
+      "layers": [
+        {
+          "files": [
+            "sfx_move_land_hard_01",
+            "sfx_move_land_hard_02"
+          ],
+          "db": -5.0
+        },
+        {
+          "files": [
+            "layer_body_thump_01"
+          ],
+          "db": -7.0
+        },
+        {
+          "files": [
+            "fx_hit_sword_crack_01",
+            "fx_hit_sword_crack_02",
+            "fx_hit_sword_crack_03",
+            "fx_hit_sword_crack_04"
+          ],
+          "db": -12.0
+        }
+      ]
+    },
+    "acc_feathers": {
+      "layers": [
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -16.0
+        }
+      ]
+    },
+    "land_hard_dust": {
+      "layers": [
+        {
+          "files": [
+            "sfx_move_land_hard_01",
+            "sfx_move_land_hard_02"
+          ],
+          "db": -9.0
+        },
+        {
+          "files": [
+            "fx_cloth_land_01",
+            "fx_cloth_land_02",
+            "fx_cloth_land_03"
+          ],
+          "db": -12.0
+        }
+      ]
+    },
+    "loco_skid": {
+      "layers": [
+        {
+          "files": [
+            "fx_loco_skid_01",
+            "fx_loco_skid_02",
+            "fx_loco_skid_03",
+            "fx_loco_skid_04",
+            "fx_loco_skid_05",
+            "fx_loco_skid_06"
+          ],
+          "db": -7.0
+        },
+        {
+          "files": [
+            "fx_foot_stone_01",
+            "fx_foot_stone_02",
+            "fx_foot_stone_03",
+            "fx_foot_stone_04",
+            "fx_foot_stone_05"
+          ],
+          "db": -11.0
+        },
+        {
+          "files": [
+            "fx_cloth_land_01",
+            "fx_cloth_land_02",
+            "fx_cloth_land_03"
+          ],
+          "db": -15.0
+        }
+      ]
+    },
+    "loco_runstart": {
+      "layers": [
+        {
+          "files": [
+            "fx_foot_stone_01",
+            "fx_foot_stone_02",
+            "fx_foot_stone_03",
+            "fx_foot_stone_04",
+            "fx_foot_stone_05"
+          ],
+          "db": -10.0
+        },
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -15.0
+        }
+      ]
+    },
+    "loco_dj_air": {
+      "layers": [
+        {
+          "files": [
+            "fx_loco_air_01",
+            "fx_loco_air_02",
+            "fx_loco_air_03",
+            "fx_loco_air_04",
+            "fx_loco_air_05",
+            "fx_loco_air_06"
+          ],
+          "db": -9.0
+        },
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -12.0
+        },
+        {
+          "files": [
+            "sfx_move_jump_double_01"
+          ],
+          "db": -14.0
+        }
+      ]
+    },
+    "grapple_throw": {
+      "layers": [
+        {
+          "files": [
+            "fx_whoosh_dagger_light_01",
+            "fx_whoosh_dagger_light_02",
+            "fx_whoosh_dagger_light_03"
+          ],
+          "db": -9.0
+        },
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -14.0
+        }
+      ]
+    },
+    "grapple_latch": {
+      "layers": [
+        {
+          "files": [
+            "fx_hit_sword_crack_01",
+            "fx_hit_sword_crack_02",
+            "fx_hit_sword_crack_03",
+            "fx_hit_sword_crack_04"
+          ],
+          "db": -8.0
+        },
+        {
+          "files": [
+            "layer_body_thump_01"
+          ],
+          "db": -12.0
+        }
+      ]
+    },
+    "grapple_pull": {
+      "layers": [
+        {
+          "files": [
+            "fx_loco_air_01",
+            "fx_loco_air_02",
+            "fx_loco_air_03",
+            "fx_loco_air_04",
+            "fx_loco_air_05",
+            "fx_loco_air_06"
+          ],
+          "db": -12.0
+        },
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -14.0
+        }
+      ]
+    },
+    "grapple_release": {
+      "layers": [
+        {
+          "files": [
+            "fx_cloth_jump_01",
+            "fx_cloth_jump_02",
+            "fx_cloth_jump_03"
+          ],
+          "db": -10.0
+        },
+        {
+          "files": [
+            "fx_loco_air_01",
+            "fx_loco_air_02",
+            "fx_loco_air_03",
+            "fx_loco_air_04",
+            "fx_loco_air_05",
+            "fx_loco_air_06"
+          ],
+          "db": -15.0
+        }
+      ]
+    }
+  }
+}

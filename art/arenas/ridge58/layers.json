@@ -1,0 +1,59 @@
+{
+ "_about": "Run 58 Y (WORLD > R58 RIDGE, docs/goal58/RIDGE_PLAN.md v2 ROW A): new far and mid for the live ridge (ridge_r38: 10,560 px), each used twice (itself, then its mirror); the sky dissolve and the near band are today's (layers_r41.json). Written by tools/r58y/ridge_build.py.",
+ "covers": {
+  "far": [
+   2002,
+   1960
+  ],
+  "mid": [
+   3888,
+   3808
+  ]
+ },
+ "layers": [
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/ridge/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far_r58",
+   "path": "res://art/arenas/ridge58/far_r58.png",
+   "scroll": 0.125,
+   "x": 0,
+   "y": 10
+  },
+  {
+   "id": "far_r58m",
+   "path": "res://art/arenas/ridge58/far_r58.png",
+   "scroll": 0.125,
+   "x": 1001,
+   "y": 10,
+   "flip": true
+  },
+  {
+   "id": "mid_r58m",
+   "path": "res://art/arenas/ridge58/mid_r58.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": 100,
+   "flip": true
+  },
+  {
+   "id": "mid_r58",
+   "path": "res://art/arenas/ridge58/mid_r58.png",
+   "scroll": 0.3,
+   "x": 1944,
+   "y": 100
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/ridge/near_r41.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": -150
+  }
+ ]
+}

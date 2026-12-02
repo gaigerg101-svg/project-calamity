@@ -1,0 +1,162 @@
+{
+"canvas": [
+72,
+72
+],
+"src": "proofs/r43/e/up/kite_pad.png",
+"joints": [
+{
+"n": "sb",
+"p": null,
+"side": "mid",
+"est": null,
+"x": 31.0,
+"y": 43.0,
+"z": 1
+},
+{
+"n": "sm",
+"p": "sb",
+"side": "mid",
+"est": null,
+"x": 40.0,
+"y": 43.0,
+"z": 1
+},
+{
+"n": "se",
+"p": "sm",
+"side": "mid",
+"est": null,
+"x": 49.0,
+"y": 43.0,
+"z": 1
+},
+{
+"n": "st",
+"p": "sb",
+"side": "mid",
+"est": null,
+"x": 28.5,
+"y": 15.0,
+"z": 1
+},
+{
+"n": "su",
+"p": "st",
+"side": "mid",
+"est": null,
+"x": 34.0,
+"y": 27.0,
+"z": 1
+},
+{
+"n": "sx",
+"p": "su",
+"side": "mid",
+"est": null,
+"x": 38.0,
+"y": 36.0,
+"z": 1
+},
+{
+"n": "sr",
+"p": "su",
+"side": "mid",
+"est": null,
+"x": 46.0,
+"y": 33.0,
+"z": 1
+},
+{
+"n": "sl",
+"p": "se",
+"side": "mid",
+"est": null,
+"x": 51.0,
+"y": 41.0,
+"z": 1
+},
+{
+"n": "sk",
+"p": "sr",
+"side": "mid",
+"est": null,
+"x": 49.0,
+"y": 37.0,
+"z": 1
+},
+{
+"n": "tr",
+"p": "sm",
+"side": "mid",
+"est": null,
+"x": 39.0,
+"y": 45.0,
+"z": 1
+},
+{
+"n": "t2",
+"p": "tr",
+"side": "mid",
+"est": null,
+"x": 33.0,
+"y": 52.5,
+"z": 1
+},
+{
+"n": "t4",
+"p": "t2",
+"side": "mid",
+"est": null,
+"x": 25.0,
+"y": 49.0,
+"z": 1
+},
+{
+"n": "t6",
+"p": "t4",
+"side": "mid",
+"est": null,
+"x": 18.0,
+"y": 43.0,
+"z": 1
+},
+{
+"n": "tt",
+"p": "t6",
+"side": "mid",
+"est": null,
+"x": 14.5,
+"y": 44.0,
+"z": 1
+},
+{
+"n": "c1",
+"p": "se",
+"side": "mid",
+"est": null,
+"x": 48.5,
+"y": 46.0,
+"z": 1
+},
+{
+"n": "ln",
+"p": "c1",
+"side": "mid",
+"est": null,
+"x": 50.0,
+"y": 52.0,
+"z": 1
+},
+{
+"n": "lb",
+"p": "ln",
+"side": "mid",
+"est": null,
+"x": 50.0,
+"y": 55.0,
+"z": 1
+}
+]
+}

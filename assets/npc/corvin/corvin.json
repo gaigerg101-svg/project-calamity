@@ -1,0 +1,44 @@
+{
+ "id": "corvin",
+ "cell": [
+  48,
+  40
+ ],
+ "anchor": [
+  24,
+  39
+ ],
+ "_holds": "a deliberate still pose: a grieving man breathing (holds over 12 ticks on purpose)",
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    26,
+    26
+   ]
+  },
+  "breathe": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    26,
+    26
+   ]
+  },
+  "sit": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true,
+   "holds": [
+    26,
+    26
+   ]
+  }
+ }
+}

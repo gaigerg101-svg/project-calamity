@@ -1,0 +1,32 @@
+{
+ "clip": "fall_reel",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "jerk",
+   "src": "takes/r13_reel_a/warm/f02.png",
+   "hold": 1
+  },
+  {
+   "name": "pull",
+   "src": "takes/r13_reel_a/warm/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "stretch",
+   "src": "takes/r13_reel_a/warm/f04.png",
+   "hold": 3
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

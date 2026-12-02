@@ -1,0 +1,13 @@
+{
+ "_about": "Run 53 lane F (docs/goal53/FLOW_AUDIT.md F-01): the Cairn Trail's back half (after the arena lock) had no new thing for 107 s and no rest for 178 s. Read by R53Flow only while WORLD > R53 FLOW acts (the Snow); OFF = the layout exactly. Tried and dropped (01:10): the 2nd Ram -> the first Glacier Tortoise met alone: the real-damage bot took 3.0-3.25 hits a run in the back half (1.75 OFF) with a death in 1 of 4 runs (proofs/r53/f/deaths/s2back_true.txt, s2back_on_h12.txt).",
+ "spawns": {},
+ "add": [
+  {
+   "k": "lantern",
+   "id": "r53_s2_high",
+   "x": 11262,
+   "y": -345,
+   "why": "F-01 (a): a rest lantern on the high road's spire top (the lee at 11110, cp_s2_high), after the Wisp's ascent and before the plank descent: health back once, the checkpoint; no enemy on its screen (the Wisp waits at 10600 below, the next foe at 12400)"
+  }
+ ]
+}

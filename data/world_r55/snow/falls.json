@@ -1,0 +1,33 @@
+{
+ "_about": "Run 55 lane D (Run 53's worst screen: the Falls' one even blue wall): the far and mid bands repainted with depth, behind F2 WORLD > R55 WORLD ART (OFF: painted scenery waits for GG's word). A far valley (PixelLab create_image_pro 688x384, style = our kept trail far band; a cool haze pass 0.5 toward #282e50) at scroll 0.008, and two ice-cliff walls (384x688 canvases, style = the mountain's mid_r53 cavern; cropped to the wall, haze 0.52 toward #1c203c) at scroll 0.04 framing an open middle. Scrolls are chosen so one picture covers the whole climb (cam top 0 .. -2940): far 384 >= 360 + 2940 x 0.008; walls 480 / 488 >= 360 + 2940 x 0.04. The Run 37/45 far + mid ('s3_far', 's3_mid') are hidden while it is ON.",
+ "hide": [
+  "s3_far",
+  "s3_mid"
+ ],
+ "layers": [
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/falls/far_r55.png",
+   "scroll": 0.008,
+   "x": -24,
+   "y": -24,
+   "z": -92
+  },
+  {
+   "id": "mid_l",
+   "path": "res://art/arenas/snow/falls/wall_l_r55.png",
+   "scroll": 0.04,
+   "x": -50,
+   "y": -122,
+   "z": -85
+  },
+  {
+   "id": "mid_r",
+   "path": "res://art/arenas/snow/falls/wall_r_r55.png",
+   "scroll": 0.04,
+   "x": 450,
+   "y": -119,
+   "z": -85
+  }
+ ]
+}

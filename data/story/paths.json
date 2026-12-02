@@ -1,0 +1,35 @@
+{
+ "_about": "Run 59 lane H (GG 30 Nov 18:20: 'the desire is a secret boss'; the brief's N19 and ANSWERS 5): which doors the route shows after the last fight at Cairnspire, by the path he walked. The rule that opens Desire's Hall is a story decision that is GG's and his partner's: it lives HERE as data, read by game/bosses/r59/r59_paths.gd, and only with BOSSES > R59 FINAL BOSS ON (OFF: the route ends in the Hall exactly as before). The default until they decide: the Hall's door shows after the final boss on ANY path, marked as a side door, so the showcase can still reach it; JUMP TO keeps its own Hall beats. 'opens': after_final_boss | always | never. 'paths': the leans that see the door (sparing, killing, mixed: the lean the Tab PATH page shows). 'mark': side = drawn as a side door off the corridor, the route's own end stays the far edge. 'hook': the empty story hook fired when he goes through it (no words here).",
+ "version": 1,
+ "doors": {
+  "hall": {
+   "what": "Desire's Hall (the secret boss): the finale's own entrance, untouched",
+   "opens": "after_final_boss",
+   "paths": [
+    "sparing",
+    "killing",
+    "mixed"
+   ],
+   "mark": "side",
+   "hook": "hook_r59_side_door"
+  }
+ },
+ "_last_fight": "Run 63 lane Z (Z1, GG 1 Dec ~22:00: 'final fight right after ... after door ... with no heal'; docs/goal63/Z1_PAPER.md): read by game/bosses/r63z/r63z_last.gd only with STORY > R63 LAST FIGHT ON. only_way: the corridor's far edge takes the side door too (the chapter no longer ends at the Headmaster). heal_between: false = Desire's phases do not heal him. hp_floor: the HP he goes through the door with is never under this (a death restarts its phase at that HP). choice: the Fall's ending without a KILL / SPARE choice (killed, as R61 NO CHOICE for every route boss; no white hair). lines: false = the finale draws no line of talk on the route. min_level: the finale's tuned level floor (the lead: level-7 stats forced; the chain's own xp is lifted at the door). Each phase starts at the HP he enters it with (floored); a death restarts THAT phase at it; the phase and its HP ride in the chain's checkpoint.",
+ "last_fight": {
+  "only_way": true,
+  "heal_between": false,
+  "hp_floor": 5,
+  "choice": "killed",
+  "lines": false,
+  "min_level": 7,
+  "hp_pct": 45,
+  "hp_pct_tall": 27,
+  "hp_pct_crawl": 20,
+  "hp_pct_sky": 30,
+  "infernal": {
+   "gap_x": 0.85,
+   "layer_chance": 0.3,
+   "layer_tell": 30
+  }
+ }
+}

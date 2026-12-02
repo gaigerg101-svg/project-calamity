@@ -1,0 +1,43 @@
+{
+ "name": "r17_lead_double_jump",
+ "length": 120,
+ "preset": "crisp",
+ "finale_checkpoint": 1,
+ "holds": {
+  "jump": [
+   [
+    8,
+    18
+   ],
+   [
+    34,
+    44
+   ]
+  ],
+  "attack_a": [
+   [
+    60,
+    62
+   ],
+   [
+    68,
+    70
+   ],
+   [
+    76,
+    78
+   ],
+   [
+    84,
+    86
+   ]
+  ],
+  "move_right": [
+   [
+    2,
+    40
+   ]
+  ]
+ },
+ "mouse": 1
+}

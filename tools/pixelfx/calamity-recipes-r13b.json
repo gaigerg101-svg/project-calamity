@@ -1,0 +1,525 @@
+{
+ "_about": "Run 13 lane B: each skill element gets its own body shape (critic: all five shared one cyclone). Picks by eye from proofs/fx_pick/rows/r13b_elements.png (lead to confirm): fire rising tongues, frost a still crystal, storm a forked bolt, void an inward spiral, blood a falling crescent. Same ids as Run 12's recoloured vortices, so SkillVortex loads them unchanged; the ground and the air form share the shape. tools/fx_import.py --recipe <id> --catalog data/fx_catalog_r12c.json",
+ "skill_vortex_fire": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#1a1526",
+    "#8a4410",
+    "#8a4410",
+    "#bf5700",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-ember in the fire ramp"
+ },
+ "skill_vortex_air_fire": {
+  "effect": "calamity/path-ember",
+  "opts": {
+   "palette": [
+    "#1a1526",
+    "#8a4410",
+    "#8a4410",
+    "#bf5700",
+    "#bf5700",
+    "#e8823a",
+    "#ffc890",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "umbra,white",
+  "ramp": "umbra",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-ember in the fire ramp"
+ },
+ "skill_vortex_frost": {
+  "effect": "ice/ice-crystal",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#9af5dc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#f8f2e0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,sagitta_4,white",
+  "ramp": "soul_ink",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: ice/ice-crystal in the frost ramp"
+ },
+ "skill_vortex_air_frost": {
+  "effect": "ice/ice-crystal",
+  "opts": {
+   "palette": [
+    "#4a4166",
+    "#766c98",
+    "#9af5dc",
+    "#9af5dc",
+    "#f8f2e0",
+    "#f8f2e0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "steel,sagitta_4,white",
+  "ramp": "steel",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: ice/ice-crystal in the frost ramp"
+ },
+ "skill_vortex_storm": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#1a1526",
+    "#2e2742",
+    "#4666e0",
+    "#4666e0",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ink_blue,night,dusk,white",
+  "ramp": "soul_ink",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-storm in the storm ramp"
+ },
+ "skill_vortex_air_storm": {
+  "effect": "calamity/path-storm",
+  "opts": {
+   "palette": [
+    "#1a1526",
+    "#2e2742",
+    "#4666e0",
+    "#4666e0",
+    "#4666e0",
+    "#b5b4d0",
+    "#f8f2e0",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ink_blue,night,dusk,white",
+  "ramp": "soul_ink",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-storm in the storm ramp"
+ },
+ "skill_vortex_void": {
+  "effect": "arcane/portal",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#0b0912",
+    "#1a1526",
+    "#1a1526",
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ink,night,dusk,cloth_mid,lavender,steel",
+  "ramp": "steel",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 6,
+  "_note": "Run 13 B: arcane/portal in the void ramp (its spiral arms wind inward). void-orb was the pick by eye but is 126x134, over the 128 px charged budget; 6 fps keeps the sheet inside 2560 px"
+ },
+ "skill_vortex_air_void": {
+  "effect": "arcane/portal",
+  "opts": {
+   "palette": [
+    "#0b0912",
+    "#0b0912",
+    "#1a1526",
+    "#1a1526",
+    "#2e2742",
+    "#4a4166",
+    "#766c98",
+    "#b5b4d0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ink,night,dusk,cloth_mid,lavender,steel",
+  "ramp": "steel",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 6,
+  "_note": "Run 13 B: arcane/portal in the void ramp (its spiral arms wind inward). void-orb was the pick by eye but is 126x134, over the 128 px charged budget; 6 fps keeps the sheet inside 2560 px"
+ },
+ "skill_vortex_blood": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-blood in the blood ramp"
+ },
+ "skill_vortex_air_blood": {
+  "effect": "calamity/path-blood",
+  "opts": {
+   "palette": [
+    "#4e1030",
+    "#4e1030",
+    "#9a1d3c",
+    "#9a1d3c",
+    "#e0314a",
+    "#e0314a",
+    "#ff7a66",
+    "#f8f2e0"
+   ]
+  },
+  "angles": [
+   0
+  ],
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "charged",
+  "max": 128,
+  "pad": 1,
+  "fps": 10,
+  "_note": "Run 13 B: calamity/path-blood in the blood ramp"
+ },
+ "ferrum_arc_s1_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 57.9,
+   "spark": 0.25,
+   "a0": -141.5,
+   "a1": 27.7,
+   "sy": 0.84,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 31,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_s1 with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ },
+ "ferrum_arc_s2_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 63.0,
+   "spark": 0.2,
+   "a0": 39.5,
+   "a1": -44.7,
+   "sy": 0.74,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0333,
+   "sweep": 0.0667,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 29,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_s2 with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ },
+ "ferrum_arc_s3_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 59.0,
+   "spark": 0.25,
+   "a0": -115.3,
+   "a1": 33.5,
+   "sy": 0.84,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 31,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ffc934",
+    "#fff08a",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#fff08a",
+    "#ffc934",
+    "#e08a14",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,ichor,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_s3 with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ },
+ "ferrum_arc_air_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 53.1,
+   "spark": 0.35,
+   "a0": -144.9,
+   "a1": 40.0,
+   "sy": 0.96,
+   "rot": 0,
+   "width": 11,
+   "delay": 0.025,
+   "sweep": 0.05,
+   "lag": 0.0167,
+   "glow": 12,
+   "ground": 38,
+   "clip": 999
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_air with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ },
+ "ferrum_arc_up_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 53.2,
+   "spark": 0.35,
+   "a0": 127.2,
+   "a1": -33.6,
+   "sy": 0.96,
+   "rot": 0,
+   "width": 16,
+   "delay": 0.02,
+   "sweep": 0.0667,
+   "lag": 0.0222,
+   "glow": 12,
+   "ground": 38,
+   "clip": 32
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_up with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ },
+ "ferrum_arc_dash_rapier": {
+  "effect": "calamity/ferrum-slash",
+  "opts": {
+   "radius": 57.9,
+   "spark": 0.25,
+   "a0": -141.5,
+   "a1": 27.7,
+   "sy": 0.84,
+   "rot": 0,
+   "width": 13,
+   "delay": 0.0,
+   "sweep": 0.05,
+   "lag": -1,
+   "glow": 12,
+   "ground": 32,
+   "clip": 31,
+   "palette": [
+    "#4e1030",
+    "#9a1d3c",
+    "#e0314a",
+    "#ff7a66",
+    "#ff7a66",
+    "#f8f2e0",
+    "#f8f2e0"
+   ],
+   "sparks": [
+    "#f8f2e0",
+    "#ff7a66",
+    "#e0314a",
+    "#ff7a66"
+   ]
+  },
+  "angles": [
+   90,
+   66,
+   42,
+   18,
+   -6,
+   -30,
+   -54,
+   -78,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "ferrum,white",
+  "ramp": "ferrum",
+  "kind": "arc_aimed",
+  "max": 160,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12,
+  "_note": "Run 13 B (critic 3): the Whisper Rapier's own arc: ferrum_arc_dash with the radius 7 px longer (its blade reaches 41 px from the grip, the longsword's 34). Every other aim row (the spawner takes the nearest) keeps the sheet under 2048 px"
+ }
+}

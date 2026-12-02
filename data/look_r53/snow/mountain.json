@@ -1,0 +1,45 @@
+{
+  "_about": "inside the mountain: the far wall was darker than the mid (26 vs 36 luma) and the mid a flat wall of strata blocks (pop 6, the Snow's weakest screen): both hidden; a new painted cavern band (mid_r53.png: one PixelLab panel in the den's own deep-cavern style, mirrored A|flip|A) at scroll 0.2 behind the dark play rock; flakes: a few ice motes drifting slowly in the cavern air near the camera (no snowfall inside the mountain: the one moving thing)",
+  "haze": {
+    "colour": "6a7098",
+    "mid": [
+      0.2,
+      0.2
+    ],
+    "far": []
+  },
+  "hide": [
+    "mid",
+    "far"
+  ],
+  "flakes": {
+    "n": 9,
+    "size": 2,
+    "colour": "8c94b8",
+    "parallax": 1.25,
+    "fall": 0.12,
+    "wind": 0.4
+  },
+  "bands": [
+    {
+      "kind": "mid",
+      "path": "res://art/arenas/snow/mountain/mid_r53.png",
+      "scroll": 0.2,
+      "x": -64,
+      "y": -272
+    },
+    {
+      "kind": "near",
+      "path": "res://art/arenas/snow/mountain/rib_r53.png",
+      "scroll": 0.3,
+      "x": 565,
+      "y": -180,
+      "z": -84
+    }
+  ],
+  "rim": {
+    "colour": "a8b4dc",
+    "top": 0.45,
+    "depth": 8
+  }
+}

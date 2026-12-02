@@ -1,0 +1,37 @@
+{
+ "name": "relic_ceremony",
+ "relics": [],
+ "length": 340,
+ "preset": "crisp",
+ "spawn": [
+  3884,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "move_right": [
+   [
+    2,
+    30
+   ],
+   [
+    200,
+    252
+   ],
+   [
+    286,
+    340
+   ]
+  ],
+  "jump": [
+   [
+    254,
+    278
+   ],
+   [
+    280,
+    314
+   ]
+  ]
+ }
+}

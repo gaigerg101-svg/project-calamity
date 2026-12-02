@@ -1,0 +1,302 @@
+{
+  "_note": "Run 05 lane B: the numbers behind F2 FEEL / ARCS / SOUND (class CombatConfig reads this file; an F2 row overrides it, the default of the row is the value here).",
+  "feel": {
+    "m1_rooted_finisher": true,
+    "m2_air_cap": false,
+    "m2_air_hits": 2,
+    "m3_slam_to_root": true,
+    "m4_cancel_windows": true,
+    "m4_miss_recovery_frac": 0.5,
+    "m4_hit_delay_f": 0,
+    "m5_input_buffer": true,
+    "m5_buffer_f": 8,
+    "m6_ground_step": true,
+    "m6_step_px": 6,
+    "m6_step_frames": 4,
+    "m6_string_px": 12,
+    "m6_flip_facing": true,
+    "b3_base_finishers": true
+  },
+  "arcs": {
+    "arcs_on": true,
+    "hit_grow": 0.25
+  },
+  "finisher": {
+    "slam_damage": 3,
+    "thorns_damage": 1,
+    "slam_min_fall_px_s": 60.0,
+    "ranged_every": 3,
+    "ranged_window_f": 90
+  },
+  "r45w": {
+    "_note": "Run 45 lane W: the juice weights (game/combat/juice.gd Juice.shake(&\"light\"|&\"heavy\"|&\"boss_kill\"), Juice.flash). Whole pixels and ticks; the flash is a short LIGHT (light_sources), never full-screen.",
+    "shake_light_px": 2,
+    "shake_light_f": 6,
+    "shake_heavy_px": 4,
+    "shake_heavy_f": 10,
+    "shake_boss_kill_px": 6,
+    "shake_boss_kill_f": 20,
+    "flash_radius_px": 96,
+    "flash_ticks": 8,
+    "flash_energy": 1.6,
+    "juice_hooks": true,
+    "front_drift": true,
+    "front_drift_rooms": ["trail"]
+  },
+  "r34p": {
+    "_note": "Run 34 lane P (F2 FEEL > R34 rows). Read by R34Feel through CombatConfig; each F2 row's description prints its numbers.",
+    "dash_charges": 2,
+    "dash_recharge_s": 1.0,
+    "air_dashes_per_jump": 1
+  },
+  "r35c": {
+    "_note": "Run 35 lane C (docs/goal35/COMBAT_RULES.md). Read by R35Combat through CombatConfig; each F2 row's description prints its numbers. ON = new, OFF = v3-r34-final exactly.",
+    "attack_move_scale": 1.0,
+    "face_hold_ticks": 12,
+    "flinch_lockout_ticks": 30,
+    "flinch_ticks": 12,
+    "flinch_early_frac": 0.5,
+    "proj_hitstop_ticks": 5,
+    "hurt_freeze_ticks": 3,
+    "hurt_shake_px": 1,
+    "hurt_shake_ticks": 4,
+    "crow_wake_px": 240,
+    "crow_speed": 2.6,
+    "crow_accel": 0.09,
+    "crow_hover_dx": 110,
+    "crow_hover_dy": -84,
+    "crow_side_ticks": 110,
+    "crow_bob_period": 22,
+    "crow_swoop_px_f": 5.2,
+    "crow_swoop_range": 170,
+    "laser_damage_mult": 0.42,
+    "tell_min_s": 0.4,
+    "tell_big_min_s": 0.6,
+    "gap_min_f": 30,
+    "tell_damage_mult": 0.34,
+    "rain_hold_max_f": 240,
+    "bow_damage_mult": 1.5,
+    "moment_freeze_ticks": 12,
+    "moment_still_f": 30
+  },
+  "lead": {
+    "_note": "GG 19 Nov, Run 36 live: \"turn off music during this prompt\". music_off mutes the Music bus (GameSettings.set_bus_volume); set false to hear music again.",
+    "music_off": false,
+    "_mute_note": "GG 20 Nov, Run 40 live: \"mute game\" ... \"why is it not fully muted\". mute_all mutes EVERY bus (Master included); set false to hear the game again.",
+    "mute_all": true
+  },
+  "r35m": {
+    "_note": "Run 35 lane M (docs/goal35/MOVE_RULES.md). Read by R35Move through CombatConfig; each F2 row's description prints its numbers.",
+    "dash_charges_start": 1,
+    "dash_charges_unlocked": 2,
+    "dash_cooldown_s": 1.0,
+    "double_tap_ticks": 16,
+    "double_tap_turn_counts": true,
+    "coyote_bonus_ticks": 1,
+    "calm_walk_scale": 0.6,
+    "calm_steps": ["home", "town", "evening"],
+    "wing_glow_gain": 0.8,
+    "wing_dim_glide": 0.7,
+    "wing_beat_ticks": 11,
+    "wing_wake_life": 7
+  },
+  "r36k": {
+    "_note": "Run 36 lane K (docs/goal36/KIT_RULES.md). Read by R36Kit through CombatConfig; each F2 row's description prints its numbers.",
+    "wing_beat_ticks": 16,
+    "wing_glide_breath_ticks": 24,
+    "wing_body_pull_px": 2,
+    "wing_glow_gain": 0.25,
+    "wing_dim_glide": 0.9
+  },
+  "sound": {
+    "pitch_var": 0.05,
+    "swing_under_hit_db": 8.0
+  },
+  "hints": {
+    "max_words": 3,
+    "plant_px": 56.0,
+    "tab_max_words": 6,
+    "esc_max_words": 6,
+    "unlock_stop_max_ticks": 90,
+    "unlock_safe_px": 160.0,
+    "body_half_px": 34.0,
+    "clear_px": 4.0,
+    "slide_px": 8.0
+  },
+  "home_camera": {
+    "max_step_px": 6,
+    "follow": 0.14,
+    "follow_home": 0.2
+  },
+  "r35u": {
+    "tree_max_words": 12,
+    "tree_max_nodes": 7,
+    "hud_max_words": 0,
+    "hud_pop_ticks": 10,
+    "hud_pop_px": 2,
+    "aim_cone_deg": 25.0,
+    "aim_pull_deg": 10.0,
+    "aim_range_px": 360.0
+  },
+  "r41e": {
+    "_note": "Run 41 lane E: P12 a knock stops at an edge (F2 BOSSES > R41 KNOCK STOPS AT EDGE). knock_reach_s = how long a knock carries him sideways (the arc + the stagger slide); knock_probe_px = how far below his feet the ground must be found at the landing; knock_floor_px = the lowest the ground may sit (a 12 px step is ground, a pit is not). hit_picks = the lead's picks by eye for the hero's hit looks (game/combat/hit_variety.gd r41_look; false = Run 40).",
+    "knock_reach_s": 0.4,
+    "knock_probe_px": 40,
+    "knock_step_px": 12,
+    "hit_picks": true
+  },
+  "r37w": {
+    "_note": "Run 37 lane W (docs/goal37/WORLD_RULES.md). Read by SnowRoom and the Snow hazards through CombatConfig; each F2 row's description prints its numbers.",
+    "gust_push_px_s": 70.0,
+    "drift_drag": 0.15,
+    "crumble_shake_f": 20,
+    "crumble_gone_f": 150,
+    "icicle_crack_f": 6,
+    "icicle_drip_f": 40,
+    "icicle_regrow_f": 300,
+    "thin_ice_crack_f": 40,
+    "thin_ice_gone_f": 240,
+    "ice_slide_mult": 1.5
+  },
+  "r36l": {
+    "_note": "Run 36 lane L (docs/goal36/LIGHT_RULES.md). DarkGlow (game/world/look/dark_glow.gd) reads dark/light/kinds; the F2 rows print their numbers. dark.<area>.<role> = the ambient colour on that picture (x dark.keys[area] by camera x: [[x, k], ...]); roles = the strip ids (p0 sky, gwf far, l3 mid, l5 near, fg front) + play (each screen's art) + prop. kinds = the light of each glow: colour, radius px, flat bands, energy (a vein's energy pulses in two flat steps).",
+    "dark": {
+      "forest": {
+        "p0": [0.70, 0.78, 0.88], "gwf": [0.62, 0.72, 0.84], "l3": [0.56, 0.66, 0.78], "l5": [0.52, 0.62, 0.74],
+        "fg": [0.55, 0.60, 0.70], "play": [0.56, 0.66, 0.76], "prop": [0.62, 0.72, 0.82]
+      },
+      "deep": {
+        "p0": [0.58, 0.66, 0.80], "gwf": [0.50, 0.60, 0.76], "l3": [0.44, 0.54, 0.70], "l5": [0.40, 0.50, 0.66],
+        "fg": [0.46, 0.52, 0.62], "play": [0.46, 0.56, 0.70], "prop": [0.55, 0.65, 0.78]
+      },
+      "boss": {
+        "back": [0.50, 0.60, 0.74], "mid": [0.54, 0.64, 0.76], "play": [0.68, 0.76, 0.86], "fg": [0.58, 0.64, 0.74]
+      },
+      "keys": {
+        "forest": [[0, 1.0], [1000, 0.9], [1500, 0.85], [3500, 0.8]],
+        "deep": [[0, 0.9], [700, 1.0], [1700, 0.9], [2200, 1.15], [2900, 1.1], [3840, 1.0]]
+      }
+    },
+    "light": {"gain": 1.0, "max_on_screen": 12, "pulse_steps": [1.0, 0.82], "pulse_ticks": 180, "lit_roles": ["play", "prop", "l5", "l3"],
+      "roles": {"play": {"gain": 2.2}, "prop": {"gain": 2.2}, "l5": {"gain": 1.6}, "l3": {"gain": 1.2}}},
+    "boss_light": {
+      "moon": {"at": [320, -130], "drop": 450, "top_half": 18, "bottom_half": 58, "lean": 12, "colour": "a8c0f0", "energy": 2.1},
+      "gain": {"back": 1.6, "mid": 1.6, "play": 1.9}
+    },
+    "atmo": {
+      "fog_on": true,
+      "fog_style": "patches",
+      "forest": {
+        "patches": [
+          {"f": 0.5, "h": 58, "up": 34, "len": [220, 420], "gap": [120, 300], "tint": [0.022, 0.04, 0.045], "dens": 0.95, "speed": 3.0},
+          {"f": 1.0, "h": 40, "up": 0, "len": [160, 320], "gap": [140, 320], "tint": [0.015, 0.0275, 0.03], "dens": 0.9, "speed": 5.0}
+        ],
+        "glow_ichor": "281403", "glow_cap": "061c18",
+        "fog": [
+          {"y": 150, "h": 64, "f": 0.4, "tint": [0.022, 0.042, 0.046], "dens": 0.85, "speed": 5.0, "z": 0},
+          {"y": 262, "h": 64, "f": 0.85, "tint": [0.026, 0.05, 0.05], "dens": 0.85, "speed": -7.0, "z": 0}
+        ],
+        "spores": {"n": 22, "colour": "a8d0c8", "light_colour": "8ab8a8", "lit": 2, "light_energy": 0.35, "light_radius": 14, "speed": 0.18},
+        "sway": {"amp": 1.6, "steps": 5.0, "speed": 1.1, "anchor_row": 331.0, "reach": 70.0}
+      },
+      "deep": {
+        "patches": [
+          {"f": 0.5, "h": 64, "up": 34, "len": [220, 440], "gap": [110, 280], "tint": [0.018, 0.045, 0.052], "dens": 1.0, "speed": 3.0},
+          {"f": 1.0, "h": 46, "up": 0, "len": [160, 340], "gap": [130, 300], "tint": [0.012, 0.029, 0.033], "dens": 0.9, "speed": 5.0}
+        ],
+        "glow_ichor": "281403", "glow_cap": "061c18",
+        "fog": [
+          {"y": 140, "h": 70, "f": 0.4, "tint": [0.016, 0.044, 0.05], "dens": 0.7, "speed": 4.0, "z": 0},
+          {"y": 255, "h": 70, "f": 0.9, "tint": [0.02, 0.05, 0.055], "dens": 0.65, "speed": -6.0, "z": 0}
+        ],
+        "spores": {"n": 30, "colour": "8fe0c0", "light_colour": "7fd1b0", "lit": 4, "light_energy": 0.4, "light_radius": 15, "speed": 0.16},
+        "sway": {"amp": 1.8, "steps": 5.0, "speed": 0.9, "anchor_row": 331.0, "reach": 70.0}
+      },
+      "road": {
+        "patches": [
+          {"f": 0.5, "h": 56, "up": 58, "len": [240, 460], "gap": [140, 320], "tint": [0.026, 0.03, 0.055], "dens": 0.95, "speed": 3.0},
+          {"f": 1.0, "h": 34, "up": 0, "len": [160, 320], "gap": [160, 340], "tint": [0.03, 0.034, 0.06], "dens": 0.95, "speed": 4.0}
+        ],
+        "fog": [],
+        "spores": {"n": 12, "colour": "b8b0e0", "light_colour": "b8b0e0", "lit": 0, "light_energy": 0.0, "light_radius": 12, "speed": 0.2},
+        "sway": {}
+      },
+      "boss": {
+        "patches": [
+          {"f": 1.0, "h": 46, "up": 0, "len": [200, 380], "gap": [160, 320], "tint": [0.02, 0.036, 0.052], "dens": 0.95, "speed": 4.0}
+        ],
+        "fog": [{"y": 232, "h": 70, "f": 0.7, "tint": [0.018, 0.032, 0.048], "dens": 0.8, "speed": 6.0, "z": 0}],
+        "spores": {"n": 24, "colour": "c89a60", "light_colour": "e08a14", "lit": 0, "light_energy": 0.3, "light_radius": 12, "speed": 0.2},
+        "sway": {}
+      }
+    },
+    "kinds": {
+      "ichor": {"colour": "e08a14", "radius": 62, "bands": 3, "energy": 1.4},
+      "glowcap": {"colour": "7fd1b0", "radius": 72, "bands": 3, "energy": 2.0},
+      "shaft": {"colour": "a8d8c8", "radius": 56, "bands": 3, "energy": 1.1}
+    }
+  },
+  "r37a_snow": {
+    "_note": "Run 37 lane A (docs/goal37/SNOW_LOOK_RULES.md S4): the Snow's snowfall (game/world/weather/snow_fall.gd). depths = far / mid / near: n = flakes in a calm, size px (whole pixels), colour (belltower blues, none above luma 146), parallax = how much the camera's motion shifts them, fall = px per tick, wind = px per tick at wind 1. gust_x = extra flakes drawn in a full whiteout (x n); gust_wind_x = the wind's push grows by this at gust 1; streak_px = a near flake's dash length at gust 1 x wind 1; sim = the wind a room without its own gets.",
+    "depths": [
+      {"n": 150, "size": 1, "colour": "4a577f", "parallax": 0.10, "fall": 0.28, "wind": 0.5},
+      {"n": 70, "size": 2, "colour": "767f9e", "parallax": 0.35, "fall": 0.70, "wind": 1.4},
+      {"n": 26, "size": 3, "colour": "8f8aa0", "parallax": 0.70, "fall": 1.60, "wind": 3.0}
+    ],
+    "off_scenes": ["mountain", "boss"],
+    "gust_x": 2.0,
+    "gust_wind_x": 0.9,
+    "streak_px": 3.0,
+    "hero_box_w": 44.0,
+    "hero_box_h": 60.0,
+    "sim": {"gust_period_f": 1500, "gust_len_f": 540, "breeze": 0.22, "gust_wind": 0.8}
+  },
+  "r37a_look": {
+    "_note": "Run 37 lane A (SNOW_LOOK_RULES S5-S8): SnowLook (game/world/look/snow_look.gd). sky_dissolve.<scene> = [[camera x, level 0..1], ...] linear between keys, quantised to 16 steps: how much of the cool sky covers the warm one (the climb-out's dusk cools to dusk-blue). tint.<scene>.<band> = [[x, r, g, b], ...] a band's self_modulate by camera x (the grade, LIGHT_RULES L6).",
+    "sky_dissolve": {"trail": [[500, 0.0], [2600, 1.0]], "ridge": [[300, 0.0], [1500, 1.0]], "falls": [[0, 0.0], [1500, 1.0]], "join": [[0, 0.0], [640, 1.0]]},
+    "sky_axis": {"falls": "y"},
+    "tint": {"trail": {"sky": [[0, 1.0, 1.0, 1.0]], "far": [[0, 1.0, 1.0, 1.0]], "mid": [[0, 1.0, 1.0, 1.0]], "near": [[0, 1.0, 1.0, 1.0]]}}
+  },
+  "r37a_light": {
+    "_note": "Run 37 lane A (SNOW_LOOK_RULES S6; game/world/look/snow_lights.gd): kinds = the light of each source kind in the room's data (rd.lights [{kind, x, y, w?}]): colour, radius px (round banded), bands, energy; ichor = a flat capsule pool `w` px wide, pool_r px each side. lit_roles = the pictures a glow lights (glow_surface), role_gain = how hard. dark.<scene> = the ambient on each picture role (x keys by camera x: a multiplier), identity where absent. rig.<scene> = the hero's key (the room's LightRig): rim colour + direction. pulse = Ichor's two flat steps; flicker = the fire's.",
+    "kinds": {
+      "lantern": {"colour": "cf9d68", "radius": 84, "bands": 3, "energy": 1.0},
+      "fire": {"colour": "e08a14", "radius": 120, "bands": 3, "energy": 1.8},
+      "window": {"colour": "cf9d68", "radius": 64, "bands": 3, "energy": 1.4, "dy": 45},
+      "ichor": {"colour": "e08a14", "pool_r": 14, "bands": 2, "energy": 0.9, "w": 280},
+      "brazier": {"colour": "e08a14", "radius": 90, "bands": 3, "energy": 1.5}
+    },
+    "lit_roles": ["play", "near"],
+    "role_gain": {"play": 1.6, "near": 1.0},
+    "max_on_screen": 12,
+    "pulse_steps": [1.0, 0.8], "pulse_ticks": 180,
+    "flicker_steps": [1.0, 0.82, 0.92], "flicker_ticks": 7,
+    "dark": {
+      "ridge": {"keys": [[0, 1.0], [1300, 0.62]], "roles": {"play": [0.78, 0.84, 1.0], "near": [0.72, 0.8, 1.0], "mid": [0.7, 0.78, 1.0], "far": [0.8, 0.86, 1.0], "sky": [0.9, 0.95, 1.0]}}
+    },
+    "rig": {
+      "trail": {"rim": "d4b496", "key_dir": [-1.0, -0.35], "strength": 1.0},
+      "falls": {"rim": "b8a4c0", "key_dir": [-0.6, -0.8], "strength": 0.9},
+      "boss": {"rim": "8ab8d8", "key_dir": [-0.22, -1.0], "strength": 1.0, "key_energy": 0.9, "key_colour": "c8d4ff"},
+      "ridge": {"rim": "8fa0c8", "key_dir": [-0.3, -1.0], "strength": 0.9},
+      "mountain": {"rim": "8ab8d8", "key_dir": [-0.22, -1.0], "strength": 1.0, "key_energy": 0.9, "key_colour": "c8d4ff"}
+    }
+  },
+  "r37a_aurora": {
+    "_note": "Run 37 lane A (SNOW_LOOK_RULES S5; game/world/look/snow_aurora.gd + game/shaders/snow_aurora*.gdshader). level.<scene> = [[camera x, strength 0..1], ...] linear between keys (faint behind the Trail's clear windows, full on the ridge); base_y = the curtains' lower edge row at rest; colours = the additive band colours (violet fringe, green, teal, blue fade; kept dim: the hero stays the brightest); drift = the curtains' parallax; step_ticks = ticks per animation step (12 Hz).",
+    "level": {
+      "trail": [[0, 0.0], [5200, 0.0], [6600, 0.16], [11520, 0.30]],
+      "ridge": [[0, 0.0], [900, 0.25], [1500, 0.95], [7680, 1.0]],
+      "falls": [[0, 0.0], [1500, 0.0]],
+      "mountain": [[0, 0.0]],
+      "join": [[0, 0.0]]
+    },
+    "base_y": {"trail": 120.0, "ridge": 150.0, "falls": 150.0, "mountain": 150.0, "join": 150.0},
+    "colours": {"c_low": [0.22, 0.12, 0.29], "c_a": [0.08, 0.26, 0.20], "c_b": [0.07, 0.20, 0.27], "c_hi": [0.07, 0.11, 0.24]},
+    "drift": 0.03,
+    "step_ticks": 5
+  }
+  ,"r38u": {"_note": "Run 38 lane U: the bought nodes of the new tree (data/skills_r38.json; R38Nodes reads them; F2 SKILLS > R38 NODES). Each number only adds on top of GG's locked values.", "coyote_ticks": 4, "jump_mult": 1.04, "reach_mult": 1.3, "pull_mult": 1.35, "drift_mana_mult": 0.67, "drift_fall_mult": 0.8, "heart_hp": 1, "ward_ticks": 3, "parry_ticks": 2, "well_regen": 4.0, "magnet_hang": 12}
+  ,"r42l": {"_note": "Run 42 lane L (docs/goal42/ITER_L.md; game/world/lighting/place_lights.gd reads this and data/light_<place>.json). energy_k = every place light x this; ambient_k = how far a place's pictures take its dark ambient (0 = none, 1 = the data's colour); rim_k = the hero's near-side rim x this; max_on_screen = place lights on at once; flicker_*/pulse_* = flat steps; vent_* = a vent's light by state; lamp_* = a rest lamp's steps and its step up (x) for 45 ticks after it heals.", "energy_k": 1.0, "ambient_k": 1.0, "rim_k": 1.0, "max_on_screen": 10, "flicker_steps": [1.0, 0.86, 0.94], "flicker_ticks": 7, "pulse_steps": [1.0, 0.8], "pulse_ticks": 180, "vent_dormant": 0.12, "vent_tell": [0.3, 0.55, 0.8], "vent_blow_dip": 0.9, "lamp_steps": [1.0, 0.94, 0.97], "lamp_give_k": 1.5, "emit_k": 1.0}
+  ,"r60o": {"_note": "Run 60 lane O (STORY > R60 OPENING): wow_figure = Desire's own drawing over the yard at its waking (rooms/story/r60/r60_wow.gd); false keeps the violet light and the rest of the cut opening, without the figure (a story-adjacent choice: GG or his partner may want it gone)", "wow_figure": false}
+}

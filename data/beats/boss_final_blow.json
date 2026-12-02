@@ -1,0 +1,49 @@
+{
+ "id": "boss_final_blow",
+ "kind": "scene",
+ "label": "BOSS FINAL BLOW",
+ "desc": "time slows, the last hit lands, silence",
+ "cooldown": 600,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "slow",
+   "scale": 0.3,
+   "f": 24
+  },
+  {
+   "op": "dip",
+   "db": -48,
+   "f": 90
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "freeze",
+   "f": 12
+  },
+  {
+   "op": "silhouette",
+   "f": 3
+  },
+  {
+   "op": "weather",
+   "to": 0.0,
+   "f": 240
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

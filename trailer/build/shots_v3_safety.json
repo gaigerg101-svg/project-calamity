@@ -1,0 +1,690 @@
+{
+ "_about": "Run 64 TR: the v3.1 shot table (safety), made by make_shots_v3.py; cut_v3.py reads it",
+ "shots": [
+  {
+   "id": "card_studio",
+   "from": "open",
+   "to": "c2",
+   "kind": "card",
+   "note": "black card",
+   "lines": [
+    {
+     "text": "A GAME BY STUDIO HAVOC",
+     "size": 16,
+     "y": 172
+    }
+   ]
+  },
+  {
+   "id": "card_names",
+   "from": "c2",
+   "to": "f1",
+   "kind": "card",
+   "note": "black card",
+   "lines": [
+    {
+     "text": "GAIGE & ALEX",
+     "size": 16,
+     "y": 172
+    }
+   ]
+  },
+  {
+   "id": "fall_a",
+   "from": "f1",
+   "to": "f2",
+   "kind": "clip",
+   "note": "THE FINAL FALL, flash-forward (Desire < 1 s, unnamed: its bar hidden)",
+   "take": "desire_3_20261202_085502.mkv",
+   "in": 140
+  },
+  {
+   "id": "home_a",
+   "from": "f2",
+   "to": "home",
+   "kind": "clip",
+   "note": "home",
+   "take": "home_20261201_195120.mkv",
+   "in": 30
+  },
+  {
+   "id": "home_b",
+   "from": "home",
+   "to": "t1",
+   "kind": "clip",
+   "note": "home",
+   "take": "home_20261201_195120.mkv",
+   "in": 200
+  },
+  {
+   "id": "town_a",
+   "from": "t1",
+   "to": "t2",
+   "kind": "clip",
+   "note": "town",
+   "take": "town_20261201_195208.mkv",
+   "in": 120
+  },
+  {
+   "id": "town_b",
+   "from": "t2",
+   "to": "y1",
+   "kind": "clip",
+   "note": "town",
+   "take": "town_20261201_195208.mkv",
+   "in": 300
+  },
+  {
+   "id": "yard_a",
+   "from": "y1",
+   "to": "y2",
+   "kind": "clip",
+   "note": "the yard",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 300
+  },
+  {
+   "id": "spar_a",
+   "from": "y2",
+   "to": "y3",
+   "kind": "clip",
+   "note": "the spar",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 700
+  },
+  {
+   "id": "spar_b",
+   "from": "y3",
+   "to": "y4",
+   "kind": "clip",
+   "note": "the spar",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 990
+  },
+  {
+   "id": "spar_c",
+   "from": "y4",
+   "to": "y5",
+   "kind": "clip",
+   "note": "the spar",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1300
+  },
+  {
+   "id": "spar_d",
+   "from": "y5",
+   "to": "w1",
+   "kind": "clip",
+   "note": "the spar's end",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1400
+  },
+  {
+   "id": "wake_a",
+   "from": "w1",
+   "to": "w2",
+   "kind": "clip",
+   "note": "the waking: violet light",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1590
+  },
+  {
+   "id": "wake_b",
+   "from": "w2",
+   "to": "p1",
+   "kind": "clip",
+   "note": "the three selves",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1665
+  },
+  {
+   "id": "pick",
+   "from": "p1",
+   "to": "p2",
+   "kind": "clip",
+   "note": "TAKE ALL 3",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1741
+  },
+  {
+   "id": "sword",
+   "from": "p2",
+   "to": "p3",
+   "kind": "clip",
+   "note": "the sword lands a hit",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 1088
+  },
+  {
+   "id": "staff",
+   "from": "p3",
+   "to": "p4",
+   "kind": "clip",
+   "note": "the staff lands a hit",
+   "take": "deep_start_magic_20261201_195017.mkv",
+   "in": 430
+  },
+  {
+   "id": "bow",
+   "from": "p4",
+   "to": "p5",
+   "kind": "clip",
+   "note": "the bow lands a hit",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 250
+  },
+  {
+   "id": "road_a",
+   "from": "p5",
+   "to": "p6",
+   "kind": "clip",
+   "note": "the forest",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 300
+  },
+  {
+   "id": "road_b",
+   "from": "p6",
+   "to": "drums",
+   "kind": "clip",
+   "note": "the forest",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 500
+  },
+  {
+   "id": "mapF",
+   "from": "drums",
+   "to": "fo1",
+   "kind": "clip",
+   "note": "THE MAP opens: the Forest",
+   "take": "forest_edge_20261202_085619.mkv",
+   "in": 64
+  },
+  {
+   "id": "forest_title",
+   "from": "fo1",
+   "to": "fo2",
+   "kind": "clip",
+   "note": "THE ICHOR FOREST (the game's title)",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 40
+  },
+  {
+   "id": "forest_fight",
+   "from": "fo2",
+   "to": "fo3",
+   "kind": "clip",
+   "note": "sword",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 900
+  },
+  {
+   "id": "dj_unlock",
+   "from": "fo3",
+   "to": "fo4",
+   "kind": "clip",
+   "note": "DOUBLE JUMP unlock",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 1150
+  },
+  {
+   "id": "grapple",
+   "from": "fo4",
+   "to": "mapS",
+   "kind": "clip",
+   "note": "GRAPPLE given at the Rot Serpent's death",
+   "take": "deep_start_magic_20261201_195017.mkv",
+   "in": 200
+  },
+  {
+   "id": "mapS",
+   "from": "mapS",
+   "to": "sn1",
+   "kind": "clip",
+   "note": "MAP: the Snow",
+   "take": "snow_s1_20261202_085701.mkv",
+   "in": 64
+  },
+  {
+   "id": "snow_title",
+   "from": "sn1",
+   "to": "sn2",
+   "kind": "clip",
+   "note": "THE SNOW",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 370
+  },
+  {
+   "id": "aurora",
+   "from": "sn2",
+   "to": "sn3",
+   "kind": "clip",
+   "note": "the aurora ridge, wide",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 450
+  },
+  {
+   "id": "snow_f1",
+   "from": "sn3",
+   "to": "sn4",
+   "kind": "clip",
+   "note": "bow",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 560
+  },
+  {
+   "id": "snow_f2",
+   "from": "sn4",
+   "to": "mapW",
+   "kind": "clip",
+   "note": "bow",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 620
+  },
+  {
+   "id": "mapW",
+   "from": "mapW",
+   "to": "wa1",
+   "kind": "clip",
+   "note": "MAP: the Wasteland",
+   "take": "wasteland_w1_20261202_085738.mkv",
+   "in": 64
+  },
+  {
+   "id": "waste_title",
+   "from": "wa1",
+   "to": "wa2",
+   "kind": "clip",
+   "note": "THE WASTELAND",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 40
+  },
+  {
+   "id": "waste_f1",
+   "from": "wa2",
+   "to": "wa3",
+   "kind": "clip",
+   "note": "staff",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 330
+  },
+  {
+   "id": "waste_f2",
+   "from": "wa3",
+   "to": "wa4",
+   "kind": "clip",
+   "note": "staff",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 450
+  },
+  {
+   "id": "waste_f3",
+   "from": "wa4",
+   "to": "wa5",
+   "kind": "clip",
+   "note": "staff",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 600
+  },
+  {
+   "id": "waste_f4",
+   "from": "wa5",
+   "to": "mapC",
+   "kind": "clip",
+   "note": "staff",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 200
+  },
+  {
+   "id": "mapC",
+   "from": "mapC",
+   "to": "ca1",
+   "kind": "clip",
+   "note": "MAP: Cairnspire",
+   "take": "cairnspire_r59_20261202_085817.mkv",
+   "in": 64
+  },
+  {
+   "id": "cairn_card",
+   "from": "ca1",
+   "to": "ca2",
+   "kind": "clip",
+   "note": "the CAIRNSPIRE card (the game's own)",
+   "take": "cairnspire_card_r62_20261201_195900.mkv",
+   "in": 23
+  },
+  {
+   "id": "cairn_open",
+   "from": "ca2",
+   "to": "b1",
+   "kind": "clip",
+   "note": "the hall opens",
+   "take": "cairnspire_card_r62_20261201_195900.mkv",
+   "in": 355
+  },
+  {
+   "id": "serpent",
+   "from": "b1",
+   "to": "b2",
+   "kind": "clip",
+   "note": "the Rot Serpent",
+   "take": "sapheart_sword_20261202_090839.mkv",
+   "in": 990
+  },
+  {
+   "id": "rimefang",
+   "from": "b2",
+   "to": "b3",
+   "kind": "clip",
+   "note": "Rimefang",
+   "take": "snow_boss49_bow_20261202_090204.mkv",
+   "in": 1150
+  },
+  {
+   "id": "iron",
+   "from": "b3",
+   "to": "b4",
+   "kind": "clip",
+   "note": "the Iron Procession",
+   "take": "wasteland_r57_sword_20261202_090322.mkv",
+   "in": 1300
+  },
+  {
+   "id": "hm_a",
+   "from": "b4",
+   "to": "b5",
+   "kind": "clip",
+   "note": "the Headmaster",
+   "take": "cairnspire_r59_hall_magic_20261202_085857.mkv",
+   "in": 1640
+  },
+  {
+   "id": "hm_b",
+   "from": "b5",
+   "to": "b6",
+   "kind": "clip",
+   "note": "the Headmaster",
+   "take": "cairnspire_r59_hall_magic_20261202_085857.mkv",
+   "in": 2820
+  },
+  {
+   "id": "parry",
+   "from": "b6",
+   "to": "b7",
+   "kind": "clip",
+   "note": "a perfect parry of the gold question",
+   "take": "cairnspire_r59_hall_magic_20261201_205530.mkv",
+   "in": 1125
+  },
+  {
+   "id": "desire",
+   "from": "b7",
+   "to": "b8",
+   "kind": "clip",
+   "note": "Desire's last form, < 1 s, unnamed",
+   "take": "desire_3_20261202_085502.mkv",
+   "in": 505
+  },
+  {
+   "id": "kneel",
+   "from": "b8",
+   "to": "b9",
+   "kind": "clip",
+   "note": "his kneel",
+   "take": "cairnspire_r59_hall_sword_20261202_091117.mkv",
+   "in": 490
+  },
+  {
+   "id": "fall_b",
+   "from": "b9",
+   "to": "b10",
+   "kind": "clip",
+   "note": "THE FINAL FALL",
+   "take": "desire_3_20261202_085502.mkv",
+   "in": 95
+  },
+  {
+   "id": "fall_c",
+   "from": "b10",
+   "to": "breath",
+   "kind": "clip",
+   "note": "the fall",
+   "take": "cairnspire_r59_hall_sword_20261202_091117.mkv",
+   "in": 690
+  },
+  {
+   "id": "breath",
+   "from": "breath",
+   "to": "hit",
+   "kind": "black",
+   "note": "the breath"
+  },
+  {
+   "id": "title",
+   "from": "hit",
+   "to": "e2",
+   "kind": "card",
+   "note": "on THE HIT",
+   "lines": [
+    {
+     "text": "PROJECT CALAMITY",
+     "size": 32,
+     "y": 156
+    }
+   ]
+  },
+  {
+   "id": "title_ch",
+   "from": "e2",
+   "to": "e3",
+   "kind": "card",
+   "note": "",
+   "lines": [
+    {
+     "text": "PROJECT CALAMITY",
+     "size": 32,
+     "y": 156
+    },
+    {
+     "text": "CHAPTER ONE",
+     "size": 16,
+     "y": 196
+    }
+   ]
+  },
+  {
+   "id": "title_play",
+   "from": "e3",
+   "to": "end",
+   "kind": "card",
+   "note": "",
+   "lines": [
+    {
+     "text": "PROJECT CALAMITY",
+     "size": 32,
+     "y": 156
+    },
+    {
+     "text": "CHAPTER ONE",
+     "size": 16,
+     "y": 196
+    },
+    {
+     "text": "PLAY FREE ON ITCH.IO",
+     "size": 16,
+     "y": 300
+    }
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "at": "drums",
+   "off": 0.0,
+   "file": "audio/sfx/el63/map_open_1.wav",
+   "db": -10
+  },
+  {
+   "at": "mapS",
+   "off": 0.0,
+   "file": "audio/sfx/el63/map_open_1.wav",
+   "db": -10
+  },
+  {
+   "at": "mapW",
+   "off": 0.0,
+   "file": "audio/sfx/el63/map_open_1.wav",
+   "db": -10
+  },
+  {
+   "at": "mapC",
+   "off": 0.0,
+   "file": "audio/sfx/el63/map_open_1.wav",
+   "db": -10
+  },
+  {
+   "at": "drums",
+   "off": 0.0,
+   "file": "audio/sfx/dagger/fx_whoosh_dagger_heavy_01.wav",
+   "db": -12
+  },
+  {
+   "at": "mapS",
+   "off": 0.0,
+   "file": "audio/sfx/dagger/fx_whoosh_dagger_heavy_01.wav",
+   "db": -12
+  },
+  {
+   "at": "mapW",
+   "off": 0.0,
+   "file": "audio/sfx/dagger/fx_whoosh_dagger_heavy_01.wav",
+   "db": -12
+  },
+  {
+   "at": "mapC",
+   "off": 0.0,
+   "file": "audio/sfx/dagger/fx_whoosh_dagger_heavy_01.wav",
+   "db": -12
+  },
+  {
+   "at": "fo1",
+   "off": 0.05,
+   "file": "audio/sfx/el63/area_title_sting_1.wav",
+   "db": -14
+  },
+  {
+   "at": "sn1",
+   "off": 0.05,
+   "file": "audio/sfx/el63/area_title_sting_1.wav",
+   "db": -14
+  },
+  {
+   "at": "wa1",
+   "off": 0.05,
+   "file": "audio/sfx/el63/area_title_sting_1.wav",
+   "db": -14
+  },
+  {
+   "at": "fo3",
+   "off": 0.15,
+   "file": "audio/sfx/el63/power_unlock_1.wav",
+   "db": -10
+  },
+  {
+   "at": "fo4",
+   "off": 0.1,
+   "file": "audio/sfx/el63/power_unlock_2.wav",
+   "db": -10
+  },
+  {
+   "at": "b1",
+   "off": 0.0,
+   "file": "audio/sfx/el61/boss_name_card_1.wav",
+   "db": -12
+  },
+  {
+   "at": "b1",
+   "off": 0.05,
+   "file": "audio/sfx/el61/boss_serpent_intro_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b1",
+   "off": 0.9,
+   "file": "audio/sfx/el63/serpent_erupt_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b2",
+   "off": 0.0,
+   "file": "audio/sfx/el61/boss_name_card_2.wav",
+   "db": -12
+  },
+  {
+   "at": "b2",
+   "off": 0.05,
+   "file": "audio/sfx/el61/boss_rimefang_roar_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b2",
+   "off": 0.9,
+   "file": "audio/sfx/el63/rimefang_ice_lances_1.wav",
+   "db": -11
+  },
+  {
+   "at": "b3",
+   "off": 0.0,
+   "file": "audio/sfx/el61/boss_name_card_1.wav",
+   "db": -12
+  },
+  {
+   "at": "b3",
+   "off": 0.05,
+   "file": "audio/sfx/el61/boss_iron_intro_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b3",
+   "off": 0.9,
+   "file": "audio/sfx/el63/iron_ram_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b4",
+   "off": 0.0,
+   "file": "audio/sfx/el61/boss_name_card_2.wav",
+   "db": -12
+  },
+  {
+   "at": "b4",
+   "off": 0.05,
+   "file": "audio/sfx/el61/boss_headmaster_intro_1.wav",
+   "db": -10
+  },
+  {
+   "at": "b5",
+   "off": 0.4,
+   "file": "audio/sfx/el63/headmaster_hit_1.wav",
+   "db": -11
+  },
+  {
+   "at": "b6",
+   "off": 0.0,
+   "file": "audio/sfx/r9/r9_parry_01.wav",
+   "db": -8
+  },
+  {
+   "at": "b8",
+   "off": 0.0,
+   "file": "audio/sfx/el63/headmaster_stagger_1.wav",
+   "db": -10
+  },
+  {
+   "at": "hit",
+   "off": 0.0,
+   "file": "audio/sfx/el61/boss_defeat_boom_1.wav",
+   "db": -6
+  }
+ ]
+}

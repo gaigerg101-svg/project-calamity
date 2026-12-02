@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"sagitta_heavy_air"
+source = "Night 01 D1: the released bow shot, the arrow leaves on frame 1 (the release drawing)."
+type = &"sagitta"
+input_kind = &"shot"
+situation = &"air"
+startup_f = 1
+active_f = 1
+recovery_f = 15
+dash_cancel_from_f = 6
+damage = 5
+hitstop_tier = 3
+impact_tier = &"medium"
+knockback_px_s = Vector2(200, -40)
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 5
+air_gravity_mult = 0.35
+sprite_anim = &"bow_loose"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"shoot"
+grip_mode = &"bow"
+fx_socket = &"bow_string"
+impact_fx_id = &"hit_impact_sagitta"
+release_f = 1
+projectile_id = &"sagitta_arrow_heavy"
+projectile_socket = &"bow_string"
+projectile_speed_px_f = 14.0
+projectile_gravity = 0.0
+projectile_angle_deg = 0.0
+projectile_pierce = 1
+projectile_half = 3.0
+projectile_life_f = 48
+close_range_px = 56.0
+close_mult = 0.5
+sfx = &"sfx_swing_heavy_02"
+sfx_f = 1
+sfx_hit = &"sfx_hit_medium_01"
+hit_recipe = &"bow_hit"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 1,
+"sound": &"cast_sagitta_heavy_air"
+}])
+layer = &"upper"
+dirs = 8
+plant = false

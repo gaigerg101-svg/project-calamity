@@ -1,0 +1,15 @@
+{
+ "_note": "Run 63 A: this place has no place lights; only the hero's light (char).",
+ "char": {
+  "ambient": "ffc8d0",
+  "ambient_k": 0.45,
+  "fill": 1.0,
+  "key": "ffb27a",
+  "key_k": 0.12,
+  "rim": "ffd0a0",
+  "rim_k": 0.8,
+  "shade": 0.22,
+  "shade2": 0.1,
+  "_note": "Run 63 A (A1, WORLD > R63 LIGHT): the place's light on the hero (game/world/lighting/r63_char_light.gd). ambient = his colour times this hue (brightest channel 1) ambient_k of the way; fill = LightRig.hero_fill (1 = full colour); key / key_k = the flat key tint; rim / rim_k = his 1 px rim (a lamp near him still turns it: PlaceLights); shade / shade2 = 1 px / 2 px core shadow away from the key; scenes = a scene file's own block (or a name in times); by_x = a block from a world x on (a streaming place). Written by tools/r63a/char_blocks.py"
+ }
+}

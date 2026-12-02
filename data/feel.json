@@ -1,0 +1,17 @@
+{
+  "_about": "Run 20 lane A: the hero feel numbers (docs/design/FEEL_AUDIT.md). Each feature has an F2 > FEEL switch (HeroFeel) and these are its defaults; the F2 number rows override them live.",
+  "hurt_iframes": {"on": true, "ticks": 48, "flicker_every": 3},
+  "hurt_flash": {"on": true},
+  "hurt_control": {"on": true, "stagger_ticks": 14, "keep_presses": true},
+  "cam_carry": {"on": true},
+  "swing_swap_now": {"on": true},
+  "dash_rim": {"on": false},
+  "warm_spark": {"on": true},
+  "spark_aim": {"on": true},
+  "swing_settle": {"on": true},
+  "parry_no_gap": {"on": true},
+  "keep_dash": {"on": true},
+  "land_dip": {"on": true, "px": 3},
+  "charge_brace": {"lead": 10, "_about": "Run 21 A (F2 BODY > R21 CHARGED SHOT BRACE): the braced full-power drawing shows for the last `lead` ticks of the bow charge (hold_f 25) and while it is held full"},
+  "readable": {"on": true, "color": "#b5b4d0", "k": 0.75, "side": 1, "side_rows_k": 0.7, "_about": "Run 21 A (ReadRim, F2 FEEL > R21 READABLE RIM): a 1 px rim on his lit side only. color = palette steel; k = how far his own pixel is lifted toward it; side = the key side when the room gives none (-1 left, 1 right, 0 top only); side_rows_k = how far down his drawing the side rim reaches"}
+}

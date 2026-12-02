@@ -1,0 +1,43 @@
+diff --git a/tools/bots/walkthrough.gd b/tools/bots/walkthrough.gd
+index 2d86e58c3..a03b75699 100644
+--- a/tools/bots/walkthrough.gd
++++ b/tools/bots/walkthrough.gd
+@@ -137,6 +137,10 @@ var _r56_caps: int = 0
+ var r56_greys: int = 0  ## Run 56 T: grey blockout pieces seen (the walk_log's "r56_greys"; > 0 = the yard is still a blockout)
+ # R56T end
+ var _frame_us: Dictionary = {}  ## context -> Array[int] of frame wall times in us (uncapped run: the real cost)
++# R58F begin
++var _r58f_slow: Array = []  ## Run 58 F: every frame over 20 ms as [tick, ms, place, heavy] (tools/r58f/frame_table.py: the worst frame at each room's start)
++var _r58f_enters: Array = []  ## Run 58 F: [tick, context] at every `enter`
++# R58F end
+ var _last_us: int = 0
+ var _heavy: bool = false
+ var _drawn_max: Dictionary = {}  ## stage -> the most of Desire's drawn pixels seen inside his body core (-1: unreadable)
+@@ -251,6 +255,10 @@ func _physics_process(_delta: float) -> void:
+ 		return
+ 	t += 1
+ 	var now_us: int = Time.get_ticks_usec()
++	# R58F begin
++	if _last_us > 0 and t > 2 and now_us - _last_us - _bot_us > 20000:
++		_r58f_slow.append([t, snappedf(float(now_us - _last_us - _bot_us) / 1000.0, 0.1), ctx.get_slice(":", 0) + (":" + ctx.get_slice(":", 1) if ctx.contains(":") else ""), _heavy])
++	# R58F end
+ 	if _last_us > 0 and t > 2 and not _heavy:
+ 		var key: String = ctx.get_slice(":", 0) + (":" + ctx.get_slice(":", 1) if ctx.contains(":") else "")
+ 		if not _frame_us.has(key):
+@@ -270,6 +278,7 @@ func _physics_process(_delta: float) -> void:
+ 	# R56T end
+ 	if c != ctx:
+ 		_note("enter " + c)
++		_r58f_enters.append([t, c])  # R58F (Run 58 F: tools/r58f/frame_table.py)
+ 		ctx = c
+ 		ctx_since = t
+ 		if stop_at != "" and c.begins_with(stop_at):  # Run 52 lead: a beat walk's end
+@@ -1327,7 +1336,7 @@ func _finish() -> void:
+ 		# Run 26 (the brief, L3; Run 25 lesson 3): a Trials room's worst frame > 400 ms in a capture-free walk is a FAIL (a hitch GG feels)
+ 		if k.begins_with("trials:room") and OS.get_cmdline_user_args().has("--nocap") and a[a.size() - 1] > HITCH_MAX_US:
+ 			_fail("a %d ms frame in %s (> %d ms)" % [a[a.size() - 1] / 1000, k, HITCH_MAX_US / 1000])
+-	var log: Dictionary = {"desire_holds": _holds, "desire_hs_holds": _hs_holds, "perf_uncapped_incl_captures": perf,"drawn_px_max": _drawn_max, "result": "PASS" if fails.is_empty() else "FAIL", "seconds": snappedf(float(t) / 60.0, 0.1), "fails": fails, "timeline": timeline, "texts": texts, "stills": _stills, "strips": _strip_n, "choice": String(choice), "overlaps": _overlaps, "placeholders": _placeholders, "spots": _spots_done.keys(), "trials_assists": _tr_assists}
++	var log: Dictionary = {"desire_holds": _holds, "desire_hs_holds": _hs_holds, "perf_uncapped_incl_captures": perf,"drawn_px_max": _drawn_max, "result": "PASS" if fails.is_empty() else "FAIL", "seconds": snappedf(float(t) / 60.0, 0.1), "fails": fails, "timeline": timeline, "texts": texts, "stills": _stills, "strips": _strip_n, "choice": String(choice), "overlaps": _overlaps, "placeholders": _placeholders, "spots": _spots_done.keys(), "trials_assists": _tr_assists, "r58f_slow": _r58f_slow, "r58f_enters": _r58f_enters}  # R58F: the two r58f keys
+ 	# R56T begin
+ 	if R56Lessons.cap_log.size() > 0 or r56_greys > 0 or not R56Lessons.funnel.is_empty():
+ 		log["r56t"] = {"greys": r56_greys, "novice": R56Lessons.novice, "funnel": R56Lessons.funnel, "events": R56Lessons.events}

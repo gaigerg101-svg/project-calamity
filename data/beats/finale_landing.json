@@ -1,0 +1,22 @@
+{
+ "id": "finale_landing",
+ "kind": "scene",
+ "label": "FINALE: THE LANDING",
+ "desc": "the landing: he lands (alone, or with her), a short 2x on him, then (Run 17 C, the lead: GG's last image is the 1x wide of mock-up 06) back to 1x and the room's wide ending frame",
+ "cooldown": 600,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -28
+  },
+  {
+   "op": "wait",
+   "f": 60
+  },
+  {
+   "op": "unsmash"
+  }
+ ]
+}

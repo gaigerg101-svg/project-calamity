@@ -1,0 +1,21 @@
+{
+ "_about": "Run 56 lane B: the town's depth (R56Bands; WORLD > R56 BACKGROUNDS). Built by tools/r56b/town_bands.py; do not edit by hand.",
+ "_rule": "the sky = the Mill Yard's far (the same world, warm-cool) at 1/16, in place of the flat purple sky",
+ "spaces": {
+  "town": {
+   "hide": [
+    "sky"
+   ],
+   "bands": [
+    {
+     "name": "sky",
+     "png": "res://art/arenas/town56/sky_r56.png",
+     "rate": 0.0625,
+     "x": -60,
+     "y": -20,
+     "z": -24
+    }
+   ]
+  }
+ }
+}

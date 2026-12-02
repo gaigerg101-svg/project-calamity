@@ -1,0 +1,1222 @@
+{
+ "_about": "Run 58 T: the new tutorial's grey box (docs/goal58/TUTORIAL_DESIGN.md v3 section 2). 14 rooms of 640 x 360 side by side; every x, y is ROOM-LOCAL (x 0-640, y 0-360). floor = the room's floor top (320; rooms 4 and 5: 344). solids = [x, y, w, h] (two-way); oneway = [x, y, w, h] (a trapdoor: drop through it with Down); pits = [x0, x1] (a mud floor 32 px under the floor: a touch is the safe return); gate = the right wall's closed gate (bottom = its foot's y; lamps = repetitions; wall_below = a solid wall from its foot to the floor). things = the lesson's pieces (R58Lessons reads them; lane Y's art reads the nodes' groups / metas). rise = the HOLD JUMP rise R (95: a tap + mantle reaches ~87, a held jump + mantle ~126).",
+ "room_w": 640,
+ "floor_y": 320,
+ "rise": 95,
+ "rooms": [
+  {
+   "id": "move",
+   "lesson": 1,
+   "floor": 320,
+   "entry": [
+    320,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 4
+   },
+   "things": [
+    {
+     "kind": "mark",
+     "id": "L",
+     "at": [
+      60,
+      320
+     ],
+     "w": 40
+    },
+    {
+     "kind": "mark",
+     "id": "R",
+     "at": [
+      540,
+      320
+     ],
+     "w": 40
+    },
+    {
+     "kind": "mark",
+     "id": "L3",
+     "at": [
+      48,
+      320
+     ],
+     "w": 28
+    },
+    {
+     "kind": "mark",
+     "id": "R3",
+     "at": [
+      552,
+      320
+     ],
+     "w": 28
+    },
+    {
+     "kind": "mark",
+     "id": "M",
+     "at": [
+      300,
+      320
+     ],
+     "w": 28
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      300,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "plate": {
+    "cap": "move",
+    "action": "move_right",
+    "picto": "walk",
+    "at": [
+     384,
+     320
+    ]
+   }
+  },
+  {
+   "id": "jump",
+   "lesson": 2,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 6
+   },
+   "solids": [
+    [
+     150,
+     288,
+     40,
+     32
+    ],
+    [
+     300,
+     288,
+     40,
+     32
+    ],
+    [
+     390,
+     264,
+     40,
+     56
+    ]
+   ],
+   "things": [
+    {
+     "kind": "block",
+     "id": "A",
+     "at": [
+      170,
+      288
+     ],
+     "w": 40
+    },
+    {
+     "kind": "block",
+     "id": "B",
+     "at": [
+      320,
+      288
+     ],
+     "w": 40
+    },
+    {
+     "kind": "block",
+     "id": "C",
+     "at": [
+      410,
+      264
+     ],
+     "w": 40
+    },
+    {
+     "kind": "block",
+     "id": "C2",
+     "at": [
+      410,
+      264
+     ],
+     "w": 40,
+     "from_y": 288
+    },
+    {
+     "kind": "block",
+     "id": "B2",
+     "at": [
+      320,
+      288
+     ],
+     "w": 40,
+     "from_y": 264
+    },
+    {
+     "kind": "log",
+     "id": "log",
+     "at": [
+      600,
+      320
+     ]
+    }
+   ],
+   "plate": {
+    "cap": "jump",
+    "action": "jump",
+    "picto": "jump",
+    "at": [
+     250,
+     320
+    ]
+   }
+  },
+  {
+   "id": "jump_across",
+   "lesson": 3,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "pits": [
+    [
+     200,
+     264
+    ],
+    [
+     360,
+     470
+    ],
+    [
+     526,
+     572
+    ]
+   ],
+   "things": [
+    {
+     "kind": "lip",
+     "id": "P1R",
+     "at": [
+      264,
+      320
+     ],
+     "pit": [
+      200,
+      264
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "lip",
+     "id": "P1L",
+     "at": [
+      200,
+      320
+     ],
+     "pit": [
+      200,
+      264
+     ],
+     "dir": -1
+    },
+    {
+     "kind": "lip",
+     "id": "P2R",
+     "at": [
+      470,
+      320
+     ],
+     "pit": [
+      360,
+      470
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "lip",
+     "id": "P2L",
+     "at": [
+      360,
+      320
+     ],
+     "pit": [
+      360,
+      470
+     ],
+     "dir": -1
+    },
+    {
+     "kind": "lip",
+     "id": "P3R",
+     "at": [
+      594,
+      320
+     ],
+     "pit": [
+      526,
+      572
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      549,
+      200
+     ],
+     "rope": 60
+    }
+   ],
+   "plate": {
+    "cap": "r56_jump_gap",
+    "action": "jump",
+    "picto": "jump_across",
+    "at": [
+     150,
+     320
+    ]
+   }
+  },
+  {
+   "id": "hold_jump",
+   "lesson": 4,
+   "floor": 344,
+   "entry": [
+    40,
+    344
+   ],
+   "gate": {
+    "bottom": 59,
+    "lamps": 5,
+    "wall_below": true
+   },
+   "solids": [
+    [
+     160,
+     249,
+     40,
+     95
+    ],
+    [
+     440,
+     249,
+     176,
+     95
+    ],
+    [
+     260,
+     154,
+     160,
+     66
+    ],
+    [
+     440,
+     59,
+     200,
+     51
+    ]
+   ],
+   "things": [
+    {
+     "kind": "highmark",
+     "id": "H0",
+     "at": [
+      90,
+      224
+     ],
+     "w": 20
+    },
+    {
+     "kind": "ledge",
+     "id": "C0",
+     "top": 249,
+     "x0": 160,
+     "x1": 200
+    },
+    {
+     "kind": "ledge",
+     "id": "L1",
+     "top": 249,
+     "x0": 440,
+     "x1": 616
+    },
+    {
+     "kind": "ledge",
+     "id": "L2",
+     "top": 154,
+     "x0": 260,
+     "x1": 420
+    },
+    {
+     "kind": "ledge",
+     "id": "L3",
+     "top": 59,
+     "x0": 440,
+     "x1": 640
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      470,
+      0
+     ],
+     "rope": 26
+    }
+   ],
+   "plate": {
+    "cap": "hold_jump",
+    "action": "jump",
+    "picto": "high_jump",
+    "at": [
+     100,
+     344
+    ]
+   }
+  },
+  {
+   "id": "drop",
+   "lesson": 5,
+   "floor": 344,
+   "entry": [
+    200,
+    59
+   ],
+   "gate": {
+    "bottom": 344,
+    "lamps": 4
+   },
+   "layers": [
+    {
+     "y": 59,
+     "door": 520
+    },
+    {
+     "y": 129,
+     "door": 80
+    },
+    {
+     "y": 199,
+     "door": 520
+    },
+    {
+     "y": 269,
+     "door": 80
+    }
+   ],
+   "things": [
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      300,
+      200
+     ],
+     "rope": 50
+    }
+   ],
+   "plate": {
+    "cap": "drop",
+    "action": "move_down",
+    "picto": "drop",
+    "at": [
+     262,
+     59
+    ]
+   }
+  },
+  {
+   "id": "attack",
+   "lesson": 6,
+   "floor": 320,
+   "entry": [
+    200,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "things": [
+    {
+     "kind": "target",
+     "id": "T1",
+     "at": [
+      300,
+      320
+     ]
+    },
+    {
+     "kind": "target",
+     "id": "T2",
+     "at": [
+      120,
+      320
+     ]
+    },
+    {
+     "kind": "target",
+     "id": "T3",
+     "at": [
+      440,
+      320
+     ],
+     "travel": 60
+    },
+    {
+     "kind": "target",
+     "id": "T4",
+     "at": [
+      590,
+      288
+     ]
+    },
+    {
+     "kind": "target",
+     "id": "T5",
+     "at": [
+      380,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      380,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "plate": {
+    "cap": "attack",
+    "action": "attack_a",
+    "picto": "attack",
+    "at": [
+     256,
+     320
+    ]
+   },
+   "solids": [
+    [
+     540,
+     288,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "combo",
+   "lesson": 7,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 4
+   },
+   "things": [
+    {
+     "kind": "post",
+     "id": "post",
+     "at": [
+      220,
+      320
+     ]
+    },
+    {
+     "kind": "post",
+     "id": "post2",
+     "at": [
+      430,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      330,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "plate": {
+    "cap": "combo",
+    "action": "attack_a",
+    "picto": "combo",
+    "at": [
+     150,
+     320
+    ]
+   }
+  },
+  {
+   "id": "air_attack",
+   "lesson": 8,
+   "floor": 320,
+   "entry": [
+    180,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "things": [
+    {
+     "kind": "sack",
+     "id": "S1",
+     "at": [
+      300,
+      240
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S2",
+     "at": [
+      140,
+      240
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S3",
+     "at": [
+      480,
+      240
+     ],
+     "swing": 40
+    },
+    {
+     "kind": "sack",
+     "id": "S4",
+     "at": [
+      560,
+      228
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S5a",
+     "at": [
+      396,
+      240
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S5b",
+     "at": [
+      414,
+      240
+     ]
+    }
+   ],
+   "plate": {
+    "cap": "r56_air_attack",
+    "action": "attack_a",
+    "picto": "air_attack",
+    "at": [
+     250,
+     320
+    ]
+   }
+  },
+  {
+   "id": "dash",
+   "lesson": 9,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "pits": [
+    [
+     220,
+     420
+    ]
+   ],
+   "things": [
+    {
+     "kind": "lip",
+     "id": "DR",
+     "at": [
+      420,
+      320
+     ],
+     "pit": [
+      220,
+      420
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "lip",
+     "id": "DL",
+     "at": [
+      220,
+      320
+     ],
+     "pit": [
+      220,
+      420
+     ],
+     "dir": -1
+    },
+    {
+     "kind": "lip",
+     "id": "DR2",
+     "at": [
+      420,
+      320
+     ],
+     "pit": [
+      220,
+      420
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "lip",
+     "id": "DL2",
+     "at": [
+      220,
+      320
+     ],
+     "pit": [
+      220,
+      420
+     ],
+     "dir": -1
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      320,
+      150
+     ],
+     "rope": 70
+    },
+    {
+     "kind": "mark",
+     "id": "DB",
+     "at": [
+      520,
+      320
+     ],
+     "w": 40,
+     "dash_past": true
+    },
+    {
+     "kind": "redbag",
+     "id": "bag2",
+     "pivot": [
+      560,
+      200
+     ],
+     "rope": 80
+    }
+   ],
+   "plate": {
+    "cap": "dash",
+    "action": "dash",
+    "picto": "dash",
+    "at": [
+     170,
+     320
+    ]
+   }
+  },
+  {
+   "id": "parry",
+   "lesson": 10,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "gold",
+     "id": "gold",
+     "at": [
+      420,
+      320
+     ]
+    },
+    {
+     "kind": "mark",
+     "id": "spot",
+     "at": [
+      360,
+      320
+     ],
+     "w": 40
+    }
+   ],
+   "plate": {
+    "cap": "parry",
+    "action": "parry",
+    "picto": "parry",
+    "at": [
+     290,
+     320
+    ]
+   }
+  },
+  {
+   "id": "touch",
+   "lesson": 11,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "solids": [
+    [
+     100,
+     288,
+     64,
+     32
+    ],
+    [
+     540,
+     225,
+     76,
+     95
+    ]
+   ],
+   "things": [
+    {
+     "kind": "lever",
+     "id": "lever",
+     "at": [
+      300,
+      320
+     ]
+    },
+    {
+     "kind": "crank",
+     "id": "crank",
+     "at": [
+      132,
+      288
+     ]
+    },
+    {
+     "kind": "bell",
+     "id": "bell",
+     "at": [
+      480,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      480,
+      200
+     ],
+     "rope": 70
+    },
+    {
+     "kind": "lever",
+     "id": "lever2",
+     "at": [
+      578,
+      225
+     ]
+    },
+    {
+     "kind": "crank",
+     "id": "crank2",
+     "at": [
+      300,
+      320
+     ],
+     "turns": 3
+    }
+   ],
+   "plate": {
+    "cap": "r56_touch",
+    "action": "interact",
+    "picto": "touch",
+    "at": [
+     230,
+     320
+    ]
+   }
+  },
+  {
+   "id": "course",
+   "lesson": 12,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 4
+   },
+   "pits": [
+    [
+     400,
+     580
+    ]
+   ],
+   "solids": [
+    [
+     160,
+     225,
+     80,
+     95
+    ]
+   ],
+   "layers": [
+    {
+     "y": 225,
+     "x0": 240,
+     "x1": 400,
+     "door": 340
+    }
+   ],
+   "things": [
+    {
+     "kind": "highmark",
+     "id": "H",
+     "at": [
+      90,
+      224
+     ],
+     "w": 20
+    },
+    {
+     "kind": "ledge",
+     "id": "K",
+     "top": 225,
+     "x0": 160,
+     "x1": 240
+    },
+    {
+     "kind": "trapdoor",
+     "id": "D",
+     "at": [
+      364,
+      225
+     ]
+    },
+    {
+     "kind": "lip",
+     "id": "P",
+     "at": [
+      580,
+      320
+     ],
+     "pit": [
+      400,
+      580
+     ],
+     "dir": 1
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      490,
+      150
+     ],
+     "rope": 70
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "lesson": 13,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "pits": [
+    [
+     120,
+     300
+    ]
+   ],
+   "solids": [
+    [
+     300,
+     232,
+     40,
+     88
+    ]
+   ],
+   "layers": [
+    {
+     "y": 232,
+     "x0": 340,
+     "x1": 616,
+     "door": 420
+    }
+   ],
+   "things": [
+    {
+     "kind": "sack",
+     "id": "S",
+     "at": [
+      210,
+      230
+     ]
+    },
+    {
+     "kind": "gold",
+     "id": "gold",
+     "at": [
+      540,
+      320
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam2",
+   "lesson": 14,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "things": [
+    {
+     "kind": "target",
+     "id": "T",
+     "at": [
+      200,
+      320
+     ]
+    },
+    {
+     "kind": "post",
+     "id": "post",
+     "at": [
+      330,
+      320
+     ]
+    },
+    {
+     "kind": "sack",
+     "id": "S",
+     "at": [
+      440,
+      240
+     ]
+    },
+    {
+     "kind": "gold",
+     "id": "gold",
+     "at": [
+      580,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      270,
+      200
+     ],
+     "rope": 70
+    }
+   ]
+  },
+  {
+   "id": "spar",
+   "lesson": 15,
+   "floor": 320,
+   "entry": [
+    80,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 1
+   },
+   "markers": {
+    "SackSpot": [
+     380,
+     320
+    ],
+    "SerenSpot": [
+     470,
+     320
+    ]
+   }
+  },
+  {
+   "id": "weapon",
+   "lesson": 16,
+   "floor": 320,
+   "entry": [
+    230,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 5
+   },
+   "things": [
+    {
+     "kind": "target",
+     "id": "T1",
+     "reach": 0.6
+    },
+    {
+     "kind": "target",
+     "id": "T2",
+     "reach": 0.6,
+     "behind": true
+    },
+    {
+     "kind": "target",
+     "id": "T4",
+     "reach": 0.95
+    },
+    {
+     "kind": "target",
+     "id": "T3",
+     "reach": 0.8,
+     "travel": 60
+    },
+    {
+     "kind": "target",
+     "id": "T5",
+     "reach": 0.7
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      0,
+      200
+     ],
+     "rope": 70,
+     "follow": "T5"
+    }
+   ],
+   "plate": {
+    "cap": "attack",
+    "action": "attack_a",
+    "picto": "attack",
+    "at": [
+     300,
+     320
+    ]
+   }
+  },
+  {
+   "id": "special",
+   "lesson": 17,
+   "floor": 320,
+   "entry": [
+    40,
+    320
+   ],
+   "gate": {
+    "bottom": 320,
+    "lamps": 3
+   },
+   "things": [
+    {
+     "kind": "iron",
+     "id": "iron",
+     "at": [
+      120,
+      320
+     ],
+     "bands": 3
+    },
+    {
+     "kind": "hollow",
+     "id": "hollow",
+     "at": [
+      380,
+      320
+     ]
+    },
+    {
+     "kind": "gold",
+     "id": "gold",
+     "at": [
+      540,
+      320
+     ]
+    },
+    {
+     "kind": "redbag",
+     "id": "bag",
+     "pivot": [
+      250,
+      200
+     ],
+     "rope": 70
+    }
+   ],
+   "plate": {
+    "cap": "r58_special",
+    "action": "attack_b",
+    "picto": "special",
+    "at": [
+     190,
+     320
+    ]
+   }
+  }
+ ]
+}

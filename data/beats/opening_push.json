@@ -1,0 +1,61 @@
+{
+ "id": "opening_push",
+ "kind": "scene",
+ "label": "OPENING: THE PUSH",
+ "desc": "the sister's push: a held breath, and he goes over",
+ "cooldown": 600,
+ "later": "none",
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 32,
+   "in_f": 8
+  },
+  {
+   "op": "wait",
+   "f": 40
+  },
+  {
+   "op": "mark",
+   "name": "push"
+  },
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -24
+  },
+  {
+   "op": "shake",
+   "px": 3,
+   "f": 14
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "wait",
+   "f": 10
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 8
+  },
+  {
+   "op": "wait",
+   "f": 8
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

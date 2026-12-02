@@ -1,0 +1,9 @@
+{
+ "_about": "Run 64 lane B, P5: BOSSES > R64 CONTACT (game/bosses/r64_contact.gd, R64Contact). Touching a boss's body costs damage, pushes him out (push_px, sideways, a wall stops him), then iframes_f ticks of invulnerability to everything (no chain hits). inset_px shrinks each part before the test (a graze of the outline is not a touch). knock: his velocity away from the part (x) and up (y). A boss block overrides the default for that boss; hp_mult is the boss's health with the row ON (read by the boss's own max-HP function). The brief's fallback for a boss still at 0 of 12 at 2:45: grace 90 (iframes_f) and its HP x0.8.",
+ "default": {"damage": 1, "iframes_f": 60, "drawn_px": 12, "push_px": 48, "inset_px": 2, "knock": [150, -140], "hp_mult": 1.0},
+ "rot_serpent": {"_about": "GG live (09:0x) a constant active hitbox: every bead above the floor and the head, in every state the fight runs. The brief's fallback (10:15: 0 of 6 at grace 60 / x1.0 with the person bot, Run 63's push-only reads 1 of 6 on the same seeds): grace 90 and HP x0.8", "iframes_f": 90, "hp_mult": 0.8},
+ "rimefang": {"_about": "the drawn body (Visual) in every state the fight runs; no reading in band before the last head (10:15): the brief's fallback", "iframes_f": 90, "hp_mult": 0.8},
+ "desire": {"_about": "the drawn body of each form (tall, crawl, sky) in play; no reading before the last head: the brief's fallback grace 90 (its HP is the last fight's per-form share: not changed here)", "iframes_f": 90, "hp_mult": 1.0},
+ "iron_procession": {"_about": "lane H, the brief's fallback (no contact-ON reading: GG's 1.5 h box, the lead 09:49): grace 90, HP x0.8 (950 -> 760)", "iframes_f": 90, "hp_mult": 0.8},
+ "headmaster": {"_about": "lane H, the brief's fallback (no contact-ON reading: GG's 1.5 h box, the lead 09:49): grace 90, HP x0.8 (700 -> 560)", "iframes_f": 90, "hp_mult": 0.8}
+}

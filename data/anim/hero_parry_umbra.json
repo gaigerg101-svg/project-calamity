@@ -1,0 +1,110 @@
+{
+  "about": "Night 02 A4 pose table: Morcant's parry with the daggers (Umbra): both daggers crossed in front of the face and the blow caught on the X. Upper body only. Seven drawings laid over the frames exactly like parry_ferrum.",
+  "anim": "parry_umbra",
+  "source": "melee/dagger-flurry.js (BASE, the wrenched-back poses for riposte-ready), impacts/shield-block.js (the braced catch)",
+  "units": "same as hero_parry_ferrum.json (plus sb = the far dagger's angle, nocked / pull = the bow's arrow and string)",
+  "weapon": "dagger",
+  "offWeapon": "dagger",
+  "hold": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "poses": [
+    {
+      "label": "draw: both daggers snatched up high",
+      "role": "guard_up",
+      "lean": 0.0,
+      "fx": 3.0,
+      "fy": -34.0,
+      "sa": -2.0,
+      "bx": 5.0,
+      "by": -31.0,
+      "sb": -1.2,
+      "hy": -0.3,
+      "coat": 0.15
+    },
+    {
+      "label": "cross: the blades come down into an X",
+      "role": "guard_up",
+      "lean": 0.0,
+      "fx": 7.5,
+      "fy": -31.5,
+      "sa": -1.4,
+      "bx": 6.5,
+      "by": -30.5,
+      "sb": -1.9,
+      "hy": -0.2,
+      "coat": 0.2
+    },
+    {
+      "label": "catch guard: crossed daggers up in front of the face",
+      "role": "hold",
+      "lean": 0.2,
+      "fx": 10.0,
+      "fy": -29.5,
+      "sa": -0.95,
+      "bx": 8.0,
+      "by": -29.5,
+      "sb": -2.2,
+      "hy": -0.2
+    },
+    {
+      "label": "catch: the blow lands on the X, body braced back, hair and coat kick",
+      "role": "catch",
+      "lean": -3.2,
+      "fx": 9.0,
+      "fy": -30.0,
+      "sa": -0.9,
+      "bx": 7.0,
+      "by": -30.0,
+      "sb": -2.25,
+      "hy": 0.5,
+      "hair": 1.0,
+      "coat": 0.9
+    },
+    {
+      "label": "riposte-ready: the near dagger cocked back, the far one forward as a sight",
+      "role": "follow",
+      "lean": 1.6,
+      "fx": 1.0,
+      "fy": -30.0,
+      "sa": -1.9,
+      "bx": 13.0,
+      "by": -26.0,
+      "sb": -0.2,
+      "hy": -0.4,
+      "hair": 0.2
+    },
+    {
+      "label": "lowering A: the blades part and sweep down",
+      "role": "lower",
+      "lean": 1.0,
+      "fx": 6.0,
+      "fy": -26.0,
+      "sa": -0.9,
+      "bx": 7.0,
+      "by": -25.0,
+      "sb": -1.0,
+      "hy": -0.2,
+      "coat": 0.05
+    },
+    {
+      "label": "lowering: back to the low guard",
+      "role": "lower",
+      "lean": 0.6,
+      "fx": 6.0,
+      "fy": -21.5,
+      "sa": -0.4,
+      "bx": 5.0,
+      "by": -19.0,
+      "sb": -0.6,
+      "hy": 0.0,
+      "coat": 0.0
+    }
+  ]
+}

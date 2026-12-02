@@ -1,0 +1,40 @@
+{
+ "_about": "Run 41 A: the ridge bands for the 10560 px layout (tools/r41a/ridge_bands_r41.py); the sky bands as they were.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/ridge/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/ridge/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/ridge/far_r43.png",
+   "scroll": 0.125,
+   "x": 0,
+   "y": -115
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/ridge/mid_r41.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -110
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/ridge/near_r41.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": -150
+  }
+ ]
+}

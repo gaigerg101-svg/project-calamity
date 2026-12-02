@@ -1,0 +1,204 @@
+{
+ "_about": "Run 36 L: light anchors per chunk in chunk pixels (tools/r36/l_find_glows.py writes `chunks`; `extra` is hand-made and kept). x, y = the light texture's centre (whole pixels); DarkGlow reads it. kind -> data/config.json r36l.kinds.",
+ "chunks": {
+  "d0": [
+   {
+    "x": 298,
+    "y": 275,
+    "kind": "glowcap",
+    "tex": "res://art/arenas/forest/light/d0_0.png",
+    "cx": 297.26056338028167,
+    "cy": 273.90492957746477,
+    "from": "Cap1",
+    "w": 202,
+    "h": 214
+   }
+  ],
+  "d2": [
+   {
+    "x": 323,
+    "y": 284,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/d2_0.png",
+    "cx": 321.927797833935,
+    "cy": 280.3971119133574,
+    "from": "BleedingRoot",
+    "w": 114,
+    "h": 136
+   }
+  ],
+  "j1": [
+   {
+    "x": 400,
+    "y": 274,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/j1_0.png",
+    "cx": 404.5,
+    "cy": 280.8928571428571,
+    "from": "Play",
+    "w": 80,
+    "h": 84
+   },
+   {
+    "x": 920,
+    "y": 274,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/j1_1.png",
+    "cx": 924.5,
+    "cy": 280.8928571428571,
+    "from": "Play",
+    "w": 80,
+    "h": 84
+   }
+  ],
+  "s0": [
+   {
+    "x": 168,
+    "y": 320,
+    "kind": "shaft",
+    "r": 53,
+    "from": "Shaft0"
+   },
+   {
+    "x": 517,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft2"
+   }
+  ],
+  "s1": [
+   {
+    "x": 243,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft0"
+   },
+   {
+    "x": 510,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft2"
+   }
+  ],
+  "s2": [
+   {
+    "x": 248,
+    "y": 180,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/s2_0.png",
+    "cx": 243.9788635739775,
+    "cy": 220.60499588251446,
+    "from": "Play",
+    "w": 194,
+    "h": 348
+   },
+   {
+    "x": 203,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft0"
+   },
+   {
+    "x": 464,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft2"
+   }
+  ],
+  "s4": [
+   {
+    "x": 392,
+    "y": 180,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/s4_0.png",
+    "cx": 395.0211364260225,
+    "cy": 220.60499588251446,
+    "from": "Play",
+    "w": 194,
+    "h": 348
+   },
+   {
+    "x": 238,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft0"
+   },
+   {
+    "x": 456,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft2"
+   }
+  ],
+  "s5": [
+   {
+    "x": 128,
+    "y": 180,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/s5_0.png",
+    "cx": 123.97886357397749,
+    "cy": 220.60499588251446,
+    "from": "Play",
+    "w": 194,
+    "h": 348
+   },
+   {
+    "x": 492,
+    "y": 180,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/s5_1.png",
+    "cx": 495.0211364260225,
+    "cy": 220.60499588251446,
+    "from": "Play",
+    "w": 194,
+    "h": 348
+   },
+   {
+    "x": 239,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft0"
+   },
+   {
+    "x": 488,
+    "y": 320,
+    "kind": "shaft",
+    "r": 40,
+    "from": "Shaft2"
+   }
+  ],
+  "v0": [
+   {
+    "x": 400,
+    "y": 274,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/v0_0.png",
+    "cx": 404.5,
+    "cy": 280.8928571428571,
+    "from": "Play",
+    "w": 80,
+    "h": 84
+   },
+   {
+    "x": 920,
+    "y": 274,
+    "kind": "ichor",
+    "tex": "res://art/arenas/forest/light/v0_1.png",
+    "cx": 924.5,
+    "cy": 280.8928571428571,
+    "from": "Play",
+    "w": 80,
+    "h": 84
+   }
+  ]
+ },
+ "extra": {}
+}

@@ -1,0 +1,390 @@
+{
+ "_about": "Run 62 R: the shot table, PASS 2 (cut.py reads it). in = the take's frame index (0 = its first frame).",
+ "shots": [
+  {
+   "id": "cold_gold",
+   "from": "open",
+   "to": "open_b",
+   "kind": "clip",
+   "note": "the Headmaster's gold question, sent back by a perfect PARRY (magic, seed 5; the parry key tapped by the take tool when the gold shot is 30 px away)",
+   "take": "cairnspire_r59_hall_magic_20261201_205530.mkv",
+   "in": 1080
+  },
+  {
+   "id": "cold_lantern",
+   "from": "open_b",
+   "to": "stop",
+   "kind": "clip",
+   "note": "his crimson lantern volley, then the phase-line blow's smash zoom (sword, seed 11)",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 2475
+  },
+  {
+   "id": "cold_freeze",
+   "from": "stop",
+   "to": "lull",
+   "kind": "freeze",
+   "note": "held on the smash zoom (the brightest frame) through the music's stop",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 2590
+  },
+  {
+   "id": "home",
+   "from": "lull",
+   "to": "lull_b",
+   "kind": "clip",
+   "note": "home (route tape home.json), no dialogue",
+   "take": "home_20261201_195120.mkv",
+   "in": 30
+  },
+  {
+   "id": "town",
+   "from": "lull_b",
+   "to": "lull_c",
+   "kind": "clip",
+   "note": "town (route tape town.json), no dialogue",
+   "take": "town_20261201_195208.mkv",
+   "in": 120
+  },
+  {
+   "id": "spar_a",
+   "from": "lull_c",
+   "to": "lull_d",
+   "kind": "clip",
+   "note": "the spar on the terrace (walk bot)",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 300
+  },
+  {
+   "id": "spar_b",
+   "from": "lull_d",
+   "to": "lull_e",
+   "kind": "clip",
+   "note": "the spar",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 990
+  },
+  {
+   "id": "spar_c",
+   "from": "lull_e",
+   "to": "whisper",
+   "kind": "clip",
+   "note": "the spar's end",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1300
+  },
+  {
+   "id": "waking",
+   "from": "whisper",
+   "to": "drop",
+   "kind": "clip",
+   "note": "the waking: the violet light, the three selves rise",
+   "take": "t59_10_20261201_190943.mkv",
+   "in": 1590
+  },
+  {
+   "id": "forest_title",
+   "from": "drop",
+   "to": "d1",
+   "kind": "clip",
+   "note": "THE ICHOR FOREST on first entry (sword)",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 40
+  },
+  {
+   "id": "forest_f1",
+   "from": "d1",
+   "to": "d2",
+   "kind": "clip",
+   "note": "forest fight (sword)",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 900
+  },
+  {
+   "id": "forest_f2",
+   "from": "d2",
+   "to": "d3",
+   "kind": "clip",
+   "note": "forest fight (sword)",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 1088
+  },
+  {
+   "id": "deep_title",
+   "from": "d3",
+   "to": "d4",
+   "kind": "clip",
+   "note": "THE DEEP on first entry (magic)",
+   "take": "deep_start_magic_20261201_195017.mkv",
+   "in": 40
+  },
+  {
+   "id": "deep_f1",
+   "from": "d4",
+   "to": "d5",
+   "kind": "clip",
+   "note": "the Deep (magic)",
+   "take": "deep_start_magic_20261201_195017.mkv",
+   "in": 430
+  },
+  {
+   "id": "deep_f2",
+   "from": "d5",
+   "to": "d6",
+   "kind": "clip",
+   "note": "the Deep (magic)",
+   "take": "deep_start_magic_20261201_195017.mkv",
+   "in": 200
+  },
+  {
+   "id": "serpent_f2",
+   "from": "d6",
+   "to": "d7",
+   "kind": "clip",
+   "note": "the Rot Serpent (magic; its intro lines are past)",
+   "take": "deep_canopy_magic_20261201_175544.mkv",
+   "in": 2260
+  },
+  {
+   "id": "serpent_big",
+   "from": "d7",
+   "to": "d8",
+   "kind": "clip",
+   "note": "the Rot Serpent's big attack",
+   "take": "deep_canopy_magic_20261201_175544.mkv",
+   "in": 2310
+  },
+  {
+   "id": "forest_f3",
+   "from": "d8",
+   "to": "fast",
+   "kind": "clip",
+   "note": "forest fight",
+   "take": "forest_wake_20261201_200607.mkv",
+   "in": 1000
+  },
+  {
+   "id": "snow_title",
+   "from": "fast",
+   "to": "f1",
+   "kind": "clip",
+   "note": "THE SNOW on first entry (bow)",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 370
+  },
+  {
+   "id": "snow_f1",
+   "from": "f1",
+   "to": "f2",
+   "kind": "clip",
+   "note": "the Snow: a fight with the bow",
+   "take": "snow_s1_bow_20261201_193324.mkv",
+   "in": 250
+  },
+  {
+   "id": "rime_f1",
+   "from": "f2",
+   "to": "f3",
+   "kind": "clip",
+   "note": "Rimefang leaps (its entrance cut, B head 3)",
+   "take": "snow_boss49_20261201_202529.mkv",
+   "in": 640
+  },
+  {
+   "id": "rime_pounce",
+   "from": "f3",
+   "to": "f4",
+   "kind": "clip",
+   "note": "Rimefang rolls through",
+   "take": "snow_boss49_20261201_202529.mkv",
+   "in": 1475
+  },
+  {
+   "id": "waste_title",
+   "from": "f4",
+   "to": "f5",
+   "kind": "clip",
+   "note": "THE WASTELAND on first entry",
+   "take": "wasteland_w1_20261201_194913.mkv",
+   "in": 40
+  },
+  {
+   "id": "r57_bolt",
+   "from": "f5",
+   "to": "f6",
+   "kind": "clip",
+   "note": "the Iron Procession's crimson bolt (H's new stand)",
+   "take": "wasteland_r57_20261201_202241.mkv",
+   "in": 800
+  },
+  {
+   "id": "r57_ram",
+   "from": "f6",
+   "to": "f7",
+   "kind": "clip",
+   "note": "its ram",
+   "take": "wasteland_r57_20261201_202241.mkv",
+   "in": 1060
+  },
+  {
+   "id": "r57_laser",
+   "from": "f7",
+   "to": "bell",
+   "kind": "clip",
+   "note": "its stomp",
+   "take": "wasteland_r57_20261201_202241.mkv",
+   "in": 1655
+  },
+  {
+   "id": "map",
+   "from": "bell",
+   "to": "b_card",
+   "kind": "clip",
+   "note": "THE MAP (final head) opens on CAIRNSPIRE: the road lights, YOU ARE HERE",
+   "take": "cairnspire_r59_20261201_202849.mkv",
+   "in": 72
+  },
+  {
+   "id": "cairn_card",
+   "from": "b_card",
+   "to": "bell_b",
+   "kind": "clip",
+   "note": "the CAIRNSPIRE card: the title fades in on the card's black (before its HOLD chip)",
+   "take": "cairnspire_card_r62_20261201_195900.mkv",
+   "in": 23
+  },
+  {
+   "id": "cairn_open",
+   "from": "bell_b",
+   "to": "climax",
+   "kind": "clip",
+   "note": "the hall opens",
+   "take": "cairnspire_card_r62_20261201_195900.mkv",
+   "in": 355
+  },
+  {
+   "id": "c_windows",
+   "from": "climax",
+   "to": "c1",
+   "kind": "clip",
+   "note": "phase 2: the blow, the smash zoom, the windows turn crimson",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 2470
+  },
+  {
+   "id": "c_crook",
+   "from": "c1",
+   "to": "c2",
+   "kind": "clip",
+   "note": "his crook sweep (magic)",
+   "take": "cairnspire_r59_hall_magic_20261201_190122.mkv",
+   "in": 1707
+  },
+  {
+   "id": "c_hall",
+   "from": "c2",
+   "to": "c3",
+   "kind": "clip",
+   "note": "hall sweep (sword)",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 3015
+  },
+  {
+   "id": "c_lantern_bow",
+   "from": "c3",
+   "to": "c4",
+   "kind": "clip",
+   "note": "lantern volley (bow)",
+   "take": "cairnspire_r59_hall_bow_20261201_200302.mkv",
+   "in": 1045
+  },
+  {
+   "id": "c_lantern2",
+   "from": "c4",
+   "to": "c5",
+   "kind": "clip",
+   "note": "lantern volley in phase 2 (magic)",
+   "take": "cairnspire_r59_hall_magic_20261201_190122.mkv",
+   "in": 2755
+  },
+  {
+   "id": "c_rain",
+   "from": "c5",
+   "to": "c6",
+   "kind": "clip",
+   "note": "ichor rain (sword)",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 2805
+  },
+  {
+   "id": "c_gold_bow",
+   "from": "c6",
+   "to": "c7",
+   "kind": "clip",
+   "note": "the gold question (bow)",
+   "take": "cairnspire_r59_hall_bow_20261201_200302.mkv",
+   "in": 575
+  },
+  {
+   "id": "c_hall2",
+   "from": "c7",
+   "to": "c8",
+   "kind": "clip",
+   "note": "hall sweep",
+   "take": "cairnspire_r59_hall_20261201_185421.mkv",
+   "in": 3140
+  },
+  {
+   "id": "c_kneel",
+   "from": "c8",
+   "to": "c9",
+   "kind": "clip",
+   "note": "the 50 % blow, the smash zoom, his 12-drawing kneel (closing take: he starts it at 40 HP)",
+   "take": "cairnspire_r59_hall_20261201_202940.mkv",
+   "in": 74
+  },
+  {
+   "id": "c_last",
+   "from": "c9",
+   "to": "fz2",
+   "kind": "clip",
+   "note": "the last blows",
+   "take": "cairnspire_r59_hall_20261201_202940.mkv",
+   "in": 342
+  },
+  {
+   "id": "c_freeze",
+   "from": "fz2",
+   "to": "silence",
+   "kind": "freeze",
+   "note": "held on the last blow",
+   "take": "cairnspire_r59_hall_20261201_202940.mkv",
+   "in": 367
+  },
+  {
+   "id": "silence",
+   "from": "silence",
+   "to": "hit",
+   "kind": "black",
+   "note": "the planned silence: black"
+  },
+  {
+   "id": "title",
+   "from": "hit",
+   "to": "card",
+   "kind": "clip",
+   "note": "the real title on the final hit (its menu, version word and sub-line painted out with its own pixels)",
+   "take": "title_clean.mkv",
+   "in": 0
+  },
+  {
+   "id": "end_card",
+   "from": "card",
+   "to": "end",
+   "kind": "clip",
+   "note": "Chapter 1 · Play free / [itch link] (m5x7, x3 nearest)",
+   "take": "title_clean.mkv",
+   "in": 150
+  }
+ ]
+}

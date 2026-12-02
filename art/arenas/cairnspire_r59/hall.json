@@ -1,0 +1,166 @@
+{
+ "_about": "Run 60 lane D: the hall's painted bands (tools/r60d/hall60.py writes this). A band at scroll f: x = cam_left * (1 - f).",
+ "on": true,
+ "bands": [
+  {
+   "id": "far_0",
+   "path": "res://art/arenas/cairnspire_r59/far_0.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": -24,
+   "z": -95
+  },
+  {
+   "id": "mid_0",
+   "path": "res://art/arenas/cairnspire_r59/mid_0.png",
+   "scroll": 0.6,
+   "x": 120,
+   "y": 49,
+   "z": -85
+  },
+  {
+   "id": "mid_1",
+   "path": "res://art/arenas/cairnspire_r59/mid_1.png",
+   "scroll": 0.6,
+   "x": 1130,
+   "y": 49,
+   "z": -85
+  },
+  {
+   "id": "mid_2",
+   "path": "res://art/arenas/cairnspire_r59/mid_2.png",
+   "scroll": 0.6,
+   "x": 650,
+   "y": 186,
+   "z": -85
+  },
+  {
+   "id": "mid_3",
+   "path": "res://art/arenas/cairnspire_r59/mid_3.png",
+   "scroll": 0.6,
+   "x": 790,
+   "y": 170,
+   "z": -85
+  },
+  {
+   "id": "mid_4",
+   "path": "res://art/arenas/cairnspire_r59/mid_4.png",
+   "scroll": 0.6,
+   "x": 980,
+   "y": 176,
+   "z": -85
+  },
+  {
+   "id": "mid_5",
+   "path": "res://art/arenas/cairnspire_r59/mid_5.png",
+   "scroll": 0.6,
+   "x": 1680,
+   "y": 192,
+   "z": -85
+  },
+  {
+   "id": "play_0",
+   "path": "res://art/arenas/cairnspire_r59/corridor.png",
+   "scroll": 1.0,
+   "x": 2144,
+   "y": 44,
+   "z": -6
+  },
+  {
+   "id": "play_1",
+   "path": "res://art/arenas/cairnspire_r59/play_1.png",
+   "scroll": 1.0,
+   "x": 0,
+   "y": 294,
+   "z": -6
+  },
+  {
+   "id": "play_2",
+   "path": "res://art/arenas/cairnspire_r59/play_2.png",
+   "scroll": 1.0,
+   "x": 434,
+   "y": 190,
+   "z": -6
+  },
+  {
+   "id": "play_3",
+   "path": "res://art/arenas/cairnspire_r59/play_3.png",
+   "scroll": 1.0,
+   "x": 1090,
+   "y": 190,
+   "z": -6
+  },
+  {
+   "id": "play_4",
+   "path": "res://art/arenas/cairnspire_r59/play_4.png",
+   "scroll": 1.0,
+   "x": 1714,
+   "y": 190,
+   "z": -6
+  },
+  {
+   "id": "fg_0",
+   "path": "res://art/arenas/cairnspire_r59/fg_0.png",
+   "scroll": 1.25,
+   "x": 450,
+   "y": 316,
+   "z": 30
+  },
+  {
+   "id": "fg_1",
+   "path": "res://art/arenas/cairnspire_r59/fg_1.png",
+   "scroll": 1.25,
+   "x": 1150,
+   "y": 316,
+   "z": 30
+  },
+  {
+   "id": "fg_2",
+   "path": "res://art/arenas/cairnspire_r59/fg_2.png",
+   "scroll": 1.25,
+   "x": 1850,
+   "y": 316,
+   "z": 30
+  },
+  {
+   "id": "fg_3",
+   "path": "res://art/arenas/cairnspire_r59/fg_3.png",
+   "scroll": 1.25,
+   "x": 2550,
+   "y": 316,
+   "z": 30
+  }
+ ],
+ "door": {
+  "path": "res://art/arenas/cairnspire_r59/door.png",
+  "x": 2272,
+  "y": 214
+ },
+ "far_p2": {
+  "path": "res://art/arenas/cairnspire_r59/far_p2.png",
+  "of": "far_0"
+ },
+ "seal": {
+  "path": "res://art/arenas/cairnspire_r59/seal.png",
+  "z": -7
+ },
+ "r63_moves": {
+  "_about": "Run 63 H (B4 d): with BOSSES > R63 WAR + HALL BOSS ON the four floor-standing props (the lectern, the statue, the bookcase, the fallen chandelier) stand ON the floor (scroll 1.0: they no longer slide against it as the camera pans) and clear of the three galleries (434-626, 1090-1268, 1714-1906): the gallery C rail no longer crosses the statue niche",
+  "mid_2": {
+   "scroll": 1.0,
+   "x": 700
+  },
+  "mid_4": {
+   "scroll": 1.0,
+   "x": 960
+  },
+  "mid_3": {
+   "scroll": 1.0,
+   "x": 1480
+  },
+  "mid_5": {
+   "scroll": 1.0,
+   "x": 1975
+  }
+ }
+}

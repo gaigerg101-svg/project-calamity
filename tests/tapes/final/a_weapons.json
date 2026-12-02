@@ -1,0 +1,110 @@
+{
+ "name": "a_weapons",
+ "scene": "combat",
+ "note": "Night 02 A4 for the final GIF (main captures it): combat lab, about 28 s. Keys 1-4 in turn (sword, magic, bow, daggers): a tap, a hold (the repeats cost mana after 3 free swings, the bar drains), then the right click: dash slash (it carries the hero through both dummies), charged beam, charged plasma shot, blink strike. The sword block aims right at the dummies; after the dash he is past them, so the other three turn left and aim back at them.",
+ "preset": "crisp",
+ "length": 1680,
+ "spawn": [
+  300,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "straw_a_x": 334,
+ "straw_b_x": 400,
+ "dummy_hp": 100000,
+ "slot_a": "ferrum",
+ "holds": {
+  "weapon_1": [
+   [
+    2,
+    4
+   ]
+  ],
+  "weapon_2": [
+   [
+    422,
+    424
+   ]
+  ],
+  "weapon_3": [
+   [
+    842,
+    844
+   ]
+  ],
+  "weapon_4": [
+   [
+    1262,
+    1264
+   ]
+  ],
+  "attack_a": [
+   [
+    12,
+    15
+   ],
+   [
+    60,
+    215
+   ],
+   [
+    432,
+    435
+   ],
+   [
+    480,
+    635
+   ],
+   [
+    852,
+    855
+   ],
+   [
+    900,
+    1055
+   ],
+   [
+    1272,
+    1275
+   ],
+   [
+    1320,
+    1475
+   ]
+  ],
+  "attack_b": [
+   [
+    250,
+    252
+   ],
+   [
+    670,
+    720
+   ],
+   [
+    1090,
+    1140
+   ],
+   [
+    1510,
+    1512
+   ]
+  ]
+ },
+ "mouse": [
+  [
+   0,
+   420,
+   110,
+   4
+  ],
+  [
+   420,
+   1680,
+   -100,
+   4
+  ]
+ ]
+}

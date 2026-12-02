@@ -1,0 +1,8 @@
+{
+ "_about": "Run 29 lane D: the one UI text family. Two fonts for the whole game: m5x7 (CC0, native 16 px) for every line of speech, label, number and menu; Not Jam Blackletter 16 (native 16) for titles only (room card, Grimoire title, beat/boss cards, title screen, the death line). Chosen from the five in use: m5x7 is the body the story, HUD and pause menu already used at its native size (Run 10); Not Jam 16 is the title face the room card, title screen and Grimoire already used. Dropped: m6x11 (drawn at 16 = resampled), Not Jam 13 (a second blackletter size), Alkhemikal (a third display face for numbers and plates). Colours: cream for everyone's speech and titles, Desire's own solid pale violet, steel/lavender for secondary text, ink outlines, crimson only for danger/death; never gold (#ffc934/#fff08a = parry only). tools/r29/checks.py text reads 'fonts', 'story_text_files', 'exempt_files'.",
+ "_r63": "Run 63 A (L3, GG 1 Dec: 'the mian header font is a little hard to read'; the lead's pick B at 00:52): alagard 16 in capitals is the title screen's name (UiStyle.header_font), the same face as the six big area titles and the map panel's names (lane D's PNGs drawn from it). A third face, for that header only.",
+ "fonts": ["res://assets/ui/fonts/m5x7.ttf", "res://assets/approved/fonts/NotJamBlkltr16.ttf", "res://assets/approved/fonts/alagard.ttf"],
+ "colors": {"speech": "#f8f2e0", "desire": "#8f80f0", "title": "#f8f2e0", "secondary": "#b5b4d0", "hint": "#766c98", "outline": "#0b0912", "danger": "#e0314a", "boss_name": "#d9cbb0"},
+ "story_text_files": ["game/story/story_lines.gd"],
+ "exempt_files": []
+}

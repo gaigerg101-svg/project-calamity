@@ -1,0 +1,24 @@
+{
+ "id": "poise_break",
+ "kind": "stinger",
+ "label": "POISE BREAK",
+ "desc": "slow motion and a small spark burst when a boss's poise breaks (Run 17 lead: no round implosion sphere and no white silhouette over Desire: GG's no-bubble rule, the brief's no whole-body white flash)",
+ "cooldown": 480,
+ "steps": [
+  {
+   "op": "slow",
+   "scale": 0.5,
+   "f": 10
+  },
+  {
+   "op": "fx",
+   "id": "hit_spark",
+   "target": "boss",
+   "dy": 0
+  },
+  {
+   "op": "wait",
+   "f": 10
+  }
+ ]
+}

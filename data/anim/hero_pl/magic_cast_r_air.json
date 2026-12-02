@@ -1,0 +1,95 @@
+{
+ "clip": "magic_cast_r_air",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3
+ ],
+ "ticks": 15,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "takes/air_fwd/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "d1",
+   "src": "takes/air_fwd/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "d2",
+   "src": "takes/air_fwd/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "d3",
+   "src": "takes/air_fwd/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "d4",
+   "src": "takes/air_fwd/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "d5",
+   "src": "takes/air_fwd/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "d6",
+   "src": "takes/air_fwd/f08.png",
+   "hold": 3
+  }
+ ],
+ "sword": [],
+ "tips": [
+  [
+   51,
+   33
+  ],
+  [
+   53,
+   24
+  ],
+  [
+   53,
+   24
+  ],
+  [
+   53,
+   24
+  ],
+  [
+   53,
+   24
+  ],
+  [
+   53,
+   24
+  ],
+  [
+   53,
+   24
+  ]
+ ],
+ "release": 2,
+ "dir": "fwd",
+ "plant": false,
+ "note": "in the air, forward"
+}

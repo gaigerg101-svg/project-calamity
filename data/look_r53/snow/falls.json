@@ -1,0 +1,71 @@
+{
+  "_about": "the Falls: far and mid were one even value top to bottom (lead): the mid takes haze toward the open sky at its TOP (k_top > k_base, the ramp over the whole height), the far more haze at its foot; lights: the climb had one lantern for 3300 px: one source on each full stage shelf (plats y -60 .. -2720), sides alternating so the next one up is in view; front band OFF (the lead: the Falls is a climb, a front band hides the moss ledges below him; those ledges are chunk items, not in rd plats); the wall (polish 1): a value ramp down each band (lighter cool haze toward the sky at the top, a dark one at the foot); every light a fire at 1.6 (the dark wall takes it without turning gold); the screen-lower falloff OFF (the lead: its density steps read as a dark slab with a straight top edge); the lead 04:55: every fire 1.6 -> 1.1 (the final BEGIN walk read one fire's pool on a lit snow rim as a dotted gold line at the Falls' s3 shelf; 1.1 = the trail's snow value)",
+  "haze": {
+    "colour": "161c38",
+    "colour_top": "7484ac",
+    "base_from": 0.0,
+    "far": [
+      0.34,
+      0.4
+    ],
+    "mid": [
+      0.3,
+      0.34
+    ]
+  },
+  "rim": {
+    "colour": "a8c4d8",
+    "top": 0.45,
+    "deep_colour": "12162e"
+  },
+  "lights": [
+    {
+      "kind": "hearth",
+      "x": 520,
+      "y": 320,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 600,
+      "y": -60,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 1100,
+      "y": -440,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 300,
+      "y": -820,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 1000,
+      "y": -1200,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 300,
+      "y": -1960,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 900,
+      "y": -2340,
+      "e": 1.1
+    },
+    {
+      "kind": "hearth",
+      "x": 700,
+      "y": -2720,
+      "e": 1.1
+    }
+  ]
+}

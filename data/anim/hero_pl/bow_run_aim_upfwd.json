@@ -1,0 +1,491 @@
+{
+ "cell": [
+  80,
+  80
+ ],
+ "anchor": [
+  36,
+  75
+ ],
+ "drawings": [
+  {
+   "name": "aim_0",
+   "src": "takes/r13_aimup_bow_a/warm/f00.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_1",
+   "src": "takes/r13_aimup_bow_a/warm/f01.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_2",
+   "src": "takes/r13_aimup_bow_a/warm/f02.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_3",
+   "src": "takes/r13_aimup_bow_a/warm/f03.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_4",
+   "src": "takes/r13_aimup_bow_a/warm/f04.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_5",
+   "src": "takes/r13_aimup_bow_a/warm/f05.png",
+   "hold": 1,
+   "shift": [
+    -14,
+    0
+   ]
+  },
+  {
+   "name": "aim_6",
+   "src": "takes/r13_aimup_bow_a/warm/f06.png",
+   "hold": 1,
+   "shift": [
+    -14,
+    0
+   ]
+  },
+  {
+   "name": "aim_7",
+   "src": "takes/r13_aimup_bow_a/warm/f07.png",
+   "hold": 1,
+   "shift": [
+    -14,
+    0
+   ]
+  },
+  {
+   "name": "aim_8",
+   "src": "takes/r13_aimup_bow_a/warm/f08.png",
+   "hold": 1,
+   "shift": [
+    -15,
+    2
+   ]
+  },
+  {
+   "name": "aim_9",
+   "src": "takes/r13_aimup_bow_a/warm/f09.png",
+   "hold": 1,
+   "shift": [
+    -15,
+    0
+   ]
+  },
+  {
+   "name": "aim_10",
+   "src": "takes/r13_aimup_bow_a/warm/f10.png",
+   "hold": 1,
+   "shift": [
+    -15,
+    0
+   ]
+  },
+  {
+   "name": "aim_11",
+   "src": "takes/r13_aimup_bow_a/warm/f11.png",
+   "hold": 1,
+   "shift": [
+    -15,
+    0
+   ]
+  },
+  {
+   "name": "aim_12",
+   "src": "takes/r13_aimup_bow_a/warm/f12.png",
+   "hold": 1,
+   "shift": [
+    -14,
+    0
+   ]
+  },
+  {
+   "name": "aim_13",
+   "src": "takes/r13_aimup_bow_a/warm/f13.png",
+   "hold": 1,
+   "shift": [
+    -14,
+    0
+   ]
+  },
+  {
+   "name": "aim_14",
+   "src": "takes/r13_aimup_bow_a/warm/f14.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  },
+  {
+   "name": "aim_15",
+   "src": "takes/r13_aimup_bow_a/warm/f15.png",
+   "hold": 1,
+   "shift": [
+    -13,
+    0
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks": 16,
+ "clip": "bow_run_aim_upfwd",
+ "feet_x": [
+  26.5,
+  26.5,
+  26.5,
+  45.0,
+  38.0,
+  32.0,
+  28.0,
+  23.5,
+  48.0,
+  46.5,
+  41.5,
+  36.5,
+  32.0,
+  28.0,
+  26.5,
+  26.5
+ ],
+ "front_foot_x": [
+  46.0,
+  46.0,
+  46.0,
+  45.0,
+  38.0,
+  32.0,
+  28.0,
+  23.5,
+  48.0,
+  46.5,
+  41.5,
+  36.5,
+  32.0,
+  43.0,
+  46.0,
+  46.0
+ ],
+ "stride": [
+  0.5,
+  0.5,
+  1.0,
+  7.0,
+  6.0,
+  4.0,
+  3.5,
+  3.5,
+  2.0,
+  4.0,
+  5.0,
+  4.5,
+  4.0,
+  1.5,
+  0.5,
+  0.5
+ ],
+ "run_phase0": 0.0,
+ "bow": [
+  {
+   "lock": false,
+   "frame": 0,
+   "name": "aim_0",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 1,
+   "name": "aim_1",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 2,
+   "name": "aim_2",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 3,
+   "name": "aim_3",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 4,
+   "name": "aim_4",
+   "x": 53,
+   "y": 33,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 5,
+   "name": "aim_5",
+   "x": 53,
+   "y": 33,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 6,
+   "name": "aim_6",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 7,
+   "name": "aim_7",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 8,
+   "name": "aim_8",
+   "x": 53,
+   "y": 34,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    36
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 9,
+   "name": "aim_9",
+   "x": 53,
+   "y": 33,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 10,
+   "name": "aim_10",
+   "x": 53,
+   "y": 33,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 11,
+   "name": "aim_11",
+   "x": 53,
+   "y": 33,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 12,
+   "name": "aim_12",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 13,
+   "name": "aim_13",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 14,
+   "name": "aim_14",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 15,
+   "name": "aim_15",
+   "x": 53,
+   "y": 32,
+   "state": "d15",
+   "draw": 15,
+   "angle_k": 31,
+   "arrow": true,
+   "nock_gap": 0.3,
+   "back": [
+    38,
+    34
+   ]
+  }
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

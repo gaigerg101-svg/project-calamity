@@ -1,0 +1,89 @@
+{
+ "cell": [
+  96,
+  80
+ ],
+ "anchor": [
+  44,
+  75
+ ],
+ "loop": false,
+ "holds": [
+  2,
+  2,
+  30
+ ],
+ "ticks": 34,
+ "clip": "bow_draw_downfwd",
+ "drawings": [
+  {
+   "name": "aim",
+   "src": "assets/wip/ranger_r9/keys/downfwd_full_east.png",
+   "hold": 2,
+   "kind": "draw"
+  },
+  {
+   "name": "half",
+   "src": "assets/wip/ranger_r9/keys/downfwd_full_east.png",
+   "hold": 2,
+   "kind": "half"
+  },
+  {
+   "name": "full",
+   "src": "assets/wip/ranger_r9/keys/downfwd_full_east.png",
+   "hold": 30,
+   "kind": "draw"
+  }
+ ],
+ "bow": [
+  {
+   "lock": false,
+   "frame": 0,
+   "name": "aim",
+   "x": 68,
+   "y": 51,
+   "state": "d20",
+   "draw": 20,
+   "angle_k": 5,
+   "arrow": true,
+   "nock_gap": 0.39,
+   "back": [
+    56,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 1,
+   "name": "half",
+   "x": 68,
+   "y": 51,
+   "state": "d10",
+   "draw": 10,
+   "angle_k": 5,
+   "arrow": true,
+   "nock_gap": 8.62,
+   "back": [
+    56,
+    35
+   ]
+  },
+  {
+   "lock": false,
+   "frame": 2,
+   "name": "full",
+   "x": 68,
+   "y": 51,
+   "state": "d20",
+   "draw": 20,
+   "angle_k": 5,
+   "arrow": true,
+   "nock_gap": 0.39,
+   "back": [
+    56,
+    35
+   ]
+  }
+ ],
+ "about": "Run 09 A1: tools/pixellab/bow_clip.py. bow[i]: the bow hand (x, y, cell px), draw state, angle step, nocked arrow, the nock's gap to the back hand"
+}

@@ -1,0 +1,58 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "jerk",
+   "src": "takes/r13_reel_a/warm/f02.png",
+   "hold": 1,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pull",
+   "src": "takes/r13_reel_a/warm/f03.png",
+   "hold": 2,
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stretch",
+   "src": "takes/r13_reel_a/warm/f04.png",
+   "hold": 3,
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  2,
+  3
+ ],
+ "ticks": 6,
+ "clip": "fall_reel",
+ "feet_x": [
+  28.0,
+  18.0,
+  12.5
+ ],
+ "front_foot_x": [
+  28.0,
+  18.0,
+  18.5
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

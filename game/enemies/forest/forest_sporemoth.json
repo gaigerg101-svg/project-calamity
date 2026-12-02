@@ -1,0 +1,109 @@
+{
+ "id": "forest_sporemoth",
+ "name": "Spore Moth",
+ "family": "animal",
+ "_note": "Run 31 F: the Trials' Mote Moth re-skinned for the Deep Forest's glowcap hollow (pale spores); the dart's tell 30 ticks (first met).",
+ "hp": 2,
+ "poise": 0,
+ "stagger_f": 30,
+ "speed_px_s": 70,
+ "contact_dmg": 0,
+ "ichor_drop": 1,
+ "weight": "light",
+ "aura": "family",
+ "min_tell_f": 30,
+ "verb": "drift in a loose cloud around you, then dart in lines at you (1 dmg each)",
+ "answer": "sweep: the sword's wide arcs (turn as you swing), the Spin, the laser or a beam clear the cloud",
+ "body": [
+  10,
+  10
+ ],
+ "hurtbox": [
+  -7,
+  -15,
+  14,
+  14
+ ],
+ "orbit_px": 80,
+ "hover_px": 34,
+ "dart_px_f": 5.0,
+ "dart_every_f": 150,
+ "cooldown_f": 0,
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "attacks": {
+  "dart": {
+   "tell_f": 30,
+   "active_f": 22,
+   "recover_f": 16,
+   "damage": 1,
+   "tell": "red",
+   "rect": [
+    -6,
+    -14,
+    12,
+    12
+   ],
+   "knock": [
+    120,
+    -80
+   ],
+   "tell_at": [
+    0,
+    -8
+   ]
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "enemy_moth_dart",
+  "hurt": "",
+  "die": "enemy_moth_pop",
+  "block": "",
+  "stagger": ""
+ },
+ "tell_paint": {
+  "rect": [
+   -99,
+   -99,
+   99,
+   99
+  ]
+ },
+ "nature_fx": [
+  {
+   "on": "attack",
+   "fx": "en22_moth",
+   "at": [
+    0,
+    10
+   ]
+  }
+ ],
+ "attack_fx_r25": [
+  {
+   "on": "attack",
+   "fx": "en25_moth",
+   "at": [
+    0,
+    -8
+   ],
+   "flip": false
+  }
+ ],
+ "attack_fx_r26": [
+  {
+   "on": "attack",
+   "fx": "en26_moth_0",
+   "at": [
+    0,
+    -8
+   ],
+   "flip": false
+  }
+ ]
+}

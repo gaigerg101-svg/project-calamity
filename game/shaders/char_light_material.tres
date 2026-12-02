@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://game/shaders/char_light.gdshader" id="1_shader"]
+
+[resource]
+shader = ExtResource("1_shader")
+shader_parameter/key_color = Color(1, 0.72, 0.42, 1)
+shader_parameter/rim_color = Color(1, 0.784, 0.565, 1)
+shader_parameter/key_dir = Vector2(-0.8, -0.6)
+shader_parameter/key_strength = 0.18
+shader_parameter/rim_strength = 1.0
+shader_parameter/shade_strength = 0.15
+shader_parameter/rim_px = 1
+shader_parameter/rim_bands = 1
+shader_parameter/light_on = true

@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+
+[node name="Cliff" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "cliff"
+room_w = 640
+fixed_sky = true
+rain_front = 0.5
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(200, 320)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(150, 320)
+
+[node name="SerenSpot" type="Marker2D" parent="."]
+position = Vector2(96, 320)
+
+[node name="Edge" type="Marker2D" parent="."]
+position = Vector2(412, 320)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="CamDrop" type="Marker2D" parent="."]
+position = Vector2(320, 780)

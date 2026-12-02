@@ -1,0 +1,844 @@
+{
+ "_about": "Run 60 lane S (SOUND > R60 SFX, R60Scope.sfx()): the NEW effect events. R60Sfx.play(&\"<id>\") does nothing while the row is OFF. files: 3 takes, round robin (never the same twice), pitch in `pitch`, volume +/- vary_db, `db` on top; reuse: an EXISTING SoundCues id played through SoundCues.play_id unchanged (its own files, pitch and gate: a locked sound is never louder or more frequent than where GG approved it). gap_ms = the least time between two starts of the event (90 ms for the menu tick and the slider: the locked tick's own gate in the Tab tree, never faster; >= 334 for the rest: nothing over 3 a second); voices = at most that many sounding at once (<= 2); max_live = this layer's sounds at once. Every file: rms50 at or under the median of the 267 locked files (-15.05 dBFS), peak <= -3 dBFS (tools/r60s/sfx_tool.py check). Source: PixelLab create_sound_effect (docs/pixellab_log_r60_s.md; licence lines in docs/elevenlabs_log_r60.md); ElevenLabs refused the key (HTTP 401).",
+ "max_live": 4,
+ "low_health": {
+  "below": 0.25,
+  "every_ms": 1200
+ },
+ "enemy_family": {
+  "forest_root_thrall": [
+   "root",
+   "root"
+  ],
+  "forest_mawroot": [
+   "root",
+   "root"
+  ],
+  "snow_stump": [
+   "root",
+   "root"
+  ],
+  "forest_rot_crow": [
+   "crow",
+   "flesh"
+  ],
+  "wl_kite": [
+   "crow",
+   "flesh"
+  ],
+  "ichor_thrall": [
+   "thrall",
+   "flesh"
+  ],
+  "hollow_acolyte": [
+   "thrall",
+   "spirit"
+  ],
+  "mote_moth": [
+   "moth",
+   "spirit"
+  ],
+  "snow_wisp": [
+   "moth",
+   "spirit"
+  ],
+  "snow_bell": [
+   "",
+   "spirit"
+  ],
+  "lens_warden": [
+   "",
+   "spirit"
+  ],
+  "snow_warden": [
+   "",
+   "armor"
+  ],
+  "snow_pilgrim": [
+   "",
+   "armor"
+  ],
+  "snow_tortoise": [
+   "",
+   "armor"
+  ],
+  "ox_carrier": [
+   "",
+   "armor"
+  ],
+  "wl_mule": [
+   "",
+   "armor"
+  ]
+ },
+ "events": {
+  "ui_back": {
+   "files": [
+    "res://audio/r60/sfx/ui_back_01.wav",
+    "res://audio/r60/sfx/ui_back_02.wav",
+    "res://audio/r60/sfx/ui_back_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "F: every menu's back / close"
+  },
+  "lamp_lit": {
+   "files": [
+    "res://audio/r60/sfx/lamp_lit_01.wav",
+    "res://audio/r60/sfx/lamp_lit_02.wav",
+    "res://audio/r60/sfx/lamp_lit_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "R58Gate.rep_lit(n), SerenSpar.r59_third(n): pitch +2 semitones per lamp n"
+  },
+  "gate_open": {
+   "files": [
+    "res://audio/r60/sfx/gate_open_01.wav",
+    "res://audio/r60/sfx/gate_open_02.wav",
+    "res://audio/r60/sfx/gate_open_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 500,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "R58Gate.opened"
+  },
+  "plate_show": {
+   "files": [
+    "res://audio/r60/sfx/plate_show_01.wav",
+    "res://audio/r60/sfx/plate_show_02.wav",
+    "res://audio/r60/sfx/plate_show_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 1000,
+   "voices": 1,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: a lesson plate appears"
+  },
+  "plank_drop": {
+   "files": [
+    "res://audio/r60/sfx/plank_drop_01.wav",
+    "res://audio/r60/sfx/plank_drop_02.wav",
+    "res://audio/r60/sfx/plank_drop_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: Down through the DROP lesson's plank"
+  },
+  "parry_throw": {
+   "files": [
+    "res://audio/r60/sfx/parry_throw_01.wav",
+    "res://audio/r60/sfx/parry_throw_02.wav",
+    "res://audio/r60/sfx/parry_throw_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: the parry room's thrower releases"
+  },
+  "parry_return": {
+   "files": [
+    "res://audio/r60/sfx/parry_return_01.wav",
+    "res://audio/r60/sfx/parry_return_02.wav",
+    "res://audio/r60/sfx/parry_return_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: the sent-back shot hits its thrower"
+  },
+  "seren_tell_thrust": {
+   "files": [
+    "res://audio/r60/sfx/seren_tell_thrust_01.wav",
+    "res://audio/r60/sfx/seren_tell_thrust_02.wav",
+    "res://audio/r60/sfx/seren_tell_thrust_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 500,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: her thrust's wind-up starts"
+  },
+  "seren_tell_overhead": {
+   "files": [
+    "res://audio/r60/sfx/seren_tell_overhead_01.wav",
+    "res://audio/r60/sfx/seren_tell_overhead_02.wav",
+    "res://audio/r60/sfx/seren_tell_overhead_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 500,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: her overhead's wind-up starts"
+  },
+  "seren_blow": {
+   "files": [
+    "res://audio/r60/sfx/seren_blow_01.wav",
+    "res://audio/r60/sfx/seren_blow_02.wav",
+    "res://audio/r60/sfx/seren_blow_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: her blade meets his body or guard"
+  },
+  "kit_moment": {
+   "files": [
+    "res://audio/r60/sfx/kit_moment_01.wav",
+    "res://audio/r60/sfx/kit_moment_02.wav",
+    "res://audio/r60/sfx/kit_moment_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 2000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "a KitMoment enters the tree"
+  },
+  "hero_heal": {
+   "files": [
+    "res://audio/r60/sfx/hero_heal_01.wav",
+    "res://audio/r60/sfx/hero_heal_02.wav",
+    "res://audio/r60/sfx/hero_heal_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 1000,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "his HP rises (polled)"
+  },
+  "boss_tell_crook_sweep": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_crook_sweep_01.wav",
+    "res://audio/r60/sfx/boss_tell_crook_sweep_02.wav",
+    "res://audio/r60/sfx/boss_tell_crook_sweep_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(crook_sweep)"
+  },
+  "boss_tell_lantern_motes": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_lantern_motes_01.wav",
+    "res://audio/r60/sfx/boss_tell_lantern_motes_02.wav",
+    "res://audio/r60/sfx/boss_tell_lantern_motes_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(lantern_motes)"
+  },
+  "boss_tell_gold_question": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_gold_question_01.wav",
+    "res://audio/r60/sfx/boss_tell_gold_question_02.wav",
+    "res://audio/r60/sfx/boss_tell_gold_question_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(gold_question)"
+  },
+  "boss_tell_blink_step": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_blink_step_01.wav",
+    "res://audio/r60/sfx/boss_tell_blink_step_02.wav",
+    "res://audio/r60/sfx/boss_tell_blink_step_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(blink_step)"
+  },
+  "boss_tell_ichor_rain": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_ichor_rain_01.wav",
+    "res://audio/r60/sfx/boss_tell_ichor_rain_02.wav",
+    "res://audio/r60/sfx/boss_tell_ichor_rain_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(ichor_rain)"
+  },
+  "boss_tell_hall_sweep": {
+   "files": [
+    "res://audio/r60/sfx/boss_tell_hall_sweep_01.wav",
+    "res://audio/r60/sfx/boss_tell_hall_sweep_02.wav",
+    "res://audio/r60/sfx/boss_tell_hall_sweep_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.move_started(hall_sweep)"
+  },
+  "boss_strike": {
+   "files": [
+    "res://audio/r60/sfx/boss_strike_01.wav",
+    "res://audio/r60/sfx/boss_strike_02.wav",
+    "res://audio/r60/sfx/boss_strike_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "B hunk: a move's release tick"
+  },
+  "boss_mote": {
+   "files": [
+    "res://audio/r60/sfx/boss_mote_01.wav",
+    "res://audio/r60/sfx/boss_mote_02.wav",
+    "res://audio/r60/sfx/boss_mote_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary_db": 1.0,
+   "hook": "B hunk: a lantern mote leaves"
+  },
+  "boss_gold_chime": {
+   "files": [
+    "res://audio/r60/sfx/boss_gold_chime_01.wav",
+    "res://audio/r60/sfx/boss_gold_chime_02.wav",
+    "res://audio/r60/sfx/boss_gold_chime_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 600,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "B hunk: the gold shot leaves (its parry keeps the locked parry_gold)"
+  },
+  "boss_hurt": {
+   "files": [
+    "res://audio/r60/sfx/boss_hurt_01.wav",
+    "res://audio/r60/sfx/boss_hurt_02.wav",
+    "res://audio/r60/sfx/boss_hurt_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "Events.hit_feedback with an R59Boss victim"
+  },
+  "boss_phase": {
+   "files": [
+    "res://audio/r60/sfx/boss_phase_01.wav",
+    "res://audio/r60/sfx/boss_phase_02.wav",
+    "res://audio/r60/sfx/boss_phase_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 2000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.phase_changed(phase >= 2)"
+  },
+  "boss_kill": {
+   "files": [
+    "res://audio/r60/sfx/boss_kill_01.wav",
+    "res://audio/r60/sfx/boss_kill_02.wav",
+    "res://audio/r60/sfx/boss_kill_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 3000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.fight_ended(killed)"
+  },
+  "boss_spare": {
+   "files": [
+    "res://audio/r60/sfx/boss_spare_01.wav",
+    "res://audio/r60/sfx/boss_spare_02.wav",
+    "res://audio/r60/sfx/boss_spare_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 3000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "R59Boss.fight_ended(spared)"
+  },
+  "boss_door": {
+   "files": [
+    "res://audio/r60/sfx/boss_door_01.wav",
+    "res://audio/r60/sfx/boss_door_02.wav",
+    "res://audio/r60/sfx/boss_door_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 3000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "B hunk: the side door opens"
+  },
+  "enemy_tell_root": {
+   "files": [
+    "res://audio/r60/sfx/enemy_tell_root_01.wav",
+    "res://audio/r60/sfx/enemy_tell_root_02.wav",
+    "res://audio/r60/sfx/enemy_tell_root_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "an IchorEnemy of the root family enters &\"tell\" and its data names no tell (outside R53's Snow / Wasteland)"
+  },
+  "enemy_tell_crow": {
+   "files": [
+    "res://audio/r60/sfx/enemy_tell_crow_01.wav",
+    "res://audio/r60/sfx/enemy_tell_crow_02.wav",
+    "res://audio/r60/sfx/enemy_tell_crow_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, crow family"
+  },
+  "enemy_tell_thrall": {
+   "files": [
+    "res://audio/r60/sfx/enemy_tell_thrall_01.wav",
+    "res://audio/r60/sfx/enemy_tell_thrall_02.wav",
+    "res://audio/r60/sfx/enemy_tell_thrall_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, thrall family"
+  },
+  "enemy_tell_moth": {
+   "files": [
+    "res://audio/r60/sfx/enemy_tell_moth_01.wav",
+    "res://audio/r60/sfx/enemy_tell_moth_02.wav",
+    "res://audio/r60/sfx/enemy_tell_moth_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 400,
+   "voices": 2,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, moth family"
+  },
+  "enemy_hurt_root": {
+   "files": [
+    "res://audio/r60/sfx/enemy_hurt_root_01.wav",
+    "res://audio/r60/sfx/enemy_hurt_root_02.wav",
+    "res://audio/r60/sfx/enemy_hurt_root_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary_db": 1.0,
+   "hook": "Events.hit_feedback on an IchorEnemy whose data names no hurt (outside R53's scope), root family"
+  },
+  "enemy_hurt_flesh": {
+   "files": [
+    "res://audio/r60/sfx/enemy_hurt_flesh_01.wav",
+    "res://audio/r60/sfx/enemy_hurt_flesh_02.wav",
+    "res://audio/r60/sfx/enemy_hurt_flesh_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, flesh family (the default)"
+  },
+  "enemy_hurt_spirit": {
+   "files": [
+    "res://audio/r60/sfx/enemy_hurt_spirit_01.wav",
+    "res://audio/r60/sfx/enemy_hurt_spirit_02.wav",
+    "res://audio/r60/sfx/enemy_hurt_spirit_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, spirit family"
+  },
+  "enemy_hurt_armor": {
+   "files": [
+    "res://audio/r60/sfx/enemy_hurt_armor_01.wav",
+    "res://audio/r60/sfx/enemy_hurt_armor_02.wav",
+    "res://audio/r60/sfx/enemy_hurt_armor_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary_db": 1.0,
+   "hook": "the same, armour family"
+  },
+  "hero_low": {
+   "files": [
+    "res://audio/r60/sfx/hero_low_01.wav",
+    "res://audio/r60/sfx/hero_low_02.wav",
+    "res://audio/r60/sfx/hero_low_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 1200,
+   "voices": 1,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "vary_db": 1.0,
+   "hook": "his HP under 25 %, alive, not paused: one beat every 1.2 s (polled); the one repeating event"
+  },
+  "upgrade_ready": {
+   "files": [
+    "res://audio/r60/sfx/upgrade_ready_01.wav",
+    "res://audio/r60/sfx/upgrade_ready_02.wav",
+    "res://audio/r60/sfx/upgrade_ready_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 4000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "F hunk: U7's TAB: UPGRADE READY shows"
+  },
+  "room_fade": {
+   "files": [
+    "res://audio/r60/sfx/room_fade_01.wav",
+    "res://audio/r60/sfx/room_fade_02.wav",
+    "res://audio/r60/sfx/room_fade_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 800,
+   "voices": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary_db": 1.0,
+   "hook": "ChainVeil.r59_fades grows (a door, a story step, a reload: the R59 FADES veil begins); not within 1 s of game_start"
+  },
+  "shrine_rest": {
+   "files": [
+    "res://audio/r60/sfx/shrine_rest_01.wav",
+    "res://audio/r60/sfx/shrine_rest_02.wav",
+    "res://audio/r60/sfx/shrine_rest_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 3000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "Shrine.touched"
+  },
+  "area_card": {
+   "files": [
+    "res://audio/r60/sfx/area_card_01.wav",
+    "res://audio/r60/sfx/area_card_02.wav",
+    "res://audio/r60/sfx/area_card_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 5000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "a ChapterCard enters the tree (the per-room name cards stay silent)"
+  },
+  "enemy_die_root": {
+   "files": [
+    "res://audio/r60/sfx/enemy_die_root_01.wav",
+    "res://audio/r60/sfx/enemy_die_root_02.wav",
+    "res://audio/r60/sfx/enemy_die_root_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "vary_db": 1.0,
+   "hook": "Events.enemy_died, a root-family kind whose data names no death (the yard's Root Thrall)"
+  },
+  "boss_kneel": {
+   "files": [
+    "res://audio/r60/sfx/boss_kneel_01.wav",
+    "res://audio/r60/sfx/boss_kneel_02.wav",
+    "res://audio/r60/sfx/boss_kneel_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 3000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "B hunk: the boss kneels (the plea at 1 HP); the music falls away there too"
+  },
+  "class_pick_sword": {
+   "files": [
+    "res://audio/r60/sfx/class_pick_sword_01.wav",
+    "res://audio/r60/sfx/class_pick_sword_02.wav",
+    "res://audio/r60/sfx/class_pick_sword_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 2000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: the class pick confirmed, sword"
+  },
+  "class_pick_magic": {
+   "files": [
+    "res://audio/r60/sfx/class_pick_magic_01.wav",
+    "res://audio/r60/sfx/class_pick_magic_02.wav",
+    "res://audio/r60/sfx/class_pick_magic_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 2000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: the class pick confirmed, magic"
+  },
+  "class_pick_bow": {
+   "files": [
+    "res://audio/r60/sfx/class_pick_bow_01.wav",
+    "res://audio/r60/sfx/class_pick_bow_02.wav",
+    "res://audio/r60/sfx/class_pick_bow_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 2000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "O hunk: the class pick confirmed, bow"
+  },
+  "game_start": {
+   "files": [
+    "res://audio/r60/sfx/game_start_01.wav",
+    "res://audio/r60/sfx/game_start_02.wav",
+    "res://audio/r60/sfx/game_start_03.wav"
+   ],
+   "db": 0.0,
+   "gap_ms": 5000,
+   "voices": 1,
+   "pitch": [
+    1.0,
+    1.0
+   ],
+   "vary_db": 1.0,
+   "hook": "F hunk: NEW GAME or CONTINUE confirmed on the title (under the fade, quiet)"
+  },
+  "ui_move": {
+   "reuse": "menu_move",
+   "db": 0.0,
+   "gap_ms": 90,
+   "voices": 1,
+   "len_s": 0.08,
+   "hook": "F: every menu's up / down (the locked tick, unchanged; 90 ms = its own gate in the Tab tree, never faster)"
+  },
+  "ui_confirm": {
+   "reuse": "menu_confirm",
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "len_s": 0.2,
+   "hook": "F: every menu's accept (locked, unchanged)"
+  },
+  "ui_blocked": {
+   "reuse": "cant_afford",
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "len_s": 0.25,
+   "hook": "F: a dim or locked entry (locked, unchanged)"
+  },
+  "ui_slider": {
+   "reuse": "menu_move",
+   "db": -8.0,
+   "gap_ms": 90,
+   "voices": 1,
+   "len_s": 0.06,
+   "hook": "F / M: a Settings slider step (the locked tick, 8 dB quieter, its own 90 ms gate: never faster than in the Tab tree)"
+  },
+  "seren_chip": {
+   "reuse": "enemy_duelist_guard",
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 1,
+   "len_s": 0.25,
+   "hook": "O hunk: his blow on her guard"
+  },
+  "enemy_die_missing": {
+   "reuse": "enemy_die",
+   "db": 0.0,
+   "gap_ms": 334,
+   "voices": 2,
+   "len_s": 0.5,
+   "hook": "Events.enemy_died for a kind whose data names no death (the existing generic death)"
+  }
+ }
+}

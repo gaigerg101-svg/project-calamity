@@ -1,0 +1,7 @@
+{
+ "_note": "Run 42 lane L (F2 LIGHT > R42 GLOW TUNE): glow numbers that are not a place's: hit_ids = the hero's hit sparks that bloom a pixel or two (their sprite's self_modulate above 1.15, so the true glow takes them): the sword's light blow and the guard's steel flare were the faint ones at 1x (about 9x6 and 7x7 px). The big starburst and the bow's pierce already read, so they are left alone. Danger (crimson tells) is never touched here.",
+ "hit_ids": {
+  "hit_impact": 1.3,
+  "hit_impact_steel": 1.35
+ }
+}

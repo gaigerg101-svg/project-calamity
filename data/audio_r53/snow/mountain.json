@@ -1,0 +1,17 @@
+{
+ "_about": "S6 Hollow Mountain: a cavern; stone underfoot (the locked stone step), drips and far rumble; no music",
+ "bed": "cavern",
+ "spots": [
+  "spot_drip",
+  "spot_rumble",
+  "spot_creak"
+ ],
+ "music_subs": [],
+ "surfaces": {
+  "ground": "stone",
+  "oneway": "wood",
+  "ice": "ice",
+  "thin_ice": "ice",
+  "crumble": "stone"
+ }
+}

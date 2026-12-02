@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://rooms/light/pitch_room.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://game/actors/hero.tscn" id="2_hero"]
+[ext_resource type="Script" path="res://game/world/pixel_camera.gd" id="3_cam"]
+[ext_resource type="Script" path="res://game/world/lighting/light_rig.gd" id="e1_rig"]
+[ext_resource type="Script" path="res://game/world/weather/ambient_motes.gd" id="e2_motes"]
+[ext_resource type="Script" path="res://game/world/post/post_grade.gd" id="e3_grade"]
+
+[node name="World" type="Node2D"]
+script = ExtResource("1_room")
+
+[node name="Hero" parent="." instance=ExtResource("2_hero")]
+
+[node name="Effects" type="Node2D" parent="."]
+
+[node name="Camera" type="Camera2D" parent="."]
+script = ExtResource("3_cam")
+target_path = NodePath("../Hero")
+
+[node name="Lighting" type="Node2D" parent="."]
+script = ExtResource("e1_rig")
+hero_fill = 0.3
+lift = 0.3
+wet_puddles = Array[Vector2]([Vector2(80, 200), Vector2(296, 408), Vector2(488, 600)])
+glow_scale = 0.8
+
+[node name="WeatherBack" type="Node2D" parent="."]
+script = ExtResource("e2_motes")
+kind = &"arcane"
+
+[node name="PostGrade" type="CanvasLayer" parent="."]
+layer = 38
+script = ExtResource("e3_grade")
+shadow_amt = 0.0

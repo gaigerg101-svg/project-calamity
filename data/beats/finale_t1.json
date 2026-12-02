@@ -1,0 +1,337 @@
+{
+ "id": "finale_t1",
+ "kind": "scene",
+ "label": "FINALE: THROUGH THE WALL",
+ "desc": "FINALE: THE TRANSFORMATION C2 (Run 18 B, docs/design/TRANSFORMATION.md; Run 16 E's tail): the last parry; the rose window bursts inward and storm light floods the nave; the tall form convulses, its halo cracks, it folds and unfolds into the Hunger and screams; it crashes head first out through the window; the view goes THROUGH the hole after it; it hits the Cloister's deck and rises; he walks out onto the Lip; the place card; control on the Lip | Run 20 C (R10, F2 FINALE > TRANSFORMS ON THE CLOISTER, ON): the window bursts in the Hall and the tall form only reels; it flies out through the wall, glides down to the deck, he walks out onto the Lip, THEN it transforms there (2x, convulse, unfold, scream). OFF (steps marked unless_f2): it transforms in the Hall first.",
+ "cooldown": 600,
+ "ends_fight": true,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "letterbox",
+   "px": 28,
+   "in_f": 6
+  },
+  {
+   "op": "freeze",
+   "f": 8
+  },
+  {
+   "op": "mark",
+   "name": "shatter",
+   "why": "Run 18 B: the transformation (docs/design/TRANSFORMATION.md): the window bursts inward, Desire plays p1_transform where it was parried"
+  },
+  {
+   "op": "hook",
+   "id": "fin_storm_in"
+  },
+  {
+   "op": "hook",
+   "id": "fin_window_burst"
+  },
+  {
+   "op": "trauma",
+   "profile": "heavy",
+   "toward": "boss"
+  },
+  {
+   "op": "pan",
+   "target": [
+    1060,
+    226
+   ],
+   "f": 10,
+   "ease": "out",
+   "why": "Run 18 B (critic B1: the inward shatter must read at 1x): the window and it in one 1x frame for the burst, before the 2x"
+  },
+  {
+   "op": "wait",
+   "f": 44
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 8,
+   "alone_ok": true,
+   "why": "Run 18 B (the lead, B1): an authored instant 2x on Desire from the convulse to the roar (integer, instant, never smooth) (dy +8 from its chest socket: the whole body in the 2x frame, the lead walk m3 cut its lower half)",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 16,
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_convulse",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 113,
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_unfold",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 20,
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_scream",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "trauma",
+   "profile": "heavy",
+   "toward": "boss",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 36,
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "unsmash",
+   "unless_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 30,
+   "if_f2": "r20c_transform_outside",
+   "why": "Run 20 C (R10): the window has burst; it reels in the glass (its tall stagger) before it goes for the wall"
+  },
+  {
+   "op": "hook",
+   "id": "fin_wall_crack"
+  },
+  {
+   "op": "mark",
+   "name": "crack"
+  },
+  {
+   "op": "wait",
+   "f": 4
+  },
+  {
+   "op": "mark",
+   "name": "thrown"
+  },
+  {
+   "op": "frame2",
+   "target": "boss",
+   "f": 10,
+   "in_f": 0,
+   "lead": "target",
+   "step": 64,
+   "margin": 150
+  },
+  {
+   "op": "wait",
+   "f": 8
+  },
+  {
+   "op": "mark",
+   "name": "wall"
+  },
+  {
+   "op": "trauma",
+   "profile": "burst",
+   "toward": "boss"
+  },
+  {
+   "op": "hook",
+   "id": "fin_wall_burst"
+  },
+  {
+   "op": "mark",
+   "name": "out"
+  },
+  {
+   "op": "cut",
+   "target": [
+    1500,
+    300
+   ],
+   "if_f2": "r20c_exit_cut",
+   "why": "Run 20 C (R1: the transformation's exit pan showed the Hall's edge, covered by grey code-drawn shards): a CUT outside as it goes through the wall (the window's glass bursts out of the hole in the world, GlassBurst), so no pan crosses the Hall's edge; framed right of the wall (t1_after sheet: at [1328] the Hall's interior showed through the breach, then the outer wall popped in 25 ticks later)"
+  },
+  {
+   "op": "pan",
+   "target": [
+    1328,
+    300
+   ],
+   "f": 24,
+   "ease": "out",
+   "unless_f2": "r20c_exit_cut"
+  },
+  {
+   "op": "hook",
+   "id": "fin_wind_in"
+  },
+  {
+   "op": "mark",
+   "name": "flood"
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "hook",
+   "id": "fin_land_heavy"
+  },
+  {
+   "op": "wait",
+   "f": 10
+  },
+  {
+   "op": "cue",
+   "id": "swell_1"
+  },
+  {
+   "op": "pan",
+   "target": [
+    1380,
+    300
+   ],
+   "f": 92,
+   "ease": "linear",
+   "if_f2": "r20c_exit_cut",
+   "why": "Run 20 C: the drift frames him on the Lip (x 1180) and it on the deck (1540) together; the Hall's outer wall stays at the frame's left edge"
+  },
+  {
+   "op": "pan",
+   "target": [
+    1348,
+    300
+   ],
+   "f": 92,
+   "ease": "linear",
+   "unless_f2": "r20c_exit_cut"
+  },
+  {
+   "op": "wait",
+   "f": 48
+  },
+  {
+   "op": "wait",
+   "f": 70,
+   "if_f2": "r20c_transform_outside",
+   "why": "Run 20 C (R10): it glides out to the deck and turns; he walks out of the dark onto the Lip (FinaleScenes C2, the outside order)"
+  },
+  {
+   "op": "mark",
+   "name": "transform_out",
+   "if_f2": "r20c_transform_outside",
+   "why": "Run 20 C (R10, GG: the transformation AFTER the window breaks and he walks into the next arena): it transforms on the deck"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_convulse",
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 8,
+   "alone_ok": true,
+   "if_f2": "r20c_transform_outside",
+   "why": "the same authored instant 2x as in the Hall, now on the deck"
+  },
+  {
+   "op": "wait",
+   "f": 129,
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_unfold",
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 20,
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "hook",
+   "id": "fin_transform_scream",
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "trauma",
+   "profile": "heavy",
+   "toward": "boss",
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "wait",
+   "f": 36,
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "unsmash",
+   "if_f2": "r20c_transform_outside"
+  },
+  {
+   "op": "mark",
+   "name": "lightning"
+  },
+  {
+   "op": "wait",
+   "f": 6
+  },
+  {
+   "op": "hook",
+   "id": "fin_thunder_far"
+  },
+  {
+   "op": "wait",
+   "f": 44
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 12
+  },
+  {
+   "op": "card",
+   "text": "THE CLOISTER",
+   "f": 120
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "mark",
+   "name": "wide"
+  },
+  {
+   "op": "control",
+   "on": true
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 30,
+   "ease": "out"
+  },
+  {
+   "op": "wait",
+   "f": 30
+  }
+ ],
+ "story": true
+}

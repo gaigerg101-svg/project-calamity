@@ -1,0 +1,239 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "aim_0",
+   "src": "takes/r12_aimfwd_mag_b/warm/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_1",
+   "src": "takes/r12_aimfwd_mag_b/warm/f01.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_2",
+   "src": "takes/r12_aimfwd_mag_b/warm/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_3",
+   "src": "takes/r12_aimfwd_mag_b/warm/f03.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_4",
+   "src": "takes/r12_aimfwd_mag_b/warm/f04.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_5",
+   "src": "takes/r12_aimfwd_mag_b/warm/f05.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_6",
+   "src": "takes/r12_aimfwd_mag_b/warm/f06.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_7",
+   "src": "takes/r12_aimfwd_mag_b/warm/f07.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_8",
+   "src": "takes/r12_aimfwd_mag_b/warm/f08.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_9",
+   "src": "takes/r12_aimfwd_mag_b/warm/f09.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_10",
+   "src": "takes/r12_aimfwd_mag_b/warm/f10.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_11",
+   "src": "takes/r12_aimfwd_mag_b/warm/f11.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_12",
+   "src": "takes/r12_aimfwd_mag_b/warm/f12.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_13",
+   "src": "takes/r12_aimfwd_mag_b/warm/f13.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_14",
+   "src": "takes/r12_aimfwd_mag_b/warm/f14.png",
+   "hold": 2
+  },
+  {
+   "name": "aim_15",
+   "src": "takes/r12_aimfwd_mag_b/warm/f15.png",
+   "hold": 2
+  }
+ ],
+ "loop": true,
+ "holds": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "ticks": 32,
+ "clip": "magic_run_aim_fwd",
+ "feet_x": [
+  31.0,
+  29.5,
+  26.5,
+  22.5,
+  16.5,
+  10.0,
+  4.5,
+  1.0,
+  31.5,
+  30.5,
+  27.5,
+  23.0,
+  17.0,
+  12.0,
+  5.5,
+  1.0
+ ],
+ "front_foot_x": [
+  31.0,
+  29.5,
+  26.5,
+  22.5,
+  16.5,
+  10.0,
+  21.5,
+  28.0,
+  31.5,
+  30.5,
+  27.5,
+  23.0,
+  17.0,
+  12.0,
+  19.5,
+  27.0
+ ],
+ "stride": [
+  1.5,
+  2.0,
+  4.0,
+  6.0,
+  6.5,
+  5.5,
+  3.5,
+  4.5,
+  1.5,
+  2.5,
+  4.5,
+  6.0,
+  5.0,
+  6.5,
+  4.5,
+  4.5
+ ],
+ "run_phase0": 0.0,
+ "tips": [
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   26
+  ],
+  [
+   41,
+   25
+  ],
+  [
+   41,
+   25
+  ],
+  [
+   41,
+   26
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   27
+  ],
+  [
+   41,
+   26
+  ],
+  [
+   41,
+   25
+  ],
+  [
+   41,
+   25
+  ],
+  [
+   41,
+   26
+  ]
+ ],
+ "sword": [],
+ "layer": "full",
+ "release": 0,
+ "plant": false,
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

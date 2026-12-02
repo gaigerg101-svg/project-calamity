@@ -1,0 +1,64 @@
+{
+ "id": "finale_spare",
+ "kind": "scene",
+ "label": "FINALE: SPARE",
+ "desc": "the line goes out and his hand closes on its hand (the same framing as the opening's catch) (Run 18 B: the comic panel became a drawn close-up: its open hand, he stands in it and reaches to its finger; it never closes)",
+ "cooldown": 600,
+ "ends_fight": true,
+ "leads_into": [
+  "finale_landing"
+ ],
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "letterbox",
+   "px": 40,
+   "in_f": 0
+  },
+  {
+   "op": "mark",
+   "name": "reach"
+  },
+  {
+   "op": "weather",
+   "to": 0.0,
+   "f": 300
+  },
+  {
+   "op": "wait",
+   "f": 30
+  },
+  {
+   "op": "closeup",
+   "id": "spare",
+   "f": 96
+  },
+  {
+   "op": "mark",
+   "name": "catch"
+  },
+  {
+   "op": "wait",
+   "f": 96
+  },
+  {
+   "op": "letterbox",
+   "px": 0,
+   "in_f": 16
+  },
+  {
+   "op": "wait",
+   "f": 16
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

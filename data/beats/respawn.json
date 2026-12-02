@@ -1,0 +1,25 @@
+{
+ "id": "respawn",
+ "kind": "scene",
+ "label": "RESPAWN",
+ "desc": "the camera rises from the ground to him (first time only)",
+ "cooldown": 300,
+ "later": "none",
+ "steps": [
+  {
+   "op": "pan",
+   "target": "hero",
+   "f": 0,
+   "dy": 40
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 30
+  },
+  {
+   "op": "wait",
+   "f": 30
+  }
+ ]
+}

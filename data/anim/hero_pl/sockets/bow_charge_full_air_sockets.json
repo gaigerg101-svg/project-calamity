@@ -1,0 +1,50 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "bow_charge_full_air",
+ "cell_size": [
+  96,
+  80
+ ],
+ "strips": {
+  "bow_charge_full_air": {
+   "dir": "",
+   "mask": "masks/bow_charge_full_air.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      37,
+      75
+     ],
+     "foot_r": [
+      43,
+      73
+     ],
+     "head": [
+      42,
+      31
+     ],
+     "back": [
+      30,
+      43
+     ],
+     "hand": [
+      61,
+      43
+     ],
+     "hand_back": [
+      34,
+      40
+     ],
+     "boots_px": 22,
+     "feet_show": true,
+     "ankle_y": 67,
+     "eye": [
+      43,
+      36
+     ]
+    }
+   ]
+  }
+ }
+}

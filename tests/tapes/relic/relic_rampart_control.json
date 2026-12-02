@@ -1,0 +1,34 @@
+{
+ "name": "relic_rampart_control",
+ "relics": [],
+ "length": 290,
+ "preset": "crisp",
+ "spawn": [
+  4560,
+  448
+ ],
+ "facing": 1,
+ "turret": true,
+ "holds": {
+  "move_right": [
+   [
+    150,
+    300
+   ]
+  ],
+  "dash": [
+   [
+    160,
+    162
+   ],
+   [
+    192,
+    194
+   ],
+   [
+    222,
+    224
+   ]
+  ]
+ }
+}

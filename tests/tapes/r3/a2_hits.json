@@ -1,0 +1,91 @@
+{
+ "scene": "combat",
+ "preset": "crisp",
+ "spawn": [
+  300,
+  320
+ ],
+ "facing": 1,
+ "turret": false,
+ "walker": false,
+ "dummy_hp": 100000,
+ "slot_a": "ferrum",
+ "playtest": {
+  "show_reach": true
+ },
+ "name": "r3_a2_hits",
+ "_about": "Run 03 A2 reel tape for res://rooms/combat/combat_lab.tscn (scene key: combat), about 8 s, SHOW REACH on through the header: the sword (ground combo, then in the air), the daggers (ground, then in the air), magic bolts and bow shots at the training dummy 58 px in front. Watch: the red outline is the hit rect, the hit-stop freeze and white flash on the dummy, its small slide, the HITS counter, the damage numbers, the screen shake. Reach: the dummy is 58 px away, past the old sword reach (52) and dagger reach (about 44).",
+ "length": 440,
+ "straw_a_x": 358,
+ "straw_b_x": 520,
+ "mouse": [
+  [
+   0,
+   440,
+   110.0,
+   0.0
+  ]
+ ],
+ "holds": {
+  "weapon_1": [
+   [
+    2,
+    4
+   ]
+  ],
+  "attack_a": [
+   [
+    20,
+    78
+   ],
+   [
+    112,
+    150
+   ],
+   [
+    175,
+    235
+   ],
+   [
+    270,
+    306
+   ],
+   [
+    330,
+    372
+   ],
+   [
+    395,
+    424
+   ]
+  ],
+  "jump": [
+   [
+    90,
+    104
+   ],
+   [
+    250,
+    264
+   ]
+  ],
+  "weapon_4": [
+   [
+    160,
+    162
+   ]
+  ],
+  "weapon_2": [
+   [
+    315,
+    317
+   ]
+  ],
+  "weapon_3": [
+   [
+    380,
+    382
+   ]
+  ]
+ }
+}

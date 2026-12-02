@@ -1,0 +1,2609 @@
+{
+ "art/arenas/wasteland57/front_mouth.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image 344x192 job 36c32407 (seed 502) at the trench mouth in context (our own bands, floor, seal, the hero)"
+  ],
+  "script": "Run 57 lane D: the dark foreground cut out of the opaque result by its difference to the source (tools/r57d history, 02:15)"
+ },
+ "art/arenas/wasteland57/far.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job 1860fccc (seed 572), ONE style image = a crop 396,0,792,336 of our kept art/arenas/wasteland/r43/eye_far.png; never a mock-up"
+  ],
+  "script": "Run 57 lane D: tools/r57d/arena57.py (the beams dimmed 0.72 above y 200)"
+ },
+ "art/arenas/wasteland57/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job 4bed7de5 (seed 573), ONE style image = a crop 300,0,792,336 of our kept art/arenas/wasteland/mid_a.png; never a mock-up",
+   "inpaint_image 512x315 job 265d88bf (seed 212, extended right 320 px)"
+  ],
+  "script": "Run 57 lane D: tools/r57d/arena57.py (frame artifact cut, graded toward the night haze, a calm cool foot)"
+ },
+ "art/arenas/wasteland57/play_00.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image 512x224 jobs 2aac7a42 (seed 202), cccf042c, faf63bac, 42a8c4cf, 4ce910d3: a chain under a flat mask top on W's walk line, context = our kept art/arenas/wasteland/eye42/play_00.png"
+  ],
+  "script": "Run 57 lane D: tools/r57d/floor57.py + arena57.py"
+ },
+ "art/arenas/wasteland57/play_01.png": {
+  "mockup": null,
+  "pieces": [
+   "the same floor chain (see play_00.png)"
+  ],
+  "script": "Run 57 lane D: tools/r57d/arena57.py"
+ },
+ "art/arenas/wasteland57/play_02.png": {
+  "mockup": null,
+  "pieces": [
+   "the same floor chain (see play_00.png)"
+  ],
+  "script": "Run 57 lane D: tools/r57d/arena57.py"
+ },
+ "art/arenas/wasteland57/tower.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image 256x256 job 3f738f3b (seed 302) around two planks cut from our kept art/arenas/wasteland/eye42/play_01.png (x 100..204, y 183..194)"
+  ],
+  "script": "Run 57 lane D: tools/r57d/tower57.py (the hut's roof beam dropped)"
+ },
+ "art/arenas/wasteland57/seal.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image 128x344 job 9f2b609c (seed 312) beside the hero and a strip of our kept eye42/play_01.png"
+  ],
+  "script": "Run 57 lane D: cut x 48..80"
+ },
+ "art/arenas/training56/far.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 688x384 job f81f785e (the dead god's face across the river), ONE style image = proofs/r56/b/src/style_yard_far_512x288.png (a crop 64,72,576,360 of our kept art/arenas/training31/far.png); never a mock-up",
+   "inpaint_image 512x384 job fc6858f0 (widened to 894)"
+  ],
+  "script": "Run 56 lane B: tools/r56b/millyard_bands.py (cropped to 640 + (room_w - 640) / 32; docs/goal56/GEN_PLAN_B.md 22, 35) + tools/r56b/far_spire.py (the cut spire shaved ragged)"
+ },
+ "art/arenas/training56/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 528x224 job 7f575e96 (the far bank), ONE style image = proofs/r56/b/src/style_yard_far_512x288.png (a crop 64,72,576,360 of our kept art/arenas/training31/far.png); never a mock-up",
+   "inpaint_image 512x224 job 03aa58e0 (its loop seam)"
+  ],
+  "script": "Run 56 lane B: tools/r56b/millyard_bands.py + tools/r56b/trim_tall.py + tools/r56b/tone.py snap (tiled to the 1/8 plate; GEN_PLAN_B 23, 36)"
+ },
+ "art/arenas/training56/near.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 256x256 job 5b44fa2e (the mill), ONE style image = proofs/r56/b/src/style_yard_far_512x288.png (a crop 64,72,576,360 of our kept art/arenas/training31/far.png); never a mock-up",
+   "code: end_water() (palette rows, Bayer dither, glints)"
+  ],
+  "script": "Run 56 lane B: tools/r56b/millyard_bands.py (the mill toned by tools/r56b/tone.py silhouette; GEN_PLAN_B 24)"
+ },
+ "art/arenas/training56/fg_r56.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 64x64 job c866df25 (16 tufts, 6 used), ONE style image = proofs/r56/b/src/style_yard_far_512x288.png (a crop 64,72,576,360 of our kept art/arenas/training31/far.png); never a mock-up"
+  ],
+  "script": "Run 56 lane B: tools/r56b/millyard_bands.py (GEN_PLAN_B 17)"
+ },
+ "art/arenas/town56/sky_r56.png": {
+  "mockup": null,
+  "pieces": [
+   "art/arenas/training56/far.png (the same picture)"
+  ],
+  "script": "Run 56 lane B: tools/r56b/town_bands.py"
+ },
+ "art/arenas/evening56/sky_r56.png": {
+  "mockup": null,
+  "pieces": [
+   "art/arenas/training56/far.png toned to the indigo ramp",
+   "code: 46 one-pixel stars (seeded)"
+  ],
+  "script": "Run 56 lane B: tools/r56b/evening_sky.py (tone.py band --ramp + 46 seeded stars)"
+ },
+ "art/arenas/bottom/dawn/00_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "code: the shared sky"
+  ],
+  "script": "tools/r19/ending_world.py + tools/r20/bottom_sky.py (band edges as streaks, sun rays)"
+ },
+ "art/arenas/bottom/dawn/10_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl20_coast",
+   "pl20_ribs_3"
+  ],
+  "script": "tools/r20/bottom_far.py"
+ },
+ "art/arenas/bottom/dawn/30_ground.png": {
+  "mockup": null,
+  "pieces": [
+   "code: ribs, lake, shore",
+   "pl19_rubble_1",
+   "pl19_rubble_5",
+   "pl19_rubble_9",
+   "pl19_rubble_13"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/bottom/storm/00_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "code: the shared sky"
+  ],
+  "script": "tools/r19/ending_world.py + tools/r20/bottom_sky.py (band edges as streaks, sun rays)"
+ },
+ "art/arenas/bottom/storm/05_academy.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_spires (castle only)",
+   "pl19_island_under_1"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/bottom/storm/10_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl20_coast",
+   "pl20_ribs_3"
+  ],
+  "script": "tools/r20/bottom_far.py"
+ },
+ "art/arenas/bottom/storm/30_ground.png": {
+  "mockup": null,
+  "pieces": [
+   "code: ribs, lake, shore",
+   "pl19_rubble_1",
+   "pl19_rubble_5",
+   "pl19_rubble_9",
+   "pl19_rubble_13"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/bottom/sun/00_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "code: the shared sky"
+  ],
+  "script": "tools/r19/ending_world.py + tools/r20/bottom_sky.py (band edges as streaks, sun rays)"
+ },
+ "art/arenas/bottom/sun/02_sun.png": {
+  "mockup": null,
+  "pieces": [
+   "code: the first sun, a disc with a dithered glow"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/bottom/sun/10_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl20_coast",
+   "pl20_ribs_3"
+  ],
+  "script": "tools/r20/bottom_far.py"
+ },
+ "art/arenas/bottom/sun/30_ground.png": {
+  "mockup": null,
+  "pieces": [
+   "code: ribs, lake, shore",
+   "pl19_rubble_1",
+   "pl19_rubble_5",
+   "pl19_rubble_9",
+   "pl19_rubble_13"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/chamber/pieces/chandelier.png": {
+  "mockup": null,
+  "pieces": [
+   "pl20_chand_3"
+  ],
+  "script": "PixelLab text-only pl20_chand_3 (Run 20 lead), brass to iron, palette snap"
+ },
+ "art/arenas/chamber/s0/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_wall_a",
+   "pl_wall_b",
+   "pl_vault"
+  ],
+  "script": "tools/r18/hall_rich.py"
+ },
+ "art/arenas/chamber/s0/mid_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_vault",
+   "pl_triforium",
+   "pl_pier",
+   "pl_arch"
+  ],
+  "script": "tools/r18/hall_rich.py"
+ },
+ "art/arenas/chamber/s0/mid_near.png": {
+  "mockup": null,
+  "pieces": [
+   "pl20_tallbay_b",
+   "pl20_bay_b",
+   "pl_glass_tall",
+   "pl_triforium",
+   "pl_vault",
+   "pl_rose128",
+   "pl_books",
+   "pl_pier",
+   "pl_banner_red",
+   "pl_candelabra",
+   "kit.ashlar"
+  ],
+  "script": "tools/r18/hall_rich.py (BAYS_R20) via tools/r20/hall_upper.py"
+ },
+ "art/arenas/entrance/doors/00_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "the shared far sky, storm state (tools/r18/sky.py)"
+  ],
+  "script": "tools/r19/entrance_world.py"
+ },
+ "art/arenas/entrance/doors/10_nave.png": {
+  "mockup": null,
+  "pieces": [
+   "the Hall's s0 layers (tools/r18/hall_rich.py)"
+  ],
+  "script": "tools/r19/entrance_world.py"
+ },
+ "art/arenas/entrance/doors/20_portal.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_portal",
+   "pl20_facade_top"
+  ],
+  "script": "tools/r19/entrance_world.py + tools/r20/entrance_top.py"
+ },
+ "art/arenas/entrance/doors/40_door_l.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_double_door_0"
+  ],
+  "script": "tools/r19/entrance_world.py"
+ },
+ "art/arenas/entrance/doors/41_door_r.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_double_door_0"
+  ],
+  "script": "tools/r19/entrance_world.py"
+ },
+ "art/arenas/fall/clouds/c0_0.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c0_1.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c0_2.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c1_0.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c1_1.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c1_2.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c2_0.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c2_1.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/clouds/c2_2.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic value-noise cloud"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/ground/bottom.png": {
+  "mockup": null,
+  "pieces": [
+   "code: ranges, ribs, lake, shore",
+   "pl19_god_ribs_0",
+   "pl19_god_ribs_2",
+   "pl19_god_skull_3",
+   "pl19_rubble_1",
+   "pl19_rubble_5",
+   "pl19_rubble_9",
+   "pl19_rubble_13"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/fall/strip/b1_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b1_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b1_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b1_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: rock, footings, vertebrae, the snapped rib"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b2_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b2_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b2_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b2_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b3_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b3_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b3_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b3_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b4_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b4_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b4_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b4_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b5_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b5_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b5_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b5_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b6_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b6_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b6_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b6_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b7_filler_a.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b7_filler_b.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b7_filler_c.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/fall/strip/b7_landmark.png": {
+  "mockup": null,
+  "pieces": [
+   "code: vertebra module",
+   "code: band life"
+  ],
+  "script": "tools/r18/fall.py"
+ },
+ "art/arenas/landing/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_vault",
+   "pl_arch",
+   "pl_lancet",
+   "pl_niche",
+   "pl_ivy",
+   "pl_rose",
+   "pl_statue",
+   "pl_banner",
+   "pl_books",
+   "pl_candelabra",
+   "kit.lancet",
+   "kit.ashlar",
+   "code: dado"
+  ],
+  "script": "tools/r21/b_landing.py"
+ },
+ "art/arenas/landing/far_r21.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_vault",
+   "pl19_door_leaf",
+   "pl_sconce",
+   "pl_lancet",
+   "pl_niche",
+   "pl_ivy",
+   "pl_rose",
+   "pl_statue",
+   "pl_banner",
+   "pl_books",
+   "pl_candelabra",
+   "kit.lancet",
+   "kit.ashlar",
+   "code: dado"
+  ],
+  "script": "tools/r21/b_landing.py"
+ },
+ "art/arenas/landing/far_r22.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_vault",
+   "pl19_door_leaf",
+   "pl_sconce",
+   "pl_lancet",
+   "pl_niche",
+   "pl_ivy",
+   "pl_rose",
+   "pl_statue",
+   "pl_banner",
+   "pl_books",
+   "pl_candelabra",
+   "kit.lancet",
+   "kit.ashlar",
+   "code: lighter dado"
+  ],
+  "script": "tools/r22/c_landing.py (b_landing.far with the lighter dado)"
+ },
+ "art/arenas/landing/floor.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_floor_a",
+   "pl21_floor_b"
+  ],
+  "script": "tools/r21/b_landing.py"
+ },
+ "art/arenas/landing/pit.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_floor_a",
+   "pl21_floor_b",
+   "pl19_rubble_3",
+   "pl19_rubble_9"
+  ],
+  "script": "tools/r21/b_landing.py"
+ },
+ "art/arenas/ledge/pieces/buttress.png": {
+  "mockup": null,
+  "pieces": [
+   "code: arch, voussoirs, coping, crockets, broken end"
+  ],
+  "script": "tools/r18/buttress.py"
+ },
+ "art/arenas/ledge/pieces/deck.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_arch_bay_7",
+   "the Run 18 deck slab (code)"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/ledge/pieces/rubble_a.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_rubble_5"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/ledge/pieces/rubble_b.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_rubble_1"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/ledge/pieces/rubble_c.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_rubble_13"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/ledge/pieces/rubble_d.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_rubble_9"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/ledge/s0/mid_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_towerface",
+   "pl_belltower",
+   "pl_buttress",
+   "pl_spires"
+  ],
+  "script": "tools/r18/cloister.py"
+ },
+ "art/arenas/ledge/s0/mid_near.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_belltower",
+   "pl_towerface",
+   "pl_buttress",
+   "kit.ashlar"
+  ],
+  "script": "tools/r18/cloister.py"
+ },
+ "art/arenas/ledge/s1/mid_near.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_belltower (cracked / the bell fallen)",
+   "pl_towerface",
+   "pl_buttress"
+  ],
+  "script": "tools/r18/cloister.py"
+ },
+ "art/arenas/ledge/s2/mid_near.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_belltower (cracked / the bell fallen)",
+   "pl_towerface",
+   "pl_buttress"
+  ],
+  "script": "tools/r18/cloister.py"
+ },
+ "art/arenas/opening/pieces/block_0.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_block_0",
+   "pl19_block_6"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/opening/pieces/block_1.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_block_13",
+   "pl19_block_1"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/opening/pieces/block_2.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_block_24",
+   "pl19_block_3"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/opening/pieces/block_3.png": {
+  "mockup": null,
+  "pieces": [
+   "pl19_block_16",
+   "pl19_block_11"
+  ],
+  "script": "tools/r19/cloister_r19.py"
+ },
+ "art/arenas/opening/prompts/arrow.png": {
+  "mockup": null,
+  "pieces": [
+   "code: drawn key cap / mouse / arrow"
+  ],
+  "script": "tools/r21/b_prompt_art.py"
+ },
+ "art/arenas/opening/prompts/cap.png": {
+  "mockup": null,
+  "pieces": [
+   "code: drawn key cap / mouse / arrow"
+  ],
+  "script": "tools/r21/b_prompt_art.py"
+ },
+ "art/arenas/opening/prompts/mouse.png": {
+  "mockup": null,
+  "pieces": [
+   "code: drawn key cap / mouse / arrow"
+  ],
+  "script": "tools/r21/b_prompt_art.py"
+ },
+ "art/arenas/opening/r21/catch_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "far.png + mid.png + near.png (this script)"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_moon_2",
+   "pl21_belltower",
+   "pl21_farisl_0",
+   "pl21_farisl_2",
+   "pl21_farisl_3",
+   "pl_cloud_wisp",
+   "pl_cloud_bank",
+   "pl_cloud_storm",
+   "pl_spires",
+   "code: gradient, rim light, calm band"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_1",
+   "pl21_island_2",
+   "pl21_island_3",
+   "pl_cloud_bank",
+   "pl_cloud_tower",
+   "pl_cloud_storm",
+   "pl_cloud_puff",
+   "code: rim light"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/near.png": {
+  "mockup": null,
+  "pieces": [
+   "code: periodic edge cloud"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_0.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_1.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_140_0.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_140_1.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_140_2.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/island_2.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_island_0",
+   "pl21_island_2"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/islet_0.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_islet_3",
+   "pl21_islet_ma9",
+   "pl21_islet_ro0",
+   "pl21_islet_ma12",
+   "pl21_islet_ro10"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/islet_1.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_islet_3",
+   "pl21_islet_ma9",
+   "pl21_islet_ro0",
+   "pl21_islet_ma12",
+   "pl21_islet_ro10"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/islet_2.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_islet_3",
+   "pl21_islet_ma9",
+   "pl21_islet_ro0",
+   "pl21_islet_ma12",
+   "pl21_islet_ro10"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/islet_3.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_islet_3",
+   "pl21_islet_ma9",
+   "pl21_islet_ro0",
+   "pl21_islet_ma12",
+   "pl21_islet_ro10"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/r21/pieces/islet_4.png": {
+  "mockup": null,
+  "pieces": [
+   "pl21_islet_3",
+   "pl21_islet_ma9",
+   "pl21_islet_ro0",
+   "pl21_islet_ma12",
+   "pl21_islet_ro10"
+  ],
+  "script": "tools/r21/b_opening_sky.py"
+ },
+ "art/arenas/opening/sky.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_towerface",
+   "pl_belltower",
+   "pl_buttress",
+   "pl_crag2",
+   "pl19_island_under_1",
+   "code: sky, spine, clouds"
+  ],
+  "script": "tools/r18/intro.py"
+ },
+ "art/arenas/ride/dawn/00_sky.png": {
+  "mockup": null,
+  "pieces": [
+   "code: the shared sky",
+   "pl_cloud_storm",
+   "pl_cloud_bank"
+  ],
+  "script": "tools/r19/ending_world.py + Run 20 lead bottom_sky.streak (band edges as streaks, a storm bank over the top)"
+ },
+ "art/arenas/ride/dawn/10_sea_far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_cloud_sea (snapped, tools/r18/sky.py)"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/ride/dawn/20_sea_near.png": {
+  "mockup": null,
+  "pieces": [
+   "pl_cloud_sea (snapped, tools/r18/sky.py)"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/ride/dawn/25_streak_clouds.png": {
+  "mockup": null,
+  "pieces": [
+   "code: streak clouds in the dawn ramp"
+  ],
+  "script": "tools/r19/ending_world.py"
+ },
+ "art/arenas/shared/s0/far.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s1/far.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s1/far_god.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)",
+   "pl19_god_ribs_0",
+   "pl19_god_skull_3",
+   "code: five far birds (scale)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s2/far.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s2/far_god.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)",
+   "pl19_god_ribs_0",
+   "pl19_god_skull_3",
+   "code: five far birds (scale)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s3/far.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/shared/s3/far_god.png": {
+  "mockup": null,
+  "pieces": [
+   "code: gradient, PixelLab cloud pieces",
+   "pl_spires (castle only)",
+   "pl19_god_ribs_0",
+   "pl19_god_skull_3",
+   "code: five far birds (scale)"
+  ],
+  "script": "tools/r18/sky.py"
+ },
+ "art/arenas/trials/chapel/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_niche",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot"
+  ],
+  "script": "tools/r22/c_rooms.py chapel"
+ },
+ "art/arenas/trials/chapel/far_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py chapel"
+ },
+ "art/arenas/trials/chapel/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot, glow pools"
+  ],
+  "script": "tools/r22/c_rooms.py chapel (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/chapel/far_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py chapel"
+ },
+ "art/arenas/trials/chapel/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_niche",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot"
+  ],
+  "script": "tools/r22/c_rooms.py chapel"
+ },
+ "art/arenas/trials/chapel/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot, glow pools"
+  ],
+  "script": "tools/r22/c_rooms.py chapel (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/chapel/mid_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: mid_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py chapel"
+ },
+ "art/arenas/trials/chapel/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_niche",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot"
+  ],
+  "script": "tools/r22/c_rooms.py chapel"
+ },
+ "art/arenas/trials/chapel/play_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py chapel"
+ },
+ "art/arenas/trials/chapel/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot, glow pools"
+  ],
+  "script": "tools/r22/c_rooms.py chapel (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/chapel/play_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py chapel"
+ },
+ "art/arenas/trials/chapel/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl24_chfloor_0..5",
+   "pl24_chledge_0/1",
+   "pl24_charcade_0/1",
+   "pl24_chpews_0/1",
+   "pl24_chaltar_0",
+   "pl_vault",
+   "pl_lancet",
+   "pl_glass_c",
+   "pl_candelabra",
+   "pl_statue",
+   "pl_niche",
+   "pl_banner",
+   "pl19_double_door_1",
+   "pl19_arch_bay_3",
+   "code: ashlar wall, light shafts, lit wainscot"
+  ],
+  "script": "tools/r22/c_rooms.py chapel"
+ },
+ "art/arenas/trials/chapel/rose_pool.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far.png window_2 glass colours by column (its light box), blocks >= 4 px"
+  ],
+  "script": "tools/r26/l_rose.py"
+ },
+ "art/arenas/trials/cistern/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern"
+ },
+ "art/arenas/trials/cistern/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/cistern/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern"
+ },
+ "art/arenas/trials/cistern/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/cistern/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern"
+ },
+ "art/arenas/trials/cistern/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/cistern/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_cfloor_0..6",
+   "pl22_ccolon_0/1/3",
+   "pl22_cslab_0/1/2",
+   "pl22_cwater_1",
+   "pl19_double_door_3",
+   "pl19_arch_bay_0",
+   "code: brick wall, vault, light shafts, round columns, pipe, chains, plinth"
+  ],
+  "script": "tools/r22/c_rooms.py cistern"
+ },
+ "art/arenas/trials/gallery/desk_light_desk_1.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_ldesk_0 silhouette (c_rooms.py gallery), bands from faces"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/gallery/desk_light_desk_2.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_ldesk_3 silhouette (c_rooms.py gallery), bands from faces"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/gallery/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery"
+ },
+ "art/arenas/trials/gallery/far_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/gallery/far_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/far_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery"
+ },
+ "art/arenas/trials/gallery/far_r26_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far_r26.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery"
+ },
+ "art/arenas/trials/gallery/mid_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: mid.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/gallery/mid_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: mid_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery"
+ },
+ "art/arenas/trials/gallery/play_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/gallery/play_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/gallery/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_lfloor_0..5",
+   "pl22_lbalc_0..4",
+   "pl22_lshelf_0..3",
+   "pl22_ldesk_0/3",
+   "pl_vault",
+   "pl_lancet",
+   "pl_pier",
+   "pl20_chand_*",
+   "pl19_double_door_1/2",
+   "code: wood dado, glow pools, plinth, ashlar wall"
+  ],
+  "script": "tools/r22/c_rooms.py gallery"
+ },
+ "art/arenas/trials/gallery/play_r26_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r26.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py gallery"
+ },
+ "art/arenas/trials/loft/bell_light_bell_1.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_2 silhouette (c_rooms.py loft), bands from faces_below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/bell_light_bell_2.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_1 silhouette (c_rooms.py loft), bands from faces_below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/bell_light_bell_3.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_0 silhouette (c_rooms.py loft), bands from faces_below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/bell_light_lip_bell_1.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_2 silhouette (c_rooms.py loft), bands from below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/bell_light_lip_bell_2.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_1 silhouette (c_rooms.py loft), bands from below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/bell_light_lip_bell_3.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: pl22_tbell_0 silhouette (c_rooms.py loft), bands from below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0/1/3/4 (cleaned)",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft"
+ },
+ "art/arenas/trials/loft/far_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/loft/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0..4",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/loft/far_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: far_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/loft/lantern_light_lantern_1.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: lantern silhouette (c_rooms.py loft), bands from below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/lantern_light_lantern_2.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: lantern silhouette (c_rooms.py loft), bands from below"
+  ],
+  "script": "tools/r26/l_bells.py"
+ },
+ "art/arenas/trials/loft/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0/1/3/4 (cleaned)",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft"
+ },
+ "art/arenas/trials/loft/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0..4",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/loft/mid_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: mid_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/loft/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0/1/3/4 (cleaned)",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft"
+ },
+ "art/arenas/trials/loft/play_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/loft/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0..4",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/loft/play_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/loft/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_tfloor_0/1/3/4 (cleaned)",
+   "pl22_tbeam_0/1",
+   "pl22_tlouvre_0..3",
+   "pl22_tbell_0/1/2",
+   "pl19_door_leaf",
+   "code: planks, beams, braces, lanterns, calm band"
+  ],
+  "script": "tools/r22/c_rooms.py loft"
+ },
+ "art/arenas/trials/loft/play_r26_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r26.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py loft"
+ },
+ "art/arenas/trials/processional/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional"
+ },
+ "art/arenas/trials/processional/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/processional/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional"
+ },
+ "art/arenas/trials/processional/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/processional/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional"
+ },
+ "art/arenas/trials/processional/play_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py processional"
+ },
+ "art/arenas/trials/processional/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/processional/play_r24_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r24.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py processional"
+ },
+ "art/arenas/trials/processional/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ycolumn_0/1",
+   "pl22_yfount_0",
+   "pl22_ywall_2",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl19_portal",
+   "pl20_facade_top",
+   "pl_pier",
+   "pl19_arch_bay_3",
+   "code: sky gradient, garden wall, the loft's beams, timber posts, lanterns, glow pools, plinth, the Hall's front wall"
+  ],
+  "script": "tools/r22/c_rooms.py processional"
+ },
+ "art/arenas/trials/processional/play_r26_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r26.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py processional"
+ },
+ "art/arenas/trials/yard/far.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/far_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/2/3",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/yard/far_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/mid_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/2/3",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/yard/mid_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/play.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/play_r24.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/2/3",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard (Run 24; kept frozen for F2 WORLD > R25 ROOM PROPS OFF)"
+ },
+ "art/arenas/trials/yard/play_r26.png": {
+  "mockup": null,
+  "pieces": [
+   "pl22_yfloor_0..6",
+   "pl22_yarcade_0..3",
+   "pl22_ywall_0/4",
+   "pl22_yfount_0",
+   "pl22_ycolumn_0/1",
+   "pl_cloud_bank",
+   "pl_cloud_puff",
+   "pl_cloud_storm",
+   "pl_cloud_tower",
+   "pl_cloud_wisp",
+   "pl_towers2",
+   "pl_spires",
+   "pl19_double_door_0",
+   "pl19_arch_bay_3",
+   "code: ledge, garden wall, plinth, sky gradient"
+  ],
+  "script": "tools/r22/c_rooms.py yard"
+ },
+ "art/arenas/trials/yard/play_r26_emit.png": {
+  "mockup": null,
+  "pieces": [
+   "derived: play_r26.png (its own pixels in the manifest's light boxes)"
+  ],
+  "script": "tools/r25/l_emissive.py yard"
+ },
+ "snow_trail": [
+  {
+   "asset": "sky_warm",
+   "pieces": [
+    "sky_t2"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded"
+  },
+  {
+   "asset": "sky_cool",
+   "pieces": [
+    "sky_t5"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded"
+  },
+  {
+   "asset": "far",
+   "pieces": [
+    "farmtn_t1",
+    "farmtn_t2",
+    "farmtn_t4",
+    "farridge_t3",
+    "rib.py (drawn)",
+    "falls_t1"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "the far wall: light cool peaks (haze 0.5), the sun notch glow (scripted bands), the Rib Gate arch and the frozen waterfall cliff"
+  },
+  {
+   "asset": "mid",
+   "pieces": [
+    "firdense_t2",
+    "firhill_t1",
+    "firsparse_t3",
+    "firsmall_t1",
+    "slope_t1",
+    "rslope_t2",
+    "farmtn_t4",
+    "hills_t1"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "mid ridges: fir crowds -> bare slopes"
+  },
+  {
+   "asset": "near",
+   "pieces": [
+    "fir_t4",
+    "firpair_t1",
+    "firsmall_t1",
+    "spire_t1",
+    "boulders_t1",
+    "rocks_t2",
+    "boulder_c",
+    "drift_a",
+    "bank_a",
+    "deadtree_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "near band: dark fir mass thinning to varied rocks, drifts, a dead tree; sparse in S2"
+  },
+  {
+   "asset": "front",
+   "pieces": [
+    "branch_t1"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "laden branches (top 110 rows), dark"
+  }
+ ],
+ "snow_ridge": [
+  {
+   "asset": "ridge/sky_warm",
+   "pieces": [
+    "sky_t7"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded (night: stars thinned)"
+  },
+  {
+   "asset": "ridge/sky_cool",
+   "pieces": [
+    "nightsky_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded (night: stars thinned)"
+  },
+  {
+   "asset": "ridge/far",
+   "pieces": [
+    "nightmtn_a",
+    "mouth.py (drawn)"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "night peaks (haze 0.5) + the mountain's mouth at col 1250 (seen from S5 screen 8)"
+  },
+  {
+   "asset": "ridge/mid",
+   "pieces": [
+    "nightmtn_a",
+    "farmtn_t4",
+    "hills_t1",
+    "firdense_t2"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "dark ridges"
+  },
+  {
+   "asset": "ridge/near",
+   "pieces": [
+    "spire_t1",
+    "rocks_t2",
+    "boulder_c",
+    "stalac_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "night near band: spires in the chasm + stalactites"
+  }
+ ],
+ "snow_falls": [
+  {
+   "asset": "falls/sky_warm",
+   "pieces": [
+    "sky_t5"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded"
+  },
+  {
+   "asset": "falls/sky_cool",
+   "pieces": [
+    "nightsky_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one sky picture, graded"
+  },
+  {
+   "asset": "falls/far",
+   "pieces": [
+    "nightmtn_a",
+    "hut_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "night peaks + the waystation hut with its lit window high on the ridge"
+  },
+  {
+   "asset": "falls/mid",
+   "pieces": [
+    "wall_a",
+    "wall_b",
+    "wall_c"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "one basalt-column picture mirror-tiled + a cracked-rock picture at the foot + the frozen waterfall behind stages 2-4, Bayer feathered"
+  }
+ ],
+ "snow_boss": [
+  {
+   "asset": "boss/arena_back",
+   "pieces": [
+    "shaft_a",
+    "prison_a",
+    "bone arc (drawn)"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each) + code, snapped by tools/r37a/snowkit.py",
+   "note": "a deep rock shaft fading to black + the embedded bone rib (broken end, marrow) + the prison hall wall"
+  },
+  {
+   "asset": "boss/arena_play",
+   "pieces": [
+    "cave_b",
+    "brazier_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each) + code, snapped by tools/r37a/snowkit.py",
+   "note": "rock masses (stone blocks), ice faces, ice ledges, roof icicles, braziers, chain rings"
+  },
+  {
+   "asset": "boss/arena_fg",
+   "pieces": [],
+   "tool": "create_image_pixen (PixelLab, 1 generation each) + code, snapped by tools/r37a/snowkit.py",
+   "note": "dark stalactite tips at the ends, rubble at the floor's ends"
+  }
+ ],
+ "snow_mountain": [
+  {
+   "asset": "mountain/far",
+   "pieces": [
+    "shaft_a"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "the dark void: the shaft picture twice (mirrored), darker to the floor, a cold glow at the mouth"
+  },
+  {
+   "asset": "mountain/mid",
+   "pieces": [
+    "cliff_a",
+    "cliff_b",
+    "prison_a",
+    "shaft_a",
+    "bone arc (drawn)"
+   ],
+   "tool": "create_image_pixen (PixelLab, 1 generation each), snapped by tools/r37a/snowkit.py",
+   "note": "carved cliffs + prison cells + seeps, hazed, darker to the floor, with the god's rib embedded across the climb"
+  }
+ ],
+ "snow_join": [
+  {
+   "asset": "join/sky_cool",
+   "pieces": [
+    "wasteland/sky_far"
+   ],
+   "tool": "snowkit grade of the Ridge's and the Wasteland's own pictures (no new generation)",
+   "note": "the Wasteland's dusk sky with the Fortress on its mesa (graded into the Snow's range)"
+  },
+  {
+   "asset": "join/far",
+   "pieces": [
+    "ridge/far",
+    "bone arc (drawn)"
+   ],
+   "tool": "snowkit grade of the Ridge's and the Wasteland's own pictures (no new generation)",
+   "note": "night mountains fading to the right + the rib arching over the pass"
+  },
+  {
+   "asset": "join/mid",
+   "pieces": [
+    "ridge/mid",
+    "wasteland/mid_a"
+   ],
+   "tool": "snowkit grade of the Ridge's and the Wasteland's own pictures (no new generation)",
+   "note": "the Ridge's mountain stretch crossfaded into the Wasteland's pylons and the dozer"
+  },
+  {
+   "asset": "join/near",
+   "pieces": [
+    "wasteland/near_a"
+   ],
+   "tool": "snowkit grade of the Ridge's and the Wasteland's own pictures (no new generation)",
+   "note": "trenches and posts in the right half, dissolving in from the left"
+  }
+ ],
+ "art/arenas/snow/boss49/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "pl49_gate",
+   "pl49_arcade_c",
+   "pl49_vault_w",
+   "pl49_vault_c",
+   "pl49_vault_e",
+   "pl49_falls_w",
+   "pl49_winch_e",
+   "pl49_arcade_w",
+   "pl49_arcade_e"
+  ],
+  "script": "tools/r49a/grid.py (nine create_image_pro panels, style = the shaft's own kept panel; joined, levelled, graded; the arch's flat sky cut to alpha 0)"
+ },
+ "art/arenas/snow/boss49/deep.png": {
+  "mockup": null,
+  "pieces": [
+   "pl49_deep"
+  ],
+  "script": "tools/r49a/grid.py deep (one create_image_pro panel, palette from the den's vault panel; graded x0.5)"
+ },
+ "art/arenas/snow/mountain/mid_r53.png": {
+  "mockup": null,
+  "pieces": [
+   "pl53_mtn_cavern"
+  ],
+  "script": "tools/r53v/mirror_band.py ABf (one create_image_pro panel, style = our kept Snow art; the mountain's strata wall (pop 6) replaced; panels art/wip/r53v/mtn_panel_a.png (job 5b33f856) + mtn_panel_b.png (job f9a7bb76) as A|B|flip(A): no shape twice on one screen; style = art/arenas/snow/boss49/deep.png crop)"
+ },
+ "art/arenas/snow/mountain/rib_r53.png": {
+  "mockup": null,
+  "pieces": [
+   "mid_r38 (the bone rib)"
+  ],
+  "script": "Run 53 lane V: the bone rib cut out of art/arenas/snow/mountain/mid_r38.png (its own pixels: the one large non-blue component, holes filled; nothing redrawn) so it stays in front of the new cavern band mid_r53.png"
+ },
+ "art/arenas/snow/trail/front_r53.png": {
+  "mockup": null,
+  "pieces": [
+   "pl53_front_trail"
+  ],
+  "script": "Run 53 lane V: one create_image_pro panel 528x224 (PixelLab job 7f9ca24a, style = a crop of art/arenas/snow/trail/mid_r38.png), cropped to its shapes and 8 rows of its dark base (rows 88-172, cols 8-520; raw art/wip/r53v/front_strip_a.png); R53Look tiles it along the screen's bottom with gaps, alternate copies flipped; made a silhouette by tools/r53v/silhouette.py (body 0a0c1a, a 1 px 5e6a90 rim where the painting had snow on a top edge: the lead, the front band is the darkest value with little inner detail)"
+ },
+ "art/arenas/snow/trail/landmark_r53.png": {
+  "mockup": null,
+  "pieces": [
+   "pl53_frozen_hand"
+  ],
+  "script": "Run 53 lane V: one create_image_pro panel 298x400 (PixelLab job 85261825, style = a crop of art/arenas/snow/trail/mid_r38.png): a giant's frozen hand rising out of the glacier, rows 56-236 kept (raw art/wip/r53v/landmark_hand.png); R53Look places it between the far range and the mid trees on the trail's back half (lane F's FLOW_AUDIT F-01: a new view by 60 s); the hand alone kept (its connected shape; the glacier strip under it cut), its wrist dissolved in a 22 px ordered dither (alpha 0/255)"
+ },
+ "art/arenas/snow/falls/front_r53.png": {
+  "mockup": null,
+  "pieces": [
+   "pl53_front_falls"
+  ],
+  "script": "Run 53 lane V: one create_image_pro panel 528x224 (PixelLab job 4147da9c, style = a crop of art/arenas/snow/falls/mid_r45.png): ice boulders, icicle stumps, a frozen log; made a silhouette by tools/r53v/silhouette.py (body 0a0c1a, 1 px frost rim), rows 92-176 kept (raw art/wip/r53v/front_strip_falls.png)"
+ },
+ "art/arenas/snow/falls/far_r55.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro job 200fe556-bb22-4fa2-88c0-6bd6e2f2e531, style = our kept art/arenas/snow/trail/far_r38.png (crop 0,98,512,482)"
+  ],
+  "script": "Run 55 lane D: cropped to the drawing + a cool haze pass (docs/goal55/GEN_PLAN_D.md D01-D03); placed by data/world_r55/snow/falls.json"
+ },
+ "art/arenas/snow/falls/wall_l_r55.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro job 56972c31-5b4b-4bcf-9fb2-4ce2b4d18d16, style = our kept art/arenas/snow/mountain/mid_r53.png (crop 0,88,384,600)"
+  ],
+  "script": "Run 55 lane D: cropped to the drawing + a cool haze pass (docs/goal55/GEN_PLAN_D.md D01-D03); placed by data/world_r55/snow/falls.json"
+ },
+ "art/arenas/snow/falls/wall_r_r55.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro job fe0792e4-a15b-46f2-a765-5b74dbd16856, style = our kept art/arenas/snow/mountain/mid_r53.png (crop 0,88,384,600)"
+  ],
+  "script": "Run 55 lane D: cropped to the drawing + a cool haze pass (docs/goal55/GEN_PLAN_D.md D01-D03); placed by data/world_r55/snow/falls.json"
+ },
+ "art/arenas/snow/trail/ground_r55.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab inpaint_image job 0d9c9eed inside an in-game still of the trail (our own play layer and strata)"
+  ],
+  "script": "tools/r55d/inpaint_prep.py cut/back (window 288x232, mask 233x170), 6 baked flake pixels removed; placed by data/world_r55/snow/trail.json"
+ },
+ "art/arenas/snow/mountain/mid_r55.png": {
+  "mockup": null,
+  "pieces": [
+   "pl53_mtn_cavern panels A and B (Run 53, unchanged)",
+   "PixelLab create_image_pro job fdaf143f (panel C, style = a crop of panel A, reference = panel B)"
+  ],
+  "script": "Run 55 lane D: A | B | C (the third panel replaces flip(A)); placed by data/world_r55/snow/mountain.json retexture"
+ },
+ "art/arenas/road/r57_far_bank.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab inpaint_image_pro_flash 256x256 job 8822acd6 (seed 5704; the far bank's landing and the trail's steps), mask = the land under the step profile, context_image = the game's own frame of the road's last screen (proofs/r57/s/batches/01_bank_context.png, rendered by tools/r57s/road_shot.tscn); never a mock-up"
+  ],
+  "script": "Run 57 lane S: proofs/r57/s/batches/01_bank_*.png (mask + context) and the bottom rows repaired by mirroring (docs/goal57/GEN_PLAN_S.md 01)"
+ },
+ "art/arenas/tutorial58/far.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job a6d256da (style = a 512x288 crop of our own art/arenas/training31/far.png)",
+   "PixelLab inpaint_image 512x336 job 592a5133 (256 px to the right, the same style)"
+  ],
+  "script": "tools/r58y/place_build.py (palette-snapped to art/palette.json extended); placed by art/arenas/tutorial58/place.json (Run 58 lane Y)"
+ },
+ "art/arenas/tutorial58/mid.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x224 job c6faf6aa (style = the same crop)",
+   "PixelLab inpaint_image 512x224 jobs aa7d5c44, 81509f50 (extended right twice)"
+  ],
+  "script": "tools/r58y/place_build.py (luminance squeezed 0.06-0.34, palette-snapped); placed by art/arenas/tutorial58/place.json (Run 58 lane Y)"
+ },
+ "art/arenas/ridge58/far_r58.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job 62830132 (style = a 512x288 crop of our own art/arenas/snow/mountain/mid_r55.png)",
+   "PixelLab inpaint_image 512x336 jobs c5036938 (256 px right), 12d8e7c4 (the join)"
+  ],
+  "script": "tools/r58y/ridge_build.py (palette-snapped; a dithered rose afterglow and beacon halos painted in by script); placed by art/arenas/ridge58/layers.json (Run 58 lane Y, WORLD > R58 RIDGE)"
+ },
+ "art/arenas/ridge58/mid_r58.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x224 job 831a4852 (the same style crop)",
+   "PixelLab inpaint_image 512x224 jobs 2a8cfac5, 3a09c69f, 8bec0f00, ec0fb97d, 5dfd5c1e, 455cb77c (extensions and one join)"
+  ],
+  "script": "tools/r58y/ridge_build.py (each piece squeezed to one luminance range, palette-snapped, a sloped join, its bottom row carried down); placed by art/arenas/ridge58/layers.json (Run 58 lane Y, WORLD > R58 RIDGE)"
+ },
+ "art/arenas/join58/far_j58.png": {
+  "mockup": null,
+  "pieces": [
+   "art/arenas/ridge58/far_r58.png (Run 58 Y)"
+  ],
+  "script": "luminance squeezed 0.06-0.46 and palette-snapped (tools/r58y/place_build.py helpers, by hand at 14:37); placed by art/arenas/join58/layers.json (WORLD > R58 JOIN)"
+ },
+ "art/arenas/cairnspire_r59/far_0.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 688x384 job eeb90cfb (seed 6201), ONE style image = a 512x288 crop of our kept art/arenas/chamber/s0/mid_near.png; never a mock-up; mirror-tiled"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/mid_0.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 688x384 transparent job e67eb654 (seed 6211), the same style image; cut to its drawn box"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/mid_1.png": {
+  "mockup": null,
+  "pieces": [
+   "the same picture as mid_0, mirrored"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/play_1.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 256x128 job 11d9c545 (seed 6302) in context (a slice of the composed far + mid bands); rows 74..126 + 100..114; mirror-tiled over 2560 px"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/play_2.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 192x112 job f776a85e (seed 6332), a transparent source inside a 576x286 context slice of the composed hall; the alcove wall cut away, the columns carried to the floor"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/play_3.png": {
+  "mockup": null,
+  "pieces": [
+   "the same balcony (6332), 14 px taken out of the middle (gallery B, 160 wide)"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/play_4.png": {
+  "mockup": null,
+  "pieces": [
+   "the same balcony (6332), mirrored (gallery C)"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/corridor.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 421x282 job 6855dd52 (seed 6611), the same style image; 416x258"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/seal.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 64x296 transparent job 80a7fe2f (seed 6601), the same style image; its middle 32 columns"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/fg_0.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 256x44 job d6cee4f8 (seed 6412), a transparent source in a 3x context of the composed hall; only what touches the bottom edge; alternate flips"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/fg_1.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 256x44 job d6cee4f8 (seed 6412), a transparent source in a 3x context of the composed hall; only what touches the bottom edge; alternate flips"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/fg_2.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 256x44 job d6cee4f8 (seed 6412), a transparent source in a 3x context of the composed hall; only what touches the bottom edge; alternate flips"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/fg_3.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 256x44 job d6cee4f8 (seed 6412), a transparent source in a 3x context of the composed hall; only what touches the bottom edge; alternate flips"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (+ gal60.py, fg60.py)"
+ },
+ "art/arenas/cairnspire_r59/far_p2.png": {
+  "mockup": null,
+  "pieces": [
+   "far_0 (create_image_pro job eeb90cfb, seed 6201) with its cool lit window pixels above row 276 recoloured to a muted crimson ramp (3a1426 / 7a1e3e / a82c56, never brighter than the danger marks); mirror-tiled"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (the phase-2 far wall, swapped at phase_changed(2))"
+ },
+ "art/arenas/cairnspire_r59/mid_2.png": {
+  "mockup": null,
+  "pieces": [
+   "create_image_pro 128x128 job 43de2d62 (seed 7011, candidate 1: a lectern), style = my own hall view crop; the largest piece kept"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (05:05 the last head)"
+ },
+ "art/arenas/cairnspire_r59/mid_3.png": {
+  "mockup": null,
+  "pieces": [
+   "create_image_pro 128x128 job c3522a29 (seed 7021, candidate 0: a statue in a niche), same style"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (05:05 the last head)"
+ },
+ "art/arenas/cairnspire_r59/mid_4.png": {
+  "mockup": null,
+  "pieces": [
+   "create_image_pro 128x128 job 7bee3401 (seed 7031, candidate 1: a glass cabinet), same style"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (05:05 the last head)"
+ },
+ "art/arenas/cairnspire_r59/mid_5.png": {
+  "mockup": null,
+  "pieces": [
+   "create_image_pro 128x128 job 3a85eccb (seed 7041, candidate 0: a fallen chandelier), same style"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (05:05 the last head)"
+ },
+ "art/arenas/cairnspire_r59/door.png": {
+  "mockup": null,
+  "pieces": [
+   "inpaint_image_pro_flash 64x84 job c405c4d5 (seed 7003), a transparent source in the corridor 192x252 context"
+  ],
+  "script": "Run 60 lane D: tools/r60d/hall60.py (05:05 the last head)"
+ },
+ "art/arenas/yard63/far_b3.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job 6d8241f4 (part 1: the village, bell tower, bridge; style = a 640x336 crop of our own art/arenas/tutorial58/far.png: outline, detail, shading)",
+   "PixelLab create_image_pro 792x336 job 37e9f842 (part 2: the gate, market, windmill; style = part 1)",
+   "168 px mirrored edges each side"
+  ],
+  "script": "tools/r63a/yard_wide.py (palette-snapped like tools/r58y/place_build.py); Run 63 lane A, W1 B3 NIGHTFALL; never a mock-up"
+ },
+ "art/arenas/yard63/mid_b3.png": {
+  "mockup": null,
+  "pieces": [
+   "lane W's first pass (Run 63, tools/r63w/yard_kit.py) with its row of houses removed: only its dark ground band (rows 288+) kept"
+  ],
+  "script": "tools/r63a/yard_wide.py; Run 63 lane A"
+ },
+ "art/arenas/yard63/far_b2.png": {
+  "mockup": null,
+  "pieces": [
+   "PixelLab create_image_pro 792x336 job 9246d76a (part 1: the watchtower, the hall, the aqueduct; style = the same crop of tutorial58/far.png)",
+   "PixelLab create_image_pro 792x336 job 36d67a32 (part 2: the library tower, the stair, the waterfall; style = part 1)",
+   "168 px mirrored edges each side"
+  ],
+  "script": "tools/r63a/yard_wide.py; Run 63 lane A, W1 B2 DUSK; never a mock-up"
+ },
+ "art/arenas/yard63/mid_b2.png": {
+  "mockup": null,
+  "pieces": [
+   "lane W's first pass (Run 63, tools/r63w/yard_kit.py) with its row of houses removed: only its dark ground band (rows 288+) kept"
+  ],
+  "script": "tools/r63a/yard_wide.py; Run 63 lane A"
+ },
+ "art/arenas/yard63/far_b1.png": {
+  "mockup": null,
+  "pieces": [
+   "art/arenas/tutorial58/far.png (Run 58: PixelLab a6d256da + inpaint 592a5133) as is, x 0-1048",
+   "PixelLab create_image_pro 792x336 job cd84d7e3 (part 2: the twin gate towers, the wall with banners, the bridge; style = today's tutorial58 far), x 1048-1840",
+   "80 px mirrored edge"
+  ],
+  "script": "tools/r63a/yard_wide.py (palette-snapped); Run 63 lane A, W1 B1 EVENING; never a mock-up"
+ }
+}

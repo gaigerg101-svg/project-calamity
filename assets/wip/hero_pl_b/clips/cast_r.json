@@ -1,0 +1,69 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "holds": [
+  3,
+  2,
+  5,
+  5,
+  4
+ ],
+ "ticks": 19,
+ "loop": false,
+ "layer": "upper",
+ "dirs": {
+  "fwd": "cast_r_fwd.png",
+  "upfwd": "cast_r_upfwd.png",
+  "up": "cast_r_up.png",
+  "downfwd": "cast_r_downfwd.png",
+  "down": "cast_r_down.png"
+ },
+ "plant": false,
+ "belt_y": 21,
+ "overlap": 2,
+ "clip": "cast_r",
+ "names": {
+  "fwd": [
+   "cast_fwd/f01",
+   "cast_fwd/f02",
+   "cast_fwd/f03",
+   "cast_fwd/f06",
+   "cast_fwd/f08"
+  ],
+  "upfwd": [
+   "cast_upfwd/f01",
+   "cast_upfwd/f02",
+   "cast_upfwd/f03",
+   "cast_upfwd/f06",
+   "cast_upfwd/f08"
+  ],
+  "up": [
+   "cast_up/f01",
+   "cast_up/f02",
+   "cast_up/f03",
+   "cast_up/f06",
+   "cast_up/f08"
+  ],
+  "downfwd": [
+   "cast_downfwd_v3/f00",
+   "cast_downfwd_v3/f03",
+   "cast_downfwd_v3/f04",
+   "cast_downfwd_v3/f06",
+   "cast_downfwd_v3/f08"
+  ],
+  "down": [
+   "cast_down_v4/f01",
+   "cast_down_v4/f02",
+   "cast_down_v4/f05",
+   "cast_down_v4/f06",
+   "cast_down_v4/f08"
+  ]
+ },
+ "note": "one-hand cast, right hand (the hand nearest the camera when facing right)"
+}

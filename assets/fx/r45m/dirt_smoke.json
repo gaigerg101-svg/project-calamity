@@ -1,0 +1,37 @@
+{
+ "cell": [
+  150,
+  100
+ ],
+ "pivot": [
+  75,
+  80
+ ],
+ "pivot_m": [
+  74,
+  80
+ ],
+ "frames": 34,
+ "rows": 1,
+ "fps": 15,
+ "mode": "frames",
+ "erupt": 0,
+ "angles": [],
+ "mirrored": false,
+ "behaviour": "ground",
+ "source": "pixelfx impacts/ground-slam (cell B, picked by eye: proofs/fx_pick/r45_m_dirt_smoke.html)",
+ "opts": {
+  "palette": [
+   "#12081a",
+   "#3b221f",
+   "#6b4230",
+   "#9c6a42",
+   "#c9a070",
+   "#d9cbb0",
+   "#e0314a",
+   "#ffd8c0"
+  ],
+  "stone": "#6b4230",
+  "reach": 60
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "_about": "Run 59 lane H: the last fight's arena at Cairnspire (docs/goal59/BOSS_DESIGN.md section 2), written by tools/r59h/arena_build.py. World px, y down.",
+ "id": "r59_arena",
+ "top": 0,
+ "bottom": 360,
+ "floor_y": 296,
+ "start_x": 96,
+ "start_y": 296,
+ "exit_pad_px": 24,
+ "next": "r59_end",
+ "subs": [
+  {
+   "id": "r59",
+   "x0": 0,
+   "x1": 2560
+  }
+ ],
+ "checkpoints": [],
+ "beats": [],
+ "props": [],
+ "layers": [],
+ "enemy_scenes": [],
+ "room_w": 2560,
+ "items": [],
+ "chunks": [
+  {
+   "id": "r59_c0",
+   "path": "res://rooms/boss/cairnspire_r59_c0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "r59_c1",
+   "path": "res://rooms/boss/cairnspire_r59_c1.tscn",
+   "x0": 640,
+   "x1": 1280
+  },
+  {
+   "id": "r59_c2",
+   "path": "res://rooms/boss/cairnspire_r59_c2.tscn",
+   "x0": 1280,
+   "x1": 1920
+  },
+  {
+   "id": "r59_c3",
+   "path": "res://rooms/boss/cairnspire_r59_c3.tscn",
+   "x0": 1920,
+   "x1": 2560
+  }
+ ],
+ "arena": {
+  "floor_y": 296,
+  "view": [
+   0,
+   360
+  ],
+  "mouth": [
+   0,
+   240
+  ],
+  "west_seal": [
+   240,
+   272
+  ],
+  "hall": [
+   272,
+   2112
+  ],
+  "east_seal": [
+   2112,
+   2144
+  ],
+  "corridor": [
+   2144,
+   2560
+  ],
+  "lid_y": [
+   0,
+   16
+  ],
+  "galleries": [
+   {
+    "id": "A",
+    "x": [
+     440,
+     620
+    ],
+    "y": 208
+   },
+   {
+    "id": "B",
+    "x": [
+     1100,
+     1260
+    ],
+    "y": 208
+   },
+   {
+    "id": "C",
+    "x": [
+     1720,
+     1900
+    ],
+    "y": 208
+   }
+  ],
+  "side_door": {
+   "x": [
+    2280,
+    2328
+   ],
+   "h": 72
+  },
+  "hero_spawn": [
+   96,
+   296
+  ],
+  "fight_spawn": [
+   700,
+   296
+  ],
+  "boss_spawn": [
+   1500,
+   296
+  ],
+  "entrance_x": 300,
+  "walk_x": [
+   372,
+   2012
+  ]
+ }
+}

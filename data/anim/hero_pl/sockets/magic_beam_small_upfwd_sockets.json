@@ -1,0 +1,186 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "magic_beam_small_upfwd",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "magic_beam_small_upfwd": {
+   "dir": "",
+   "mask": "masks/magic_beam_small_upfwd.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      40,
+      59
+     ],
+     "head": [
+      46,
+      18
+     ],
+     "back": [
+      37,
+      25
+     ],
+     "hand": [
+      53,
+      22
+     ],
+     "hand_back": [
+      53,
+      22
+     ],
+     "boots_px": 37,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      47,
+      18
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      40,
+      59
+     ],
+     "head": [
+      42,
+      15
+     ],
+     "back": [
+      31,
+      24
+     ],
+     "hand": [
+      46,
+      21
+     ],
+     "hand_back": [
+      46,
+      21
+     ],
+     "boots_px": 40,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      45,
+      14
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      40,
+      59
+     ],
+     "head": [
+      41,
+      15
+     ],
+     "back": [
+      30,
+      24
+     ],
+     "hand": [
+      45,
+      21
+     ],
+     "hand_back": [
+      45,
+      21
+     ],
+     "boots_px": 40,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      44,
+      14
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      40,
+      59
+     ],
+     "head": [
+      42,
+      15
+     ],
+     "back": [
+      31,
+      24
+     ],
+     "hand": [
+      46,
+      21
+     ],
+     "hand_back": [
+      46,
+      21
+     ],
+     "boots_px": 40,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      45,
+      14
+     ]
+    },
+    {
+     "i": 4,
+     "foot_l": [
+      29,
+      59
+     ],
+     "foot_r": [
+      40,
+      59
+     ],
+     "head": [
+      36,
+      13
+     ],
+     "back": [
+      31,
+      25
+     ],
+     "hand": [
+      46,
+      22
+     ],
+     "hand_back": [
+      46,
+      22
+     ],
+     "boots_px": 34,
+     "feet_show": true,
+     "ankle_y": 53,
+     "eye": [
+      37,
+      13
+     ]
+    }
+   ]
+  }
+ }
+}

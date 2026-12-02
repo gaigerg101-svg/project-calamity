@@ -1,0 +1,46 @@
+{
+ "name": "r13c_catalogue",
+ "length": 2430,
+ "preset": "crisp",
+ "beats": true,
+ "holds": {},
+ "spawn": [
+  2650,
+  704
+ ],
+ "facing": 1,
+ "beat_play": [
+  [
+   30,
+   "boss_phase"
+  ],
+  [
+   330,
+   "boss_final_blow"
+  ],
+  [
+   630,
+   "death"
+  ],
+  [
+   930,
+   "finale_clash"
+  ],
+  [
+   1230,
+   "finale_lightning"
+  ],
+  [
+   1530,
+   "low_health"
+  ],
+  [
+   1830,
+   "first_weapon"
+  ],
+  [
+   2130,
+   "finale_freeze"
+  ]
+ ]
+}

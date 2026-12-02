@@ -1,0 +1,26 @@
+{
+ "png": "wisp_r61.png",
+ "cell": [
+  80,
+  66
+ ],
+ "anchor": [
+  31,
+  64
+ ],
+ "clips": {
+  "needle_strike": {
+   "row": 0,
+   "frames": 3,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    2,
+    2,
+    2
+   ],
+   "raw": true
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61b.py (a part drawn in context by PixelLab on the kind's own drawings); replaces this clip by name only with WORLD > R61 SNOW ON"
+}

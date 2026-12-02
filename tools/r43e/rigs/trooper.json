@@ -1,0 +1,191 @@
+{
+"canvas": [
+96,
+80
+],
+"src": "proofs/r43/e/up/troop_pad.png",
+"joints": [
+{
+"n": "MH",
+"p": null,
+"side": "mid",
+"est": null,
+"x": 42.81,
+"y": 57.2,
+"z": 0,
+"virt": true
+},
+{
+"n": "NECK",
+"p": "MH",
+"side": "mid",
+"est": null,
+"x": 42.75,
+"y": 46.78,
+"z": -2
+},
+{
+"n": "HEAD",
+"p": "NECK",
+"side": "mid",
+"est": null,
+"x": 46.65,
+"y": 42.47,
+"z": 0,
+"virt": true
+},
+{
+"n": "NOSE",
+"p": "HEAD",
+"side": "mid",
+"est": null,
+"x": 47.54,
+"y": 43.82,
+"z": -2
+},
+{
+"n": "RIGHT EYE",
+"p": "HEAD",
+"side": "mid",
+"est": null,
+"x": 46.06,
+"y": 42.45,
+"z": -1
+},
+{
+"n": "LEFT EYE",
+"p": "HEAD",
+"side": "mid",
+"est": null,
+"x": 48.22,
+"y": 42.56,
+"z": -3
+},
+{
+"n": "RIGHT EAR",
+"p": "HEAD",
+"side": "mid",
+"est": null,
+"x": 44.35,
+"y": 41.88,
+"z": 0
+},
+{
+"n": "LEFT EAR",
+"p": "HEAD",
+"side": "mid",
+"est": null,
+"x": 47.08,
+"y": 41.65,
+"z": -4
+},
+{
+"n": "RIGHT SHOULDER",
+"p": "NECK",
+"side": "near",
+"est": null,
+"x": 38.42,
+"y": 46.32,
+"z": 0
+},
+{
+"n": "RIGHT ELBOW",
+"p": "RIGHT SHOULDER",
+"side": "near",
+"est": null,
+"x": 35.8,
+"y": 51.45,
+"z": 0
+},
+{
+"n": "RIGHT ARM",
+"p": "RIGHT ELBOW",
+"side": "near",
+"est": null,
+"x": 39.56,
+"y": 53.84,
+"z": 0
+},
+{
+"n": "RIGHT HIP",
+"p": "MH",
+"side": "near",
+"est": null,
+"x": 40.59,
+"y": 57.26,
+"z": -1
+},
+{
+"n": "RIGHT KNEE",
+"p": "RIGHT HIP",
+"side": "near",
+"est": null,
+"x": 38.88,
+"y": 63.75,
+"z": -1
+},
+{
+"n": "RIGHT LEG",
+"p": "RIGHT KNEE",
+"side": "near",
+"est": null,
+"x": 35.46,
+"y": 68.2,
+"z": -1
+},
+{
+"n": "LEFT SHOULDER",
+"p": "NECK",
+"side": "far",
+"est": null,
+"x": 47.08,
+"y": 47.23,
+"z": -4
+},
+{
+"n": "LEFT ELBOW",
+"p": "LEFT SHOULDER",
+"side": "far",
+"est": null,
+"x": 46.63,
+"y": 52.14,
+"z": -4
+},
+{
+"n": "LEFT ARM",
+"p": "LEFT ELBOW",
+"side": "far",
+"est": null,
+"x": 49.81,
+"y": 53.38,
+"z": -4
+},
+{
+"n": "LEFT HIP",
+"p": "MH",
+"side": "far",
+"est": null,
+"x": 45.03,
+"y": 57.14,
+"z": -3
+},
+{
+"n": "LEFT KNEE",
+"p": "LEFT HIP",
+"side": "far",
+"est": null,
+"x": 48.9,
+"y": 62.62,
+"z": -3
+},
+{
+"n": "LEFT LEG",
+"p": "LEFT KNEE",
+"side": "far",
+"est": null,
+"x": 49.13,
+"y": 68.31,
+"z": -3
+}
+]
+}

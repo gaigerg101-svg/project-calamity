@@ -1,0 +1,29 @@
+{
+ "_about": "Run 11 lane A (game/combat/sword_sfx.gd): every sword attack sound id -> its job. With F2 SOUND > SWORD SOUND NEW on, the id plays data/sfx_map.json event r11_sword_<job>_<set> (set b or c; default_set = the lead's guess, GG to confirm on proofs/sfx_pick_sword/index.html). Off = the old ids (set A). Only sword ids may be here (data/gg_locks.json).",
+ "default_set": "b",
+ "ids": {
+  "whoosh_ferrum_slash_1": "whoosh_light",
+  "whoosh_ferrum_air_slash": "whoosh_light",
+  "whoosh_ferrum_pogo": "whoosh_light",
+  "whoosh_ferrum_slash_2": "whoosh_medium",
+  "whoosh_ferrum_up_slash": "whoosh_medium",
+  "alt_spin_whoosh": "whoosh_medium",
+  "whoosh_ferrum_slash_3": "whoosh_heavy",
+  "whoosh_ferrum_dash_slash": "whoosh_heavy",
+  "alt_cleave_whoosh": "whoosh_heavy",
+  "alt_reaper_whoosh": "whoosh_heavy",
+  "hit_ferrum_slash_1": "hit_light",
+  "hit_ferrum_slash_2": "hit_light",
+  "hit_ferrum_air_slash": "hit_light",
+  "hit_ferrum_up_slash": "hit_light",
+  "hit_ferrum_pogo": "hit_light",
+  "alt_spin_hit": "hit_light",
+  "hit_light": "hit_light",
+  "hit_ferrum_slash_3": "hit_heavy",
+  "hit_ferrum_dash_slash": "hit_heavy",
+  "alt_reaper_hit": "hit_heavy",
+  "hit_heavy": "hit_heavy",
+  "hit_crit": "hit_crit",
+  "alt_cleave_slam": "cleave_slam"
+ }
+}

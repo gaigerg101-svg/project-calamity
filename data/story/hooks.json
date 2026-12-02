@@ -1,0 +1,144 @@
+{
+ "_about": "Run 57 lane S: the named places for the partner's words (docs/partner/facts.md section 8; docs/goal57/HOOKS.md). Each key is an EMPTY line key: the game calls StoryHook.fire(key) at its moment and says nothing until data/story/lines.json has that key with text (same schema as every line: who, text, want, s). A short cutscene can hang on the same key as data/beats/<key>.json. No words are written here.",
+ "hooks": {
+  "hook_r60_credits_names": {
+   "where": "the credits card (rooms/showcase/r60_credits.gd, UI > R60 FRAME), under PROJECT CALAMITY: the names line for GG and his partner",
+   "kind": "one line of names (no story); empty = no line on the card",
+   "facts_row": 0,
+   "speaker": "none (a card line)",
+   "called_by": "rooms/showcase/r60_credits.gd (read, never fired)",
+   "once": false
+  },
+  "hook_r57boss_entrance": {
+   "where": "the new Wasteland boss's arena (rooms/boss/wasteland_r57.tscn, lane W): its entrance starts",
+   "kind": "boss intro: a line or a 5-10 s beat",
+   "facts_row": 17,
+   "speaker": "the hero (his thought / Desire's voice) or the boss",
+   "called_by": "lane W's arena (W's own files)",
+   "once": true
+  },
+  "hook_death_r57_boss": {
+   "where": "the new Wasteland boss's killing blow (BossDeath.begin with its id)",
+   "kind": "death beat: 1-2 lines, 3-5 s",
+   "facts_row": 17,
+   "speaker": "the hero or the boss",
+   "called_by": "game/bosses/boss_death.gd (every boss death: hook_death_<boss id>)",
+   "once": true
+  },
+  "hook_snow_arrival": {
+   "where": "the Snow's first room (rooms/snow/trail.tscn), 1.5 s after he arrives (the join from the Forest)",
+   "kind": "an arrival card line + one thought",
+   "facts_row": 12,
+   "speaker": "the hero",
+   "called_by": "game/world/snow/snow_room.gd",
+   "once": true
+  },
+  "hook_snow_falls": {
+   "where": "the Frozen Falls (rooms/snow/falls.tscn), 1.5 s after he arrives",
+   "kind": "one thought or a Desire aside",
+   "facts_row": 13,
+   "speaker": "the hero",
+   "called_by": "game/world/snow/snow_room.gd",
+   "once": true
+  },
+  "hook_snow_ridge": {
+   "where": "the Ridge (rooms/snow/ridge.tscn), 1.5 s after he arrives",
+   "kind": "one thought or a Desire aside",
+   "facts_row": 13,
+   "speaker": "the hero",
+   "called_by": "game/world/snow/snow_room.gd",
+   "once": true
+  },
+  "hook_snow_mountain": {
+   "where": "the Mountain (rooms/snow/mountain.tscn), 1.5 s after he arrives",
+   "kind": "one thought or a Desire aside",
+   "facts_row": 13,
+   "speaker": "the hero",
+   "called_by": "game/world/snow/snow_room.gd",
+   "once": true
+  },
+  "hook_death_rimefang": {
+   "where": "Rimefang's killing blow (the kill, not the spare)",
+   "kind": "death beat: 1-2 lines, 3-5 s",
+   "facts_row": 15,
+   "speaker": "the hero or Rimefang",
+   "called_by": "game/bosses/boss_death.gd",
+   "once": true
+  },
+  "hook_death_warden_eye": {
+   "where": "the Warden's Eye's killing blow (the Eye plays while BOSSES > R57 WASTELAND BOSS is OFF)",
+   "kind": "death beat",
+   "facts_row": 17,
+   "speaker": "the hero",
+   "called_by": "game/bosses/boss_death.gd",
+   "once": true
+  },
+  "hook_r59boss_entrance": {
+   "where": "the last fight at Cairnspire (rooms/boss/cairnspire_r59.tscn, lane H, BOSSES > R59 FINAL BOSS or JUMP TO > CAIRNSPIRE): its entrance starts (the west seal rises)",
+   "kind": "boss intro: a line or a 5-10 s beat",
+   "speaker": "the hero (his thought / Desire's voice) or the boss",
+   "called_by": "game/bosses/r59/r59_arena.gd",
+   "once": true
+  },
+  "hook_r59boss_release": {
+   "where": "the last fight at Cairnspire: his health crosses the 50 % line (phase 2: Desire's power let through)",
+   "kind": "a line, 2-4 s (the fight goes on)",
+   "speaker": "the boss",
+   "called_by": "game/bosses/r59/r59_boss.gd",
+   "once": true
+  },
+  "hook_r59boss_plea": {
+   "where": "the last fight at Cairnspire: he kneels at 1 HP (the Kill / Spare choice)",
+   "kind": "a line, no timer",
+   "speaker": "the boss",
+   "called_by": "game/bosses/r59/r59_boss.gd",
+   "once": true
+  },
+  "hook_r59boss_kill": {
+   "where": "the last fight at Cairnspire: the killing blow (before BossDeath's own hook_death_r59_boss)",
+   "kind": "a line",
+   "speaker": "the hero or the boss",
+   "called_by": "game/bosses/r59/r59_boss.gd",
+   "once": true
+  },
+  "hook_r59boss_spare": {
+   "where": "the last fight at Cairnspire: the spare (he held INTERACT)",
+   "kind": "a line or a short beat",
+   "speaker": "the hero or the boss",
+   "called_by": "game/bosses/r59/r59_boss.gd",
+   "once": true
+  },
+  "hook_death_r59_boss": {
+   "where": "the last fight at Cairnspire: the killing blow (BossDeath.begin with its id)",
+   "kind": "death beat: 1-2 lines, 3-5 s",
+   "speaker": "the hero or the boss",
+   "called_by": "game/bosses/boss_death.gd (every boss death: hook_death_<boss id>)",
+   "once": true
+  },
+  "hook_r59_side_door": {
+   "where": "the corridor after the last fight at Cairnspire: he goes through the side door to Desire's Hall (data/story/paths.json 'hall')",
+   "kind": "a line or a short beat (the secret boss's door)",
+   "speaker": "the hero (his thought / Desire's voice)",
+   "called_by": "game/bosses/r59/r59_route.gd",
+   "once": true
+  },
+  "hook_r59_ending_sparing": {
+   "where": "Tab's PATH page (game/ui/grimoire/simple_tab.gd, lane F, Run 59): the ending a SPARING path leads to, shown beside ENDING; \"?\" while empty",
+   "kind": "the ending's name: a few words (a title, not a line)",
+   "called_by": "SimpleTab.r59_ending() reads StoryLines.text (never fired, never said)",
+   "once": false
+  },
+  "hook_r59_ending_killing": {
+   "where": "Tab's PATH page (game/ui/grimoire/simple_tab.gd, lane F, Run 59): the ending a KILLING path leads to, shown beside ENDING; \"?\" while empty",
+   "kind": "the ending's name: a few words (a title, not a line)",
+   "called_by": "SimpleTab.r59_ending() reads StoryLines.text (never fired, never said)",
+   "once": false
+  },
+  "hook_r59_ending_mixed": {
+   "where": "Tab's PATH page (game/ui/grimoire/simple_tab.gd, lane F, Run 59): the ending a MIXED path leads to, shown beside ENDING; \"?\" while empty",
+   "kind": "the ending's name: a few words (a title, not a line)",
+   "called_by": "SimpleTab.r59_ending() reads StoryLines.text (never fired, never said)",
+   "once": false
+  }
+ }
+}

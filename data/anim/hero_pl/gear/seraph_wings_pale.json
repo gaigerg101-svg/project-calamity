@@ -1,0 +1,68 @@
+{
+ "about": "Run 10 lane B (critic b2: the orange wings were the brightest thing on him and merged with the sword arc): seraph_wings.png recoloured to pale feathers, bone ramp (#c8b890 #b8a58a #b8957e #766c98), outline kept. Run 09 B2 (tools/paperdoll/wing_pair.py): Seraph Wings, a drawn side-view pair (far wing darker behind the near wing); the near wing's root pixel is `root` in every cell, pinned to the back socket behind his body",
+ "png": "res://assets/approved/hero_pl/gear/seraph_wings_pale.png",
+ "cell": [
+  60,
+  64
+ ],
+ "root": [
+  44,
+  30
+ ],
+ "poses": [
+  "up_top",
+  "down_mid",
+  "down_low",
+  "rec_low",
+  "rec_high",
+  "glide",
+  "fold",
+  "feather"
+ ],
+ "feather": {
+  "cell": 7,
+  "rect": [
+   0,
+   0,
+   8,
+   10
+  ]
+ },
+ "anims": {
+  "flap": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": true
+  },
+  "glide": {
+   "frames": [
+    5
+   ],
+   "holds": [
+    1
+   ],
+   "loop": true
+  },
+  "fold": {
+   "frames": [
+    6
+   ],
+   "holds": [
+    1
+   ],
+   "loop": true
+  }
+ }
+}

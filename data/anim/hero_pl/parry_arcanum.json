@@ -1,0 +1,105 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "guard_in",
+   "src": "takes/s2_parry_a/raw/f01.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "guard_up",
+   "src": "takes/s2_parry_a/raw/f04.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "guard_hold",
+   "src": "takes/s2_parry_a/raw/f05.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "deflect",
+   "src": "takes/s2_parry_a/raw/f02.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "catch_hold",
+   "src": "takes/s2_parry_a/raw/f06.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "recover_a",
+   "src": "takes/s2_parry_a/raw/f07.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  },
+  {
+   "name": "stand",
+   "src": "takes/s2_parry_a/raw/f00.png",
+   "hold": 1,
+   "shift": [
+    2,
+    -8
+   ]
+  }
+ ],
+ "loop": false,
+ "holds": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks": 7,
+ "clip": "parry_arcanum",
+ "feet_x": [
+  25.0,
+  20.5,
+  20.5,
+  20.5,
+  20.5,
+  20.5,
+  29.5
+ ],
+ "front_foot_x": [
+  39.5,
+  46.5,
+  46.5,
+  47.5,
+  46.5,
+  46.5,
+  38.5
+ ]
+}

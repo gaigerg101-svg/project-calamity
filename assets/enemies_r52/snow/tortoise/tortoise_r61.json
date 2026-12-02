@@ -1,0 +1,64 @@
+{
+ "png": "tortoise_r61.png",
+ "cell": [
+  90,
+  38
+ ],
+ "anchor": [
+  28,
+  36
+ ],
+ "clips": {
+  "snap_tell": {
+   "row": 0,
+   "frames": 7,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    12
+   ],
+   "raw": true
+  },
+  "snap_strike": {
+   "row": 1,
+   "frames": 5,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    2,
+    2,
+    3,
+    3,
+    2
+   ],
+   "raw": true
+  },
+  "snap_recover": {
+   "row": 2,
+   "frames": 10,
+   "fps": 10,
+   "loop": false,
+   "holds": [
+    12,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true,
+   "loop_from": 6
+  }
+ },
+ "_about": "Run 61 D: tools/r61d/kinds61.py (the R52 rig + parts drawn in context by PixelLab); replaces these clips by name only with WORLD > R61 SNOW ON"
+}

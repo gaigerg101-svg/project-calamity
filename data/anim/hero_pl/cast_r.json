@@ -1,0 +1,309 @@
+{
+ "clip": "cast_r",
+ "layer": "upper",
+ "plant": false,
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "belt_row": 38,
+ "overlap": 2,
+ "holds": [
+  3,
+  2,
+  4,
+  4,
+  2
+ ],
+ "loop": false,
+ "ticks": 15,
+ "dirs": {
+  "fwd": "cast_r_fwd.png",
+  "upfwd": "cast_r_upfwd.png",
+  "up": "cast_r_up.png",
+  "downfwd": "cast_r_downfwd.png",
+  "down": "cast_r_down.png"
+ },
+ "rows": {
+  "fwd": [
+   {
+    "belt_y": 38,
+    "hip_x": 31.7,
+    "raw_hip_x": 31.7
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.7,
+    "raw_hip_x": 32.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.7,
+    "raw_hip_x": 30.9
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.7,
+    "raw_hip_x": 31.3
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.7,
+    "raw_hip_x": 32.0
+   }
+  ],
+  "upfwd": [
+   {
+    "belt_y": 38,
+    "hip_x": 30.7,
+    "raw_hip_x": 31.4
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.7,
+    "raw_hip_x": 30.7
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.7,
+    "raw_hip_x": 30.7
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.7,
+    "raw_hip_x": 30.7
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 30.7,
+    "raw_hip_x": 28.8
+   }
+  ],
+  "up": [
+   {
+    "belt_y": 38,
+    "hip_x": 31.6,
+    "raw_hip_x": 33.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.6,
+    "raw_hip_x": 34.1
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.6,
+    "raw_hip_x": 29.9
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.6,
+    "raw_hip_x": 29.9
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 31.6,
+    "raw_hip_x": 31.6
+   }
+  ],
+  "downfwd": [
+   {
+    "belt_y": 38,
+    "hip_x": 36.0,
+    "raw_hip_x": 31.5
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 36.0,
+    "raw_hip_x": 36.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 36.0,
+    "raw_hip_x": 36.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 36.0,
+    "raw_hip_x": 36.0
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 36.0,
+    "raw_hip_x": 36.0
+   }
+  ],
+  "down": [
+   {
+    "belt_y": 38,
+    "hip_x": 35.1,
+    "raw_hip_x": 31.5
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 35.1,
+    "raw_hip_x": 35.1
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 35.1,
+    "raw_hip_x": 35.1
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 35.1,
+    "raw_hip_x": 35.2
+   },
+   {
+    "belt_y": 38,
+    "hip_x": 35.1,
+    "raw_hip_x": 31.7
+   }
+  ]
+ },
+ "tips": {
+  "fwd": [
+   [
+    40,
+    38
+   ],
+   [
+    49,
+    24
+   ],
+   [
+    56,
+    22
+   ],
+   [
+    56,
+    22
+   ],
+   [
+    49,
+    24
+   ]
+  ],
+  "upfwd": [
+   [
+    38,
+    12
+   ],
+   [
+    53,
+    8
+   ],
+   [
+    51,
+    8
+   ],
+   [
+    51,
+    8
+   ],
+   [
+    45,
+    10
+   ]
+  ],
+  "up": [
+   [
+    34,
+    11
+   ],
+   [
+    34,
+    12
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    26,
+    2
+   ],
+   [
+    29,
+    7
+   ]
+  ],
+  "downfwd": [
+   [
+    39,
+    40
+   ],
+   [
+    52,
+    36
+   ],
+   [
+    52,
+    36
+   ],
+   [
+    52,
+    36
+   ],
+   [
+    52,
+    36
+   ]
+  ],
+  "down": [
+   [
+    31,
+    40
+   ],
+   [
+    35,
+    40
+   ],
+   [
+    35,
+    40
+   ],
+   [
+    35,
+    40
+   ],
+   [
+    32,
+    40
+   ]
+  ]
+ },
+ "release": 2,
+ "for": {
+  "bolt_r": [
+   3,
+   2,
+   4,
+   4,
+   2
+  ],
+  "air_bolt_r": [
+   3,
+   2,
+   4,
+   4,
+   2
+  ],
+  "down_bolt": {
+   "holds": [
+    3,
+    2,
+    4,
+    4,
+    2
+   ],
+   "dir": "down"
+  }
+ },
+ "note": "one-hand cast, right hand (the hand nearest the camera when facing right)",
+ "source": "assets/wip/hero_pl_b/clips (lane B takes, belt row 38); adopted by tools/pixellab/adopt_upper.py"
+}

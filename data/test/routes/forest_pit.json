@@ -1,0 +1,30 @@
+{
+ "name": "route_forest_pit",
+ "length": 900,
+ "preset": "crisp",
+ "holds": {
+  "move_right": [
+   [
+    30,
+    150
+   ],
+   [
+    200,
+    230
+   ]
+  ],
+  "jump": [
+   [
+    150,
+    175
+   ]
+  ],
+  "dash": [
+   [
+    170,
+    176
+   ]
+  ]
+ },
+ "_about": "Run 34 T: the pit: a run and a dash-jump across it."
+}

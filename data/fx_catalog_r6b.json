@@ -1,0 +1,1306 @@
+{
+ "acc_cloak": {
+  "pixelfx_id": "shadow/shadow-flames",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   36,
+   36
+  ],
+  "fps": 30,
+  "pivot": [
+   17,
+   31
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_cloak/acc_cloak.png",
+  "json": "res://assets/approved/fx/acc_cloak/acc_cloak.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_cloak/acc_cloak.tres",
+  "note": "Veil of the Hollow: small dark wisps lift off the shoulders (shadow/shadow-flames, the top 30 px, played once)."
+ },
+ "acc_ember_boot": {
+  "pixelfx_id": "fire/candle",
+  "palette_ramp": "umbra",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   22,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   11,
+   36
+  ],
+  "frames": 10,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_ember_boot/acc_ember_boot.png",
+  "json": "res://assets/approved/fx/acc_ember_boot/acc_ember_boot.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_ember_boot/acc_ember_boot.tres",
+  "note": "Ember Greaves: a small flame at each boot on the run (the flame of fire/candle; the candle is erased). Pivot sits 12 px below the flame base: the game offsets it onto the heel."
+ },
+ "acc_gale_puff": {
+  "pixelfx_id": "calamity/dust-puff",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   12
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   9
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_gale_puff/acc_gale_puff.png",
+  "json": "res://assets/approved/fx/acc_gale_puff/acc_gale_puff.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_gale_puff/acc_gale_puff.tres"
+ },
+ "acc_glide_wind": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   90
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   17,
+   56
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_glide_wind/acc_glide_wind.png",
+  "json": "res://assets/approved/fx/acc_glide_wind/acc_glide_wind.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_glide_wind/acc_glide_wind.tres",
+  "note": "Run 07 B (GG, 9 Nov: the float needs a look chosen on purpose): the glide look = air streaks above him, the dash wind (pixelfx calamity/dash-wind) rotated 90 degrees offline, neutral wind white (steel + white). Replayed while he glides, a child of him, behind his body. Chosen over holy/feather-burst (a white puff over his body, and the double jump's own look) and nature/leaf-storm (a tornado round him): proofs/r7/b/glide_options.png"
+ },
+ "acc_glide_wind_seraph": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "ichor",
+  "kind": "charged",
+  "angles": [
+   90
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   17,
+   56
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_glide_wind_seraph/acc_glide_wind_seraph.png",
+  "json": "res://assets/approved/fx/acc_glide_wind_seraph/acc_glide_wind_seraph.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_glide_wind_seraph/acc_glide_wind_seraph.tres",
+  "note": "Run 07 B: the same glide streaks in the Seraph Wings' colours (ivory and gold) while the wings are worn"
+ },
+ "acc_greaves_fire": {
+  "pixelfx_id": "fire/fireball",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   70,
+   34
+  ],
+  "fps": 30,
+  "pivot": [
+   61,
+   21
+  ],
+  "frames": 36,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/acc_greaves_fire/acc_greaves_fire.png",
+  "json": "res://assets/approved/fx/acc_greaves_fire/acc_greaves_fire.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_greaves_fire/acc_greaves_fire.tres"
+ },
+ "acc_skystep_ring": {
+  "pixelfx_id": "calamity/sigil-burst",
+  "palette_ramp": "sagitta",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   32,
+   32
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   15
+  ],
+  "frames": 13,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_skystep_ring/acc_skystep_ring.png",
+  "json": "res://assets/approved/fx/acc_skystep_ring/acc_skystep_ring.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_skystep_ring/acc_skystep_ring.tres"
+ },
+ "acc_storm_clap": {
+  "pixelfx_id": "lightning/chain-lightning",
+  "palette_ramp": "soul_ink",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   126,
+   62
+  ],
+  "fps": 30,
+  "pivot": [
+   3,
+   59
+  ],
+  "frames": 34,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_storm_clap/acc_storm_clap.png",
+  "json": "res://assets/approved/fx/acc_storm_clap/acc_storm_clap.json",
+  "act": {
+   "windup": 0.3067,
+   "hits": [
+    0.0333,
+    0.0933,
+    0.1533,
+    0.9
+   ],
+   "freeze": 0.07,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/acc_storm_clap/acc_storm_clap.tres",
+  "note": "Run 10 B6: pick 17 (Storm Choker thunderclap = lightning/chain-lightning, soul_ink) from his hand forward, cropped to the charged budget"
+ },
+ "acc_thorn_sigil": {
+  "pixelfx_id": "arcane/rune-circle",
+  "palette_ramp": "ferrum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   104,
+   26
+  ],
+  "fps": 30,
+  "pivot": [
+   52,
+   7
+  ],
+  "frames": 34,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_thorn_sigil/acc_thorn_sigil.png",
+  "json": "res://assets/approved/fx/acc_thorn_sigil/acc_thorn_sigil.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/acc_thorn_sigil/acc_thorn_sigil.tres",
+  "note": "Thorn Sigil: a thorn sigil glows on the floor under him when a finisher fires (arcane/rune-circle, played once, owner colour ferrum)."
+ },
+ "acc_wings": {
+  "pixelfx_id": "holy/resurrection",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   162,
+   146
+  ],
+  "fps": 30,
+  "pivot": [
+   81,
+   141
+  ],
+  "frames": 22,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/acc_wings/acc_wings.png",
+  "json": "res://assets/approved/fx/acc_wings/acc_wings.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/acc_wings/acc_wings.tres",
+  "note": "Seraph Wings: the wings of holy/resurrection only (the light shaft, halo, floor line and caster are erased): they unfold, beat once and scatter. Played behind the body on a double jump; the last spread drawing is held while gliding."
+ },
+ "alt_grasping_hands": {
+  "pixelfx_id": "shadow/grasping-hands",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   106,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   53,
+   72
+  ],
+  "frames": 23,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_grasping_hands/alt_grasping_hands.png",
+  "json": "res://assets/approved/fx/alt_grasping_hands/alt_grasping_hands.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_grasping_hands/alt_grasping_hands.tres",
+  "note": "Daggers RMB alternate Grasping Hands: shadow arms burst up and clench (shadow/grasping-hands), Umbra."
+ },
+ "alt_heavy_cleave": {
+  "pixelfx_id": "melee/heavy-cleave",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   140,
+   88
+  ],
+  "fps": 30,
+  "pivot": [
+   42,
+   52
+  ],
+  "frames": 17,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_heavy_cleave/alt_heavy_cleave.png",
+  "json": "res://assets/approved/fx/alt_heavy_cleave/alt_heavy_cleave.json",
+  "act": {
+   "windup": 0.21,
+   "hits": [
+    0.1675
+   ],
+   "freeze": 0.2,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/alt_heavy_cleave/alt_heavy_cleave.tres",
+  "note": "Sword RMB alternate Charged Cleave: a thick ember arc over the top into the floor (melee/heavy-cleave), Ferrum red."
+ },
+ "alt_ice_lance": {
+  "pixelfx_id": "ice/ice-lance",
+  "palette_ramp": "sagitta",
+  "kind": "arc_aimed",
+  "angles": [
+   -90,
+   -60,
+   -30,
+   0,
+   30,
+   60,
+   90
+  ],
+  "size": [
+   76,
+   52
+  ],
+  "fps": 15,
+  "pivot": [
+   61,
+   25
+  ],
+  "frames": 12,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/alt_ice_lance/alt_ice_lance.png",
+  "json": "res://assets/approved/fx/alt_ice_lance/alt_ice_lance.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_ice_lance/alt_ice_lance.tres",
+  "note": "Bow RMB alternate Ice Lance: a faceted ice spear flying (ice/ice-lance), loops, 9 aim rows."
+ },
+ "alt_ice_shatter": {
+  "pixelfx_id": "ice/ice-shatter",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   178,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   49,
+   65
+  ],
+  "frames": 21,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_ice_shatter/alt_ice_shatter.png",
+  "json": "res://assets/approved/fx/alt_ice_shatter/alt_ice_shatter.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_ice_shatter/alt_ice_shatter.tres",
+  "note": "Bow RMB alternate Ice Lance, on a hit: the ice bursts into chunks (ice/ice-shatter)."
+ },
+ "alt_life_steal": {
+  "pixelfx_id": "shadow/life-steal",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   154,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   54
+  ],
+  "frames": 27,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_life_steal/alt_life_steal.png",
+  "json": "res://assets/approved/fx/alt_life_steal/alt_life_steal.json",
+  "act": {
+   "windup": 0.23,
+   "hits": [
+    0.005,
+    0.8
+   ],
+   "freeze": 0.07,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/alt_life_steal/alt_life_steal.tres",
+  "note": "Daggers RMB alternate Life Steal: red orbs bleed out and whip home (shadow/life-steal). The caster's crimson flood is the hero, not drawn."
+ },
+ "alt_rune_pillar": {
+  "pixelfx_id": "arcane/magic-circle-cast",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   162,
+   218
+  ],
+  "fps": 30,
+  "pivot": [
+   81,
+   193
+  ],
+  "frames": 18,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_rune_pillar/alt_rune_pillar.png",
+  "json": "res://assets/approved/fx/alt_rune_pillar/alt_rune_pillar.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_rune_pillar/alt_rune_pillar.tres",
+  "note": "Magic RMB alternate Rune Pillar: a circle draws itself on the floor, runes ignite, a column of light fires up (arcane/magic-circle-cast). Pivot on the floor centre."
+ },
+ "alt_scythe_reap": {
+  "pixelfx_id": "melee/scythe-reap",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   114,
+   56
+  ],
+  "fps": 30,
+  "pivot": [
+   49,
+   30
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_scythe_reap/alt_scythe_reap.png",
+  "json": "res://assets/approved/fx/alt_scythe_reap/alt_scythe_reap.json",
+  "act": {
+   "windup": 0.3111,
+   "hits": [
+    0.0778
+   ],
+   "freeze": 0.12,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/alt_scythe_reap/alt_scythe_reap.tres",
+  "note": "Sword RMB alternate Reaper: a slow huge dark crescent with a pale edge (melee/scythe-reap)."
+ },
+ "alt_spin_slash": {
+  "pixelfx_id": "melee/spin-slash",
+  "palette_ramp": "ferrum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   184,
+   68
+  ],
+  "fps": 30,
+  "pivot": [
+   79,
+   40
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_spin_slash/alt_spin_slash.png",
+  "json": "res://assets/approved/fx/alt_spin_slash/alt_spin_slash.json",
+  "act": {
+   "windup": 0.46,
+   "hits": [
+    0.17
+   ],
+   "freeze": 0.12,
+   "recovery": 0.12
+  },
+  "sprite_frames": "res://assets/approved/fx/alt_spin_slash/alt_spin_slash.tres",
+  "note": "Sword RMB alternate Spin Slash: the blade whirls once round the waist (melee/spin-slash), Ferrum red. Pivot on the chest."
+ },
+ "alt_spirit_arrow": {
+  "pixelfx_id": "fire/spirit-flame",
+  "palette_ramp": "sagitta",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   32,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   67
+  ],
+  "frames": 30,
+  "loop": true,
+  "sheet": "res://assets/approved/fx/alt_spirit_arrow/alt_spirit_arrow.png",
+  "json": "res://assets/approved/fx/alt_spirit_arrow/alt_spirit_arrow.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_spirit_arrow/alt_spirit_arrow.tres",
+  "note": "Bow RMB alternate Spirit Arrows: a cold teal ghost fire that follows its mark (fire/spirit-flame), loops."
+ },
+ "alt_starfall": {
+  "pixelfx_id": "arcane/star-fall",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   152,
+   136
+  ],
+  "fps": 30,
+  "pivot": [
+   87,
+   127
+  ],
+  "frames": 23,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_starfall/alt_starfall.png",
+  "json": "res://assets/approved/fx/alt_starfall/alt_starfall.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_starfall/alt_starfall.tres",
+  "note": "Magic RMB alternate Starfall: stars streak down across an area (arcane/star-fall)."
+ },
+ "alt_void_orb": {
+  "pixelfx_id": "shadow/void-orb",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   118,
+   134
+  ],
+  "fps": 30,
+  "pivot": [
+   62,
+   129
+  ],
+  "frames": 25,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/alt_void_orb/alt_void_orb.png",
+  "json": "res://assets/approved/fx/alt_void_orb/alt_void_orb.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/alt_void_orb/alt_void_orb.tres",
+  "note": "Magic RMB alternate Void Orb: a black orb with a pale rim and a vortex (shadow/void-orb), loops while it flies. Played once (about 0.8 s) where the move casts it."
+ },
+ "dash_blink_in": {
+  "pixelfx_id": "arcane/blink-in",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   76,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   38,
+   62
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_blink_in/dash_blink_in.png",
+  "json": "res://assets/approved/fx/dash_blink_in/dash_blink_in.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.1846
+   ],
+   "freeze": 0.03,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/dash_blink_in/dash_blink_in.tres",
+  "note": "sparks spiral into a line of light that opens (Blink dash, in)."
+ },
+ "dash_blink_out": {
+  "pixelfx_id": "arcane/blink-out",
+  "palette_ramp": "arcanum",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   110,
+   86
+  ],
+  "fps": 30,
+  "pivot": [
+   56,
+   77
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_blink_out/dash_blink_out.png",
+  "json": "res://assets/approved/fx/dash_blink_out/dash_blink_out.json",
+  "act": {
+   "windup": 0.1385,
+   "hits": [],
+   "freeze": 0.0,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/dash_blink_out/dash_blink_out.tres",
+  "note": "the caster squeezes to a line of light and pops (Blink dash, out). Sped up 2.6x, first 0.22 s (the crackle) dropped. No actor drawn: the hero is the actor."
+ },
+ "dash_ember_ring": {
+  "pixelfx_id": "fire/fire-ring",
+  "palette_ramp": "umbra",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   76,
+   58
+  ],
+  "fps": 30,
+  "pivot": [
+   36,
+   52
+  ],
+  "frames": 24,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_ember_ring/dash_ember_ring.png",
+  "json": "res://assets/approved/fx/dash_ember_ring/dash_ember_ring.json",
+  "act": {
+   "windup": 0.0762,
+   "hits": [
+    0.0286,
+    0.0952,
+    0.7857
+   ],
+   "freeze": 0.1,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/dash_ember_ring/dash_ember_ring.tres",
+  "note": "Ember Greaves: a small ring of flame at the boots, left behind the dash (spawned every few ticks)."
+ },
+ "dash_hook_latch": {
+  "pixelfx_id": "impacts/bullet-impact",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   28,
+   20
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   17
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_hook_latch/dash_hook_latch.png",
+  "json": "res://assets/approved/fx/dash_hook_latch/dash_hook_latch.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_hook_latch/dash_hook_latch.tres",
+  "note": "Hook dash: the hook bites its latch point. Steel and white sparks (the relic_hook_latch sheet is gold: Ichor is the awakening's colour, the dash has no gold)."
+ },
+ "dash_ram_crack": {
+  "pixelfx_id": "impacts/ground-slam",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   -90
+  ],
+  "size": [
+   60,
+   84
+  ],
+  "fps": 30,
+  "pivot": [
+   45,
+   41
+  ],
+  "frames": 12,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/dash_ram_crack/dash_ram_crack.png",
+  "json": "res://assets/approved/fx/dash_ram_crack/dash_ram_crack.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/dash_ram_crack/dash_ram_crack.tres",
+  "note": "Ram dash hits a wall: the slam turned 90 degrees so the flash, cracks and shock waves run along the wall (single row a270, mirrored by facing). The slam's grey dust cloud (steel colours) is stripped after the export: it hid the wall; the flash, cracks and shock waves stay."
+ },
+ "holy_feather_burst": {
+  "pixelfx_id": "holy/feather-burst",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   142,
+   130
+  ],
+  "fps": 30,
+  "pivot": [
+   68,
+   46
+  ],
+  "frames": 49,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/holy_feather_burst/holy_feather_burst.png",
+  "json": "res://assets/approved/fx/holy_feather_burst/holy_feather_burst.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/holy_feather_burst/holy_feather_burst.tres",
+  "note": "Seraph Wings: a puff of feathers on the double jump (holy/feather-burst), ivory and gold. Lane C's AccessoryEffects spawns it by this id."
+ },
+ "impacts_ground_slam": {
+  "pixelfx_id": "impacts/ground-slam",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   212,
+   150
+  ],
+  "fps": 30,
+  "pivot": [
+   106,
+   125
+  ],
+  "frames": 56,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/impacts_ground_slam/impacts_ground_slam.png",
+  "json": "res://assets/approved/fx/impacts_ground_slam/impacts_ground_slam.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/impacts_ground_slam/impacts_ground_slam.tres",
+  "note": "Grave Lantern, hard landing: the ground slam shock (impacts/ground-slam), smaller reach."
+ },
+ "land_hard": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "steel",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   138,
+   44
+  ],
+  "fps": 30,
+  "pivot": [
+   71,
+   29
+  ],
+  "frames": 28,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/land_hard/land_hard.png",
+  "json": "res://assets/approved/fx/land_hard/land_hard.json",
+  "act": {
+   "windup": 0.1625,
+   "hits": [
+    0.0031
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/land_hard/land_hard.tres",
+  "note": "Hard landing dust: two dust rings roll out along the floor, pebbles hop (impacts/heavy-landing)."
+ },
+ "land_soft": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   84,
+   32
+  ],
+  "fps": 30,
+  "pivot": [
+   41,
+   25
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/land_soft/land_soft.png",
+  "json": "res://assets/approved/fx/land_soft/land_soft.json",
+  "act": {
+   "windup": 0.1083,
+   "hits": [
+    0.0021
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/land_soft/land_soft.tres",
+  "note": "Soft landing dust: a small puff each side (impacts/heavy-landing, small, cropped)."
+ },
+ "lightning_thunderclap": {
+  "pixelfx_id": "lightning/thunderclap",
+  "palette_ramp": "arcanum",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   246,
+   130
+  ],
+  "fps": 30,
+  "pivot": [
+   123,
+   109
+  ],
+  "frames": 42,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/lightning_thunderclap/lightning_thunderclap.png",
+  "json": "res://assets/approved/fx/lightning_thunderclap/lightning_thunderclap.json",
+  "act": {
+   "windup": 0.3538,
+   "hits": [
+    0.0923,
+    0.3231,
+    0.9231
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/lightning_thunderclap/lightning_thunderclap.tres",
+  "note": "Storm Choker, perfect parry: a violet thunderclap round the hero (lightning/thunderclap)."
+ },
+ "loco_dj_puff": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   64,
+   16
+  ],
+  "fps": 30,
+  "pivot": [
+   31,
+   11
+  ],
+  "frames": 15,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_dj_puff/loco_dj_puff.png",
+  "json": "res://assets/approved/fx/loco_dj_puff/loco_dj_puff.json",
+  "act": {
+   "windup": 0.0929,
+   "hits": [
+    0.0018
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/loco_dj_puff/loco_dj_puff.tres",
+  "note": "Double jump: a small ring of air dust each side of his boots (impacts/heavy-landing, tiny, first flash frame dropped)."
+ },
+ "loco_dj_puffs": {
+  "pixelfx_id": "calamity/air-push",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   32,
+   30
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   2
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_dj_puffs/loco_dj_puffs.png",
+  "json": "res://assets/approved/fx/loco_dj_puffs/loco_dj_puffs.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_dj_puffs/loco_dj_puffs.tres",
+  "note": "Run 18 B: double jump air burst, part 2 = calamity/air-push (new, original): round puffs shoved down and out from his boots + two short streaks, steel/white (no ring, no gold). Lead after STEP0: the dust-puff version barely read at 1x"
+ },
+ "loco_dj_streaks": {
+  "pixelfx_id": "calamity/dash-wind",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   270
+  ],
+  "size": [
+   34,
+   66
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   10
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_dj_streaks/loco_dj_streaks.png",
+  "json": "res://assets/approved/fx/loco_dj_streaks/loco_dj_streaks.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_dj_streaks/loco_dj_streaks.tres",
+  "note": "Run 18 B: double jump air burst, part 1 = the dash wind's 1 px streaks torn DOWN from his boots (rotated 270 offline), steel/white"
+ },
+ "loco_jump_dust": {
+  "pixelfx_id": "calamity/dust-puff",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   24,
+   12
+  ],
+  "fps": 30,
+  "pivot": [
+   12,
+   9
+  ],
+  "frames": 11,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_jump_dust/loco_jump_dust.png",
+  "json": "res://assets/approved/fx/loco_jump_dust/loco_jump_dust.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_jump_dust/loco_jump_dust.tres",
+  "note": "Run 18 B (stretch, movement feel): a ground jump's take-off: two fat puffs and a scuff out from the boots (dust-puff 'land' look; silent, no new sound; a soft LANDING still makes none: locked)"
+ },
+ "loco_run_dust": {
+  "pixelfx_id": "calamity/dash-kick",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   46,
+   18
+  ],
+  "fps": 30,
+  "pivot": [
+   35,
+   16
+  ],
+  "frames": 9,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_run_dust/loco_run_dust.png",
+  "json": "res://assets/approved/fx/loco_run_dust/loco_run_dust.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_run_dust/loco_run_dust.tres",
+  "note": "Run 18 B (stretch, movement feel): run dust: a small kick of puffs shoved back from the rear boot every other stride at full run (silent)"
+ },
+ "loco_skid_dust": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   70,
+   22
+  ],
+  "fps": 30,
+  "pivot": [
+   3,
+   17
+  ],
+  "frames": 19,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_skid_dust/loco_skid_dust.png",
+  "json": "res://assets/approved/fx/loco_skid_dust/loco_skid_dust.json",
+  "act": {
+   "windup": 0.1182,
+   "hits": [
+    0.0023
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/loco_skid_dust/loco_skid_dust.tres",
+  "note": "Skid: dust the front boot pushes ahead of him as he brakes (the right ring of impacts/heavy-landing). Pivot on the floor at the boot; faces right, mirrored by his travel direction."
+ },
+ "loco_start_dust": {
+  "pixelfx_id": "impacts/heavy-landing",
+  "palette_ramp": "steel",
+  "kind": "charged",
+  "angles": [
+   0
+  ],
+  "size": [
+   62,
+   18
+  ],
+  "fps": 30,
+  "pivot": [
+   57,
+   13
+  ],
+  "frames": 16,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_start_dust/loco_start_dust.png",
+  "json": "res://assets/approved/fx/loco_start_dust/loco_start_dust.json",
+  "act": {
+   "windup": 0.1,
+   "hits": [
+    0.0019
+   ],
+   "freeze": 0.13,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/loco_start_dust/loco_start_dust.tres",
+  "note": "Run start: a small kick of dust thrown back from the rear boot (the left ring of impacts/heavy-landing). Pivot on the floor at the heel."
+ },
+ "loco_wall_dust": {
+  "pixelfx_id": "calamity/fizzle-puff",
+  "palette_ramp": "steel",
+  "kind": "impact",
+  "angles": [
+   0
+  ],
+  "size": [
+   16,
+   16
+  ],
+  "fps": 30,
+  "pivot": [
+   8,
+   13
+  ],
+  "frames": 14,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/loco_wall_dust/loco_wall_dust.png",
+  "json": "res://assets/approved/fx/loco_wall_dust/loco_wall_dust.json",
+  "act": null,
+  "sprite_frames": "res://assets/approved/fx/loco_wall_dust/loco_wall_dust.tres",
+  "note": "Run 12 lead pick 51 (wall_dust_c): the wall-slide dust at the hand. loco_ prefix = drawn behind him (FxSpawner.BEHIND_HERO); not in fx_sounds: no sound"
+ },
+ "path_frost": {
+  "pixelfx_id": "ice/ice-spikes",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   238,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   74
+  ],
+  "frames": 40,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_frost/path_frost.png",
+  "json": "res://assets/approved/fx/path_frost/path_frost.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_frost/path_frost.tres",
+  "note": "Bow path Frost, tiers 4 to 7: a frost line races along the floor and ice blades burst up (ice/ice-spikes), Sagitta teal."
+ },
+ "path_frost_t8": {
+  "pixelfx_id": "ice/ice-spikes",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   238,
+   82
+  ],
+  "fps": 30,
+  "pivot": [
+   15,
+   74
+  ],
+  "frames": 40,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_frost_t8/path_frost_t8.png",
+  "json": "res://assets/approved/fx/path_frost_t8/path_frost_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_frost_t8/path_frost_t8.tres",
+  "note": "Bow path Frost, tier 8: the same blades in Ichor gold."
+ },
+ "path_shadow": {
+  "pixelfx_id": "shadow/shadow-flames",
+  "palette_ramp": "umbra",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   46,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   87
+  ],
+  "frames": 33,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_shadow/path_shadow.png",
+  "json": "res://assets/approved/fx/path_shadow/path_shadow.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_shadow/path_shadow.tres",
+  "note": "Daggers path Shadow, tiers 4 to 7 (skill-screen preview and finisher): cold inside-out flames on the floor (shadow/shadow-flames), Umbra orange. Named path_shadow because data/upgrade_paths.json asks for it."
+ },
+ "path_shadow_t8": {
+  "pixelfx_id": "shadow/shadow-flames",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   46,
+   92
+  ],
+  "fps": 30,
+  "pivot": [
+   23,
+   87
+  ],
+  "frames": 33,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_shadow_t8/path_shadow_t8.png",
+  "json": "res://assets/approved/fx/path_shadow_t8/path_shadow_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_shadow_t8/path_shadow_t8.tres",
+  "note": "Daggers path Shadow, tier 8: the same flames in Ichor gold."
+ },
+ "path_spirit": {
+  "pixelfx_id": "fire/spirit-flame",
+  "palette_ramp": "sagitta",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   32,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   67
+  ],
+  "frames": 41,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_spirit/path_spirit.png",
+  "json": "res://assets/approved/fx/path_spirit/path_spirit.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_spirit/path_spirit.tres",
+  "note": "Bow path Spirit, tiers 4 to 7: a cold ghost fire rises (fire/spirit-flame, played once), Sagitta teal."
+ },
+ "path_spirit_t8": {
+  "pixelfx_id": "fire/spirit-flame",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   32,
+   70
+  ],
+  "fps": 30,
+  "pivot": [
+   16,
+   67
+  ],
+  "frames": 41,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_spirit_t8/path_spirit_t8.png",
+  "json": "res://assets/approved/fx/path_spirit_t8/path_spirit_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0909,
+    0.2273
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_spirit_t8/path_spirit_t8.tres",
+  "note": "Bow path Spirit, tier 8: the same fire in Ichor gold."
+ },
+ "path_venom": {
+  "pixelfx_id": "nature/poison-cloud",
+  "palette_ramp": "enemy",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   172,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   85,
+   39
+  ],
+  "frames": 50,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_venom/path_venom.png",
+  "json": "res://assets/approved/fx/path_venom/path_venom.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0833,
+    0.25
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_venom/path_venom.tres",
+  "note": "Daggers path Venom, tiers 4 to 7: a poison miasma along the floor (nature/poison-cloud, played once, cropped), enemy-green ramp."
+ },
+ "path_venom_t8": {
+  "pixelfx_id": "nature/poison-cloud",
+  "palette_ramp": "ichor",
+  "kind": "boss",
+  "angles": [
+   0
+  ],
+  "size": [
+   172,
+   42
+  ],
+  "fps": 30,
+  "pivot": [
+   85,
+   39
+  ],
+  "frames": 50,
+  "loop": false,
+  "sheet": "res://assets/approved/fx/path_venom_t8/path_venom_t8.png",
+  "json": "res://assets/approved/fx/path_venom_t8/path_venom_t8.json",
+  "act": {
+   "windup": 0.0,
+   "hits": [
+    0.0833,
+    0.25
+   ],
+   "freeze": 0.05,
+   "recovery": 0.0
+  },
+  "sprite_frames": "res://assets/approved/fx/path_venom_t8/path_venom_t8.tres",
+  "note": "Daggers path Venom, tier 8: the same cloud in Ichor gold."
+ }
+}

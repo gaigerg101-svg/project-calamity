@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_pogo"
+source = "New in Demo 3 (kickoff 5.1: pogo is a base move). 3/8/6; bounce height = TuningData.pogo_height_bodies. Night 01: it is the Ferrum pogo slash (combat.try_start wins over the legacy hero pogo)."
+type = &"ferrum"
+input_kind = &"down_attack"
+situation = &"air"
+startup_f = 3
+active_f = 8
+recovery_f = 6
+damage = 2
+hitstop_tier = 1
+impact_tier = &"light"
+knockback_px_s = Vector2(0, 60)
+hit_rects = Array[Rect2]([Rect2(-18, -80, 63, 114), Rect2(-18, -80, 66, 114), Rect2(-18, -80, 66, 114), Rect2(-18, -80, 67, 114), Rect2(-18, -80, 67, 114), Rect2(-18, -87, 68, 121), Rect2(-18, -87, 68, 121), Rect2(-18, -87, 70, 121)])
+pogo = true
+sprite_anim = &"pogo_slash"
+fallback_anim = &"fall"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = 1
+grip_mode = &"one_hand"
+fx_id = &"ferrum_arc_pogo"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_spawn_f = 1
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+sfx = &"sfx_swing_light_02"
+sfx_hit = &"sfx_hit_light_02"
+hit_recipe = &"ferrum_hit_1"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 2,
+"sound": &"whoosh_ferrum_pogo"
+}, {
+"db": 0.0,
+"frame": 3,
+"sound": &"hit_ferrum_pogo"
+}])
+arc_fx = &"arc_sword_down"
+arc_f = 0
+legacy_hit_rects = Array[Rect2]([Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94), Rect2(-18, -60, 59, 94)])
+layer = &"full"
+dirs = 1
+plant = false

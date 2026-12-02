@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/dust_jump/dust_jump.png" id="1_5uiwc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7i6pw"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(0, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6thaf"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(16, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtc5f"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(32, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rc1vy"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(48, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w58f5"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(64, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7124"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(80, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1t6lg"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(96, 0, 16, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cm4kf"]
+atlas = ExtResource("1_5uiwc")
+region = Rect2(112, 0, 16, 8)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_7i6pw")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_6thaf")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_gtc5f")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_rc1vy")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_w58f5")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_p7124")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_1t6lg")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_cm4kf")
+}],
+"loop": 0,
+"name": &"a000",
+"speed": 60.0
+}]

@@ -1,0 +1,76 @@
+{
+ "statuses": {
+  "burn": 1.0,
+  "bleed": 1.0,
+  "slow": 1.0,
+  "stun": 1.0
+ },
+ "contact_dmg": 0,
+ "cooldown_f": 50,
+ "parry_stagger_f": 60,
+ "id": "snow_bell",
+ "name": "Prayer Bell",
+ "family": "amalgam",
+ "aura": "#6a94b8",
+ "weight": "heavy",
+ "_note": "ENEMIES.md E3. The pass's bells that toll on a beat. Question: RHYTHM.",
+ "hp": 12,
+ "poise": 6,
+ "stagger_f": 40,
+ "speed_px_s": 0,
+ "ichor_drop": 3,
+ "ichor_burst": true,
+ "verb": "tolls every beat_f ticks (its rim glows crimson 36): two low shock lines run along its ledge both ways, 16 px tall, 3 px a tick, 120 px",
+ "answer": "jump the line between tolls (a second bell is half a beat off); strike the bell between tolls",
+ "body": [
+  40,
+  58
+ ],
+ "hurtbox": [
+  -22,
+  -58,
+  44,
+  58
+ ],
+ "range_px": 400,
+ "dy_px": 240,
+ "beat_f": 110,
+ "shock_px_s": 180,
+ "shock_len_px": 120,
+ "shock_h_px": 16,
+ "r45m": {
+  "on": true,
+  "_note": "Run 45 M (GG 22 Nov): the toll drawn for real (assets/enemies/snow/bell/bell_r45.png, tools/r45m/rigs/bell.py): the bell swings on its yoke through the 36-tick tell (a pendulum that grows, its bronze bands going crimson, 6 drawings), swings down and strikes with shock crescents leaving the mouth and the frame shuddering (3 drawings, 8 ticks), then settles on a damped swing (5 drawings, 30 ticks). Per-kind switch: on=false = Run 44.",
+  "attacks": {
+   "toll": {"clip_tell": "toll_tell", "clip_attack": "toll_strike", "clip_recover": "toll_settle"}
+  }
+ },
+ "attacks": {
+  "toll": {
+   "tell_f": 36,
+   "active_f": 8,
+   "recover_f": 30,
+   "damage": 1,
+   "tell": "red",
+   "knock": [
+    220,
+    -170
+   ],
+   "tell_at": [
+    0,
+    -60
+   ],
+   "clip_tell": "tell",
+   "clip_attack": "attack",
+   "clip_recover": "idle"
+  }
+ },
+ "sounds": {
+  "tell": "",
+  "attack": "",
+  "hurt": "",
+  "die": "enemy_die",
+  "block": "",
+  "stagger": ""
+ }
+}

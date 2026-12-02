@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/world/wasteland/wasteland_chunk.gd" id="1_chunk"]
+[ext_resource type="Texture2D" path="res://art/arenas/wasteland/r41/play_22.png" id="2_play"]
+
+[node name="P22" type="Node2D"]
+script = ExtResource("1_chunk")
+width = 640.0
+bottom = 520.0
+ground = Array[PackedVector2Array]([PackedVector2Array(0.0, 440.0, 30.0, 440.0, 54.0, 440.0, 76.0, 440.0, 121.0, 440.0, 163.0, 440.0, 201.0, 440.0, 240.0, 440.0, 268.0, 440.0, 303.0, 440.0, 347.0, 440.0, 382.0, 440.0, 417.0, 440.0, 451.0, 440.0, 496.0, 440.0, 524.0, 440.0, 539.0, 440.0, 551.0, 398.0, 538.0, 393.0, 542.0, 363.0, 547.0, 358.0, 552.0, 340.0, 545.0, 333.0, 551.0, 302.0, 540.0, 294.0, 536.0, 277.0, 549.0, 272.0, 551.0, 259.0, 563.0, 256.0, 566.0, 252.0, 572.0, 251.0, 579.0, 250.0, 606.0, 249.0, 623.0, 247.0, 640.0, 249.0, 640.0, 520.0, 0.0, 520.0)])
+platforms = Array[Rect2]([Rect2(0.0, 330.0, 141.0, 8.0)])
+walls = Array[Rect2]([])
+items = Array[Dictionary]([{"k": "spawn", "x": 181.0, "y": 440.0, "kind": "mule", "id": "w4_m2", "wake": 460}, {"k": "spawn", "x": 411.0, "y": 440.0, "kind": "trooper", "id": "w4_t", "wake": 300}, {"k": "vent", "x": 471.0, "y": 240.0, "w": 64, "h": 200}])
+greybox = false
+
+[node name="Play" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_play")
+centered = false
+texture_filter = 1

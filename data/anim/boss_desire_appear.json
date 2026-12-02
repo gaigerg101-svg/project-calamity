@@ -1,0 +1,123 @@
+{
+ "move": "appear",
+ "source": "pixelfx arcane/blink-in: the reverse: a dither of her fills in, the halo is already lit and dims (12 f)",
+ "loop": false,
+ "poses": {
+  "a0": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": 3,
+   "fy": -29,
+   "fz": 4,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -8,
+   "halo": 1.0,
+   "fade": 0.9,
+   "lean": -2,
+   "cl": -1.0,
+   "cu": 2.64,
+   "hr": -2.6,
+   "hu": 2.8,
+   "pn": -1.0,
+   "sl": 0.9
+  },
+  "a1": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": 3,
+   "fy": -28,
+   "fz": 4,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -7,
+   "halo": 1.0,
+   "fade": 0.55,
+   "lean": -1,
+   "cl": -1.0,
+   "cu": 2.64,
+   "hr": -2.6,
+   "hu": 2.8,
+   "pn": -1.0,
+   "sl": 0.9
+  },
+  "a2": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": 0,
+   "fy": -24,
+   "fz": 3,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -5,
+   "halo": 0.8,
+   "fade": 0.2,
+   "lean": 0,
+   "cl": -0.62,
+   "cu": 2.57,
+   "hr": -1.95,
+   "hu": 2.74,
+   "pn": -0.78,
+   "sl": 0.8
+  },
+  "a3": {
+   "turn": 1.2,
+   "hipTurn": 1.2,
+   "headTurn": 1.15,
+   "fx": -4,
+   "fy": -19,
+   "fz": 2.5,
+   "bx": 8,
+   "by": -17,
+   "bz": 1.5,
+   "ffx": -2,
+   "ffy": -4,
+   "fbx": 3,
+   "fby": -4,
+   "y": -4,
+   "halo": 0.5,
+   "cl": 0.02,
+   "cu": 2.07,
+   "hr": -0.65,
+   "hu": 2.26,
+   "pn": -0.31,
+   "sl": 0.65
+  }
+ },
+ "timeline": [
+  [
+   "a0",
+   3
+  ],
+  [
+   "a1",
+   3
+  ],
+  [
+   "a2",
+   3
+  ],
+  [
+   "a3",
+   3
+  ]
+ ]
+}

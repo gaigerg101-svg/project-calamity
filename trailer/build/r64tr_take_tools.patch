@@ -1,0 +1,115 @@
+﻿diff --git a/data/test/jumps.json b/data/test/jumps.json
+index bab1d7487..2b3bf1dbf 100644
+--- a/data/test/jumps.json
++++ b/data/test/jumps.json
+@@ -1340,6 +1340,24 @@
+    "ichor": 0,
+    "desc": "the last fight, at once"
+   },
++  {
++   "id": "cairnspire_card_r62",
++   "label": "CAIRNSPIRE CARD (TAKE)",
++   "group": "BOSS",
++   "kind": "card",
++   "kit": [
++    "weapon",
++    "parry",
++    "ichor",
++    "tab",
++    "level",
++    "dash",
++    "double_jump"
++   ],
++   "xp": 38,
++   "ichor": 26,
++   "desc": "Run 62 R (the trailer): the CAIRNSPIRE card alone for a short take (the same card as cairnspire, which stays no_capture); with BOSSES > R59 FINAL BOSS ON the card leads to the Cairnspire arena, never to Desire's Hall"
++  },
+   {
+    "id": "whard_crater",
+    "label": "W2 HARD CRATER",
+diff --git a/tools/record.ps1 b/tools/record.ps1
+index 4b772adf4..17ee141ea 100644
+--- a/tools/record.ps1
++++ b/tools/record.ps1
+@@ -10,6 +10,11 @@
+                F9 saves them to the game's user\tapes\rec_*.json; the beat is in the tape): your play, replayed clean at 60 fps
+     -Aim       keep the aim cross in the picture (RECORD > ON + AIM); default: no cross, no OS cursor
+     -KeepFrames  keep the lossless 640x360 PNG frames beside the mp4
++    -Bot       (Run 62 R, the trailer) the take is PLAYED by B's walkthrough bot, loaded BY PATH (tools/r62r/take.tscn makes its driver: --start=<beat>
++               --nogod: real stakes, DAMAGE x1), beside tools/r62r/take_log.gd: RECORD clean, one "R62R <frame> <event>" line
++               per hit / hurt / parry / boss move / phase / end (the cut script picks clean windows from them), the quit after <seconds>
++    -Native    (Run 62 R) keep the take at 640x360, lossless (libx264rgb -qp 0, .mkv) instead of the x3 mp4: the cut scales x3 once, at the end
++    -Extra     (Run 62 R) more user args for the game, comma-separated (e.g. --r62r_boss_hp=60,--r62r_after_end=4)
+ 
+   What it does: runs Godot (through tools\godot_slot.py: one Godot at a time, a 300 s kill timeout, its own user:// so GG's saves are never
+   touched) with Movie Maker (--write-movie, --fixed-fps 60: non-real-time, so the take is smooth whatever the machine) on the title with
+@@ -23,7 +28,11 @@ param(
+     [Parameter(Position = 2)][string]$Route = '',
+     [switch]$Aim,
+     [switch]$KeepFrames,
+-    [string]$Class = '' 
++    [string]$Class = '',
++    [switch]$Bot,
++    [switch]$Native,
++    [string]$Extra = '',
++    [switch]$Finale
+ )
+ 
+ $ErrorActionPreference = 'Stop'
+@@ -43,7 +52,7 @@ if ($Beat -eq 'take') {
+ }
+ if ($ids -notcontains $Beat) { Write-Host ("record: no beat '{0}'. Beats: {1}" -f $Beat, ($ids -join ', ')); exit 2 }
+ $beatRow = $jumps.beats | Where-Object { $_.id -eq $Beat } | Select-Object -First 1
+-if ($beatRow.no_capture) { Write-Host "record: '$Beat' is past the Hall's gate: captures stop there (GG). Nothing was recorded."; exit 6 }
++if ($beatRow.no_capture -and -not $Finale) { Write-Host "record: '$Beat' is past the Hall's gate: captures stop there (GG). Nothing was recorded."; exit 6 }
+ if ($Seconds -le 0 -and $tape) { $Seconds = [math]::Ceiling([double]$tape.length / 60.0) }
+ if ($Seconds -lt 1 -or $Seconds -gt 120) { Write-Host 'record: <seconds> must be 1 to 120 (0 = a recorded tape''s own length)'; exit 2 }
+ if ($routeFile -eq '') {
+@@ -60,13 +69,22 @@ New-Item -ItemType Directory -Force $frames | Out-Null
+ $log = Join-Path $dir 'godot.log'
+ 
+ $user = @("--jump=$Beat", "--take=$Seconds")
++$scene = 'res://rooms/showcase/title.tscn'
++if ($Bot) {
++    # Run 62 R: the walkthrough plays the beat (its own --start list); the take's start and end are the logger's (TestTools' --take is not given)
++    $walkStarts = '^(forest_|deep_|sapheart|climb_out|awakening|road|evening|snow|wasteland|cairnspire)'
++    if ($Beat -match $walkStarts) { $start0 = "--start=$Beat" } else { $start0 = '--start=title'; $Extra = "--jump=$Beat," + $Extra }  # the walk's own starts; else JUMP TO from the title (TestTools)
++    $user = @($start0, '--nogod', '--lean', ('--out=' + (Join-Path $dir 'walk')), "--r62r_take=$Seconds")
++    $scene = 'res://tools/r62r/take.tscn'  # the walkthrough driver (by path) + the take's logger
++}
++if ($Extra -ne '') { $user += @($Extra.Split(',') | Where-Object { $_ -ne '' }) }
+ if ($routeFile -ne '') { Copy-Item -LiteralPath $routeFile (Join-Path $dir 'take.json'); $Route = (Join-Path $dir 'take.json') }
+ if ($Route -ne '') { $user += "--route=$Route" }
+ if ($Aim) { $user += '--aim' }
+ if ($Class -ne '') { $user += "--class=$Class" }  # Run 35 U: the awakening's pick for this take (sword, magic or bow)
+ $cap = [int](($Seconds + 40) * 60)  # a safety stop; TestTools quits by itself at the end of the take
+ $godotArgs = @($slot, '--timeout', '300', '--', '--path', $root, '--write-movie', (Join-Path $frames 'f.png'), '--fixed-fps', '60',
+-    '--resolution', '640x360', '--windowed', '--audio-driver', 'Dummy', '--quit-after', "$cap", 'res://rooms/showcase/title.tscn', '--') + $user
++    '--resolution', '640x360', '--windowed', '--audio-driver', 'Dummy', '--quit-after', "$cap", $scene, '--') + $user
+ Write-Host ("record: {0} for {1} s (route: {2}) ..." -f $Beat, $Seconds, $(if ($Route) { $Route } else { 'none' }))
+ $sw = [Diagnostics.Stopwatch]::StartNew()
+ & python @godotArgs *> $log
+@@ -78,10 +96,22 @@ $start = [int]$m.Matches[0].Groups[1].Value
+ $first = Get-ChildItem $frames -Filter 'f*.png' | Sort-Object Name | Select-Object -First 1
+ if (-not $first) { Write-Host 'record: Godot wrote no frames'; exit 4 }
+ $count = [int]($Seconds * 60)
++if ($Bot) {  # Run 62 R: the logger quits the game itself; every frame from the start to the end is the take
++    $last = Get-ChildItem $frames -Filter 'f*.png' | Sort-Object Name | Select-Object -Last 1
++    $count = [math]::Max(1, [int]($last.BaseName.Substring(1)) - $start + 1)
++}
++if ($Class -ne '') { $tag = "_$Class" } else { $tag = '' }
++if ($Native) {
++    $out = Join-Path $root "captures\${Beat}${tag}_$stamp.mkv"
++    & ffmpeg -y -hide_banner -loglevel error -framerate 60 -start_number $start -i (Join-Path $frames 'f%08d.png') -frames:v $count `
++        -c:v libx264rgb -preset veryfast -qp 0 -pix_fmt rgb24 $out
++    Copy-Item $log ($out -replace '\.mkv$', '.log')
++} else {
+ $out = Join-Path $root "captures\${Beat}_$stamp.mp4"
+ & ffmpeg -y -hide_banner -loglevel error -framerate 60 -start_number $start -i (Join-Path $frames 'f%08d.png') -frames:v $count `
+     -vf 'scale=iw*3:ih*3:flags=neighbor' -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p $out
++}
+ if ($LASTEXITCODE -ne 0 -or -not (Test-Path $out)) { Write-Host 'record: ffmpeg failed'; exit 5 }
+ if (-not $KeepFrames) { Remove-Item $frames -Recurse -Force }
+ $kb = [int]((Get-Item $out).Length / 1KB)
+-Write-Host ("record: {0} ({1} KB, {2} frames, 1920x1080, 60 fps)" -f $out, $kb, $count)
++Write-Host ("record: {0} ({1} KB, {2} frames, {3}, 60 fps, start frame {4})" -f $out, $kb, $count, $(if ($Native) { '640x360 lossless' } else { '1920x1080' }), $start)

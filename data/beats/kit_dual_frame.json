@@ -1,0 +1,28 @@
+{
+ "id": "kit_dual_frame",
+ "kind": "scene",
+ "label": "KIT: TWO-TARGET FRAME",
+ "desc": "the view holds him and the boss both on screen and keeps them there",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "frame2",
+   "target": "boss",
+   "f": 90,
+   "in_f": 20
+  },
+  {
+   "op": "wait",
+   "f": 90
+  },
+  {
+   "op": "pan",
+   "target": "home",
+   "f": 14
+  },
+  {
+   "op": "wait",
+   "f": 14
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "_about": "The game's opening fall (docs/design/FINALE.md section 10): the same FallFrame, infinite life, one verb at a time, each asked for by a piece of debris. rooms/finale/opening.gd reads this. Text is placeholder (the story partner writes it); Whole px per tick. Run 15 D: it opens already falling (wake_f ticks of a tumble, input locked); push_wait_f / flail_f belong to the unused Run 13 push; showcase_hold_f = ticks on the end card before the showcase chain goes on. Run 15 D: each lesson has reps (done this many times, each on a new piece); between_f 50 -> 110 (a bot ran the whole opening in 12 s). Run 15 D (lead: more content, not padding): + drop (Down through a wide slab, twice) and duel (two thralls on one slab) before the grapple.",
+ "wake_f": 70,
+ "showcase_hold_f": 150,
+ "catch_hold_f": 45,
+ "parry_thrall": true,
+ "dark_sky": true,
+ "sky_color": "#100d18",
+ "catch_drop_px": 24,
+ "catch_rest_dy": 22,
+ "scroll_px_f": 2,
+ "first_px": 0,
+ "retire_top_px": 104,
+ "push_wait_f": 70,
+ "flail_f": 60,
+ "between_f": 30,
+ "lesson_max_f": 240,
+ "lessons": [
+  {
+   "id": "drift",
+   "verb": "",
+   "prompt": "LEFT / RIGHT",
+   "gap_x": 470,
+   "gap_w": 96,
+   "reps": 1
+  },
+  {
+   "id": "attack",
+   "verb": "attack",
+   "prompt": "ATTACK",
+   "reps": 1
+  },
+  {
+   "id": "parry",
+   "verb": "parry",
+   "prompt": "PARRY THE GOLD",
+   "reps": 1
+  }
+ ],
+ "end_text": "... and a hand caught him.",
+ "retries": 0,
+ "_r17": "Run 17 C (GG: 'tutorial in the sky needs to be way shorter', 'way too many platforms'): 3 lessons (move, attack, parry), each done on its first success (reps 1), no retries (a lesson not done in lesson_max_f moves on), 30 ticks between; the drift line is a short run of stones round the gap, not a full row. Was 8 lessons, x2 reps, 110 between.",
+ "line_reach_px": 144
+}

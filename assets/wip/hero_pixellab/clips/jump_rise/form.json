@@ -1,0 +1,81 @@
+{
+ "pass": true,
+ "fails": [],
+ "summary": {
+  "frames": 5,
+  "kind": "air",
+  "baseline_spread_px": 6,
+  "hist_intersection": 0.972,
+  "max_count_jump": 0.038,
+  "max_centre_jump_px": 2.72,
+  "heights": [
+   45,
+   47,
+   41,
+   37,
+   36
+  ]
+ },
+ "per_frame": [
+  {
+   "frame": 0,
+   "alpha_ok": true,
+   "height": 45,
+   "bottom": 59,
+   "count": 638,
+   "centre": [
+    31.39,
+    38.34
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 1,
+   "alpha_ok": true,
+   "height": 47,
+   "bottom": 59,
+   "count": 624,
+   "centre": [
+    31.75,
+    35.64
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 2,
+   "alpha_ok": true,
+   "height": 41,
+   "bottom": 56,
+   "count": 648,
+   "centre": [
+    30.38,
+    36.02
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 3,
+   "alpha_ok": true,
+   "height": 37,
+   "bottom": 54,
+   "count": 648,
+   "centre": [
+    30.22,
+    35.33
+   ],
+   "palette": 1.0
+  },
+  {
+   "frame": 4,
+   "alpha_ok": true,
+   "height": 36,
+   "bottom": 53,
+   "count": 642,
+   "centre": [
+    29.93,
+    35.16
+   ],
+   "palette": 1.0
+  }
+ ]
+}

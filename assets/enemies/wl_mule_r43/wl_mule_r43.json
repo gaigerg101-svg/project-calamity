@@ -1,0 +1,37 @@
+{
+ "cell": [
+  86,
+  88
+ ],
+ "anchor": [
+  44,
+  86
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  "rear": {
+   "row": 2,
+   "frames": 8,
+   "fps": 8,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 3,
+   "fps": 12,
+   "loop": false
+  }
+ },
+ "_about": "Run 43 lane E: wl_mule_r43: a PixelLab drawing, clips by animate_with_skeleton_v3 (tools/r43e/p_soldiers.py); Run 44 E: the rear redone (tools/r44e/m_mule44.py, p_mule44.py). Behind F2 BOSSES > R43 DRAWN SOLDIERS"
+}

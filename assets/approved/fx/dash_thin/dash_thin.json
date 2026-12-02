@@ -1,0 +1,222 @@
+{
+ "frames": [
+  {
+   "filename": "dash_thin a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 1",
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 2",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 3",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 4",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 5",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 6",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  },
+  {
+   "filename": "dash_thin a000 7",
+   "frame": {
+    "x": 350,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 2
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "dash_thin.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 400,
+   "h": 2
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/dash-thin",
+   "name": "Dash thin trail",
+   "fps": 30,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    50,
+    2
+   ],
+   "pivot": [
+    48,
+    0
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "steel,white",
+   "options": {}
+  }
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "_about": "Run 37 W: written by rooms/snow/_build/build_snow.py (the layout lives there). World px, y down, walk line y 320 on the flat pieces.",
+ "id": "mountain",
+ "top": -1080,
+ "bottom": 360,
+ "floor_y": 320,
+ "start_x": 200,
+ "start_y": -760,
+ "exit_pad_px": 24,
+ "chunks": [
+  {
+   "id": "mountain_0",
+   "path": "res://rooms/snow/chunks/mountain_0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "mountain_1",
+   "path": "res://rooms/snow/chunks/mountain_1.tscn",
+   "x0": 640,
+   "x1": 1280
+  },
+  {
+   "id": "mountain_2",
+   "path": "res://rooms/snow/chunks/mountain_2.tscn",
+   "x0": 1280,
+   "x1": 1920
+  },
+  {
+   "id": "mountain_3",
+   "path": "res://rooms/snow/chunks/mountain_3.tscn",
+   "x0": 1920,
+   "x1": 2560
+  }
+ ],
+ "next": "res://rooms/snow/boss/rimefang_arena.tscn",
+ "subs": [
+  {
+   "id": "s6",
+   "x0": 0,
+   "x1": 2560
+  }
+ ],
+ "gusts": [],
+ "shelters": [],
+ "drifts": [],
+ "checkpoints": [
+  {
+   "id": "cp_s6_0",
+   "x": 200,
+   "y": -760,
+   "pass": false,
+   "r": 100
+  },
+  {
+   "id": "cp_s6_bottom",
+   "x": 640,
+   "y": 320,
+   "pass": false,
+   "r": 160
+  },
+  {
+   "id": "cp_s6_door",
+   "x": 2200,
+   "y": -760,
+   "pass": false,
+   "r": 120
+  }
+ ],
+ "beats": [
+  {
+   "id": "s6_a",
+   "sub": "s6",
+   "x0": 0,
+   "x1": 2560,
+   "ask": "the mouth: a ledge in the wall, the dark below"
+  },
+  {
+   "id": "s6_b",
+   "sub": "s6",
+   "x0": 0,
+   "x1": 2560,
+   "ask": "the descent: eight ledges, a Bell, a Pilgrim"
+  },
+  {
+   "id": "s6_c",
+   "sub": "s6",
+   "x0": 0,
+   "x1": 2560,
+   "ask": "the cavern floor: the cub pair in the dark"
+  },
+  {
+   "id": "s6_d",
+   "sub": "s6",
+   "x0": 0,
+   "x1": 2560,
+   "ask": "the climb: chains and planks up the god's rib"
+  },
+  {
+   "id": "s6_e",
+   "sub": "s6",
+   "x0": 0,
+   "x1": 2560,
+   "ask": "the door: two Wardens, a lantern, her tracks (a Bell and a Wisp over the way)"
+  }
+ ],
+ "lights": [
+  {
+   "kind": "lantern",
+   "x": 2180,
+   "y": -804
+  },
+  {
+   "kind": "brazier",
+   "x": 560,
+   "y": -710
+  },
+  {
+   "kind": "brazier",
+   "x": 800,
+   "y": 290
+  },
+  {
+   "kind": "brazier",
+   "x": 1460,
+   "y": 290
+  },
+  {
+   "kind": "brazier",
+   "x": 2060,
+   "y": -790
+  },
+  {
+   "kind": "ichor",
+   "x": 500,
+   "y": 312,
+   "w": 260
+  },
+  {
+   "kind": "ichor",
+   "x": 800,
+   "y": 312,
+   "w": 260
+  },
+  {
+   "kind": "ichor",
+   "x": 1100,
+   "y": 312,
+   "w": 260
+  }
+ ],
+ "bands": [
+  {
+   "sub": "mountain",
+   "x0": 0,
+   "json": "res://art/arenas/snow/mountain/layers.json"
+  }
+ ],
+ "slots": [
+  {
+   "id": "SL4",
+   "sub": "s6",
+   "x": 2140,
+   "y": -760
+  }
+ ],
+ "joins": {},
+ "exit_rect": [
+  2440,
+  -900,
+  120,
+  140
+ ],
+ "stages": [
+  320,
+  -760
+ ],
+ "pits": [],
+ "plats": [
+  [
+   470,
+   -680,
+   180
+  ],
+  [
+   700,
+   -560,
+   180
+  ],
+  [
+   470,
+   -440,
+   180
+  ],
+  [
+   700,
+   -320,
+   180
+  ],
+  [
+   470,
+   -200,
+   180
+  ],
+  [
+   700,
+   -80,
+   180
+  ],
+  [
+   470,
+   40,
+   180
+  ],
+  [
+   700,
+   160,
+   180
+  ],
+  [
+   1560,
+   150,
+   110
+  ],
+  [
+   1720,
+   -10,
+   110
+  ],
+  [
+   1890,
+   -190,
+   110
+  ],
+  [
+   2000,
+   -390,
+   160
+  ],
+  [
+   1960,
+   -570,
+   110
+  ]
+ ],
+ "room_w": 2560,
+ "route": [
+  {
+   "op": "walk",
+   "x": 380
+  },
+  {
+   "op": "drop",
+   "x": 380,
+   "tx": 560,
+   "ty": -680
+  },
+  {
+   "op": "drop",
+   "x": 560,
+   "tx": 790,
+   "ty": -560
+  },
+  {
+   "op": "drop",
+   "x": 790,
+   "tx": 560,
+   "ty": -440
+  },
+  {
+   "op": "drop",
+   "x": 560,
+   "tx": 790,
+   "ty": -320
+  },
+  {
+   "op": "drop",
+   "x": 790,
+   "tx": 560,
+   "ty": -200
+  },
+  {
+   "op": "drop",
+   "x": 560,
+   "tx": 790,
+   "ty": -80
+  },
+  {
+   "op": "drop",
+   "x": 790,
+   "tx": 560,
+   "ty": 40
+  },
+  {
+   "op": "drop",
+   "x": 560,
+   "tx": 790,
+   "ty": 160
+  },
+  {
+   "op": "drop",
+   "x": 790,
+   "tx": 1040,
+   "ty": 320
+  },
+  {
+   "op": "goto",
+   "x": 1290
+  },
+  {
+   "op": "hook",
+   "x": 1290,
+   "rx": 1400,
+   "ry": 120,
+   "more": [
+    [
+     1590,
+     -50
+    ],
+    [
+     1780,
+     -230
+    ],
+    [
+     1960,
+     -420
+    ],
+    [
+     2110,
+     -610
+    ]
+   ],
+   "tx": 2160,
+   "ty": -760
+  },
+  {
+   "op": "goto",
+   "x": 2480
+  }
+ ],
+ "ground": [
+  [
+   [
+    0,
+    -760
+   ],
+   [
+    400,
+    -760
+   ]
+  ],
+  [
+   [
+    400,
+    320
+   ],
+   [
+    1500,
+    320
+   ]
+  ],
+  [
+   [
+    2100,
+    -760
+   ],
+   [
+    2560,
+    -760
+   ]
+  ]
+ ],
+ "ribbons": [],
+ "items": [
+  {
+   "k": "slot",
+   "x": 2140.0,
+   "y": -760.0,
+   "id": "SL4"
+  },
+  {
+   "k": "spawn",
+   "x": 790.0,
+   "y": -320.0,
+   "kind": "bell",
+   "id": "s6_a"
+  },
+  {
+   "k": "spawn",
+   "x": 790.0,
+   "y": -80.0,
+   "kind": "pilgrim",
+   "id": "s6_b"
+  },
+  {
+   "k": "spawn",
+   "x": 800.0,
+   "y": 320.0,
+   "kind": "cub",
+   "id": "s6_c"
+  },
+  {
+   "k": "spawn",
+   "x": 900.0,
+   "y": 320.0,
+   "kind": "cub",
+   "id": "s6_d"
+  },
+  {
+   "k": "ring",
+   "x": 1400.0,
+   "y": 120.0
+  },
+  {
+   "k": "ring",
+   "x": 1590.0,
+   "y": -50.0
+  },
+  {
+   "k": "ring",
+   "x": 1780.0,
+   "y": -230.0
+  },
+  {
+   "k": "ring",
+   "x": 1960.0,
+   "y": -420.0
+  },
+  {
+   "k": "ring",
+   "x": 2110.0,
+   "y": -610.0
+  },
+  {
+   "k": "spawn",
+   "x": 2330.0,
+   "y": -760.0,
+   "kind": "warden",
+   "id": "s6_f"
+  },
+  {
+   "k": "spawn",
+   "x": 2490.0,
+   "y": -760.0,
+   "kind": "warden",
+   "id": "s6_h"
+  },
+  {
+   "k": "spawn",
+   "x": 2080.0,
+   "y": -390.0,
+   "kind": "bell",
+   "id": "s6_g"
+  },
+  {
+   "k": "spawn",
+   "x": 2010.0,
+   "y": -390.0,
+   "kind": "wisp",
+   "id": "s6_e"
+  },
+  {
+   "k": "lantern",
+   "x": 2180.0,
+   "y": -760.0,
+   "id": "s6_door"
+  },
+  {
+   "k": "brazier",
+   "x": 560.0,
+   "y": -680.0,
+   "id": "b0"
+  },
+  {
+   "k": "brazier",
+   "x": 800.0,
+   "y": 320.0,
+   "id": "b1"
+  },
+  {
+   "k": "brazier",
+   "x": 1460.0,
+   "y": 320.0,
+   "id": "b2"
+  },
+  {
+   "k": "brazier",
+   "x": 2060.0,
+   "y": -760.0,
+   "id": "b3"
+  }
+ ]
+}

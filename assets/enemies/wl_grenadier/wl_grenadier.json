@@ -1,0 +1,43 @@
+{
+ "id": "wl_grenadier",
+ "cell": [
+  47,
+  47
+ ],
+ "anchor": [
+  22,
+  47
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 5,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 7,
+   "fps": 9,
+   "loop": true
+  },
+  "spit": {
+   "row": 2,
+   "frames": 9,
+   "fps": 12,
+   "loop": false
+  },
+  "hurt": {
+   "row": 3,
+   "frames": 6,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 4,
+   "frames": 7,
+   "fps": 10,
+   "loop": false
+  }
+ }
+}

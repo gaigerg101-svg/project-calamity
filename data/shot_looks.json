@@ -1,0 +1,68 @@
+{
+ "_about": "Run 38 lane E (rules P1, P2, P6). Every shooter kind -> its OWN look; every look -> its behaviour. A look is a baked sheet (assets/enemies/fx/shots/<look>.png + .json, made by tools/r38/e_looks.py from the pixelfx effect picked by eye: data/fx_picks.json key r38e_<look>) or a code drawing (code: true). tests/r38_e_shot_looks_test.gd holds: no two shooters share a look, every look has a behaviour, every baked look has its sheet and its pick.",
+ "default_on": true,
+ "looks": {
+  "ice_shard": {
+   "behaviour": "straight",
+   "pick": "r38e_ice_shard",
+   "note": "the Rime Wisp's frost needle: a faceted shard that spins, fast and straight along the line it showed"
+  },
+  "slow_beam": {
+   "behaviour": "sweep",
+   "code": true,
+   "pick": "r38e_slow_beam",
+   "note": "the Cairn Warden: a frost beam whose row sweeps slowly down to the floor"
+  },
+  "floor_wave": {
+   "behaviour": "floor",
+   "code": true,
+   "pick": "r38e_floor_wave",
+   "note": "the Prayer Bell's toll: a crimson crest crawls the ledge, ice spikes burst up behind it"
+  },
+  "gold_seed": {
+   "behaviour": "straight",
+   "pick": "r45m_gold_seed",
+   "note": "Run 45 M: the Gold Bloom's seed (the parry lesson): a slow gold comet, aimed, the only gold shot in the game (game/enemies/forest/gold_seed.gd)"
+  },
+  "seed_mote": {
+   "behaviour": "arc",
+   "pick": "r38e_seed_mote",
+   "note": "the Lantern Bloom's seed: a spiky crimson mote with a living tail, slow, arcs"
+  },
+  "sap_dart": {
+   "behaviour": "arc",
+   "code": true,
+   "note": "the Rot Serpent's sap glob: the Run 36 dart, now the boss's alone"
+  },
+  "root_glob": {
+   "behaviour": "arc",
+   "code": true,
+   "pick": "r39e_root_glob",
+   "note": "the Burrow Maw's spit: a knot of root with thorn tips that arcs and bursts into a patch of thorns where it lands (R39 THROWN LOOKS)"
+  },
+  "ore_chunk": {
+   "behaviour": "bounce",
+   "code": true,
+   "pick": "r39e_ore_chunk",
+   "note": "the Gullet Miner's thrown ore: a tumbling chunk with bronze veins that bounces ONCE, shown in two rings"
+  },
+  "bomb": {
+   "behaviour": "fuse",
+   "code": true,
+   "pick": "r39e_bomb",
+   "note": "the Grenadier's bomb: an iron ball with a spitting fuse that lands, sits in a solid ring that counts the fuse down in 4 steps, then blows"
+  }
+ },
+ "shooters": {
+  "snow_wisp": "ice_shard",
+  "snow_warden": "slow_beam",
+  "snow_bell": "floor_wave",
+  "forest_lantern_bloom": "seed_mote",
+  "forest_gold_bloom": "gold_seed",
+  "forest_rot_serpent": "sap_dart",
+  "forest_burrow_maw": "root_glob",
+  "gullet_miner": "ore_chunk",
+  "wl_grenadier": "bomb"
+ },
+ "thrown_default_on": true
+}

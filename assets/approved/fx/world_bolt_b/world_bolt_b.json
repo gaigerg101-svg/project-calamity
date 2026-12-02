@@ -1,0 +1,225 @@
+{
+ "frames": [
+  {
+   "filename": "world_bolt_b a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 1",
+   "frame": {
+    "x": 42,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 2",
+   "frame": {
+    "x": 84,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 3",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 4",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 5",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 6",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  },
+  {
+   "filename": "world_bolt_b a000 7",
+   "frame": {
+    "x": 294,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 202
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_bolt_b.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 336,
+   "h": 202
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/world_lightning_bolt",
+   "name": "World lightning bolt",
+   "fps": 30,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    42,
+    202
+   ],
+   "pivot": [
+    20,
+    0
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "steel",
+   "snap": "night,dusk,cloth_mid,lavender,steel,white",
+   "options": {
+    "seed": 5,
+    "dx": 20
+   }
+  }
+ }
+}

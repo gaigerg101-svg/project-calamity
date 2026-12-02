@@ -1,0 +1,199 @@
+{
+ "_about": "Run 31 F: the Deep Forest, the new rooms between the Forest's far edge and the Sapheart (docs/goal31/ITER_F.md). The same ForestRoom and far layers (each strip covers <= 3840 px as it is); its own chunks rooms/forest/chunks/d<N>.tscn. F2 WORLD > R31 DEEP FOREST.",
+ "floor_y": 320,
+ "land_drop_px": 0,
+ "exit_pad_px": 24,
+ "top": -40,
+ "bottom": 360,
+ "art_y0": -360,
+ "exit": "deep",
+ "start_x": 40,
+ "stream_ahead": 1,
+ "layers": [
+  {
+   "id": "p0",
+   "path": "res://art/arenas/forest/p0.png",
+   "scroll": 0.0,
+   "emit": false
+  },
+  {
+   "id": "gwf",
+   "path": "res://art/arenas/forest/gwf.png",
+   "scroll": 0.12,
+   "emit": false
+  },
+  {
+   "id": "l3",
+   "path": "res://art/arenas/forest/l3.png",
+   "scroll": 0.5,
+   "emit": false
+  },
+  {
+   "id": "l5",
+   "path": "res://art/arenas/forest/l5.png",
+   "scroll": 0.85,
+   "emit": false
+  },
+  {
+   "id": "fg",
+   "path": "res://art/arenas/forest/fg.png",
+   "scroll": 1.5,
+   "emit": false
+  }
+ ],
+ "chunks": [
+  {
+   "id": "d0",
+   "path": "res://rooms/forest/chunks/d0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "d1",
+   "path": "res://rooms/forest/chunks/d1.tscn",
+   "x0": 640,
+   "x1": 1600
+  },
+  {
+   "id": "d2",
+   "path": "res://rooms/forest/chunks/d2.tscn",
+   "x0": 1600,
+   "x1": 2240
+  },
+  {
+   "id": "d3",
+   "path": "res://rooms/forest/chunks/d3.tscn",
+   "x0": 2240,
+   "x1": 2880
+  },
+  {
+   "id": "d4",
+   "path": "res://rooms/forest/chunks/d4.tscn",
+   "x0": 2880,
+   "x1": 3840
+  },
+  {
+   "id": "d5",
+   "path": "res://rooms/forest/chunks/d5.tscn",
+   "x0": 3840,
+   "x1": 4480
+  }
+ ],
+ "grade": [
+  [
+   0,
+   0.58,
+   0.66,
+   0.76
+  ],
+  [
+   560,
+   0.58,
+   0.66,
+   0.76
+  ],
+  [
+   760,
+   0.9,
+   0.95,
+   1.05
+  ],
+  [
+   1500,
+   0.9,
+   0.95,
+   1.05
+  ],
+  [
+   1760,
+   1.1,
+   0.92,
+   0.78
+  ],
+  [
+   2240,
+   1.1,
+   0.92,
+   0.78
+  ],
+  [
+   2500,
+   0.8,
+   0.9,
+   1.0
+  ],
+  [
+   2880,
+   0.95,
+   1.0,
+   1.12
+  ],
+  [
+   3800,
+   0.95,
+   1.0,
+   1.12
+  ],
+  [
+   4000,
+   0.92,
+   0.92,
+   0.96
+  ],
+  [
+   4480,
+   0.92,
+   0.92,
+   0.96
+  ]
+ ],
+ "climb": [
+  [
+   2512,
+   261
+  ],
+  [
+   2454,
+   208
+  ],
+  [
+   2508,
+   150
+  ],
+  [
+   2457,
+   113
+  ],
+  [
+   2540,
+   82
+  ],
+  [
+   2580,
+   29
+  ]
+ ],
+ "climb_x": [
+  2430,
+  2624
+ ],
+ "bot_gaps": [
+  [
+   3180,
+   29,
+   1
+  ],
+  [
+   3586,
+   29,
+   0
+  ]
+ ],
+ "top_zones": [
+  {
+   "x0": 2400,
+   "x1": 3860,
+   "top": -170
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://rooms/story/spaces/story_space.gd" id="1_space"]
+[ext_resource type="Script" path="res://game/story/shot_mover.gd" id="2_mover"]
+[ext_resource type="Script" path="res://game/world/town/home_ambience.gd" id="w_home_amb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wl"]
+size = Vector2(6, 124)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wr"]
+size = Vector2(14, 124)
+
+[node name="Home28" type="Node2D"]
+script = ExtResource("1_space")
+space_id = "home28"
+room_w = 720
+
+[node name="FloorY" type="Marker2D" parent="."]
+position = Vector2(344, 320)
+
+[node name="HeroSpot" type="Marker2D" parent="."]
+position = Vector2(250, 320)
+
+[node name="CorvinSpot" type="Marker2D" parent="."]
+position = Vector2(528, 320)
+
+[node name="Door" type="Marker2D" parent="."]
+position = Vector2(654, 320)
+
+[node name="ObjCot" type="Marker2D" parent="."]
+position = Vector2(255, 320)
+
+[node name="ObjPortrait" type="Marker2D" parent="."]
+position = Vector2(480, 320)
+
+[node name="ObjSword" type="Marker2D" parent="."]
+position = Vector2(150, 320)
+
+[node name="CamLeft" type="Marker2D" parent="."]
+position = Vector2(320, 196)
+
+[node name="CamRight" type="Marker2D" parent="."]
+position = Vector2(400, 196)
+
+[node name="ChimneySmoke" type="Node2D" parent="."]
+position = Vector2(579, 84)
+script = ExtResource("2_mover")
+kind = "smoke"
+count = 1
+area = Rect2(0, 0, 1, 1)
+color = Color(0.4627, 0.4235, 0.5961, 1)
+color2 = Color(0.2902, 0.2549, 0.4, 1)
+speed = 0.45
+seed_n = 41
+
+[node name="HearthEmbers" type="Node2D" parent="."]
+position = Vector2(573, 304)
+script = ExtResource("2_mover")
+kind = "embers"
+count = 3
+area = Rect2(-6, 0, 12, 1)
+color = Color(0.7608, 0.4039, 0.3294, 1)
+color2 = Color(0.4784, 0.2471, 0.2824, 1)
+speed = 0.35
+seed_n = 43
+
+[node name="HomeAmbience" type="Node2D" parent="."]
+script = ExtResource("w_home_amb")
+hearth_fire = Rect2(564, 300, 18, 18)
+window_light = Rect2(256, 146, 110, 112)
+lamp = Vector2(498, 291)
+motes = 8
+shaft_png = "res://art/arenas/home28/play.png"
+
+[node name="HouseWalls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="WallLeft" type="CollisionShape2D" parent="HouseWalls"]
+position = Vector2(23, 258)
+shape = SubResource("RectangleShape2D_wl")
+
+[node name="WallRight" type="CollisionShape2D" parent="HouseWalls"]
+position = Vector2(699, 258)
+shape = SubResource("RectangleShape2D_wr")

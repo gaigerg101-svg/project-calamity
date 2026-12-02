@@ -1,0 +1,260 @@
+{
+ "cell": [
+  67,
+  62
+ ],
+ "anchor": [
+  32,
+  60
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": true,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "raw": true
+  }
+ },
+ "extra": [
+  {
+   "png": "fencer_atk_r54.png",
+   "cell": [
+    98,
+    67
+   ],
+   "anchor": [
+    34,
+    62
+   ],
+   "clips": {
+    "thrust_tell": {
+     "row": 0,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      11
+     ],
+     "raw": true
+    },
+    "thrust2_tell": {
+     "row": 1,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      5,
+      5,
+      5,
+      9
+     ],
+     "raw": true
+    },
+    "thrust_strike": {
+     "row": 2,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      2,
+      1
+     ],
+     "raw": true
+    },
+    "thrust_recover": {
+     "row": 3,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "raw": true
+    },
+    "finisher_tell": {
+     "row": 4,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      3,
+      4,
+      4,
+      4,
+      1,
+      11
+     ],
+     "raw": true
+    },
+    "finisher_strike": {
+     "row": 5,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      3,
+      3,
+      2
+     ],
+     "raw": true
+    },
+    "finisher_recover": {
+     "row": 6,
+     "frames": 8,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      11,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "sweep_tell": {
+     "row": 7,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      11
+     ],
+     "raw": true
+    },
+    "sweep_strike": {
+     "row": 8,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      2
+     ],
+     "raw": true
+    },
+    "sweep_recover": {
+     "row": 9,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      11,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt": {
+     "row": 10,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "hurt_back": {
+     "row": 11,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      6,
+      4,
+      4
+     ],
+     "raw": true
+    },
+    "parried": {
+     "row": 12,
+     "frames": 4,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      8,
+      6,
+      6
+     ],
+     "raw": true
+    },
+    "death": {
+     "row": 13,
+     "frames": 8,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      8
+     ],
+     "raw": true
+    }
+   }
+  }
+ ],
+ "_about": "Run 55 lane N: tools/r55n/fencer55.py (the Rime Fencer on a jointed rig: upper arm / forearm, thigh / shin, hem; the plate painted in behind them by PixelLab inpaint N01; the body is Run 54's PixelLab candidate 6, our Snow style)"
+}

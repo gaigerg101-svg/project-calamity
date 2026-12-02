@@ -1,0 +1,20 @@
+{
+ "_about": "key -> take file, or [queue name, fallback file]: the queue's take (captures/r64/done.txt) when it is done, else the fallback (same seed, same frames: Movie Maker takes are deterministic)",
+ "fall": "desire_3_20261202_092119.mkv",
+ "mapF": "forest_edge_20261202_085619.mkv",
+ "mapS": "snow_s1_20261202_085701.mkv",
+ "mapW": "wasteland_w1_20261202_085738.mkv",
+ "mapC": "cairnspire_r59_20261202_085817.mkv",
+ "spar": "t59_10_20261202_091224.mkv",
+ "forest": ["forest2", "forest_wake_sword_20261202_091405.mkv"],
+ "snow": ["snow2", "snow_s1_bow_20261202_091549.mkv"],
+ "waste": ["waste2", "wasteland_w1_magic_20261202_091643.mkv"],
+ "aurora": ["aurora2", "snow_s5_20261202_091800.mkv"],
+ "climb": ["serpkill2", "sapheart_magic_20261202_092010.mkv"],
+ "grapple": ["serpkill2", "sapheart_magic_20261202_092010.mkv"],
+ "serpent": ["serp3", "sapheart_sword_20261202_090839.mkv"],
+ "rime": ["rime3", "snow_boss49_bow_20261202_092431.mkv"],
+ "iron": ["iron3", "wasteland_r57_sword_20261202_092546.mkv"],
+ "hm": ["hm3", "cairnspire_r59_hall_magic_20261202_085857.mkv"],
+ "kneel": ["kneel2", "cairnspire_r59_hall_sword_20261202_091117.mkv"]
+}

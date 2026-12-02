@@ -1,0 +1,6 @@
+{
+ "_about": "Run 56 lane T (row r56_tutorial; docs/goal56/LESSONS.md F1-F4, ANSWERS 6: measured first, changed only where the probe or a reader showed a miss). Read by game/world/r56/r56_forest_lessons.gd. F3 (the shrine): the TOUCH cap as he arrives (today only after he walked 50 px PAST it, forest_level.gd _shrine_cap_tick): touch_arrive_px = how near the shrine the cap stands up. F1 (the Mawroot), F2 (the Gold Bloom, CLEAR by both baseline readers) and F4 (the DASH cap: a probe artifact, re-measured) are unchanged: their fields stay at today's (0 / \"\").",
+ "touch_arrive_px": 170,
+ "mawroot_first_meet_wait_px": 0,
+ "bloom_first_meet_cap_at": ""
+}

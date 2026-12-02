@@ -1,0 +1,30 @@
+{
+ "png": "ram_r54.png",
+ "cell": [
+  76,
+  65
+ ],
+ "anchor": [
+  41,
+  64
+ ],
+ "clips": {
+  "charge_strike_r54": {
+   "row": 0,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "holds": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "raw": true,
+   "loop_from": 0
+  }
+ },
+ "_about": "Run 54 lane E: tools/r54e/ram54.py (the charge gallop redone on ram52's rig); loaded by EnemyArt only with F2 WORLD > R54 ENEMY ATTACKS ON (key |r54)"
+}

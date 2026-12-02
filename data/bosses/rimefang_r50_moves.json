@@ -1,0 +1,303 @@
+{
+  "_about": "RIMEFANG'S NEW MOVES, Run 50 lane N (GG 25 Nov after Run 49: 'more attacks'). Laid over the move table (data/bosses/rimefang_r46.json, and rimefang_r49.json in the den) by RimefangR46.r46_data() ONLY while F2 SNOW BOSS > R50 NEW ATTACKS is ON: dictionaries merge by key, arrays and numbers REPLACE (so a links array is restated in full), keys starting with '_' are notes. Code: game/bosses/snow/r50/r50_moves.gd (R50Moves); clips n_* in assets/bosses/rimefang_r50/ (tools/r50n/tracks_new.py, the Run 49 rig: never a redraw). Each new move appears from phase 2 on; phase 1 teaches the tail sweep once (its own row, a one-use cooldown). Every tell is >= 36 ticks every time (first = learned: never shortened by learning). 60 Hz ticks.",
+  "moves": {
+    "claw_string": {
+      "_about": "the claws' links restated in full (the den's list + the tail sweep; flame_pounce and bounce_ball are den rows: in the shaft they do not exist and weigh nothing)",
+      "links": [
+        "line_pounce",
+        "flame_pounce",
+        "ground_slam",
+        "wall_launch",
+        "ice_lances",
+        "bounce_ball",
+        "tail_sweep",
+        "tail_sweep_teach"
+      ]
+    },
+    "tail_sweep": {
+      "_about": "THE TAIL SWEEP: he plants, the tail coils high over his back (60 ticks, lengthened from 40 by the lead's leave: a crimson ring on the floor at the tail's reach from the first tell tick; at hot_k of the tell the SECOND CUE: the tail snaps to its highest point and the ring flashes, then stays solid with hot caps), then he spins on the spot and the 5-link tail sweeps low in a full circle round him (behind first, under him, out on the hero's side) and he ends facing away. Counter: jump it (the hitbox is a band_h px band on the floor) or stay outside the ring. Strike ticks (0-based): hit_back = low behind him, hit_all = passing under him (the whole floor round him), hit_front = low on the hero's side (the clip n_tail is built to these ticks: strike 14 = 1+2+1+1+3+1+1+1+1+1+1).",
+      "kind": "tail",
+      "clip": "n_tail",
+      "attack": true,
+      "tell": [
+        60,
+        60
+      ],
+      "strike_f": 14,
+      "recover_f": 30,
+      "reach_px": 150,
+      "band_h": 30,
+      "inner_px": 20,
+      "hit_back": [
+        1,
+        3
+      ],
+      "hit_all": [
+        3,
+        5
+      ],
+      "hit_front": [
+        5,
+        9
+      ],
+      "reach": [
+        0,
+        150
+      ],
+      "spot_dx": 80,
+      "height": "ground",
+      "footing": [
+        "floor",
+        "ledge"
+      ],
+      "tags": [
+        "melee"
+      ],
+      "weight": [
+        0,
+        2,
+        2
+      ],
+      "cooldown_f": 240,
+      "opener": true,
+      "finisher": true,
+      "links": [
+        "line_pounce",
+        "claw_string"
+      ],
+      "counter": [
+        "jump",
+        "stay_out"
+      ],
+      "damage": 1,
+      "knock": [
+        220,
+        -160
+      ],
+      "hot_k": 0.4
+    },
+    "tail_sweep_teach": {
+      "_about": "Phase 1 teaches the tail sweep ONCE (cooldown_f outlasts any fight): the same move with a 68-tick tell and a double ring.",
+      "kind": "tail",
+      "clip": "n_tail",
+      "attack": true,
+      "teach": true,
+      "tell": [
+        68,
+        68
+      ],
+      "strike_f": 14,
+      "recover_f": 30,
+      "reach_px": 150,
+      "band_h": 30,
+      "inner_px": 20,
+      "hit_back": [
+        1,
+        3
+      ],
+      "hit_all": [
+        3,
+        5
+      ],
+      "hit_front": [
+        5,
+        9
+      ],
+      "reach": [
+        0,
+        150
+      ],
+      "spot_dx": 80,
+      "height": "ground",
+      "footing": [
+        "floor",
+        "ledge"
+      ],
+      "tags": [
+        "melee"
+      ],
+      "weight": [
+        5,
+        0,
+        0
+      ],
+      "cooldown_f": 999999,
+      "opener": true,
+      "finisher": true,
+      "links": [
+        "line_pounce",
+        "claw_string"
+      ],
+      "counter": [
+        "jump",
+        "stay_out"
+      ],
+      "damage": 1,
+      "knock": [
+        220,
+        -160
+      ],
+      "hot_k": 0.4
+    },
+    "charge_rake": {
+      "_about": "THE CHARGE RAKE: a 40-tick crouch-and-growl (n_charge) with a crimson streak on the floor along his line from the first tell tick (chevrons point the way; the end follows the hero until lock_f before the run, then fixed: never re-aimed), then a gallop at speed px/tick (launch = the first ticks' px) that ends in ONE rake (rake1's strike, the claws' box) rake_at_px before the line's end. The run's body box is run_box [w, h] standing 8 px off the floor (a full jump clears it). Counter: jump over him, or hook up; his back is open after the rake.",
+      "kind": "charge",
+      "clip": "n_charge",
+      "rake_clip": "rake1",
+      "attack": true,
+      "tell": [
+        40,
+        40
+      ],
+      "lock_f": 10,
+      "speed": 7.0,
+      "launch": [
+        4.0,
+        6.0
+      ],
+      "launch_draw_f": 5,
+      "overshoot_px": 170,
+      "min_run_px": 360,
+      "max_run_px": 800,
+      "rake_at_px": 50,
+      "max_run_f": 110,
+      "streak_from_px": 70,
+      "run_box": [
+        64,
+        42
+      ],
+      "rake_f": 12,
+      "active_f": 4,
+      "lunge_px": 24,
+      "box_reach": 92,
+      "box_h": 80,
+      "recover_f": 30,
+      "reach": [
+        280,
+        640
+      ],
+      "spot_dx": 380,
+      "height": "ground",
+      "footing": [
+        "floor"
+      ],
+      "tags": [
+        "closer"
+      ],
+      "weight": [
+        0,
+        3,
+        3
+      ],
+      "cooldown_f": 240,
+      "opener": true,
+      "finisher": true,
+      "links": [
+        "claw_string",
+        "tail_sweep"
+      ],
+      "counter": [
+        "jump",
+        "grapple_out"
+      ],
+      "damage": 1,
+      "knock": [
+        240,
+        -160
+      ]
+    },
+    "wall_swipe": {
+      "_about": "THE WALL SWIPE (the leftover): he runs to the wall face nearest the hero (within wall_max_px of him and inside his view, else the move gives up in POSITION), clings and climbs cling_dy (the cling clip), a crimson zone on the floor from the wall's base (start_px) out reach_px with slash hatches from the first tell tick, the second cue at hot_k (the zone flashes, then hot caps); then the drop to the wall's base (<= drop_px_f px a tick, rake1's swipe on the flight path, the body box) and a low skid-rake out along the zone at slide_px_f (band_h px high at his front paws). Counter: jump the low rake as it reaches you, stand beyond the zone, or hook up.",
+      "kind": "wallswipe",
+      "clip": "rake1",
+      "rake_clip": "rake1",
+      "attack": true,
+      "tell": [
+        48,
+        48
+      ],
+      "hot_k": 0.375,
+      "wall_max_px": 220,
+      "cling_dy": 120,
+      "climb_px_f": 7.5,
+      "start_px": 30,
+      "reach_px": 240,
+      "drop_f": 16,
+      "drop_px_f": 7.5,
+      "apex": 10,
+      "slide_px_f": 7.5,
+      "slide_k": 0.6,
+      "band_h": 36,
+      "slide_box_px": 80,
+      "box_w": 48,
+      "box_h": 44,
+      "recover_f": 30,
+      "reach": [
+        0,
+        420
+      ],
+      "spot_dx": 0,
+      "height": "ground",
+      "footing": [
+        "floor"
+      ],
+      "tags": [
+        "area"
+      ],
+      "weight": [
+        0,
+        3,
+        3
+      ],
+      "cooldown_f": 300,
+      "opener": true,
+      "finisher": true,
+      "links": [
+        "claw_string",
+        "line_pounce"
+      ],
+      "counter": [
+        "jump",
+        "stay_out",
+        "grapple_out"
+      ],
+      "damage": 1,
+      "knock": [
+        220,
+        -160
+      ]
+    }
+  },
+  "fallback_clips": {
+    "n_tail": {
+      "strip": "pant",
+      "tell": [
+        0,
+        3
+      ],
+      "strike": [
+        3,
+        7
+      ],
+      "recover": [
+        7,
+        0
+      ]
+    },
+    "n_charge": {
+      "strip": "coil",
+      "tell": [
+        0,
+        3
+      ],
+      "strike": [
+        0,
+        0
+      ],
+      "recover": [
+        0,
+        3
+      ]
+    }
+  }
+}

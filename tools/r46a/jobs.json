@@ -1,0 +1,403 @@
+{
+ "pounce_c1": {
+  "job": "b4d675b8-6ea9-4a40-b52a-7504b1ed2df0",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46101,
+  "canvas": "256x176"
+ },
+ "pounce_c2": {
+  "job": "86644aff-689a-4bb6-ba24-4cf03187ada9",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46102,
+  "canvas": "256x176"
+ },
+ "pounce_c3": {
+  "job": "24c9331a-6222-4a67-b22e-e4ca9bd523e8",
+  "tool": "animate_image_pixminimax",
+  "frames": 40,
+  "gens": 4,
+  "seed": 46103,
+  "canvas": "256x176"
+ },
+ "pounce_a1A": {
+  "job": "e20326f1-8507-4d94-9eda-50532e64e133",
+  "tool": "animate_with_skeleton_v3",
+  "frames": 15,
+  "gens": 4,
+  "seed": 46201,
+  "canvas": "256x176"
+ },
+ "pounce_a1B": {
+  "job": "efa8c266-26a3-4dde-b0ed-0750d5c95572",
+  "tool": "animate_with_skeleton_v3",
+  "frames": 15,
+  "gens": 4,
+  "seed": 46211,
+  "canvas": "256x176"
+ },
+ "walk_w1": {
+  "job": "d9e88a15-c359-4702-9915-7bf0c8760d84",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46301,
+  "canvas": "256x176"
+ },
+ "walk_w2": {
+  "job": "6ea290e8-946e-4eff-af3d-d6b997ab85ba",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46302,
+  "canvas": "256x176"
+ },
+ "idle_i1": {
+  "job": "d1b9679b-4eca-4421-8e68-1470b8506254",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46311,
+  "canvas": "256x176"
+ },
+ "idle_i2": {
+  "job": "27e14ada-0d35-4660-b049-89efa84f4f71",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46312,
+  "canvas": "256x176"
+ },
+ "rake_r1": {
+  "job": "37ac2770-1791-45f7-9f55-a999fee289ac",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46321,
+  "canvas": "256x176"
+ },
+ "rake_r2": {
+  "job": "9fcbed63-916f-4604-8989-c272d93d98e4",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46322,
+  "canvas": "256x176"
+ },
+ "roar_o1": {
+  "job": "894f2f66-1d8e-46f9-ac87-e93e83bf7c14",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 4,
+  "seed": 46331,
+  "canvas": "256x240"
+ },
+ "roar_o2": {
+  "job": "9f671a2d-e687-4cf8-b24f-e0808e7b9098",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 4,
+  "seed": 46332,
+  "canvas": "256x240"
+ },
+ "slam_s1": {
+  "job": "09873040-8f38-4bcb-b5ff-a46f62fdde8a",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 4,
+  "seed": 46341,
+  "canvas": "256x240"
+ },
+ "slam_s2": {
+  "job": "7e5d537b-071f-45b5-af10-dbdea3f098e5",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 4,
+  "seed": 46342,
+  "canvas": "256x240"
+ },
+ "rake1_k1": {
+  "job": "26582d02-f3bc-43e8-8da9-eb9a53304b5d",
+  "tool": "animate_image_pixminimax",
+  "frames": 20,
+  "gens": 2,
+  "seed": 46351,
+  "canvas": "256x176"
+ },
+ "rake1_k2": {
+  "job": "d642926e-0844-4dc0-abee-22294119235a",
+  "tool": "animate_image_pixminimax",
+  "frames": 20,
+  "gens": 2,
+  "seed": 46352,
+  "canvas": "256x176"
+ },
+ "stagger_t1": {
+  "job": "c75d7b72-5139-4e43-ab4c-0b0f01ed3cf9",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46361,
+  "canvas": "256x176"
+ },
+ "stagger_t2": {
+  "job": "5a984a1c-5317-4852-a108-1dfda9fea21b",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46362,
+  "canvas": "256x176"
+ },
+ "ridden_d1": {
+  "job": "e5a588e9-4eeb-4f3f-a0a9-d747b7b3fda0",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46371,
+  "canvas": "256x176"
+ },
+ "ridden_d2": {
+  "job": "3246da7c-e6b5-49c4-bcf9-2a5c9f3a3b97",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46372,
+  "canvas": "256x176"
+ },
+ "throw_h1": {
+  "job": "d80c47a3-ea08-418d-94c6-2121c39f9438",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46381,
+  "canvas": "256x176"
+ },
+ "throw_h2": {
+  "job": "025fa8ed-676b-421f-b85c-ecdff0a060bd",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46382,
+  "canvas": "256x176"
+ },
+ "death_x1": {
+  "job": "2d405b97-7d20-4111-886b-433a58e85048",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46391,
+  "canvas": "256x176"
+ },
+ "death_x2": {
+  "job": "3701367d-912f-4a59-af23-e22d58c7ed14",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46392,
+  "canvas": "256x176"
+ },
+ "roar_ib1": {
+  "job": "ca077c44-b49b-45b3-844c-94ceef7a6f0d",
+  "tool": "animate_image_pixminimax",
+  "frames": 4,
+  "gens": 1,
+  "seed": 46333,
+  "canvas": "256x240",
+  "between": "roar_o2 f6->f7"
+ },
+ "roar_ib2": {
+  "job": "4470bdc4-dfec-444e-8d38-aa7e1de9ebb7",
+  "tool": "animate_image_pixminimax",
+  "frames": 8,
+  "gens": 1,
+  "seed": 46334,
+  "canvas": "256x240",
+  "between": "roar_o2 f27->f29"
+ },
+ "rake1_ib": {
+  "job": "284b2d3c-ef3d-4f77-ad6d-bbffe5b3e244",
+  "tool": "animate_image_pixminimax",
+  "frames": 4,
+  "gens": 1,
+  "seed": 46353,
+  "canvas": "256x176",
+  "between": "rake1_k2 f9->f11"
+ },
+ "plea_p1": {
+  "job": "3a0b96ac-f102-408f-987e-81022d824490",
+  "tool": "animate_image_pixminimax",
+  "frames": 12,
+  "gens": 1,
+  "seed": 46393,
+  "canvas": "256x176",
+  "from": "death_x2 f24 (both ends)"
+ },
+ "plea_p2": {
+  "job": "c07bb4ad-9133-4a37-8f32-c80b2b4ae4c4",
+  "tool": "animate_image_pixminimax",
+  "frames": 12,
+  "gens": 1,
+  "seed": 46394,
+  "canvas": "256x176",
+  "from": "death_x2 f24 (both ends)"
+ },
+ "death_d3": {
+  "job": "12b5fd16-a04b-4de4-9024-5261c7c632c4",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 2,
+  "seed": 46395,
+  "canvas": "256x176",
+  "from": "death_x2 f24 -> f32"
+ },
+ "stagger_ib1": {
+  "job": "e8855467-1332-44f2-bec2-eea55987ce00",
+  "tool": "animate_image_pixminimax",
+  "frames": 8,
+  "gens": 1,
+  "seed": 46363,
+  "canvas": "256x176",
+  "between": "stagger_t2 f7->f10"
+ },
+ "stagger_ib2": {
+  "job": "6d40285e-078a-47f6-ae6e-49d227752b37",
+  "tool": "animate_image_pixminimax",
+  "frames": 8,
+  "gens": 1,
+  "seed": 46364,
+  "canvas": "256x176",
+  "between": "stagger_t2 f28->f31"
+ },
+ "rake1_rec1": {
+  "job": "bbc275f9-f4ae-4bfc-b844-e2cb17927931",
+  "tool": "animate_image_pixminimax",
+  "frames": 12,
+  "gens": 1,
+  "seed": 46354,
+  "canvas": "256x176",
+  "from": "rake1_k2 f12 -> body"
+ },
+ "rake1_rec2": {
+  "job": "f44d2ee1-bfcf-47b8-b3a4-7821f640f973",
+  "tool": "animate_image_pixminimax",
+  "frames": 12,
+  "gens": 1,
+  "seed": 46355,
+  "canvas": "256x176",
+  "from": "rake1_k2 f12 -> body"
+ },
+ "death_ib1": {
+  "job": "b7d0c809-cf64-446b-87ce-19d4602403ed",
+  "tool": "animate_image_pixminimax",
+  "frames": 4,
+  "gens": 1,
+  "seed": 46396,
+  "canvas": "256x176",
+  "note": "not used"
+ },
+ "death_ib2": {
+  "job": "3ae79bef-842d-491f-a022-b4e63ddd7152",
+  "tool": "animate_image_pixminimax",
+  "frames": 4,
+  "gens": 1,
+  "seed": 46397,
+  "canvas": "256x176",
+  "note": "not used"
+ },
+ "roll_m1": {
+  "job": "14ac8ef8-8fa7-4913-94c6-8e8d30f6fae5",
+  "tool": "animate_image_pixminimax",
+  "frames": 32,
+  "gens": 3,
+  "seed": 46401,
+  "canvas": "256x176"
+ },
+ "roll_m2": {
+  "job": "2c352935-48ad-4e65-9412-ad496d070fa7",
+  "tool": "animate_image_pixminimax",
+  "frames": 40,
+  "gens": 4,
+  "seed": 46402,
+  "canvas": "256x176"
+ },
+ "roll_v1": {
+  "job": "5a354c09-c38e-4d36-97e7-e1c86961ff83",
+  "tool": "animate_with_skeleton_v3",
+  "frames": 12,
+  "gens": 3,
+  "seed": 46411,
+  "canvas": "256x176",
+  "keypoints": "tools/r46a/motion/roll_tumble.json"
+ },
+ "cling_g1": {
+  "job": "2ce2418d-ac1f-49b4-8e1f-2ee6d5498328",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 1,
+  "seed": 46421,
+  "canvas": "160x224",
+  "from": "rimefang_r45/src/cling_single_backup.png (both ends)"
+ },
+ "cling_g2": {
+  "job": "54438578-d135-46bf-b3a6-15fead138722",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 1,
+  "seed": 46422,
+  "canvas": "160x224",
+  "from": "rimefang_r45/src/cling_single_backup.png (both ends)"
+ },
+ "slam_rear": {
+  "job": "cc5b6d1b-7969-4d2a-8da5-c33dc2dd1aa4",
+  "tool": "animate_image_pixminimax",
+  "frames": 8,
+  "gens": 1,
+  "seed": 46343,
+  "canvas": "256x240",
+  "between": "slam_s1 f11->f19 (the reared hold, lead note)"
+ },
+ "climb_c1": {
+  "job": "fa730c4f-1d8d-4ebe-8565-625f819258bb",
+  "tool": "animate_image_pixminimax",
+  "frames": 16,
+  "gens": 1,
+  "seed": 46431,
+  "canvas": "160x224",
+  "from": "rimefang_r45/src/cling_single_backup.png (both ends)"
+ },
+ "walk_w3": {
+  "job": "d008e747-5e00-41f0-8d72-f769f8aadd4d",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46303,
+  "canvas": "256x176"
+ },
+ "walk_w4": {
+  "job": "37bbfb28-fd24-46bf-b98f-9750bca70204",
+  "tool": "animate_image_pixminimax",
+  "frames": 24,
+  "gens": 2,
+  "seed": 46304,
+  "canvas": "256x176"
+ },
+ "throw_h3": {
+  "job": "8328d3c9-8491-4171-b88d-fbc2165b380d",
+  "tool": "animate_image_pixminimax",
+  "frames": 20,
+  "gens": 2,
+  "seed": 46383,
+  "canvas": "256x176"
+ },
+ "throw_h4": {
+  "job": "d4c79142-4fd8-456a-8a4a-a1a98ce6b0a2",
+  "tool": "animate_image_pixminimax",
+  "frames": 20,
+  "gens": 2,
+  "seed": 46384,
+  "canvas": "256x176"
+ }
+}

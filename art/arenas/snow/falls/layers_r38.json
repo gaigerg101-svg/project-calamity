@@ -1,0 +1,33 @@
+{
+ "_about": "Run 38 W: Run 37's falls bands with the soft-edged wall (tools/r38w/falls_r38.py). Run 40 A: the Falls climb two more stages (top -1800 -> -2940): the curtain's scroll 0.3 -> 0.186 (y -548) and the sky's 0.0117 -> 0.004 (y -12) so both still cover the view from the foot (cam top 0) to the new top (cam top -2940).",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/falls/sky_warm.png",
+   "scroll": 0.004,
+   "x": 0,
+   "y": -12
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/falls/sky_cool.png",
+   "scroll": 0.004,
+   "x": 0,
+   "y": -12
+  },
+  {
+   "id": "far",
+   "path": "res://art/arenas/snow/falls/far.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": -216
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/falls/mid_r45.png",
+   "scroll": 0.186,
+   "x": 0,
+   "y": -548
+  }
+ ]
+}

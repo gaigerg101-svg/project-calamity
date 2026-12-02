@@ -1,0 +1,152 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "drawings": [
+  {
+   "name": "hang_0",
+   "src": "takes/r12_ledge_d/warm/f01.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_1",
+   "src": "takes/r12_ledge_d/warm/f02.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_2",
+   "src": "takes/r12_ledge_d/warm/f03.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_3",
+   "src": "takes/r12_ledge_d/warm/f04.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_4",
+   "src": "takes/r12_ledge_d/warm/f05.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_5",
+   "src": "takes/r12_ledge_d/warm/f04.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_6",
+   "src": "takes/r12_ledge_d/warm/f03.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  },
+  {
+   "name": "hang_7",
+   "src": "takes/r12_ledge_d/warm/f02.png",
+   "hold": 7,
+   "shift": [
+    -5,
+    9
+   ]
+  }
+ ],
+ "loop": true,
+ "holds": [
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7
+ ],
+ "ticks": 56,
+ "clip": "grapple_hang_ledge",
+ "feet_x": [
+  20.0,
+  15.2,
+  13.5,
+  12.5,
+  13.0,
+  12.5,
+  13.5,
+  15.2
+ ],
+ "front_foot_x": [
+  20.0,
+  15.2,
+  13.5,
+  12.5,
+  13.0,
+  12.5,
+  13.5,
+  15.2
+ ],
+ "grip": [
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ],
+  [
+   0,
+   -43
+  ]
+ ],
+ "about": "Run 12 lane B: tools/pixellab/r12_clips.py (grip = top of the rope fist, anchor-relative, facing right; wall = the side that touches the wall)"
+}

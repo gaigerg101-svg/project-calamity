@@ -1,0 +1,105 @@
+{
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  62
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 2,
+   "fps": 2,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 6,
+   "fps": 7,
+   "loop": false
+  },
+  "attack": {
+   "row": 2,
+   "frames": 2,
+   "fps": 8,
+   "loop": false
+  },
+  "open": {
+   "row": 3,
+   "frames": 2,
+   "fps": 3,
+   "loop": true
+  },
+  "hurt": {
+   "row": 4,
+   "frames": 2,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 5,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 37 lane E: snow_warden, tools/r37/e_enemy_art.py (one PixelLab drawing, the clips made from it)",
+ "extra": [
+  {
+   "png": "warden_r45.png",
+   "cell": [
+    64,
+    80
+   ],
+   "anchor": [
+    32,
+    78
+   ],
+   "clips": {
+    "beam_tell": {
+     "row": 0,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    },
+    "beam_fire": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": true,
+     "holds": [
+      4,
+      5,
+      5
+     ],
+     "raw": true,
+     "loop_from": 1
+    },
+    "beam_open": {
+     "row": 2,
+     "frames": 6,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      12,
+      12,
+      12,
+      10,
+      10,
+      8
+     ]
+    }
+   }
+  }
+ ]
+}

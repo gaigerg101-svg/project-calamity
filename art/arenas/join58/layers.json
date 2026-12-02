@@ -1,0 +1,40 @@
+{
+ "_about": "Run 58 Y (WORLD > R58 JOIN, the lead 14:10): the Snow-to-Wasteland join's FAR band replaced by the ridge's new far (the moonlit range, its rose afterglow and beacons: the warm side leads into the Wasteland's dusk); today's far.png ended at x 717 in a dithered striped block (the audit's 'two striped placeholder columns', still 0756 x 420-502) and carried a see-through dithered rib (0760). The sky dissolve, the mid (the Rib Gate's solid rib), the near band: today's. Written by hand from art/arenas/snow/join/layers.json. The far is the ridge far quieted (luminance 0.06-0.46: far_j58.png) beside the Wasteland's ash.",
+ "layers": [
+  {
+   "id": "sky_warm",
+   "path": "res://art/arenas/snow/join/sky_warm.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "sky_cool",
+   "path": "res://art/arenas/snow/join/sky_cool.png",
+   "scroll": 0.0117,
+   "x": 0,
+   "y": -4
+  },
+  {
+   "id": "far_r58",
+   "path": "res://art/arenas/join58/far_j58.png",
+   "scroll": 0.12,
+   "x": 0,
+   "y": 24
+  },
+  {
+   "id": "mid",
+   "path": "res://art/arenas/snow/join/mid.png",
+   "scroll": 0.3,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": "near",
+   "path": "res://art/arenas/snow/join/near.png",
+   "scroll": 0.55,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

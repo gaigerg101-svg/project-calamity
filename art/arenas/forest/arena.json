@@ -1,0 +1,36 @@
+{
+ "made_by": "tools/r28/w_arena.py (Run 28 lane W)",
+ "size": [
+  640,
+  360
+ ],
+ "floor_y": 320,
+ "shelves": [
+  [
+   152,
+   264,
+   80
+  ],
+  [
+   408,
+   264,
+   80
+  ]
+ ],
+ "calm_box": [
+  400,
+  90,
+  560,
+  220
+ ],
+ "bole_x": 520,
+ "emit_gain": 1.5,
+ "order": [
+  "arena_back",
+  "arena_mid",
+  "arena_emit (add, self_modulate 1.5)",
+  "arena_play",
+  "fighters",
+  "arena_fg"
+ ]
+}

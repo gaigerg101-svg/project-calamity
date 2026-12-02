@@ -1,0 +1,103 @@
+{
+ "_about": "Run 09 lane A: fx picks 29 (arrow trail) and 30 (arrow hit, at the target), data/fx_picks.json palettes. python tools/fx_import.py --recipe <id>",
+ "sagitta_arrow_p29": {
+  "effect": "projectiles/arrow",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "wood": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc"
+   ],
+   "steel": [
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "wind": "#9af5dc"
+  },
+  "angles": [
+   90,
+   72,
+   54,
+   36,
+   18,
+   0,
+   -18,
+   -36,
+   -54,
+   -72,
+   -90
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "boss",
+  "max": 176,
+  "pad": 1,
+  "fps": 15,
+  "tail_min": 1
+ },
+ "hit_spark_sagitta_p30": {
+  "effect": "impacts/hit-spark",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "height": 0
+  },
+  "angles": [
+   0
+  ],
+  "angle_opt": "aim",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "charged",
+  "max": 96,
+  "pad": 1,
+  "fps": 30,
+  "tail_min": 12
+ },
+ "sagitta_jet_p31": {
+  "effect": "water/water-jet",
+  "opts": {
+   "palette": [
+    "#0c3f4c",
+    "#14808a",
+    "#2ed0be",
+    "#9af5dc",
+    "#f8f2e0"
+   ],
+   "length": 64
+  },
+  "angles": [
+   54,
+   36,
+   18,
+   0,
+   -18,
+   -36,
+   -54
+  ],
+  "angle_opt": "angle",
+  "snap": "sagitta,white",
+  "ramp": "sagitta",
+  "kind": "boss",
+  "max": 240,
+  "pad": 1,
+  "fps": 15,
+  "tail_min": 1
+ }
+}

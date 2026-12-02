@@ -1,0 +1,5 @@
+{
+ "_note": "Run 52 lane E: the Root Thrall (the cheaper pass; the Hall's Lancer shares its script, which picks its own drawings: thrall_lancer.gd _frame_index). Its recovery drew the guard stance (drawing 0) for the last 12 ticks of the 54: lunge_hold_f 34 -> 40 keeps the deep lunge straining (8 / 7 every 6 ticks) 6 ticks longer, drawing 6 for 8, and the guard for 6. lunge_hold_f is read ONLY by _frame_index (the picture): no number of the fight changes.",
+ "data": {"lunge_hold_f": 40},
+ "attacks": {}
+}

@@ -1,0 +1,189 @@
+{
+ "frames": [
+  {
+   "filename": "skill_vortex_storm a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_storm a000 1",
+   "frame": {
+    "x": 86,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_storm a000 2",
+   "frame": {
+    "x": 172,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_storm a000 3",
+   "frame": {
+    "x": 258,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_storm a000 4",
+   "frame": {
+    "x": 344,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  },
+  {
+   "filename": "skill_vortex_storm a000 5",
+   "frame": {
+    "x": 430,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 82
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "skill_vortex_storm.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 516,
+   "h": 82
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "calamity/path-storm",
+   "name": "Path: Storm finisher",
+   "fps": 10,
+   "loop": false,
+   "frames": 6,
+   "frameSize": [
+    86,
+    82
+   ],
+   "pivot": [
+    1,
+    79
+   ],
+   "columns": 6,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "soul_ink",
+   "snap": "ink_blue,night,dusk,white",
+   "options": {
+    "palette": [
+     "#1a1526",
+     "#2e2742",
+     "#4666e0",
+     "#4666e0",
+     "#4666e0",
+     "#b5b4d0",
+     "#f8f2e0",
+     "#f8f2e0"
+    ]
+   }
+  }
+ }
+}

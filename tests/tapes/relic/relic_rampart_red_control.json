@@ -1,0 +1,30 @@
+{
+ "name": "relic_rampart_red_control",
+ "relics": [],
+ "length": 210,
+ "preset": "crisp",
+ "spawn": [
+  4560,
+  448
+ ],
+ "facing": 1,
+ "turret": true,
+ "turret_pattern": [
+  "red",
+  "red"
+ ],
+ "holds": {
+  "move_right": [
+   [
+    150,
+    300
+   ]
+  ],
+  "dash": [
+   [
+    160,
+    162
+   ]
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "_about": "Run 57 lane W: the new Wasteland boss's arena (docs/goal57/BOSS_DESIGN.md section 2), written by tools/r57w/arena_build.py. World px, y down.",
+ "id": "r57_arena",
+ "top": 0,
+ "bottom": 360,
+ "floor_y": 296,
+ "start_x": 96,
+ "start_y": 296,
+ "exit_pad_px": 24,
+ "next": "pass_end",
+ "subs": [
+  {
+   "id": "r57",
+   "x0": 0,
+   "x1": 1920
+  }
+ ],
+ "checkpoints": [],
+ "beats": [],
+ "props": [],
+ "layers": [],
+ "enemy_scenes": [],
+ "room_w": 1920,
+ "items": [],
+ "chunks": [
+  {
+   "id": "r57_c0",
+   "path": "res://rooms/boss/wasteland_r57_c0.tscn",
+   "x0": 0,
+   "x1": 640
+  },
+  {
+   "id": "r57_c1",
+   "path": "res://rooms/boss/wasteland_r57_c1.tscn",
+   "x0": 640,
+   "x1": 1280
+  },
+  {
+   "id": "r57_c2",
+   "path": "res://rooms/boss/wasteland_r57_c2.tscn",
+   "x0": 1280,
+   "x1": 1920
+  }
+ ],
+ "arena": {
+  "floor_y": 296,
+  "view": [
+   0,
+   360
+  ],
+  "mouth": [
+   0,
+   200
+  ],
+  "west_seal": [
+   200,
+   232
+  ],
+  "trench": [
+   232,
+   1512
+  ],
+  "east_seal": [
+   1512,
+   1544
+  ],
+  "road": [
+   1544,
+   1920
+  ],
+  "lid_y": [
+   -48,
+   -24
+  ],
+  "piles": [
+   {
+    "id": "A",
+    "x": [
+     420,
+     484
+    ]
+   },
+   {
+    "id": "B",
+    "x": [
+     860,
+     924
+    ]
+   },
+   {
+    "id": "C",
+    "x": [
+     1260,
+     1324
+    ]
+   }
+  ],
+  "tower": {
+   "legs": [
+    1080,
+    1160
+   ],
+   "x": [
+    1068,
+    1172
+   ],
+   "planks_y": [
+    208,
+    128
+   ]
+  },
+  "hero_spawn": [
+   96,
+   296
+  ],
+  "fight_spawn": [
+   600,
+   296
+  ],
+  "boss_spawn": [
+   960,
+   296
+  ],
+  "entrance_x": 232
+ }
+}

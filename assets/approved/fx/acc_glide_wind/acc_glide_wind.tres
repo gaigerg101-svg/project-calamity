@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/approved/fx/acc_glide_wind/acc_glide_wind.png" id="1_6hwgp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijxae"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(0, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqg34"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(34, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfyo8"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(68, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmm7h"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(102, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2uc7"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(136, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xab1n"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(170, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sfs0x"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(204, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbsfr"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(238, 0, 34, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvypq"]
+atlas = ExtResource("1_6hwgp")
+region = Rect2(272, 0, 34, 66)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ijxae")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_eqg34")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_kfyo8")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_fmm7h")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_l2uc7")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_xab1n")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_sfs0x")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_fbsfr")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_pvypq")
+}],
+"loop": 0,
+"name": &"a090",
+"speed": 60.0
+}]

@@ -1,0 +1,41 @@
+{
+ "clip": "grapple_hang_wall",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "take",
+ "take_ref": "takes/r12_hug_d/warm/f07.png",
+ "loop": true,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "hug_0",
+   "src": "takes/r12_hug_d/warm/f06.png",
+   "hold": 10,
+   "dx": -13
+  },
+  {
+   "name": "hug_1",
+   "src": "takes/r12_hug_d/warm/f07.png",
+   "hold": 10,
+   "dx": -13
+  },
+  {
+   "name": "hug_2",
+   "src": "takes/r12_hug_d/warm/f08.png",
+   "hold": 10,
+   "dx": -13
+  },
+  {
+   "name": "hug_3",
+   "src": "takes/r12_hug_d/warm/f07.png",
+   "hold": 10,
+   "dx": -13
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

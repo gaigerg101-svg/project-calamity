@@ -1,0 +1,37 @@
+{
+ "clip": "clash",
+ "canvas": [
+  96,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 48,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "drive",
+   "src": "takes/r13_reel_a/warm/f02.png",
+   "hold": 2
+  },
+  {
+   "name": "smear",
+   "src": "takes/r13_clash_b/warm/f00.png",
+   "hold": 2
+  },
+  {
+   "name": "contact",
+   "src": "takes/r13_clash_b/warm/f00.png",
+   "hold": 10
+  },
+  {
+   "name": "recoil",
+   "src": "takes/r13_clash_b/warm/f03.png",
+   "hold": 8
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

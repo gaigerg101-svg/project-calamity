@@ -1,0 +1,198 @@
+{
+ "_about": "Run 06 lane B (B2): the pixelfx look of the ten RMB alternates (data/attacks/alt/*.tres, lane C). AltFx.apply() copies the move and sets these AttackData fields over it, so lane C can regenerate the alt files (tools/make_alt_attacks.py) without losing the look. F2 FX > ALT FX NEW (default ON; OFF = the base move's old effect). fx_offset is from the chest socket, x mirrored by facing; the chest is 26 px above the floor, so y 26 puts a sheet pivot on the floor.",
+ "ferrum_spin_slash": {
+  "fx_id": "alt_spin_slash",
+  "fx_socket": "chest",
+  "fx_offset": [
+   0,
+   0
+  ],
+  "fx_spawn_f": 1,
+  "fx_angle_deg": 0.0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 3,
+    "sound": "alt_spin_whoosh"
+   },
+   {
+    "db": 0.0,
+    "frame": 4,
+    "sound": "alt_spin_hit",
+    "on_hit": true
+   }
+  ]
+ },
+ "ferrum_charged_cleave": {
+  "fx_id": "alt_heavy_cleave",
+  "fx_socket": "chest",
+  "fx_offset": [
+   14,
+   0
+  ],
+  "fx_spawn_f": 0,
+  "fx_angle_deg": 0.0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 2,
+    "sound": "alt_cleave_whoosh"
+   },
+   {
+    "db": 0.0,
+    "frame": 8,
+    "sound": "alt_cleave_slam",
+    "on_hit": true
+   }
+  ]
+ },
+ "ferrum_reaper": {
+  "fx_id": "alt_scythe_reap",
+  "fx_socket": "chest",
+  "fx_offset": [
+   0,
+   0
+  ],
+  "fx_spawn_f": 1,
+  "fx_angle_deg": 0.0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 3,
+    "sound": "alt_reaper_whoosh"
+   },
+   {
+    "db": 0.0,
+    "frame": 5,
+    "sound": "alt_reaper_hit",
+    "on_hit": true
+   }
+  ]
+ },
+ "arcanum_rune_pillar": {
+  "fx_id": "alt_rune_pillar",
+  "fx_socket": "chest",
+  "fx_offset": [
+   80,
+   26
+  ],
+  "fx_spawn_f": 0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 0,
+    "sound": "alt_rune_circle"
+   },
+   {
+    "db": 0.0,
+    "frame": 20,
+    "sound": "alt_rune_pillar"
+   }
+  ]
+ },
+ "arcanum_starfall": {
+  "fx_id": "alt_starfall",
+  "fx_socket": "chest",
+  "fx_offset": [
+   70,
+   26
+  ],
+  "fx_spawn_f": 0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 0,
+    "sound": "alt_star_cast"
+   },
+   {
+    "db": 0.0,
+    "frame": 14,
+    "sound": "alt_star_land"
+   },
+   {
+    "db": 0.0,
+    "frame": 18,
+    "sound": "alt_star_land"
+   },
+   {
+    "db": 0.0,
+    "frame": 22,
+    "sound": "alt_star_land"
+   }
+  ]
+ },
+ "arcanum_void_orb": {
+  "fx_id": "alt_void_orb",
+  "fx_socket": "chest",
+  "fx_offset": [
+   56,
+   62
+  ],
+  "fx_spawn_f": 6,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 6,
+    "sound": "alt_void_cast"
+   }
+  ]
+ },
+ "umbra_grasping_hands": {
+  "fx_id": "alt_grasping_hands",
+  "fx_socket": "chest",
+  "fx_offset": [
+   60,
+   26
+  ],
+  "fx_spawn_f": 0,
+  "fx_angle_deg": 0.0,
+  "finisher_fx": "",
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 6,
+    "sound": "alt_hands_rise"
+   },
+   {
+    "db": 0.0,
+    "frame": 14,
+    "sound": "alt_hands_clench"
+   }
+  ]
+ },
+ "umbra_life_steal": {
+  "fx_id": "alt_life_steal",
+  "fx_socket": "chest",
+  "fx_offset": [
+   0,
+   26
+  ],
+  "fx_spawn_f": 0,
+  "fx_angle_deg": 0.0,
+  "events": [
+   {
+    "db": 0.0,
+    "frame": 2,
+    "sound": "alt_life_cut"
+   },
+   {
+    "db": 0.0,
+    "frame": 3,
+    "sound": "alt_life_hit",
+    "on_hit": true
+   },
+   {
+    "db": 0.0,
+    "frame": 12,
+    "sound": "alt_life_drain"
+   }
+  ]
+ },
+ "sagitta_ice_lance": {
+  "projectile_id": "alt_ice_lance",
+  "impact_fx_id": "alt_ice_shatter"
+ },
+ "sagitta_spirit_arrows": {
+  "projectile_id": "alt_spirit_arrow"
+ }
+}

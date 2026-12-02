@@ -1,0 +1,39 @@
+{
+ "clip": "apex",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "clip",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "apex_0",
+   "src": "takes/s2_apex_a/raw/f05.png",
+   "hold": 3
+  },
+  {
+   "name": "apex_1",
+   "src": "takes/s2_apex_a/raw/f07.png",
+   "hold": 3
+  },
+  {
+   "name": "apex_b0",
+   "src": "takes/s2_apex_b/raw/f01.png",
+   "hold": 6
+  },
+  {
+   "name": "apex_b1",
+   "src": "takes/s2_apex_b/raw/f03.png",
+   "hold": 6
+  },
+  {
+   "name": "apex_b2",
+   "src": "takes/s2_apex_b/raw/f06.png",
+   "hold": 6
+  }
+ ]
+}

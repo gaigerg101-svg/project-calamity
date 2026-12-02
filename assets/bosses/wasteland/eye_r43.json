@@ -1,0 +1,31 @@
+{
+ "cell": [
+  128,
+  96
+ ],
+ "anchor": [
+  64,
+  48
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 6,
+   "loop": true
+  },
+  "tell": {
+   "row": 1,
+   "frames": 8,
+   "fps": 15,
+   "loop": false
+  },
+  "hot": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": true
+  }
+ },
+ "_about": "Run 43 lane E: the Warden's Eye in motion: PixelLab skeleton redraws (tools/r43e/m_eye.py), packed by tools/r43e/p_eye.py. Behind F2 BOSSES > R43 EYE MOTION"
+}

@@ -1,0 +1,230 @@
+{
+ "frames": [
+  {
+   "filename": "world_golem_clink a000 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 1",
+   "frame": {
+    "x": 92,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 2",
+   "frame": {
+    "x": 184,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 3",
+   "frame": {
+    "x": 276,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 4",
+   "frame": {
+    "x": 368,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 5",
+   "frame": {
+    "x": 460,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 6",
+   "frame": {
+    "x": 552,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  },
+  {
+   "filename": "world_golem_clink a000 7",
+   "frame": {
+    "x": 644,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 58
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx + tools/game-export.mjs (Calamity)",
+  "version": "1",
+  "image": "world_golem_clink.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 736,
+   "h": 58
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "a000",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "impacts/hit-spark",
+   "name": "Hit spark",
+   "fps": 20,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    92,
+    58
+   ],
+   "pivot": [
+    11,
+    56
+   ],
+   "columns": 8,
+   "angles": [
+    0
+   ],
+   "angleOption": "angle",
+   "ramp": "golem",
+   "snap": "golem,golem_ichor,white",
+   "options": {
+    "palette": [
+     "#23202b",
+     "#4a4e5c",
+     "#766c98",
+     "#d9cbb0",
+     "#f8f2e0"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"arcanum_beam_charge_air_pl"
+source = "Run 07 lane B: the full-body twin of arcanum_beam_charge_air (F2 BODY > HERO BODY NEW, ATTACK BODY NEW): clip magic_beam_charge, one drawing per tick, 30 ticks from the holds [5, 5, 5, 5, 5, 5]."
+type = &"arcanum"
+input_kind = &"special"
+situation = &"air"
+startup_f = 26
+active_f = 1
+recovery_f = 3
+dash_cancel_from_f = 0
+damage = 0
+impact_tier = &"special"
+move_mode = &"hang"
+move_from_f = 0
+move_to_f = 27
+air_gravity_mult = 0.2
+sprite_anim = &"magic_beam_charge"
+fallback_anim = &"idle"
+drawing_map = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"cast"
+grip_mode = &"none"
+fx_id = &"arcanum_charge"
+fx_socket = &"cast_r"
+fx_spawn_f = 0
+fx_event_ids = PackedStringArray()
+fx_event_sockets = PackedStringArray()
+fx_event_frames = PackedInt32Array()
+fx_event_angles = PackedFloat32Array()
+impact_fx_id = &"hit_impact_arcanum"
+hold_f = 25
+hold_min_f = 8
+hold_quick_id = &"arcanum_beam_small_air"
+hold_full_id = &"arcanum_beam_air"
+hit_recipe = &"arcanum_beam_hit"
+repeat = false
+body_clip = &"magic_beam_charge"
+layer = &"full"
+dirs = 1
+plant = false
+body_holds = PackedInt32Array(5, 5, 5, 5, 5, 5)

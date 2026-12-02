@@ -1,0 +1,14 @@
+{
+ "id": "last_enemy",
+ "kind": "stinger",
+ "label": "LAST ENEMY",
+ "desc": "6 ticks of slow when the room is clear",
+ "cooldown": 300,
+ "steps": [
+  {
+   "op": "slow",
+   "scale": 0.5,
+   "f": 6
+  }
+ ]
+}

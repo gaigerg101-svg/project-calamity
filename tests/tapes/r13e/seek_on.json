@@ -1,0 +1,3 @@
+{"name": "r13e_seek_on", "preset": "crisp", "_about": "Run 13 E: SEEKER BOLT in real play. One magic tap aimed over a dummy's head; the bolt bends down into it. Compare seek_off.json (the same tape without the upgrade: the bolt flies over).", "mods": ["bolt_seek"], "length": 90, "spawn": [640, 320], "facing": 1, "turret": false, "walker": false, "slot_a": "arcanum", "straw_a_x": 700, "straw_b_x": 1300,
+ "mouse": [[0, 90, 80.0, -56.0]],
+ "holds": {"attack_a": [[20, 22]]}}

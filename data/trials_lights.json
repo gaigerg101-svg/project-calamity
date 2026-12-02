@@ -1,0 +1,790 @@
+{
+  "_about": "Run 25 lane L: the light of each Trials room (game/world/lighting/room_lights.gd, F2 LIGHT > R25 ROOM LIGHTS). Per room: ambient = the room's pictures (far, mid, play) dimmed to this colour (the actors, the tells and the HUD are never dimmed); key = [x, y, colour] the room's main light in room px (his 1 px rim faces it); lift = the HERO KEY's lift on his colours (0 = Run 24's colours); rim = his rim's strength. _kinds: the banded light each kind of painted source gets (radius px, bands, energy, colour; a manifest's own colour wins). No colour here is gold (hue 18-61 deg with saturation >= 0.35): gold means parry only. Run 25 (the lead, 11:45): ambient = the TONE of the pictures' darks (the middles half way), the painted lights left as painted; each source's light is shaped (_shape_sets: a wall pool, a floor pool, a cone, a sky shaft), never a free circle.",
+  "_kinds": {
+    "candle": {
+      "radius": 28,
+      "bands": 3,
+      "energy": 1.8,
+      "colour": "#f09868",
+      "own_colour": true
+    },
+    "candelabrum": {
+      "radius": 44,
+      "bands": 3,
+      "energy": 2.0,
+      "colour": "#f09868",
+      "own_colour": true
+    },
+    "lamp": {
+      "radius": 40,
+      "bands": 3,
+      "energy": 2.0,
+      "colour": "#f09868",
+      "own_colour": true
+    },
+    "lantern": {
+      "radius": 40,
+      "bands": 3,
+      "energy": 2.0,
+      "colour": "#f09868",
+      "own_colour": true
+    },
+    "shrine": {
+      "radius": 26,
+      "bands": 3,
+      "energy": 1.6,
+      "colour": "#b5b4d0",
+      "own_colour": true
+    },
+    "window": {
+      "radius": 48,
+      "bands": 3,
+      "energy": 1.2,
+      "colour": "#8f9ad0"
+    },
+    "door": {
+      "radius": 34,
+      "bands": 4,
+      "energy": 1.4,
+      "colour": "#b5b4d0",
+      "own_colour": true
+    },
+    "shaft": {
+      "radius": 0,
+      "bands": 3,
+      "energy": 1.0,
+      "colour": "#9ad0d8"
+    },
+    "reward": {
+      "radius": 26,
+      "bands": 3,
+      "energy": 1.6,
+      "colour": "#b5b4d0",
+      "own_colour": true
+    },
+    "brazier": {
+      "radius": 44,
+      "bands": 3,
+      "energy": 2.0,
+      "colour": "#e0604a",
+      "own_colour": true,
+      "_why": "Run 26 L1: the Yard's braziers (open fire on a stand): ONE warm strip lying on the floor's top (BandedLight 'strip': brightest on the walk line, straight sides, never an oval), wide (2.2 R) so the stones between a pair read fire-lit; the flame itself glows (its emissive mask). Rejected (proofs/r26/l/yard1_sheet.png, yard2_sheet.png): a wall pool round or under the flame (a ringed oval), a warm band standing on the wall's foot (a flat translucent box); a rose ember #e0604a (hue 8: the floor's own tan stones lifted by #e8743c crossed into the parry's gold band in the shrine moment, l_yardB2), never gold"
+    }
+  },
+  "yard": {
+    "ambient": "#b8bcd8",
+    "key": [
+      1400,
+      -260,
+      "#b5b4d0"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "moonlit": true,
+    "_why": "the Yard is under the open night: the moon (its key) is its steady source, so its darks take the cool tone; its door and shrine light when clear",
+    "_moon_why": "12:30 extra still (proofs/r25/l/extra_sheet.png, extra_zoom.png): the moon as an ellipse showed rings and as a wide band it laid a grey wash with a hard top edge over the wall (worse than Run 24): removed (code kept: data 'moon'); the Yard keeps its cool tone, his rim, the door, shrine and altar lights",
+    "_moon_rim_off": "13:00 lead: the moon rim (proofs/r25/l/moonrim_zoom.png, take N) read as frost on the ledges beside Run 24: off. Was: {\"colour\": \"#a8b8f0\", \"k\": 0.3}",
+    "surface_pools": true,
+    "_surface_why": "Run 26: R26 SURFACE POOLS kept by the blind judge in the Yard (l_yardC), the Gallery (l_gal1) and the Loft (with its bell light); the Processional's take 2 behind its own row; the Chapel and the Cistern not judged: off"
+  },
+  "gallery": {
+    "ambient": "#a8aed0",
+    "key": [
+      640,
+      -200,
+      "#8f9ad0"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "r26": {
+      "row": "r26l_gallery_desks",
+      "_why": "Run 26 leftover 3 (the Gallery's signature light: chandelier light on the desks): the candles (the chandeliers and the desks' own) lose their wall halo and floor oval (shape set GD: 'flame' has no parts, the candle kind no round light); each reading desk takes a light shaped as its own silhouette, brightest along its top (the open book, the lectern's slope), tools/r26/l_bells.py --room=gallery",
+      "override": {
+        "shape_set": "GD",
+        "kinds": {
+          "candle": {
+            "radius": 0
+          }
+        },
+        "silhouette_light": {
+          "items": {
+            "desk_1": "res://art/arenas/trials/gallery/desk_light_desk_1.png",
+            "desk_2": "res://art/arenas/trials/gallery/desk_light_desk_2.png"
+          },
+          "colour": "#f09868",
+          "energy": 1.4
+        }
+      },
+      "_fix": "Build 1 critic (worst frame 2: 'a translucent pale hard-edged rectangle' on the desks, the book glow weaker): the desk light lands only on the faces that look up (the book's pages, the lectern's slope: tools/r26/l_bells.py 'faces', the first face from the top of each column), energy 1.4; bands by height had filled the desk's slab flat"
+    },
+    "surface_pools": true
+  },
+  "cistern": {
+    "ambient": "#b0c4d0",
+    "key": [
+      -200,
+      -300,
+      "#9ad0d8"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "_why": "11:00 still: dimmed, the painted sky shafts (its light) faded and nothing round replaced them (worse than Run 24): no dim here; his rim and the shafts' floor pools only",
+    "kinds": {
+      "shaft": {
+        "energy": 0.8
+      }
+    }
+  },
+  "loft": {
+    "ambient": "#acaed0",
+    "key": [
+      560,
+      -120,
+      "#e8b0a0"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "window_light": false,
+    "_window_why": "the critic (final walk 0084): the louvres' falling light read as grey fog columns hanging from the bells and the lantern (the windows sit on the parallax far plate, elsewhere): cut; the lanterns' deck pools stay",
+    "r26": [
+      {
+        "row": "r26l_loft_bells",
+        "_why": "Run 26 L3 (brief: the lanterns light the bells from below; no floor ovals, no orb): the lanterns lose their wall halo and deck pool (shape set LB: 'hang' has no parts, the lantern kind no round light), each bell takes a light shaped as its own silhouette, banded by height (tools/r26/l_bells.py)",
+        "override": {
+          "shape_set": "LB",
+          "kinds": {
+            "lantern": {
+              "radius": 0
+            }
+          },
+          "silhouette_light": {
+            "items": {
+              "bell_1": "res://art/arenas/trials/loft/bell_light_bell_1.png",
+              "bell_2": "res://art/arenas/trials/loft/bell_light_bell_2.png",
+              "bell_3": "res://art/arenas/trials/loft/bell_light_bell_3.png",
+              "lantern_1": [
+                "res://art/arenas/trials/loft/lantern_light_lantern_1.png",
+                2.5
+              ],
+              "lantern_2": [
+                "res://art/arenas/trials/loft/lantern_light_lantern_2.png",
+                2.5
+              ]
+            },
+            "colour": "#f09868",
+            "energy": 0.7
+          }
+        },
+        "_fix": "Build 1 critic ('dead orange squares'): the lanterns' own housing and chain take a faint warm light shaped as themselves (tools/r26/l_bells.py --room=loft_lanterns), no halo"
+      },
+      {
+        "row": "r26l_loft_bell_lip",
+        "_why": "Run 26 (the judge on the kept bell light: 'reads a bit flat'): a narrow bright lip band, steeper steps up the waist (tools/r26/l_bells.py --variant=lip), energy 1.1; OFF until the judge keeps it",
+        "override": {
+          "silhouette_light": {
+            "items": {
+              "bell_1": "res://art/arenas/trials/loft/bell_light_lip_bell_1.png",
+              "bell_2": "res://art/arenas/trials/loft/bell_light_lip_bell_2.png",
+              "bell_3": "res://art/arenas/trials/loft/bell_light_lip_bell_3.png",
+              "lantern_1": [
+                "res://art/arenas/trials/loft/lantern_light_lantern_1.png",
+                1.6
+              ],
+              "lantern_2": [
+                "res://art/arenas/trials/loft/lantern_light_lantern_2.png",
+                1.6
+              ]
+            },
+            "colour": "#f09868",
+            "energy": 1.1
+          }
+        }
+      }
+    ],
+    "surface_pools": true
+  },
+  "chapel": {
+    "ambient": "#b8c0e8",
+    "key": [
+      760,
+      -200,
+      "#a898d8"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "kinds": {
+      "candelabrum": {
+        "radius": 62,
+        "energy": 2.6,
+        "colour": "#f8a068",
+        "wall_radius": 44,
+        "wall_e_k": 0.615
+      },
+      "candle": {
+        "radius": 40,
+        "energy": 2.4,
+        "colour": "#f8a068",
+        "wall_radius": 28,
+        "wall_e_k": 0.6
+      }
+    },
+    "pool_tint_k": 0.5,
+    "pool_w_k": 1.4,
+    "pool_dens": 16,
+    "energy_k": 1.25,
+    "_picked": "Build 2 (the critic: 'a dark purple stage'): C of 3 beside Run 24 and now (proofs/r25/l/chapel2_sheet.png, chapel2_zoom.png): the candle stand and the niche larger and warmer, the stained glass laid on the floor in its own colours (bigger, denser pools), the shadow cool (#b8c0e8) not just dark; A (no cool shade) and B (energy x1) read flatter",
+    "_wall_why": "the lead (Build 2 follow-up): C's stand wall pool was a tall oval near a halo: the wall pools are back at the earlier size and strength (radius 44 / 28, energy x0.615 / x0.6 = 2.0 / 1.8 as before C); C's floor pools, glass light and cool shade kept",
+    "r26": {
+      "row": "r26l_chapel_rose",
+      "_why": "Run 26 L3 (brief: the rose window's colour laid on the floor as light, solid bands, no dotted dither strips): the rose window (window_2) lays its own pane colours on the floor in solid blocks (tools/r26/l_rose.py), in place of its one-colour pool",
+      "override": {
+        "rose_pool": {
+          "item": "window_2",
+          "tex": "res://art/arenas/trials/chapel/rose_pool.png",
+          "oy": 0
+        }
+      }
+    }
+  },
+  "processional": {
+    "ambient": "#acb0cc",
+    "key": [
+      1000,
+      180,
+      "#b5b4d0"
+    ],
+    "lift": 0.0,
+    "rim": 1.0,
+    "ambient_ramp": [
+      [
+        320,
+        "#a8acc8"
+      ],
+      [
+        700,
+        "#f4ece6"
+      ]
+    ],
+    "_why": "leftover 6 + 3: the walk to the Hall's gate, the cool night at its start (view middle x 320) to a warm near-white at the gate (view middle x 700: the camera's last stop is 720): the Hall beyond is drawn at full (its dim is white), so the join has no jump in light; 6 flat steps",
+    "rain": {
+      "layer": "far",
+      "lean": 1,
+      "tiles": [
+        [
+          448,
+          0
+        ],
+        [
+          576,
+          0
+        ],
+        [
+          704,
+          0
+        ]
+      ]
+    },
+    "_rain_why": "the Run 24 critic's weather jump: the Hall's exterior beyond the gate is in heavy rain; a few far-rain tiles over the far plate's sky, only at its gate end (far px 448-832)",
+    "kinds": {
+      "lantern": {
+        "wall_radius": 22,
+        "wall_e_k": 0.6
+      }
+    },
+    "surface_pools": "r26l_processional_pools"
+  },
+  "_picked": "L2, picked by eye of 3 each: (1) 10:40 energy candidate B (x0.8 of the first table, ambient x0.92; A too faint, C discs): proofs/r25/l/l2e_sheet.png; (2) 10:50 halo candidate B (radius x0.6 hugging each source, wash 0.06, albedo_k 2; A radius x0.75 wash 0.03 still bubbles, C no wash nearly invisible on the dark stone): proofs/r25/l/l2g_sheet.png",
+  "_shape_sets": {
+    "A": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "ellipse",
+          "rx": 0.45,
+          "ry": 0.9,
+          "oy": 0.3,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.1,
+          "ry": 6,
+          "e": 0.9,
+          "reach": 260
+        }
+      ],
+      "hang": [
+        {
+          "shape": "ellipse",
+          "rx": 0.3,
+          "ry": 0.5,
+          "oy": 0.25,
+          "e": 0.9
+        },
+        {
+          "shape": "floor",
+          "rx": 1.8,
+          "ry": 8,
+          "e": 1.7,
+          "reach": 260
+        }
+      ],
+      "window": [
+        {
+          "shape": "shaft",
+          "e": 0.35,
+          "w": 0.6
+        },
+        {
+          "shape": "floor",
+          "rx": 1.4,
+          "ry": 6,
+          "e": 0.9,
+          "reach": 400
+        }
+      ],
+      "brazier": [
+        {
+          "shape": "strip",
+          "rx": 2.2,
+          "ry": 10,
+          "e": 1.6,
+          "reach": 200
+        }
+      ]
+    },
+    "B": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "cone",
+          "rx": 0.7,
+          "ry": 1.8,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.2,
+          "ry": 6,
+          "e": 1.0
+        }
+      ]
+    },
+    "C": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "ellipse",
+          "rx": 0.3,
+          "ry": 1.3,
+          "oy": 0.7,
+          "e": 1.1
+        },
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 8,
+          "e": 1.2
+        }
+      ]
+    },
+    "A2": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "ellipse",
+          "rx": 0.45,
+          "ry": 0.9,
+          "oy": 0.3,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.1,
+          "ry": 6,
+          "e": 0.9
+        }
+      ],
+      "hang": [
+        {
+          "shape": "ellipse",
+          "rx": 0.3,
+          "ry": 0.5,
+          "oy": 0.25,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.2,
+          "ry": 6,
+          "e": 1.1
+        }
+      ]
+    },
+    "A3": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "ellipse",
+          "rx": 0.45,
+          "ry": 0.9,
+          "oy": 0.3,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.1,
+          "ry": 6,
+          "e": 0.9
+        }
+      ],
+      "hang": [
+        {
+          "shape": "cone",
+          "rx": 0.55,
+          "ry": 2.4,
+          "e": 0.7
+        },
+        {
+          "shape": "floor",
+          "rx": 1.2,
+          "ry": 6,
+          "e": 1.1
+        }
+      ]
+    },
+    "LB": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [
+        {
+          "shape": "ellipse",
+          "rx": 0.45,
+          "ry": 0.9,
+          "oy": 0.3,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.1,
+          "ry": 6,
+          "e": 0.9,
+          "reach": 260
+        }
+      ],
+      "hang": [],
+      "window": [
+        {
+          "shape": "shaft",
+          "e": 0.35,
+          "w": 0.6
+        },
+        {
+          "shape": "floor",
+          "rx": 1.4,
+          "ry": 6,
+          "e": 0.9,
+          "reach": 400
+        }
+      ],
+      "brazier": [
+        {
+          "shape": "floor",
+          "rx": 1.5,
+          "ry": 7,
+          "e": 1.4,
+          "reach": 200
+        }
+      ]
+    },
+    "GD": {
+      "door": [
+        {
+          "shape": "floor",
+          "rx": 1.6,
+          "ry": 6,
+          "e": 1.2
+        },
+        {
+          "shape": "ellipse",
+          "rx": 0.6,
+          "ry": 1.4,
+          "oy": -0.2,
+          "e": 0.6
+        }
+      ],
+      "small": [
+        {
+          "shape": "ellipse",
+          "rx": 0.5,
+          "ry": 0.9,
+          "oy": 0.1,
+          "e": 1.0
+        },
+        {
+          "shape": "floor",
+          "rx": 1.0,
+          "ry": 5,
+          "e": 0.9
+        }
+      ],
+      "shaft": [
+        {
+          "shape": "shaft",
+          "e": 1.0
+        }
+      ],
+      "flame": [],
+      "hang": [
+        {
+          "shape": "ellipse",
+          "rx": 0.3,
+          "ry": 0.5,
+          "oy": 0.25,
+          "e": 0.9
+        },
+        {
+          "shape": "floor",
+          "rx": 1.8,
+          "ry": 8,
+          "e": 1.7,
+          "reach": 260
+        }
+      ],
+      "window": [
+        {
+          "shape": "shaft",
+          "e": 0.35,
+          "w": 0.6
+        },
+        {
+          "shape": "floor",
+          "rx": 1.4,
+          "ry": 6,
+          "e": 0.9,
+          "reach": 400
+        }
+      ],
+      "brazier": [
+        {
+          "shape": "strip",
+          "rx": 2.2,
+          "ry": 10,
+          "e": 1.6,
+          "reach": 200
+        }
+      ]
+    }
+  },
+  "_shape_set": "A",
+  "_gg_build2": "GG's Build 2 screenshots: the floor pools solid (dither only at their two ends), the Chapel's glass pools shorter + fainter, the Processional's post lanterns a short wall pool (wall_radius 22), the Cistern's shafts solid bands (no dither) and fainter (x0.8)"
+}

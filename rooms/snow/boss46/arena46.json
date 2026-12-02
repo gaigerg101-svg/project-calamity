@@ -1,0 +1,91 @@
+{
+ "_about": "Run 46 lane R: Rimefang's frozen shaft (docs/goal46/ITER_R.md). World px, top-left (0, 0), 768 x 1776: three segments stacked, one per phase of F's fight: 1 THE FLOOR (the ice slab, y 1712), 2 THE BRIDGE (y 1060), 3 THE CROWN (no floor: the rib stubs, y 640). Rects are [x, y, w, h]. Rings are SnowChainRings hung from `top` (the solid they hang from). `from` = the phase a ring frosts in, `out` = the collapse after which it cracks out. Collapses telegraph `telegraph_f` ticks and also fire by themselves `auto_f` ticks after `auto_phase` starts (F may call collapse(id) sooner). `fall_y` per reached segment = the hero's kill_y (a fall = one hazard hit, back to safe ground: the checkpoint once his ground fell). Camera `window` per segment = the room_rect the camera may show; its bottom rises at most `cam_step` px a tick.",
+ "rect": [0, 0, 768, 1776],
+ "solids": {
+  "wall_l": [-32, -200, 64, 2140],
+  "wall_r": [736, -200, 64, 2140],
+  "ceiling_l": [32, -40, 416, 64],
+  "ceiling_r": [512, -40, 224, 64],
+  "sky_cap": [448, -120, 64, 40],
+  "rib_l": [32, 640, 200, 40],
+  "rib_r": [536, 640, 200, 40],
+  "floor": [32, 1712, 704, 24]
+ },
+ "oneway": {
+  "bridge_l": [32, 1060, 256, 8],
+  "bridge_mid": [288, 1060, 192, 8],
+  "bridge_r": [480, 1060, 256, 8],
+  "ledge_1l": [32, 1580, 88, 8],
+  "ledge_1r": [648, 1580, 88, 8],
+  "ledge_2l": [32, 980, 72, 8],
+  "ledge_2r": [664, 940, 72, 8],
+  "ledge_3l1": [32, 500, 68, 8],
+  "ledge_3r1": [668, 430, 68, 8],
+  "ledge_3l2": [32, 300, 68, 8],
+  "ledge_3r2": [668, 230, 68, 8]
+ },
+ "chains": [
+  {"id": "bridge_cl", "x": 224, "top": 680, "bottom": 1060, "holds": "bridge_l"},
+  {"id": "bridge_cr", "x": 544, "top": 680, "bottom": 1060, "holds": "bridge_r"},
+  {"id": "H_lower", "x": 384, "top": 827, "bottom": 1060, "holds": "bridge_mid", "falls": "bridge"}
+ ],
+ "rings": {
+  "A": {"at": [200, 1480], "top": 1068, "from": 1, "out": "floor"},
+  "B": {"at": [568, 1480], "top": 1068, "from": 1, "out": "floor"},
+  "C": {"at": [384, 1360], "top": 1068, "from": 1, "out": "floor"},
+  "D": {"at": [120, 1300], "top": 1068, "from": 2},
+  "E": {"at": [648, 1300], "top": 1068, "from": 2},
+  "F": {"at": [160, 880], "top": 680, "from": 2},
+  "G": {"at": [608, 880], "top": 680, "from": 2},
+  "H": {"at": [384, 820], "top": 24, "from": 2, "swing": "bridge"},
+  "J": {"at": [384, 700], "top": 24, "from": 2, "swing": "bridge"},
+  "P": {"at": [226, 770], "top": 680, "from": 3},
+  "Q": {"at": [542, 770], "top": 680, "from": 3},
+  "K": {"at": [232, 470], "top": 24, "from": 3},
+  "M": {"at": [536, 360], "top": 24, "from": 3},
+  "N": {"at": [300, 220], "top": 24, "from": 3}
+ },
+ "swing": {"pivot": [384, 24], "amp_px": 140, "period_f": 240},
+ "collapses": {
+  "floor": {"solids": ["floor"], "telegraph_f": 90, "auto_phase": 2, "auto_f": 240, "cp_after": 2},
+  "bridge": {"oneway": ["bridge_mid"], "chains": ["H_lower"], "telegraph_f": 90, "auto_phase": 3, "auto_f": 120, "cp_after": 3}
+ },
+ "segments": {
+  "1": {"window": [0, 1236, 768, 540], "cp": [96, 1712], "fall_y": 1840, "reach_y": 1776},
+  "2": {"window": [0, 600, 768, 636], "cp": [96, 1060], "fall_y": 1420, "reach_y": 1064},
+  "3": {"window": [0, 0, 768, 900], "cp": [120, 640], "fall_y": 1000, "reach_y": 644}
+ },
+ "_perches": "F's footholds per phase. floor / ledge: {pos (the middle on the walk line), kind, x0, x1}; wall_l / wall_r: {pos (pos.x = the face), kind, y0, y1}. `breaks`: the collapse id that takes it away (Arena46 emits collapsed(id); perches_for_phase(n) already leaves out the broken ones).",
+ "perches": {
+  "1": [{"pos": [384, 1712], "kind": "floor", "x0": 32, "x1": 736, "breaks": "floor"}, {"pos": [76, 1580], "kind": "ledge", "x0": 32, "x1": 120}, {"pos": [692, 1580], "kind": "ledge", "x0": 648, "x1": 736}, {"pos": [32, 1520], "kind": "wall_l", "y0": 1240, "y1": 1712}, {"pos": [736, 1520], "kind": "wall_r", "y0": 1240, "y1": 1712}],
+  "2": [{"pos": [160, 1060], "kind": "floor", "x0": 32, "x1": 288}, {"pos": [384, 1060], "kind": "floor", "x0": 288, "x1": 480, "breaks": "bridge"}, {"pos": [608, 1060], "kind": "floor", "x0": 480, "x1": 736}, {"pos": [68, 980], "kind": "ledge", "x0": 32, "x1": 104}, {"pos": [700, 940], "kind": "ledge", "x0": 664, "x1": 736}, {"pos": [132, 640], "kind": "ledge", "x0": 32, "x1": 232}, {"pos": [636, 640], "kind": "ledge", "x0": 536, "x1": 736}, {"pos": [32, 860], "kind": "wall_l", "y0": 680, "y1": 1060}, {"pos": [736, 860], "kind": "wall_r", "y0": 680, "y1": 1060}],
+  "3": [{"pos": [132, 640], "kind": "floor", "x0": 32, "x1": 232}, {"pos": [636, 640], "kind": "floor", "x0": 536, "x1": 736}, {"pos": [66, 500], "kind": "ledge", "x0": 32, "x1": 100}, {"pos": [702, 430], "kind": "ledge", "x0": 668, "x1": 736}, {"pos": [66, 300], "kind": "ledge", "x0": 32, "x1": 100}, {"pos": [702, 230], "kind": "ledge", "x0": 668, "x1": 736}, {"pos": [32, 340], "kind": "wall_l", "y0": 24, "y1": 640}, {"pos": [736, 340], "kind": "wall_r", "y0": 24, "y1": 640}]
+ },
+ "_near": "The near band: a foreground icicle-and-chain silhouette (near_a.png, PixelLab, alpha cleaned) at the walls' edges, in front of everything (z 40), never over the shaft's middle (it covers x < 56 or x > 712).",
+ "near": [
+  {"at": [-72, 1236]}, {"at": [712, 1300], "flip": true},
+  {"at": [-72, 640]}, {"at": [712, 600], "flip": true},
+  {"at": [-72, 0]}, {"at": [712, 40], "flip": true}
+ ],
+ "_braziers": "Warm sources on the footings (Brazier46 draws each; SnowLights' brazier pool sits 22 px over its bowl, lighting the painted wall and the kit): the warm against the shaft's cold. One on the slab falls with it.",
+ "braziers": [
+  {"at": [56, 1712], "breaks": "floor"}, {"at": [712, 1712], "breaks": "floor"},
+  {"at": [56, 1060]}, {"at": [712, 1060]},
+  {"at": [58, 640]}, {"at": [710, 640]}
+ ],
+ "_exit": "The way out (lane R's reserve): when the fight ends the crack in the crown's roof breaks open (sky_cap goes), ring X frosts in under the roof's edge, and he leaves by hooking it and jumping up through the crack (y < out_y): the route goes on (on_done / SnowPass.to_join). After `fallback_f` the road goes on by itself.",
+ "exit": {"ring": {"at": [520, 96], "top": 24}, "open": ["sky_cap"], "out_y": -48, "fallback_f": 2700},
+ "_climb": "The walk's climber (tools/r46r/climb_bot.gd): walk to walk_x on the footing, hook each point in turn (the nearest ring within 160 px of it, so a swinging ring is followed), then jump (twice) toward jump_dir onto the new segment.",
+ "climb": {
+  "2": {"walk_x": 200, "hooks": [[200, 1480], [384, 1360], [384, 1069]], "jump_dir": 0},
+  "3": {"walk_x": 300, "hooks": [[384, 820], [384, 700]], "jump_dir": -1},
+  "4": {"walk_x": 200, "hooks": [[232, 470], [300, 220], [520, 96]], "jump_dir": -1}
+ },
+ "boss_spawn": {"1": [560, 1712], "2": [608, 1060], "3": [636, 640]},
+ "start": [96, 1712],
+ "cam_step": 6,
+ "frost_in_f": 24,
+ "crack_out_f": 20,
+ "spur_life_f": 150,
+ "spur_spike_f": 20
+}

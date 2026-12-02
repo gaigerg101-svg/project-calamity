@@ -1,0 +1,47 @@
+{
+ "clip": "push_flail",
+ "canvas": [
+  64,
+  64
+ ],
+ "baseline": 59,
+ "pivot_x": 32,
+ "align": "none",
+ "take_ref": "",
+ "loop": false,
+ "lift": "auto",
+ "drawings": [
+  {
+   "name": "jolt",
+   "src": "takes/r13_push_a/warm/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "shove",
+   "src": "takes/r13_push_a/warm/f02.png",
+   "hold": 4
+  },
+  {
+   "name": "stumble",
+   "src": "takes/r13_push_a/warm/f04.png",
+   "hold": 10
+  },
+  {
+   "name": "tip",
+   "src": "takes/r13_push_b/warm/f03.png",
+   "hold": 5
+  },
+  {
+   "name": "drop",
+   "src": "takes/r13_push_b/warm/f05.png",
+   "hold": 5
+  },
+  {
+   "name": "falling",
+   "src": "takes/r13_push_b/warm/f07.png",
+   "hold": 6
+  }
+ ],
+ "cloth_match": true,
+ "cloth_quantile": true
+}

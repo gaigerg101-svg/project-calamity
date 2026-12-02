@@ -1,0 +1,46 @@
+{
+ "_about": "Run 19 lane C (tools/r19/entrance_world.py): the academy's great doors for lane B's entrance; frame 640x360; the doorway x 292..349, y 172..301; the leaves' hinges at the doorway's sides, the gap at x 320",
+ "doorway": [
+  292,
+  172,
+  349,
+  301
+ ],
+ "layers": [
+  {
+   "file": "00_sky.png",
+   "parallax": 0.05,
+   "x": -32,
+   "y": -20,
+   "tile_x": false
+  },
+  {
+   "file": "10_nave.png",
+   "parallax": 0.85,
+   "x": 260,
+   "y": 107,
+   "tile_x": false
+  },
+  {
+   "file": "20_portal.png",
+   "parallax": 1.0,
+   "x": 0,
+   "y": 0,
+   "tile_x": false
+  },
+  {
+   "file": "40_door_l.png",
+   "parallax": 1.0,
+   "x": 294,
+   "y": 172,
+   "tile_x": false
+  },
+  {
+   "file": "41_door_r.png",
+   "parallax": 1.0,
+   "x": 321,
+   "y": 173,
+   "tile_x": false
+  }
+ ]
+}

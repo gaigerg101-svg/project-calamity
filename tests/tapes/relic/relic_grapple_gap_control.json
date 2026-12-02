@@ -1,0 +1,25 @@
+{
+ "name": "relic_grapple_gap_control",
+ "relics": [],
+ "length": 120,
+ "preset": "classic",
+ "spawn": [
+  5438,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "move_right": [
+   [
+    8,
+    120
+   ]
+  ],
+  "jump": [
+   [
+    14,
+    40
+   ]
+  ]
+ }
+}

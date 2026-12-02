@@ -1,0 +1,28 @@
+{
+ "_about": "Run 42 lane E: THE WARDEN'S EYE, phase 1 (docs/goal28/BOSSES.md section 4, docs/goal42/ITER_E.md). Every number the fight uses. The arena is lane A's data/bosses/wasteland_arena.json (data/bosses/wasteland_eye_arena_fallback.json is a copy for tests). Tells are >= 30 ticks first met, colour from tick 8, gold only on the Lockdown Bolt (ticks gold_from..tell_f at the muzzle, the bolt's tip), volleys (mortar + drones) <= 40 % of the weights, a bolt at least every bolt_every moves.",
+ "id": "wasteland_eye",
+ "name": "THE WARDEN'S EYE",
+ "max_hp": 90,
+ "plea_hp": 1,
+ "overheat_f": 180,
+ "overheat_mult": 2,
+ "first_gap_f": 90,
+ "gap_f": 70,
+ "after_overheat_gap_f": 90,
+ "after_hit_gap_f": 45,
+ "bolt_every": 3,
+ "opening_moves": ["sweep", "bolt"],
+ "spare_hold_f": 60,
+ "spare_range_px": 70,
+ "intro_f": 60,
+ "kill_f": 100,
+ "spare_f": 120,
+ "moves": {
+  "sweep": {"weight": 3, "tell_f": 30, "slew_px_tick": 2.0, "warn_f": 20, "lock_f": 30, "fire_after_f": 24, "max_f": 330, "recover_f": 40, "damage": 1, "wedge_near": 3.0, "wedge_slope": 0.032, "group": "signature"},
+  "mortar": {"weight": 2, "tell_f": 40, "mark_from": 8, "hot_from": 20, "launch_f": 40, "flight_f": 30, "spacing": 72, "count": 3, "blast_w": 28, "blast_h": 44, "blast_f": 8, "damage": 1, "recover_f": 30, "group": "volley"},
+  "pipe": {"weight": 2, "tell_f": 36, "burst_f": 56, "mark_from": 8, "hot_from": 20, "burst_len_f": 40, "width": 40, "height": 96, "spread": 150, "damage": 1, "recover_f": 30, "group": "arena"},
+  "drones": {"weight": 2, "tell_f": 30, "mark_from": 8, "off_f": 40, "damage": 1, "recover_f": 36, "fly_y": 132, "spread": 120, "group": "volley"},
+  "cover": {"weight": 2, "tell_f": 44, "sag_from": 8, "range_px": 320, "blast_pad": 14, "blast_h": 70, "damage": 1, "recover_f": 40, "group": "arena"},
+  "bolt": {"weight": 3, "tell_f": 36, "gold_from": 22, "speed_px_tick": 4.4, "damage": 2, "reflect_speed": 7.0, "max_life_f": 300, "recover_f": 30, "group": "parry"}
+ }
+}

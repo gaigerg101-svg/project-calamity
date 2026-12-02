@@ -1,0 +1,35 @@
+{
+ "_about": "Run 29 (lead): listed exceptions for tools/r29/checks.py. Every entry needs a reason; the report lists them.",
+ "pixel_step": [
+  "assets/ui/*",
+  "*/fx/*",
+  "assets/wip/*",
+  "assets/npc/pick/*",
+  "assets/enemies/wl_mule/*"
+ ],
+ "gold": [
+  "assets/enemies/forest/mawroot/*",
+  "assets/enemies/lens_warden/*",
+  "assets/enemies/warded_pilgrim/*",
+  "assets/enemies/snow/stump/*",
+  "assets/bosses/r59/headmaster.png",
+  "assets/bosses/wasteland/r57/blade_r63.png",
+  "assets/bosses/wasteland/r57/plate_r63.png"
+ ],
+ "spec": {
+  "sapheart.body_area": "the drawn body is 121 x 180 (3.8x the spec's 80 x 72); a redraw is the next run's (brief: log it, don't redraw unless the arena allows)"
+ },
+ "_reasons": {
+  "*/fx/*": "pixelfx effect sheets (dither and flat flashes by design)",
+  "assets/npc/pick/*": "Run 28's weapon-pick silhouettes: UI by design (r1 0.18); retired by the new awakening",
+  "assets/ui/*": "UI",
+  "assets/enemies/forest/mawroot/*": "its throat glint is the parry tell (Run 28)",
+  "assets/enemies/lens_warden/*": "FOUND by the check: Trials only (off the showcase route); listed for GG",
+  "assets/enemies/warded_pilgrim/*": "FOUND by the check: the ward studs flash #ffc934 (not a parry tell); Trials only, off the showcase route; listed for GG",
+  "assets/enemies/wl_mule/*": "Run 31 W: a palette recolour of assets/enemies/ox_carrier (Run 16; the same pixels, r1 0.49, predates the check and fails it the same way). A redraw needs PixelLab budget W no longer has",
+  "assets/enemies/snow/stump/*": "Run 38 E: the Rime Stump is the Mawroot recoloured; its throat glints gold in the parry window (the tell), exactly as the Forest's",
+  "assets/bosses/r59/headmaster.png": "Run 60 lane D: the Headmaster's cast / release drawings: the lantern kindles GOLD only for the gold question, the fight's one parry tell (docs/goal59/BOSS_DESIGN.md section 4); every other pose is gold-free (tests/r60_d_rig_test.gd test_gold_only_on_the_gold_question)",
+  "assets/bosses/wasteland/r57/blade_r63.png": "Run 63 A: the ram blade gold column = the ram END, a parry window (locked row: gold = the end of every ram)",
+  "assets/bosses/wasteland/r57/plate_r63.png": "Run 63 A: the front plate gold column = the ram END, a parry window"
+ }
+}

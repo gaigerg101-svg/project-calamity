@@ -1,0 +1,128 @@
+{
+ "about": "Run 09 B1 (tools/paperdoll/sockets_masks.py): sockets per drawing, cell px, facing right; foot_l = rear boot, foot_r = front boot",
+ "clip": "fall_flare",
+ "cell_size": [
+  64,
+  64
+ ],
+ "strips": {
+  "fall_flare": {
+   "dir": "",
+   "mask": "masks/fall_flare.png",
+   "drawings": [
+    {
+     "i": 0,
+     "foot_l": [
+      26,
+      51
+     ],
+     "foot_r": [
+      46,
+      44
+     ],
+     "head": [
+      47,
+      17
+     ],
+     "back": [
+      38,
+      27
+     ],
+     "hand": [
+      45,
+      41
+     ],
+     "hand_back": [
+      20,
+      39
+     ],
+     "boots_px": 53,
+     "feet_show": true,
+     "ankle_y": 39,
+     "eye": [
+      48,
+      21
+     ]
+    },
+    {
+     "i": 1,
+     "foot_l": [
+      35,
+      54
+     ],
+     "foot_r": [
+      35,
+      54
+     ],
+     "head": [
+      30,
+      8
+     ],
+     "back": [
+      28,
+      22
+     ],
+     "boots_px": 18,
+     "feet_show": true,
+     "ankle_y": 49,
+     "eye": [
+      36,
+      15
+     ]
+    },
+    {
+     "i": 2,
+     "foot_l": [
+      35,
+      54
+     ],
+     "foot_r": [
+      35,
+      54
+     ],
+     "head": [
+      30,
+      13
+     ],
+     "back": [
+      22,
+      24
+     ],
+     "boots_px": 21,
+     "feet_show": true,
+     "ankle_y": 49,
+     "eye": [
+      36,
+      16
+     ]
+    },
+    {
+     "i": 3,
+     "foot_l": [
+      35,
+      54
+     ],
+     "foot_r": [
+      35,
+      54
+     ],
+     "head": [
+      30,
+      13
+     ],
+     "back": [
+      22,
+      24
+     ],
+     "boots_px": 21,
+     "feet_show": true,
+     "ankle_y": 49,
+     "eye": [
+      36,
+      16
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "clip": "magic_void",
+ "layer": "full",
+ "cell": [
+  64,
+  64
+ ],
+ "anchor": [
+  32,
+  59
+ ],
+ "loop": false,
+ "holds": [
+  3,
+  3,
+  6,
+  6,
+  8,
+  6,
+  5,
+  5
+ ],
+ "ticks": 42,
+ "drawings": [
+  {
+   "name": "d0",
+   "src": "r7/takes/void_a/f01.png",
+   "hold": 3
+  },
+  {
+   "name": "d1",
+   "src": "r7/takes/void_a/f02.png",
+   "hold": 3
+  },
+  {
+   "name": "d2",
+   "src": "r7/takes/void_a/f08.png",
+   "hold": 6
+  },
+  {
+   "name": "d3",
+   "src": "r7/takes/void_b/f00.png",
+   "hold": 6
+  },
+  {
+   "name": "d4",
+   "src": "r7/takes/void_b/f01.png",
+   "hold": 8
+  },
+  {
+   "name": "d5",
+   "src": "r7/takes/void_b/f05.png",
+   "hold": 6
+  },
+  {
+   "name": "d6",
+   "src": "r7/takes/void_b/f06.png",
+   "hold": 5
+  },
+  {
+   "name": "d7",
+   "src": "r7/takes/void_b/f07.png",
+   "hold": 5
+  }
+ ],
+ "plant": false,
+ "note": "Void Orb: both hands gather the ball and push it out (it appears on tick 9, pulls for 24 ticks), arms down. 42 ticks",
+ "release": 2,
+ "sword": [],
+ "tips": [
+  [
+   42,
+   36
+  ],
+  [
+   48,
+   28
+  ],
+  [
+   48,
+   25
+  ],
+  [
+   48,
+   25
+  ],
+  [
+   48,
+   25
+  ],
+  [
+   45,
+   35
+  ],
+  [
+   43,
+   37
+  ],
+  [
+   39,
+   32
+  ]
+ ],
+ "r7": {
+  "manual_sockets": false,
+  "about": "Run 07 B (B2): special attack clip; one take per drawing, hero palette, no belt cut"
+ }
+}

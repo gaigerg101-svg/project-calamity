@@ -1,0 +1,47 @@
+{
+ "id": "boss_phase",
+ "kind": "scene",
+ "label": "BOSS PHASE CHANGE",
+ "desc": "freeze, a 2x smash on the face or core, white, back",
+ "cooldown": 900,
+ "ends_fight": false,
+ "steps": [
+  {
+   "op": "control",
+   "on": false
+  },
+  {
+   "op": "freeze",
+   "f": 12
+  },
+  {
+   "op": "wait",
+   "f": 12
+  },
+  {
+   "op": "smash",
+   "target": "boss",
+   "dy": 0,
+   "with_hero": true
+  },
+  {
+   "op": "wait",
+   "f": 22
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "silhouette",
+   "f": 3
+  },
+  {
+   "op": "wait",
+   "f": 3
+  },
+  {
+   "op": "control",
+   "on": true
+  }
+ ]
+}

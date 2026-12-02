@@ -1,0 +1,38 @@
+{
+ "forest": {
+  "walkline:579": "L, judged by eye: a painted root hump / grass tuft on the floor band he walks across",
+  "walkline:2440": "L: root hump on the floor band",
+  "walkline:2254@29": "L: the trunk top's bark ridge",
+  "walkline:2800": "L: root hump on the floor band",
+  "walkline:3067": "L: root hump on the floor band",
+  "walkline:4035": "L: root hump on the floor band",
+  "walkline:4407": "L: root hump on the floor band",
+  "walkline:4670": "L: root hump on the floor band"
+ },
+ "deep": {
+  "walkline:195": "L: root hump on the floor band",
+  "walkline:1475": "L: root hump on the floor band",
+  "walkline:2007": "L: root hump on the floor band",
+  "walkline:2327": "L: root hump on the floor band",
+  "walkline:2636@29": "L: root top ridge",
+  "walkline:4087": "L: root hump on the floor band",
+  "Encounters/Entry_": "L: an entry root wall (no collider while open); the dump samples it while it grows out of the ground",
+  "Chunk1/Log": "L: the moored ferry log is the collider under the shore's reeds",
+  "cut:840": "L: the shore's reeds over the river past the floor's right end (the ferry log carries him)",
+  "walkline:575": "L: the root wall's flared foot and roots on the floor (exit wall d0)",
+  "walkline:1643": "L: the root wall's flared foot and roots on the floor (entry wall d2)"
+ },
+ "sapheart": {
+  "walkline:259": "L: a painted root hump on the arena floor"
+ },
+ "training": {
+  "cut:433": "P: the yard's trench is painted in perspective (its far lip drawn across the hole at y 319); the hole's edges are measured on the walk-line row y 320 by luma (433-492, 721-808), not by the lip",
+  "cut:492": "P: the yard's trench is painted in perspective (its far lip drawn across the hole at y 319); the hole's edges are measured on the walk-line row y 320 by luma (433-492, 721-808), not by the lip",
+  "cut:721": "P: the yard's trench is painted in perspective (its far lip drawn across the hole at y 319); the hole's edges are measured on the walk-line row y 320 by luma (433-492, 721-808), not by the lip",
+  "cut:808": "P: the yard's trench is painted in perspective (its far lip drawn across the hole at y 319); the hole's edges are measured on the walk-line row y 320 by luma (433-492, 721-808), not by the lip"
+ },
+ "street": {
+  "StaticBody2D@51": "M: the street is not on the BEGIN route (Story.STEPS_R30: shots, home, town, training, evening, card, road, awakening); a legacy room (Run 28), the two 32 px solid posts stay for its old route",
+  "StaticBody2D@53": "M: same: the legacy street, not on the BEGIN route"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "kit_smash",
+ "kind": "scene",
+ "label": "KIT: INSTANT 2X",
+ "desc": "an instant integer 2x on him, held 24, instant back",
+ "cooldown": 120,
+ "steps": [
+  {
+   "op": "smash",
+   "target": "hero",
+   "dy": -24
+  },
+  {
+   "op": "wait",
+   "f": 24
+  },
+  {
+   "op": "unsmash"
+  },
+  {
+   "op": "wait",
+   "f": 12
+  }
+ ]
+}

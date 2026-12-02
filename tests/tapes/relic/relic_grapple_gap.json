@@ -1,0 +1,37 @@
+{
+ "name": "relic_grapple_gap",
+ "relics": [
+  "line"
+ ],
+ "length": 170,
+ "preset": "classic",
+ "spawn": [
+  5438,
+  448
+ ],
+ "facing": 1,
+ "holds": {
+  "grapple": [
+   [
+    10,
+    12
+   ],
+   [
+    48,
+    50
+   ]
+  ],
+  "jump": [
+   [
+    68,
+    70
+   ]
+  ],
+  "move_right": [
+   [
+    68,
+    170
+   ]
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "cell": [
+  112,
+  48
+ ],
+ "anchor": [
+  37,
+  44
+ ],
+ "clips": {
+  "idle": {
+   "row": 0,
+   "frames": 6,
+   "fps": 6,
+   "loop": true
+  },
+  "walk": {
+   "row": 1,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "tell": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": false
+  },
+  "strike": {
+   "row": 3,
+   "frames": 4,
+   "fps": 20,
+   "loop": false
+  },
+  "open": {
+   "row": 4,
+   "frames": 2,
+   "fps": 6,
+   "loop": true
+  },
+  "hurt": {
+   "row": 5,
+   "frames": 4,
+   "fps": 12,
+   "loop": false
+  },
+  "death": {
+   "row": 6,
+   "frames": 6,
+   "fps": 8,
+   "loop": false
+  }
+ },
+ "_about": "Run 43 lane E: snow_tortoise (the Glacier Tortoise): rig-driven skeleton (tools/r43e/m_tort.py -> PixelLab animate_with_skeleton_v3), packed by tools/r43e/p_tort.py",
+ "extra": [
+  {
+   "png": "tortoise_r45.png",
+   "cell": [
+    144,
+    80
+   ],
+   "anchor": [
+    53,
+    72
+   ],
+   "clips": {
+    "snap_tell": {
+     "row": 0,
+     "frames": 5,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      8,
+      8,
+      7,
+      7,
+      7
+     ],
+     "raw": false
+    },
+    "snap_strike": {
+     "row": 1,
+     "frames": 3,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      4,
+      4,
+      4
+     ],
+     "raw": false
+    },
+    "snap_recover": {
+     "row": 2,
+     "frames": 7,
+     "fps": 10,
+     "loop": false,
+     "holds": [
+      9,
+      9,
+      9,
+      9,
+      8,
+      8,
+      8
+     ],
+     "raw": false
+    }
+   }
+  }
+ ]
+}

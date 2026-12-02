@@ -1,0 +1,131 @@
+{
+ "_about": "Run 44 D: the BASELINE room windows for place41 (Run 41 B sub-rooms from wl_build.py marks; not chunk-aligned: place41 is measured as it is). place44 uses data/wasteland/rooms44.json.",
+ "rooms": [
+  {
+   "id": "w41_1a",
+   "area": "w1",
+   "x0": 0,
+   "x1": 640,
+   "beat": "show"
+  },
+  {
+   "id": "w41_1b",
+   "area": "w1",
+   "x0": 640,
+   "x1": 1330,
+   "beat": "teach"
+  },
+  {
+   "id": "w41_1c",
+   "area": "w1",
+   "x0": 1330,
+   "x1": 2360,
+   "beat": "teach"
+  },
+  {
+   "id": "w41_1d",
+   "area": "w1",
+   "x0": 2360,
+   "x1": 3210,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_2a",
+   "area": "w2",
+   "x0": 3210,
+   "x1": 4441,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_2b",
+   "area": "w2",
+   "x0": 4441,
+   "x1": 5961,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_2c",
+   "area": "w2",
+   "x0": 5961,
+   "x1": 6811,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_3a",
+   "area": "w3",
+   "x0": 6811,
+   "x1": 7311,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_3b",
+   "area": "w3",
+   "x0": 7311,
+   "x1": 8251,
+   "beat": "twist"
+  },
+  {
+   "id": "w41_3b2",
+   "area": "w3",
+   "x0": 8251,
+   "x1": 9071,
+   "beat": "twist"
+  },
+  {
+   "id": "w41_3b3",
+   "area": "w3",
+   "x0": 9071,
+   "x1": 10761,
+   "beat": "twist"
+  },
+  {
+   "id": "w41_3c",
+   "area": "w3",
+   "x0": 10761,
+   "x1": 11881,
+   "beat": "twist"
+  },
+  {
+   "id": "w41_3d",
+   "area": "w3",
+   "x0": 11881,
+   "x1": 12561,
+   "beat": "rest"
+  },
+  {
+   "id": "w41_4a",
+   "area": "w4",
+   "x0": 12561,
+   "x1": 13311,
+   "beat": "show"
+  },
+  {
+   "id": "w41_4b",
+   "area": "w4",
+   "x0": 13311,
+   "x1": 14081,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_4b2",
+   "area": "w4",
+   "x0": 14081,
+   "x1": 14641,
+   "beat": "develop"
+  },
+  {
+   "id": "w41_4c",
+   "area": "w4",
+   "x0": 14641,
+   "x1": 15360,
+   "beat": "rest"
+  },
+  {
+   "id": "w41_5",
+   "area": "w5",
+   "x0": 15360,
+   "x1": 16641,
+   "beat": "rest"
+  }
+ ]
+}

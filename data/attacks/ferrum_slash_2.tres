@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/combat/attack_data.gd" id="1_attack"]
+
+[resource]
+script = ExtResource("1_attack")
+id = &"ferrum_slash_2"
+source = "Day 01: slash 2 is 3/10/9 = 22 f (back-hand rising cut: low front, front, high front); chain on f21"
+type = &"ferrum"
+input_kind = &"attack"
+situation = &"ground"
+next_id = &"ferrum_slash_3"
+startup_f = 3
+active_f = 10
+recovery_f = 9
+cancel_from_f = 21
+dash_cancel_from_f = 13
+damage = 3
+hitstop_tier = 2
+impact_tier = &"medium"
+knockback_px_s = Vector2(140, -70)
+hit_rects = Array[Rect2]([Rect2(4, -43, 47, 38), Rect2(3, -44, 54, 46), Rect2(3, -44, 54, 46), Rect2(3, -44, 53, 46), Rect2(3, -44, 53, 46), Rect2(3, -44, 58, 46), Rect2(3, -44, 58, 46), Rect2(0, -47, 64, 48), Rect2(0, -47, 64, 48), Rect2(0, -59, 68, 60)])
+move_mode = &"free"
+sprite_anim = &"slash_2"
+fallback_anim = &"land"
+drawing_map = PackedInt32Array(0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+swing_kind = &"slash"
+swing_dir = -1
+grip_mode = &"one_hand"
+fx_id = &"ferrum_arc_s2"
+fx_socket = &"chest"
+fx_angle_deg = 0.0
+fx_spawn_f = 1
+fx_windup_f = 33
+fx_hit_f = PackedInt32Array(4)
+fx_freeze_f = 8
+fx_recovery_f = 7
+sfx = &"sfx_swing_light_01"
+sfx_hit = &"sfx_hit_light_01"
+hit_recipe = &"ferrum_hit_2"
+events = Array[Dictionary]([{
+"db": 0.0,
+"frame": 2,
+"sound": &"whoosh_ferrum_slash_2"
+}, {
+"db": 0.0,
+"frame": 3,
+"sound": &"hit_ferrum_slash_2"
+}])
+arc_fx = &"arc_sword_double"
+arc_f = 0
+legacy_hit_rects = Array[Rect2]([Rect2(6, -29, 44, 31), Rect2(6, -29, 44, 31), Rect2(6, -29, 44, 31), Rect2(7, -52, 43, 34), Rect2(7, -52, 43, 34), Rect2(7, -52, 43, 34), Rect2(5, -65, 43, 34), Rect2(5, -65, 43, 34), Rect2(5, -65, 43, 34), Rect2(5, -65, 43, 34)])
+layer = &"upper"
+dirs = 5
+plant = false
