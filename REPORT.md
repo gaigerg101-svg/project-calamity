@@ -1,7 +1,9 @@
 # Project Calamity: Report
 
 **Studio Havoc:** Gaige Geraci, Alex Katsnelson · AME 294 Games and AI · Fall 2026
+
 **Build:** v1.1 (2 Dec 2026), Windows · [Release v1.1](https://github.com/gaigerg101-svg/project-calamity/releases/tag/v1.1) · [itch.io](https://gaiger101.itch.io/project-calamity) · [Trailer](trailer/calamity_trailer.mp4)
+
 **Prompt archive:** [PROMPT_LOG.md](PROMPT_LOG.md). Entries are cited below as P01, P02, and so on.
 
 - [Part 1: Game Design Document (the game we shipped)](#part-1-game-design-document)
