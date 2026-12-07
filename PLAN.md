@@ -2,7 +2,7 @@
 
 ## What shipped (Chapter 1)
 - One route, start to finish: home, town, the academy yard (the tutorial), the spar, the road, the awakening, the Ichor Forest and the Deep Forest, the Sapheart boss, the Snow and Rimefang, the Wasteland and the Iron Procession, Cairnspire, the Headmaster, the last fight behind his door, END OF CHAPTER 1.
-- Weapons: sword, magic, bow, plus a grapple. Pick one at the awakening; a simple branching skill tree per weapon.
+- Weapons: sword, magic, bow, plus a grapple. All three are yours from the start (your sister gives them at the end of the spar; switch with 1 / 2 / 3); a simple branching skill tree per weapon.
 - Original soundtrack (orchestral, one theme per area) and a sound for every enemy and boss.
 
 ## What we cut, and why
