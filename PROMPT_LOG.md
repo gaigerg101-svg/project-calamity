@@ -23,11 +23,11 @@ Every entry has the same seven parts: **date**, **who**, **tool**, **what we wan
 
 | # | Prompt | Why it is starred |
 |---|---|---|
-| ★ [P14](#p14--9-nov--claude-code-lane-a--pixellab-animate_character) | PixelLab: "no dark arc" | **Bad vs better.** Telling the image model what NOT to draw failed. Feeding it plain keyframes worked. |
-| ★ [P22](#p22--29-nov--gg-with-claude-chat--claude-code-run-57) | Claude Code: a boss with three measurable claims | A boss judged by numbers before anyone draws it. |
-| ★ [P26](#p26--30-nov-to-1-dec--claude-chat-in-ggs-browser--suno-v6) | Suno: one "Signature" sentence per track | **Bad vs better.** v1 was all breakcore; v2 gave every track its own instrument and rhythm. |
-| ★ [P31](#p31--1-dec-1600--gg--claude-code-run-62) | Claude Code: "no dialogue in this game" | GG's raw words became a numbered acceptance list. The biggest scope cut of the project. |
-| ★ [P35](#p35--2-dec-morning--gg-with-claude-chat--elevenlabs-music--trailer-plan) | Trailer: plan v3 to v3.1 | **Bad vs better.** Invented taglines read as AI. The game's own words did not. |
+| ★ [P14](#p14---9-nov--claude-code-lane-a--pixellab-animate_character) | PixelLab: "no dark arc" | **Bad vs better.** Telling the image model what NOT to draw failed. Feeding it plain keyframes worked. |
+| ★ [P22](#p22---29-nov--gg-with-claude-chat--claude-code-run-57) | Claude Code: a boss with three measurable claims | A boss judged by numbers before anyone draws it. |
+| ★ [P26](#p26---30-nov-to-1-dec--claude-chat-in-ggs-browser--suno-v6--the-soundtrack) | Suno: one "Signature" sentence per track | **Bad vs better.** v1 was all breakcore; v2 gave every track its own instrument and rhythm. |
+| ★ [P31](#p31---1-dec-1600--gg--claude-code-run-62) | Claude Code: "no dialogue in this game" | GG's raw words became a numbered acceptance list. The biggest scope cut of the project. |
+| ★ [P35](#p35---2-dec-morning--gg-with-claude-chat--elevenlabs-music--trailer-plan) | Trailer: plan v3 to v3.1 | **Bad vs better.** Invented taglines read as AI. The game's own words did not. |
 
 ---
 
