@@ -1,6 +1,7 @@
 # Project Calamity: prompt archive
 
 **Studio Havoc** (Gaige Geraci, Alex Katsnelson) · AME 294 Games and AI · Fall 2026
+
 Kept from the capstone pitch (late Oct) to the write-up (9 Dec). The report ([REPORT.md](REPORT.md)) points to entries here by their number (P01, P02, ...).
 
 ## How to read this log
