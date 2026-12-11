@@ -46,6 +46,10 @@ How to run:
 
 See [PLAN.md](PLAN.md).
 
+## Presentation
+
+The showcase deck (2 Dec): [presentation/Project_Calamity_Presentation.pptx](presentation/Project_Calamity_Presentation.pptx).
+
 ## For graders: where to find each requirement
 
 | Requirement | Where |
@@ -55,7 +59,8 @@ See [PLAN.md](PLAN.md).
 | AI trailer (30 to 60 s, real gameplay) | [trailer/calamity_trailer.mp4](trailer/calamity_trailer.mp4) |
 | Trailer shot list, written before cutting | [trailer/TRAILER_PLAN_V3.md](trailer/TRAILER_PLAN_V3.md) |
 | What we cut and why | [PLAN.md](PLAN.md) |
-| Report and prompt archive | REPORT.md and PROMPT_LOG.md (due 9 Dec) |
+| Showcase presentation | [presentation/Project_Calamity_Presentation.pptx](presentation/Project_Calamity_Presentation.pptx) |
+| Report and prompt archive | [REPORT.md](REPORT.md) and [PROMPT_LOG.md](PROMPT_LOG.md) |
 
 ## The AI pipeline in one table
 
