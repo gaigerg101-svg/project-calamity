@@ -85,7 +85,6 @@ Every entry has the same seven parts: **date**, **who**, **tool**, **what we wan
 - **Wanted:** the cast and the world, so the game has a story to tell.
 - **What Alex sent:** a document of character sheets by email ("yo i just sent over a doc to ur email about character sheets and such", in our DMs).
 - **Decision:** kept. GG: "Great stuff ... Designs look great." It set up the sister (Seren), the father (Corvin) and the tone.
-- *[Alex: if you used an AI tool for this document, add the tool and one prompt here.]*
 
 ### P10 · 4 Nov · class panel · scope feedback
 - **What came back:** the class panel's main note was **"less is more."**
@@ -158,7 +157,7 @@ Every entry has the same seven parts: **date**, **who**, **tool**, **what we wan
   - **Kept:** the route order, the Forest tree boss, the Snow leopard boss (Rimefang), the Wasteland's military, Cairnspire Academy, and the Headmaster as the final boss.
   - **Changed:** the tree boss was replaced on the default route by the Rot Serpent, and the village was not built.
   - **Rejected:** Kill / Spare (built, then removed in Run 61) and the boy/girl choice.
-- *[Alex: add the AI tool and one or two prompts you used for the concept images.]*
+- **How AI was used:** the story and route are Alex's writing. AI made only the concept images, used to show a scene quickly and never shipped.
 
 ### P18 · 16 to 18 Nov · Claude Code (Runs 27, 30, 32) · story lines written by AI
 - **Wanted:** a playable story slice with short lines for Seren, Corvin, Desire and the town.
@@ -174,6 +173,7 @@ Every entry has the same seven parts: **date**, **who**, **tool**, **what we wan
 - **Came back (31 notes):**
   - Spammable dash, shots coming from behind the player, a laser that was too strong, wordy UI, an invisible arena wall, a freeze after the spare, accidental cutscene skips.
   - The professor: understood in 30 seconds, rewarding, no rage bait; think about colour-blind players.
+  - Alex: frame the game as Chapter 1 like Deltarune, show a place's name when you enter it, keep small enemies between the bosses. All three shipped (Run 33 and later).
 - **Decision:** kept every note. Run 33's brief was titled "a stranger can pick it up and play". Several notes were only fixed in later runs (dash charges in Run 34 and 35, words cut in Run 62).
 
 ### P20 · 19 Nov · GG · Claude Code (Runs 34 and 35) · dash, tree, weapons

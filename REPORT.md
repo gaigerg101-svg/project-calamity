@@ -24,7 +24,7 @@
 | Look | Pixel art at 640 x 360, scaled up in whole numbers only (no blur, no smooth zoom) |
 | Length | Chapter 1. A skilled test bot finishes the route in about 12 minutes; a first-time player takes much longer (we never timed a full first-time run) |
 | Players | 1, keyboard and mouse or controller |
-| Team | Gaige Geraci (design, build direction, art direction, sound); Alex Katsnelson (story, characters, world) |
+| Team | Gaige Geraci (design, build direction, art direction, sound); Alex Katsnelson (story, characters, world, scope, the showcase presentation) |
 
 ## 1.2 Core loop
 
@@ -74,7 +74,7 @@
 - **The last fight:** behind the Headmaster's door, Desire (the voice that woke the hero's power) in three forms: a tall floating form, a crawling monster and a winged form, with a chase between them. There is no heal before it. You enter with at least 5 health, and each form starts at the health you had at the door.
 - Then the END OF CHAPTER 1 card and the credits.
 - **After the credits**, CONTINUE opens the town. From the map you can travel and refight bosses (the Snow is marked NOT YET, see section 1.10).
-- The story is **unfinished on purpose**. This is Chapter 1.
+- The story is **unfinished on purpose**. This is Chapter 1, a frame Alex proposed at the class playtest.
 
 ## 1.5 Progression: the route
 
@@ -192,11 +192,11 @@ Our greenlight pitch (late October, P03) and the game we shipped are almost diff
 
 **The AI built almost everything you can see and hear. We decided what it should be, judged every build by playing it, and threw away most of what it made.**
 
-- Gaige does not code and is not an artist. Every line of code, every test and every tool in this game was written by Claude Code (a few pieces adapted from credited open-source projects).
+- Neither of us wrote code by hand, and Gaige is not an artist. Every line of code, every test and every tool in this game was written by Claude Code (a few pieces adapted from credited open-source projects).
 - Every sprite started as a PixelLab generation. Every song and sound effect came from Suno or ElevenLabs.
 - But none of it chose itself. The game exists in its shape because of human calls:
   - a restart from 3D to 2D a month before the deadline (P11);
-  - Alex's route and his Headmaster (P17);
+  - Alex's route, his Headmaster and his Chapter 1 frame (P17, P19);
   - cutting all dialogue a day before the showcase (P31);
   - "gold means parry, nothing else";
   - the hero's theme hummed into a phone;
@@ -212,10 +212,12 @@ Our greenlight pitch (late October, P03) and the game we shipped are almost diff
 | **Sound** | ElevenLabs made about 200 sound events (about 400 files) from written prompts | Gaige asked for each kind of sound and keeps the movement sounds locked |
 | **Story and words** | Claude Code drafted 121 lines; they were cut | Alex wrote the concept and the cast. Gaige decided that the screen, not characters, tells the player what to do |
 | **Trailer** | Bots played the game for the takes; scripts cut them to the beat; ElevenLabs made the song | Gaige chose the song, the shot list, the cards on screen and the final cut (P35) |
+| **Presentation** | Claude made an empty slide template in the game's look, with real screenshots | Alex wrote and built the showcase talk on it and presented the game on 2 Dec |
 
 ## 2.2 Human First: we decided what to make, and why
 
 - **The world was ours before any AI touched it.** Calamity is Gaige's world, made before this class. Alex built the story structure on it (P09, P17). Most of the shipped route follows Alex's page 3 in order: home, a corrupted forest, a snow predator ("snow-leopard or wolf"), a military wasteland, the academy and the Headmaster.
+- **We framed it together.** At the class playtest Alex asked for a Chapter 1 frame like Deltarune, place names on screen when you enter an area, and small enemies kept between the bosses. All three are in the game: the CHAPTER 1 and END OF CHAPTER 1 cards, a big title for each area, and enemy rooms on the way to every boss.
 - **We wrote rules before generating.** The palette, "gold = parry", "no smooth zoom, no flash", "free assets only (PixelLab is the one paid exception)" and "the hero has no mouth" were set before the art was made. They went into the project's rule file, which every Claude Code run reads first.
 - **We picked a pipeline to match our weakness.** We cannot hand-animate. So we chose a 2D style, a pixel-art AI built for animation (PixelLab), and a code-drawn effects library (pixelfx). Earlier plans needed 3D animation (Demo 2) or painted backgrounds (ChatGPT, P05), and we dropped them.
 - **We decided what not to make.** The restart on 6 Nov (P11), the dialogue cut (P31), Kill / Spare removed, the Snow shortened by 30%, two tutorial rooms cut. Each cut made the build better within a day.
@@ -307,19 +309,15 @@ The hardest call was cutting the dialogue the day before the showcase. We had sp
 
 What I would keep: one person who plays every build and says what he feels, and an AI that is not allowed to close its own work.
 
-### Alex Katsnelson (story, characters, world)
+### Alex Katsnelson (story, characters, world, presentation)
 
-*[Alex: write this part in your own words (about 150 to 250 words). Questions to answer:*
-- *What did you make for the game, and how did AI help or not help? (the character sheets, P09; the story concept with its AI concept images, P17)*
-- *Which AI tools did you use, and one prompt that worked or failed?*
-- *How did it feel when the dialogue was cut (in our DMs: "i'm not worried about the dialogue like that i suspected the scope was too large")?*
-- *One thing AI was good at for story work, and one thing it was not.]*
+Alex gave the game its shape as a story. His character sheets in early November set up the cast: Seren the sister, Corvin the father, and the tone of the world (P09). His 6-page story and progression concept on 16 Nov set the route the game still follows: home, a corrupted forest, a snow predator, a military wasteland, the academy, and the Headmaster as the final boss (P17).
 
-What Alex contributed, from the project's records:
-- **The character sheets** (early November), which set up the cast.
-- **The 6-page story and progression concept** (16 Nov, P17), which set the route, the bosses' themes, and the Headmaster as the final boss.
-- Direction on scope, including flagging early that the story scope was too large.
-- Story questions answered in calls and meet-ups during the build.
+He worked the way the course asks for: human first. He wrote the story himself and used AI images only to show an idea fast, marked on the page as "AI GAMEPLAY VISUALIZATION - NOT FINAL ART". He opened the concept with "EVERYTHING HERE IS CHANGEABLE. NOTHING IS PERMANENT. I am completely open to criticism." That is why the team could cut so much without a fight.
+
+He was also the one keeping the scope honest. At the class playtest he framed the game as Chapter 1 and asked for place names on screen, and both shipped. When the dialogue was cut a day before the showcase, his answer was: "i'm not worried about the dialogue like that i suspected the scope was too large". He had flagged that risk early.
+
+For the showcase, Alex built and gave the presentation. That is the part of the project where the story he wrote reached an audience in his own words.
 
 ## 2.8 What we would do next
 
